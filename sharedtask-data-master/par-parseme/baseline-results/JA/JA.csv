@@ -1,0 +1,129 @@
+source_sent_id,text,MWE_type,score_auto_baseline-gpt-oss-120b,I_score_baseline-gpt-oss-120b,S_score_baseline-gpt-oss-120b,G_score_baseline-gpt-oss-120b,Total_baseline-gpt-oss-120b
+. JA_GSDLUW_train3.folia.xml train-s2208, 当初 から バウ を [[気 に 入っ]] ている 、 暴力団 の 娘 。,VID,92.76,3.0,0.0,3.0,9.0
+. JA_GSDLUW_train3.folia.xml train-s2217, [[利用日]] の 1か月前 から 当日 まで 発売 。,NID,0.0,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s2224," デザイン も 良い し , [[秋 の 夜長]] に ピッタリ な サイト だ と 思い ます 。",NID,92.0,3.0,3.0,2.0,11.0
+. JA_GSDLUW_train3.folia.xml train-s2238, わいわい [[楽しく やる]] とき に おすすめ 。,VID,92.2,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2240, ブロフェルド の 最初 の 登場 は シリーズ 第二作 『 ロシア より [[愛 を こめ]] て 』 で 、 その 次 が 第四作 『 サンダーボール作戦 』 である 。,VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2241, うどん屋さん の 屋号 ながら 、 豚バラ丼 が [[メイン を 張っ]] てる 。,VID,91.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2252, [[一点 突破し]] た もの が あなた に ある か 。,VID,0.0,0.0,0.0,1.0,1.0
+. JA_GSDLUW_train3.folia.xml train-s2301, 主に アダルトゲーム や ドラマCD の シナリオ を [[手がける]] 。,VID,93.83,1.0,1.0,3.0,6.0
+. JA_GSDLUW_train3.folia.xml train-s2303, [[物心 つい]] た ころ から ある お店 です 。,VID,79.79,2.0,2.0,1.0,7.0
+. JA_GSDLUW_train3.folia.xml train-s2370, 妹 は 、 医学生 の [[彼 が いる]] 短大生 。,VID,83.01,3.0,2.0,2.0,10.0
+. JA_GSDLUW_train3.folia.xml train-s2392, parejo と 似 た 形状 である が 先端 と [[吸い口]] から Figurado の 特徴 が ある 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2417, この 間 、 552人 の 卒業生 を [[輩出し]] た 。,VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2420, [[街なか]] で 同じ だけ 食べ て 飲ん だら 結構 な お値段 に なる はず 。,NID,84.75,0.0,1.0,1.0,2.0
+. JA_GSDLUW_train3.folia.xml train-s2427, そんな [[日々 を 支える]] の は 、 家族 の 存在 。,VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2468, のち 横光利一 に [[師事し]] 、 33年 文壇 に 出 て 、 徳田秋声 の 娘 と 結婚 。,VID,91.9,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s2483, 同じ 文章 は 上祐氏 の mixi日記 に も [[アップさ]] れ てい ます 。,VID,95.06,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s2508, 池袋 に ある [[サラリーマン の 友]] 。,NID,77.73,0.0,0.0,3.0,3.0
+. JA_GSDLUW_train3.folia.xml train-s2511, 公園 に 面し た テラス が [[居心地]] が イイ です 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2514, 翌日 、 [[党本部]] から 事務局 の 幹部 が 県連 を 訪れ て 陳謝 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2546, すごく おもしろい 占い な ので 、 [[気 に なっ]] た 人 は 是非 受け てもらい たい です ね 。,VID,84.81,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s2547, それ が [[当たり前]] 、 普通 であっ て 、 驚い たり 、 嫌がっ たり し ない 。,AdjID,84.59,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2580, [[似 た よう な]] コンセプト が ウィリアム・トムソン の サイフォン式レコーダー に も あらわれ ている 。,AdjID,94.69,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s2609, 遺体 の そば に 吉住さん の もの と み られる [[手提げバッグ]] と 病院 の 駐車場 に 車 が 残さ れ てい て 、 吉住さん は 出勤途中 に 事件 に 遭っ た と み られ てい ます 。,NID,91.81,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2616, 区内 の 農作地 の 大部分 が 水田 であり 、 農業 は 稲作 が [[中心 と なっ]] ている 。,VID,91.01,2.0,2.0,2.0,8.0
+. JA_GSDLUW_train3.folia.xml train-s2645," 飯田氏 は , “ よろしい でしょう か ” と 聞い ておき ながら , こちら の 返事 も 待た ず に 一方的 に [[電話 を 切っ]] てしまい まし た 。",VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2647, 宇宙全土 で 影響力 を 失い 、 崩壊 も [[時間 の 問題]] と なっ た 。,NID,90.84,0.0,0.0,1.0,1.0
+. JA_GSDLUW_train3.folia.xml train-s2652, [[高校野球]] は 「 柳川 」 しか 知ら なかっ た 末次監督 が 驚い た の は 、 自由ケ丘 の 選手たち の 明るさ だ 。,NID,0.0,1.0,1.0,3.0,6.0
+. JA_GSDLUW_train3.folia.xml train-s2684, 季節 を [[大切 に し]] た 感じ も 良い です 。,VID,85.96,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2686, 放物線 を 描い て 飛ん で いく 「 氣雷砲 」 は 、 相手 の [[飛び道具]] に 相殺 も 反撃 も されにくい 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2712, [[自由通路]] は 全長 37m 、 幅員 約4.5m と なっ ている 。,NID,0.0,0.0,0.0,1.0,1.0
+. JA_GSDLUW_train3.folia.xml train-s2724, パークチョン駅 は 、 タイ王国中部 サラブリー県 の 人口 約5万人 が 暮らす ムワックレック郡 に [[位置する]] 。,VID,92.03,3.0,3.0,2.0,11.0
+. JA_GSDLUW_train3.folia.xml train-s2745," そこ へ , [[憮然 と し]] た 表情 の 署長 が 入っ てき た 。",VID,90.79,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s2768, 今川良真 を [[名乗っ]] た と する 説 も ある 。,VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2771," むしろ , キャラクター の 成長 や , ソウル の コレクション など , RPG の 要素 を 強め た こと で , より 個性的 な 戦い方 が できる [[よう に なり]] ます 。",VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2784, 布佐 に この お店 が あっ て [[重宝し]] てい ます 。,VID,94.96,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s2786, ランチタイム も 良い です が 、 [[夜メニュー]] の 手打ちパスタ と 金華豚 の アロスト が 最高 でし たー 。,NID,0.0,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s2800, 紙 の 製法 が 中国 から イスラム世界 に 伝わっ た 契機 は 751年 の タラス河畔 の 戦い で 、 アッバース朝軍 に 捕え られ た 唐 の 捕虜 に [[紙職人]] が い た こと である 。,NID,0.0,3.0,3.0,2.0,11.0
+. JA_GSDLUW_train3.folia.xml train-s2802, かなり の 確率 で 一度 行け ば [[気 に 入っ]] ちゃい ます よ 。,VID,88.15,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2810, ただ 具 は [[皆無 に 等しい]] 。,AdjID,95.63,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s2815, それ に [[気づい]] て テンション上がりまくり の D子 。,VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2824, ムガル帝国領 と なっ た 後 、 18世紀 ~ 19世紀 に は 、 マラーター諸族間 の [[抗争 の 地]] と なっ た 。,NID,93.82,2.0,2.0,3.0,9.0
+. JA_GSDLUW_train3.folia.xml train-s2842, [[発行額]] は 未定 。,NID,72.41,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s2852, また 、 あまり [[度 が 過ぎる]] と 、 のび太 だけでなく ジャイアン や しずか まで も 呆れ させ てしまう ことがある 。,VID,89.46,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2857, テッサリア に は 古く から の [[人 の 営み]] が あり 、 紀元前 2500年頃 の 新石器時代 の 遺跡 が ある 。,NID,90.04,1.0,0.0,0.0,2.0
+. JA_GSDLUW_train3.folia.xml train-s2874, 譜 が 複雑 で 、 [[替え の 手]] が 多く 、 装飾的 な 傾向 が つよい 。,NID,93.57,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2920, [[折込チラシ]] を 見 て 行き まし た 。,NID,87.63,1.0,1.0,3.0,6.0
+. JA_GSDLUW_train3.folia.xml train-s2944, ロシア・スラブ地方 の 生まれ だっ た が 、 [[奴隷商人]] に さらわ れ 、 売春窟 へ と 売ら れ 屈辱 と 絶望 の 日々 を 過ごす 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s2947, [[お世話 に なっ]] ている 弁理士事務所 です 。,VID,89.22,1.0,2.0,3.0,7.0
+. JA_GSDLUW_train3.folia.xml train-s2978, 1978年ごろ に は 、 芸能界デビュー [[ま も ない]] タモリ も 生徒 だっ た 。,AdjID,92.22,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3034, 蔵 の 街 循環 「 のらっせ号 」 市立小・中学校 に 通う 場合 、 学区 は [[以下 の 通り]] と なる 。,NID,89.63,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3038, 長野県 を 本来 の 美しい 風土 に し たい 、 と [[情熱 を 燃やし続ける]] 。,VID,84.61,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3064, 意外 な 年俸アップ の 陰 に 、 横浜 の アンバランス な [[選手構成]] が のぞく 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3074, ソフィア大聖堂 は 素晴らしい [[世界遺産]] です 。,NID,91.9,1.0,1.0,3.0,6.0
+. JA_GSDLUW_train3.folia.xml train-s3085, 自分 の 目元 を もっと [[はっきりさ]] せ たく て ここ の サロン に 行き まし た 。,VID,89.74,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3097, 誘電体 の 表面 の [[分極電荷]] の 面積密度 は 、 分極P の 表面法線成分 に 等しい 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3103, 統一教会側 は 約1時間 で [[抗議活動]] を 終了 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3112, これ以後 、 尹 が 四川省 の [[主導権 を 握る]] ことはなかっ た のである 。,VID,89.58,1.0,1.0,1.0,4.0
+. JA_GSDLUW_train3.folia.xml train-s3120, 夜 、 10時 まで やっ てい て キレイ で [[気 に 入っ]] て ます !,VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3132, また 、 名称 も 漢数字 から [[アラビア数字]] の 「 2号機 」 に 改め られ ている 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3156, 一方 の 父親バック が 監督 を 務める “ グラディエーター ” は 地区 で も [[一目 置か]] れる 強豪チーム 。,VID,86.15,2.0,2.0,3.0,9.0
+. JA_GSDLUW_train3.folia.xml train-s3194, 「 Ray 」 10月号 で は 、 ペンシルパンツ を 使っ た 最新 の [[着こなしテクニック]] を 多数紹介 。,NID,0.0,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3208, この クォリティー で この 価格 は [[超格安]] でし た 。,AdjID,100.0,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3223, 客層 は さまざま で 、 50歳台 位 が 多い [[よう です]] 。,VID,87.24,2.0,2.0,2.0,8.0
+. JA_GSDLUW_train3.folia.xml train-s3226, 総監督 は 『 ゼイラム 』 や 『 牙狼-GARO- 』 など を [[手がけ]] た 雨宮慶太 が 担当 、 ストーリー や イメージイラスト など 、 本作品 の 様々 な 部分 に 携わっ ている 。,VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3228, その 文面 は [[以下 の とおり]] です 。,NID,88.63,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3237, 民宿 と は 思え ない ほど の [[決め細やか]] な サービス と 、 バリエーション に 富ん だ お料理 で とても 満足でき まし た よ !,AdjID,85.54,2.0,2.0,2.0,8.0
+. JA_GSDLUW_train3.folia.xml train-s3248, 理事長先生 の 診察 が 痛く なく て 、 [[人当たり]] も 優しい ので ここ に 通っ てい ます 。,NID,93.42,1.0,1.0,3.0,6.0
+. JA_GSDLUW_train3.folia.xml train-s3262, ミレニアムシリーズ の 続編 や 、 ディズニー 「 海底 2万里 」 の [[リメイク作品]] も 控え ている 。,NID,90.1,2.0,2.0,2.0,8.0
+. JA_GSDLUW_train3.folia.xml train-s3275, 優柔不断 な 青年 の 役 、 コミカル な 役 、 ひねくれ者 の 役 など [[くせ の ある]] 役柄 を 演じる こと が 多く 、 「 キリン生烏龍 」 など の インパクト の ある CM出演 が ある 。,AdjID,94.35,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3287, コーヒー を テーブル で 入れ てもらう 際 の 香り が [[たまり ませ ん]] 。,VID,88.85,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3290, 後述 の 車体カラーリング が [[話題 を 呼ん]] だ 。,VID,81.3,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3317," 記者 が オウム の 名 を 初めて [[目 に し]] た の は 20数年前 , 杉並区内 の 電柱 に 貼ら れ てい た ビラ だっ た 。",VID,97.31,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3331, 同議員直系 の 地元市議 は [[霊感商法]] の 店舗 の 代表取締役経験者 。,NID,0.0,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3336, 事実 、 信長 の 六女・三の丸殿 は 秀吉 が [[死 の 間際]] に 側室 と し ている 。,NID,93.72,3.0,1.0,3.0,10.0
+. JA_GSDLUW_train3.folia.xml train-s3340, 戦後最大 の [[労働問題]] と さ れる JR不採用問題 で は 、 組合員側 が 解雇 の 無効 など を 求め て 訴訟 を 続け ている 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3369, メロンパンナ を 飛べ なく し た が 、 マリン の [[体当たり]] を 喰らい 、 壊れ た 。,NID,89.52,1.0,1.0,1.0,4.0
+. JA_GSDLUW_train3.folia.xml train-s3370, 蝶 、 蛾 も かつて は 、 かはひらこ 、 ひひる 、 ひむし など と [[大和言葉]] で 呼ば れ てい た 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3385, これ が [[係船浮標]] である 。,NID,81.98,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3420, [[出来たて]] も 日 が 経っ て も 美味い 。,AdjID,84.84,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3433, これ から も 、 仕事 の [[合間 を ぬっ]] て 通おう と 思い ます !,VID,91.49,2.0,1.0,2.0,7.0
+. JA_GSDLUW_train3.folia.xml train-s3472, [[全面禁煙]] は 大阪府 が 08年 5月 から 実施 。,NID,89.9,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3490, [[気分 が 晴れる]] 感じ が し て 安心でき まし た 。,VID,86.24,2.0,3.0,3.0,10.0
+. JA_GSDLUW_train3.folia.xml train-s3528," 署長 の [[顔 が]] , 突然 [[ほころん]] だ 。",VID,85.44,1.0,1.0,1.0,4.0
+. JA_GSDLUW_train3.folia.xml train-s3537, 荒神輿 は 「 チョーサンヤ 」 、 団車 は 「 アラヨーイトナ 」 の [[掛け声]] で 進む 。,NID,89.23,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3547, 現在 の 昭島市 の 中部 に [[位置する]] 。,VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3577, [[魚料理]] は 日本海 の 新鮮 な お魚 で 最高 。,NID,0.0,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3619," 朝 の [[目覚め]] が よく , 一日中 , 元気 で 眠く なら ない のです 。",NID,77.85,0.0,0.0,3.0,3.0
+. JA_GSDLUW_train3.folia.xml train-s3630, しかし 、 そんな 情報通 な 彼 も ダンディ坂野 の 「 [[崖っぷち]] から の 脱出方法 」 だけ は 答え られ なかっ た 。,NID,89.24,2.0,2.0,2.0,8.0
+. JA_GSDLUW_train3.folia.xml train-s3638, 長男 は [[ファッションデザイナー]] の 倉石一樹 。,NID,91.22,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3643, 女性 は 嫌 な 人 も いる ので [[気 に し]] た 方 が よい か な !,VID,85.25,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3663, 昨年 の 中国 で の 販売台数 は 9万0500台 で 、 今年 の 目標 は それ を 33% [[上回る]] 水準 と なる 。,VID,93.04,3.0,1.0,2.0,9.0
+. JA_GSDLUW_train3.folia.xml train-s3688," また , [[営利目的]] の 団体 ではありません 。",NID,0.0,2.0,3.0,3.0,10.0
+. JA_GSDLUW_train3.folia.xml train-s3689," 統一教義 で は , 信者 の 二世 が 教会 の [[集団結婚]] に 参加でき なけれ ば 悪魔 に も 劣り , 地獄 に 堕ちる と さ れる 。",NID,90.97,1.0,3.0,3.0,8.0
+. JA_GSDLUW_train3.folia.xml train-s3699, 画面周り から ジョブ の 設定方法 、 [[移行項目]] まで ご覧いただけ ます 。,NID,0.0,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3727, 離れ た 場所 の もの で も 操作できる 「 [[遠隔操作]] の アリス 」 を 持つ 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3739, 光線兵器レーザー を 使い 、 [[外人部隊]] を 率いる 。,NID,0.0,3.0,2.0,3.0,11.0
+. JA_GSDLUW_train3.folia.xml train-s3762," これ は もはや 感性 ではなく , [[色気違い]] である 。",NID,84.79,1.0,1.0,1.0,4.0
+. JA_GSDLUW_train3.folia.xml train-s3775, 神戸 の [[心理カウンセリング]] なら ば 『 ヒーリングスペース・リーブル 』 が とっても 良かっ た です よー 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3813, 初戦 は [[移動ミス]] で プロフェッサー を 倒さ れ 、 凍結 を 防げ なく なり 敗北 。,NID,0.0,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3846, その 彼 の [[希望 に そっ]] た だけ です 。,VID,92.73,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3857, [[買い物]] に 来る 人達 は みな 真剣 です 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3858, ランチ で も [[人 が 絶え ない]] 人気店 です 。,VID,82.15,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3861, 資格 も 取れ て 、 [[希望通り]] の 就職 も かない まし た 。,NID,81.11,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s3889, [[先制点]] は 相手 の ミス から 。,NID,100.0,1.0,3.0,3.0,8.0
+. JA_GSDLUW_train3.folia.xml train-s3904, 1875年 に は 北カフカス へ 向かう 北カフカース鉄道 が バタイスク を 通る [[よう に なっ]] た 。,VID,96.59,0.0,1.0,2.0,3.0
+. JA_GSDLUW_train3.folia.xml train-s3914, 保健室 の [[養護教諭]] 。,NID,0.0,3.0,1.0,1.0,8.0
+. JA_GSDLUW_train3.folia.xml train-s3917, 私 は むかし から 首元 に おおきな シミ が ある ので 、 なるべく タートル を 着 たり 、 見え ない [[よう に し]] てき まし た 。,VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3924, これ が ブリティッシュ・ロック の [[夜明け]] である 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s3926," そして 2月 22日 , 教団 は きょう子氏 の “ [[永久追放]] ” を 発表 。",NID,88.45,1.0,1.0,1.0,4.0
+. JA_GSDLUW_train3.folia.xml train-s3949, 亜理沙 が い なけれ ば ゼウス の 野望 は 達成でき ない と 考え 、 薬 で 亜理沙 を [[仮死状態]] に し た 。,NID,94.06,1.0,1.0,3.0,6.0
+. JA_GSDLUW_train3.folia.xml train-s4015, 大型 の 闘犬 と 同じ くらい の 大きさ で 、 [[見た目]] も 性質 も 猫 に 近い が 猫 ではない 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s4018," [[声 を 掛ける]] と , 全員 足立教会 の 信者 だっ た 。",VID,91.95,0.0,3.0,3.0,6.0
+. JA_GSDLUW_train3.folia.xml train-s4036, 受付 から 治療 まで 、 皆さん とても 親切 で いつ 通っ て も [[気持ち の 良い]] 歯科医さん でし た 。,AdjID,90.43,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s4048, 冠山 の 山頂 から 西北西 約1.8km に [[位置する]] 。,VID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s4052, 第6代将軍・足利義教 の 偏諱 を 受け て 教康 と [[名乗っ]] た 。,VID,91.11,2.0,3.0,3.0,10.0
+. JA_GSDLUW_train3.folia.xml train-s4083, 主人公 三人 に [[スポット を 当て]] た 、 ミュージッククリップ 。,VID,81.47,3.0,2.0,3.0,11.0
+. JA_GSDLUW_train3.folia.xml train-s4084, アニメーション を マンガ の よう に 読める [[工夫 を 凝らし]] 、 斬新 で インパクトある コミック体験 を 可能 に し ており ます 。,VID,81.74,3.0,1.0,1.0,8.0
+. JA_GSDLUW_train3.folia.xml train-s4094, この 研究所 は 主に 科学的機器 の 製造 を [[目的 と し]] てい た 。,VID,90.47,3.0,2.0,3.0,11.0
+. JA_GSDLUW_train3.folia.xml train-s4111, この とき 、 ヒューストン・アストロズ の スカウト を 勤め てい た アンドレス・レイナー が サンタナ の 強肩ぶり に [[目 を つける]] 。,VID,94.21,3.0,2.0,3.0,11.0
+. JA_GSDLUW_train3.folia.xml train-s4116, また 、 [[寝起き]] が 悪く 、 仁 が 起こし に 行か ない と ずっと 寝 ている こともある 。,NID,87.12,1.0,2.0,3.0,7.0
+. JA_GSDLUW_train3.folia.xml train-s4121," ご来場くださっ た 皆さん , 出演者 の みなさん , [[ありがとう ござい ます]] 。",VID,78.91,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s4127, 東日本大震災後 、 5月 27日 まで に [[職探し]] を 始め た 有効求職者数 は 、 被災 3県 で 計3万8942人 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s4144, 北朝鮮 の 金正日総書記 の 死去 で 大きく 揺れ た 韓国 の [[株式市場]] の 今後 の ポイント を 探り ます 。,NID,0.0,0.0,0.0,0.0,0.0
+. JA_GSDLUW_train3.folia.xml train-s4148, 今回 の 海外写真集 は 日本 が ほとんど です が 、 これ から 5年 たっ た 時 は 、 欧米 など 海外 に [[見聞 を 広め]] た 人 が さらに 増える に 違い あり ませ ん 。,VID,0.0,3.0,3.0,3.0,12.0
+. JA_GSDLUW_train3.folia.xml train-s4157, 不在時 は [[車内精算]] 。,NID,80.39,1.0,1.0,1.0,4.0
+. JA_GSDLUW_train3.folia.xml train-s4167, [[明朗快活]] な ヒロイン 、 同伊 は ハン・ヒョジュ の イメージ ぴったり 。,AdjID,0.0,2.0,3.0,3.0,10.0
+. JA_GSDLUW_train3.folia.xml train-s4189, サスペンスドラマ の タイアップ な 所為 か 、 [[ストーリー仕立て]] に なっ ている 。,NID,78.79,2.0,1.0,3.0,8.0
+. JA_GSDLUW_train3.folia.xml train-s4191, そんな 時 に こちら を 訪れ た のです が 、 スタッフさん や その 対応 が 良い 会社 で 、 [[びっくりし]] まし た ね 。,VID,89.93,3.0,3.0,2.0,11.0

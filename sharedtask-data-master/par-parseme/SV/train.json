@@ -1,0 +1,859 @@
+[
+    {
+        "id": 3196,
+        "text": " Skärpan och närvaron av revolutionen på landsbygden oroade hovet och [[nationalförsamlingen]] i Versailles .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02009002",
+        "current_id": "1",
+        "raw_text": "Skärpan och närvaron av revolutionen på landsbygden oroade hovet och nationalförsamlingen i Versailles.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Skärpan och närvaron av revolutionen på landsbygden oroade hovet och församlingen i Versailles som bestämmer över landet.",
+            "Minimal: Skärpan och närvaron av revolutionen på landsbygden oroade hovet och parlamentet i Versailles."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3197,
+        "text": " Det första världskriget [[förde med sig]] förändringar och nya utvecklingar i kolonialpolitik .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02012042",
+        "current_id": "2",
+        "raw_text": "Det första världskriget förde med sig förändringar och nya utvecklingar i kolonialpolitik.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Det första världskriget gjorde att kolonialpolitiken förändrades och utvecklades på ett nytt sätt.",
+            "Minimal: Det första världskriget ledde till förändringar och nya utvecklingar i kolonialpolitik."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3198,
+        "text": " Den industriella revolutionen [[ägde rum]] i Storbritannien tidigare än i något annat land .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02013015",
+        "current_id": "3",
+        "raw_text": "Den industriella revolutionen ägde rum i Storbritannien tidigare än i något annat land.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Den industriella revolutionen inträffade tidigare i Storbritannien än den inträffade i något annat land.",
+            "Minimal: Den industriella revolutionen hände i Storbritannien tidigare än i något annat land."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3199,
+        "text": " Historien för Carcassonne [[är]] direkt [[knuten till]] den för dess befästa stad .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03001058",
+        "current_id": "4",
+        "raw_text": "Historien för Carcassonne är direkt knuten till den för dess befästa stad.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Historien för Carcassonne berör den för dess befästa stad.",
+            "Minimal: Historien för Carcassonne är direkt relaterad till den för dess befästa stad."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3200,
+        "text": " Under 700-talet f.Kr. började Grekland komma ut ur den mörka [[tidsålder]] som följde den mykenska civilisationens fall .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03005012",
+        "current_id": "5",
+        "raw_text": "Under 700-talet f.Kr. började Grekland komma ut ur den mörka tidsålder som följde den mykenska civilisationens fall.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Under 700-talet f.Kr. började Grekland komma ut ur den mörka historiska period som följde den mykenska civilisationens fall.",
+            "Minimal: Under 700-talet f.Kr. började Grekland komma ut ur den mörka epok som följde den mykenska civilisationens fall."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3201,
+        "text": " Under medeltiden hade inte de flesta kristna tillgång till bibeln på sina [[modersmål]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03006024",
+        "current_id": "6",
+        "raw_text": "Under medeltiden hade inte de flesta kristna tillgång till bibeln på sina modersmål.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Under medeltiden hade inte de flesta kristna tillgång till bibeln på de språk de lärt som barn.",
+            "Minimal: Under medeltiden hade inte de flesta kristna tillgång till bibeln på sina första språk."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3202,
+        "text": " Denna affär kan ses som [[startpunkten]] för hans karriär som radikal revolutionär .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03008011",
+        "current_id": "7",
+        "raw_text": "Denna affär kan ses som startpunkten för hans karriär som radikal revolutionär.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Denna affär kan ses som det inledande skedet i hans karriär som radikal revolutionär.",
+            "Minimal: Denna affär kan ses som början för hans karriär som radikal revolutionär."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3203,
+        "text": " Vid sin återkomst [[lekte]] de [[med tanken]] att bo i Sydamerika , långt borta från problemen i efterkrigstidens Belgien .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03010097",
+        "current_id": "8",
+        "raw_text": "Vid sin återkomst lekte de med tanken att bo i Sydamerika, långt borta från problemen i efterkrigstidens Belgien.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Vid sin återkomst funderade de ibland på att bo i Sydamerika, långt borta från problemen i efterkrigstidens Belgien, men flyttade inte dit.",
+            "Minimal: Vid sin återkomst övervägde de att bo i Sydamerika, långt borta från problemen i efterkrigstidens Belgien."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3204,
+        "text": " ” Så jag hatar att ge er en liten börda , men republikens öde [[vilar på era axlar]] ” , sade han till folksamlingen som kommit till en idrottsplan på University of North Carolina .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01002032",
+        "current_id": "9",
+        "raw_text": "”Så jag hatar att ge er en liten börda, men republikens öde vilar på era axlar”, sade han till folksamlingen som kommit till en idrottsplan på University of North Carolina.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: ”Så jag hatar att ge er en liten börda, men republikens öde är ert ansvar att förvalta”, sade han till folksamlingen som kommit till en idrottsplan på University of North Carolina.",
+            "Minimal: ”Så jag hatar att ge er en liten börda, men republikens öde beror på er”, sade han till folksamlingen som kommit till en idrottsplan på University of North Carolina."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3205,
+        "text": " Det fanns en [[tidpunkt]] , sade mr Panvalkar , då han kände att de borde lämna byggnaden .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01010042",
+        "current_id": "10",
+        "raw_text": "Det fanns en tidpunkt, sade mr Panvalkar, då han kände att de borde lämna byggnaden.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Det fanns ett tillfälle, sade mr Panvalkar, då han kände att de borde lämna byggnaden, men den känslan passerade.",
+            "Minimal: Det fanns ett tillfälle, sade mr Panvalkar, då han kände att de borde lämna byggnaden."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3206,
+        "text": " Mate-9-telefonerna saknar ett [[artificiellt intelligens-gränssnitt]] , som Google Assistant eller Apples Siri .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01016032",
+        "current_id": "11",
+        "raw_text": "Mate-9-telefonerna saknar ett artificiellt intelligens-gränssnitt, som Google Assistant eller Apples Siri.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Mate-9-telefonerna saknar ett grafiskt datorprogram likt Google Assistant eller Apples Siri där användaren kan interagera med en AI.",
+            "Minimal: Mate-9-telefonerna saknar ett grafiskt datorprogram för AI, som Google Assistant eller Apples Siri."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3207,
+        "text": " Lite mer än 70 % av plantorna som odlats med jordfröer var [[vid liv]] efter 17 dagar – bara lite mer än plantorna som odlats från rymdfröer – just över 66 % .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01024010",
+        "current_id": "12",
+        "raw_text": "Lite mer än 70 % av plantorna som odlats med jordfröer var vid liv efter 17 dagar – bara lite mer än plantorna som odlats från rymdfröer – just över 66 %.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Lite mer än 70 % av plantorna som odlats med jordfröer levde ännu efter 17 dagar – bara lite mer än plantorna som odlats från rymdfröer – just över 66 %.",
+            "Minimal: Lite mer än 70 % av plantorna som odlats med jordfröer var levande efter 17 dagar – bara lite mer än plantorna som odlats från rymdfröer – just över 66 %."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3208,
+        "text": " Emellertid finns det många MLA:er med djupt hållna religiösa trosuppfattningar som [[motsätter sig]] all ny lagstiftning .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01032032",
+        "current_id": "13",
+        "raw_text": "Emellertid finns det många MLA:er med djupt hållna religiösa trosuppfattningar som motsätter sig all ny lagstiftning.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Emellertid finns det många MLA:er med djupt hållna religiösa trosuppfattningar som inte vill ha någon ny lagstiftning alls.",
+            "Minimal: Emellertid finns det många MLA:er med djupt hållna religiösa trosuppfattningar som är emot all ny lagstiftning."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3209,
+        "text": " Det ledde till avslöjanden över de senaste två dagarna att åtminstone sex andra journalister i Quebec [[var föremål för]] provinspolisens övervakningsverksamhet .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01044009",
+        "current_id": "14",
+        "raw_text": "Det ledde till avslöjanden över de senaste två dagarna att åtminstone sex andra journalister i Quebec var föremål för provinspolisens övervakningsverksamhet.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Det ledde till avslöjanden över de senaste två dagarna att åtminstone sex andra journalister i Quebec också övervakades av provinspolisen.",
+            "Minimal: Det ledde till avslöjanden över de senaste två dagarna att åtminstone sex andra journalister i Quebec utsattes för provinspolisens övervakningsverksamhet."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3210,
+        "text": " Sen [[tar]] reklamen [[slut]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01062049",
+        "current_id": "15",
+        "raw_text": "Sen tar reklamen slut.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Sen avslutas reklamen.",
+            "Minimal: Sen slutar reklamen."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3211,
+        "text": " Naturligtvis bjuder [[kontorslandskapet]] på många kläder men erbjuder föga i matväg .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01089007",
+        "current_id": "16",
+        "raw_text": "Naturligtvis bjuder kontorslandskapet på många kläder men erbjuder föga i matväg.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Kontoret i en öppen yta med plats för flera anställda i samma rum bjuder naturligtvis på många kläder, men erbjuder föga i matväg.",
+            "Minimal: Naturligtvis bjuder det öppna kontorsutrymmet på många kläder men erbjuder föga i matväg."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3212,
+        "text": " RSPB:s ståndpunkt har även gjort att det [[kommit i konflikt]] med flera ledande naturvårdare , från namninsamlingens författare Mark Avery till TV-presentatören Chris Packham .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01091019",
+        "current_id": "17",
+        "raw_text": "RSPB:s ståndpunkt har även gjort att det kommit i konflikt med flera ledande naturvårdare, från namninsamlingens författare Mark Avery till TV-presentatören Chris Packham.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: RSPB:s ståndpunkt har även lett till konflikter mellan RSPB och flera ledande naturvårdare, från namninsamlingens författare Mark Avery till TV-presentatören Chris Packham.",
+            "Minimal: RSPB:s ståndpunkt har även gjort att det börjat bråka med flera ledande naturvårdare, från namninsamlingens författare Mark Avery till TV-presentatören Chris Packham."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3213,
+        "text": " Jag [[tar]] inte [[lätt]] på att kalla det för en best .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01095009",
+        "current_id": "18",
+        "raw_text": "Jag tar inte lätt på att kalla det för en best.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Jag tycker det är en allvarlig sak att kalla det för en best.",
+            "Minimal: Jag ser allvarligt på att kalla det för en best."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3214,
+        "text": " Jag [[lade märke till]] några stycken .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01097041",
+        "current_id": "19",
+        "raw_text": "Jag lade märke till några stycken.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Jag upptäckte och uppmärksammade några stycken.",
+            "Minimal: Jag såg några stycken."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3215,
+        "text": " Eden innefattar att lagstiftarna [[svär trohet till]] Hong Kong som en del av Folkrepubliken Kina .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01101007",
+        "current_id": "20",
+        "raw_text": "Eden innefattar att lagstiftarna svär trohet till Hong Kong som en del av Folkrepubliken Kina.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Eden innefattar att lagstiftarna lovar att vara lojala med Hong Kong som del av Folkrepubliken Kina.",
+            "Minimal: Eden innefattar att lagstiftarna lovar att ha trohet till Hong Kong som en del av Folkrepubliken Kina."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3216,
+        "text": " Men att ha låtit Glenda få en sådan [[fullträff]] , vem kan klandra det ?",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01116035",
+        "current_id": "21",
+        "raw_text": "Men att ha låtit Glenda få en sådan fullträff, vem kan klandra det?",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Men att ha låtit Glenda träffa så rätt, vem kan klandra det?",
+            "Minimal: Men att ha låtit Glenda få en sådan säker träff, vem kan klandra det?"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3217,
+        "text": " Från regissörens [[synvinkel]] är filmen en oviss balansakt mellan gladlynt familjestoj och slagkraftigt samhällsdrama .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01119011",
+        "current_id": "22",
+        "raw_text": "Från regissörens synvinkel är filmen en oviss balansakt mellan gladlynt familjestoj och slagkraftigt samhällsdrama.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Som regissören ser det är filmen en oviss balansakt mellan gladlynt familjestoj och slagkraftigt samhällsdrama.",
+            "Minimal: Från regissörens perspektiv är filmen en oviss balansakt mellan gladlynt familjestoj och slagkraftigt samhällsdrama."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3218,
+        "text": " På en nivå fungerar den som en vänlig opretentiös hjärtevärmare som verkar skräddarsydd för att ses en söndag [[eftermiddag]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01119012",
+        "current_id": "23",
+        "raw_text": "På en nivå fungerar den som en vänlig opretentiös hjärtevärmare som verkar skräddarsydd för att ses en söndag eftermiddag.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Den fungerar på sätt och vis som en vänlig opretentiös hjärtevärmare som verkar skräddarsydd för att ses i slutet av helgen.",
+            "Minimal: På en nivå fungerar den som en vänlig opretentiös hjärtevärmare som verkar skräddarsydd för att ses en söndag efter lunch."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3219,
+        "text": " Mer än 5,7 miljoner floridabor har redan [[gått och röstat]] efter cirka två veckor med personligt förtidsröstande .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01131007",
+        "current_id": "24",
+        "raw_text": "Mer än 5,7 miljoner floridabor har redan gått och röstat efter cirka två veckor med personligt förtidsröstande.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Mer än 5,7 miljoner floridabor har redan gått till vallokalerna för att rösta efter cirka två veckor med personligt förtidsröstande.",
+            "Minimal: Mer än 5,7 miljoner floridabor har redan röstat efter cirka två veckor med personligt förtidsröstande."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3220,
+        "text": " Han tillskrivs äran för att ha hjälpt ansträngningar för att hantera de [[skuldberg]] som skapats av lokala ledningar i Kina .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01134015",
+        "current_id": "25",
+        "raw_text": "Han tillskrivs äran för att ha hjälpt ansträngningar för att hantera de skuldberg som skapats av lokala ledningar i Kina.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Han tillskrivs äran för att ha hjälpt ansträngningar för att hantera de stora mängder skulder som skapats av lokala ledningar i Kina.",
+            "Minimal: Han tillskrivs äran för att ha hjälpt ansträngningar för att hantera de rejäla skulder som skapats av lokala ledningar i Kina."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3221,
+        "text": " Ansträngningen på internet sades vara den främsta [[drivkraften]] för enhetens kapitalutgifter .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01139016",
+        "current_id": "26",
+        "raw_text": "Ansträngningen på internet sades vara den främsta drivkraften för enhetens kapitalutgifter.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Ansträngningen på internet sades vara det som främst motiverade enhetens kapitalutgifter.",
+            "Minimal: Ansträngningen på internet sades vara den främsta motivationen för enhetens kapitalutgifter."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3222,
+        "text": " Alejandra González Anaya , en av paradens kreativa chefer , förklarade för CNN varför Mexiko har beslutat att det [[är dags]] nu att bjuda på en sådan show .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01145015",
+        "current_id": "27",
+        "raw_text": "Alejandra González Anaya, en av paradens kreativa chefer, förklarade för CNN varför Mexiko har beslutat att det är dags nu att bjuda på en sådan show.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Alejandra González Anaya, en av paradens kreativa chefer, förklarade för CNN varför Mexiko har beslutat att tiden är kommen för att bjuda på en sådan show.",
+            "Minimal: Alejandra González Anaya, en av paradens kreativa chefer, förklarade för CNN varför Mexiko har beslutat att nu bjuda på en sådan show."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3223,
+        "text": " Inte alla omvandlingar i regionen har varit [[framgångsrika]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01148035",
+        "current_id": "28",
+        "raw_text": "Inte alla omvandlingar i regionen har varit framgångsrika.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Man har inte lyckats med alla omvandlingar i regionen.",
+            "Minimal: Inte alla omvandlingar i regionen har varit lyckade."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3224,
+        "text": " I Pyongyang såg jag några personer använda [[smarttelefoner]] , men långt färre .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01149027",
+        "current_id": "29",
+        "raw_text": "I Pyongyang såg jag några personer använda smarttelefoner, men långt färre.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: I Pyongyang såg jag några personer använda telefoner med smarta funktioner, men långt färre.",
+            "Minimal: I Pyongyang såg jag några personer använda moderna telefoner, men långt färre."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3225,
+        "text": " Men arkitektur kan [[bygga broar]] mellan de levande och de döda och , i någon mån , göra gränsen otydlig .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01150007",
+        "current_id": "30",
+        "raw_text": "Men arkitektur kan bygga broar mellan de levande och de döda och, i någon mån, göra gränsen otydlig.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Men arkitektur kan ena de levande och de döda och, i någon mån, göra gränsen otydlig.",
+            "Minimal: Men arkitektur kan skapa relationer mellan de levande och de döda och, i någon mån, göra gränsen otydlig."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3226,
+        "text": " 2007 var den mest [[framgångsrika]] filmen El Greco , regisserad av Yannis Smaragdis .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01006081",
+        "current_id": "31",
+        "raw_text": "2007 var den mest framgångsrika filmen El Greco, regisserad av Yannis Smaragdis.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: 2007 var den mest sedda och prisade filmen El Greco, regisserad av Yannis Smaragdis.",
+            "Minimal: 2007 var den mest populära filmen El Greco, regisserad av Yannis Smaragdis."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3227,
+        "text": " En monsun är en årstidsbunden dominerande vind som [[håller i sig]] i flera månader , och för in en regions regnperiod .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01009027",
+        "current_id": "32",
+        "raw_text": "En monsun är en årstidsbunden dominerande vind som håller i sig i flera månader, och för in en regions regnperiod.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: En monsun är en årstidsbunden dominerande vind som pågår i flera månader, och inleder en regions regnperiod.",
+            "Minimal: En monsun är en årstidsbunden dominerande vind som varar i flera månader, och för in en regions regnperiod."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3228,
+        "text": " Det resulterade dock i att viktiga tunga artilleripjäser övergavs , och det är en fråga för historisk diskussion varför [[järnvägen]] till Flensburg aldrig användes ordentligt för evakueringen .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01025085",
+        "current_id": "33",
+        "raw_text": "Det resulterade dock i att viktiga tunga artilleripjäser övergavs, och det är en fråga för historisk diskussion varför järnvägen till Flensburg aldrig användes ordentligt för evakueringen.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Det resulterade dock i att viktiga tunga artilleripjäser övergavs, och det är en fråga för historisk diskussion varför tåg till Flensburg aldrig användes ordentligt för evakueringen.",
+            "Minimal: Det resulterade dock i att viktiga tunga artilleripjäser övergavs, och det är en fråga för historisk diskussion varför rälsen till Flensburg aldrig användes ordentligt för evakueringen."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3229,
+        "text": " Det exakta året för giftermålet mellan Herodes Antipas och Herodias [[är föremål för]] debatt mellan forskare .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01053015",
+        "current_id": "34",
+        "raw_text": "Det exakta året för giftermålet mellan Herodes Antipas och Herodias är föremål för debatt mellan forskare.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Det exakta året för giftermålet mellan Herodes Antipas och Herodias är något som diskuteras bland forskare.",
+            "Minimal: Det exakta året för giftermålet mellan Herodes Antipas och Herodias debatteras mellan forskare."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3230,
+        "text": " Det [[lade grunden]] för integration där statens ekonomiska och juridiska maskineri kunde tillämpas genom hela Medelhavet på samma sätt som en gång gjordes från Latium för hela Italien .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01056103",
+        "current_id": "35",
+        "raw_text": "Det lade grunden för integration där statens ekonomiska och juridiska maskineri kunde tillämpas genom hela Medelhavet på samma sätt som en gång gjordes från Latium för hela Italien.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Det möjliggjorde för integration där statens ekonomiska och juridiska maskineri kunde tillämpas genom hela Medelhavet på samma sätt som en gång gjordes från Latium för hela Italien.",
+            "Minimal: Det grundade integrationen där statens ekonomiska och juridiska maskineri kunde tillämpas genom hela Medelhavet på samma sätt som en gång gjordes från Latium för hela Italien."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3231,
+        "text": " Khitanerna hade genomfört flera aggressiva förhandlingar om att utvidga sina gränser söderut , medan de manipulerade flera inkompetenta kinesiska ambassadörer vilka [[gick med på]] Liao-kungadömets krav .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01060041",
+        "current_id": "36",
+        "raw_text": "Khitanerna hade genomfört flera aggressiva förhandlingar om att utvidga sina gränser söderut, medan de manipulerade flera inkompetenta kinesiska ambassadörer vilka gick med på Liao-kungadömets krav.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Khitanerna hade genomfört flera aggressiva förhandlingar om att utvidga sina gränser söderut, medan de manipulerade flera inkompetenta kinesiska ambassadörer vilka kapitulerade för Liao-kungadömets krav.",
+            "Minimal: Khitanerna hade genomfört flera aggressiva förhandlingar om att utvidga sina gränser söderut, medan de manipulerade flera inkompetenta kinesiska ambassadörer vilka accepterade Liao-kungadömets krav."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3232,
+        "text": " Tell Amarna-breven , som kommer från 1300-talet fvt , inkluderar tio brev från kungarna i Gezer som [[svär trohet till]] den egyptiske faraon .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01065022",
+        "current_id": "37",
+        "raw_text": "Tell Amarna-breven, som kommer från 1300-talet fvt, inkluderar tio brev från kungarna i Gezer som svär trohet till den egyptiske faraon.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Tell Amarna-breven, som kommer från 1300-talet fvt, inkluderar tio brev från kungarna i Gezer som är lojala mot den egyptiske faraon.",
+            "Minimal: Tell Amarna-breven, som kommer från 1300-talet fvt, inkluderar tio brev från kungarna i Gezer som är trogna den egyptiske faraon."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3233,
+        "text": " Tvångsdop [[stod i strid med]] den katolska kyrkans lag , och teoretiskt sett kunde alla som hade blivit tvingade till dop lagligen återgå till judendom .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01079057",
+        "current_id": "38",
+        "raw_text": "Tvångsdop stod i strid med den katolska kyrkans lag, och teoretiskt sett kunde alla som hade blivit tvingade till dop lagligen återgå till judendom.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Den katolska kyrkans lag tillät inte tvångsdop, och teoretiskt sett kunde alla som hade blivit tvingade till dop lagligen återgå till judendom.",
+            "Minimal: Tvångsdop stred mot den katolska kyrkans lag, och teoretiskt sett kunde alla som hade blivit tvingade till dop lagligen återgå till judendom."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3234,
+        "text": " [[Framgången]] för American Motors storleksmässigt kompakta Rambler sporrade GM och Ford att introducera sina egna storleksminskade bilar 1960 .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01094066",
+        "current_id": "39",
+        "raw_text": "Framgången för American Motors storleksmässigt kompakta Rambler sporrade GM och Ford att introducera sina egna storleksminskade bilar 1960.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Att American Motors storleksmässigt kompakta Rambler var så populär sporrade GM och Ford att introducera sina egna storleksminskade bilar 1960.",
+            "Minimal: Succén för American Motors storleksmässigt kompakta Rambler sporrade GM och Ford att introducera sina egna storleksminskade bilar 1960."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3235,
+        "text": " Kina besegrades och 1842 [[gick]] de [[med på]] villkoren i Nankingfördraget .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01100047",
+        "current_id": "40",
+        "raw_text": "Kina besegrades och 1842 gick de med på villkoren i Nankingfördraget.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 1842 godkände Kina villkoren i Nankingfördraget efter att de besegrats.",
+            "Minimal: Kina besegrades och 1842 accepterade de villkoren i Nankingfördraget."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3236,
+        "text": " Det var så [[framgångsrikt]] att militären fortsatte att använda det i många år efter kriget , och det var fortfarande i bruk i vissa länder på 1980-talet .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01105057",
+        "current_id": "41",
+        "raw_text": "Det var så framgångsrikt att militären fortsatte att använda det i många år efter kriget, och det var fortfarande i bruk i vissa länder på 1980-talet.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Det fungerade så bra att militären fortsatte att använda det i många år efter kriget, och det var fortfarande i bruk i vissa länder på 1980-talet.",
+            "Minimal: Det var så lyckat att militären fortsatte att använda det i många år efter kriget, och det var fortfarande i bruk i vissa länder på 1980-talet."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3237,
+        "text": " En mental konflikt grep Herzl , mellan lusten för litterär [[framgång]] och en vilja att agera som en offentlig person .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01108036",
+        "current_id": "42",
+        "raw_text": "En mental konflikt grep Herzl, mellan lusten för litterär framgång och en vilja att agera som en offentlig person.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: En mental konflikt grep Herzl, mellan lusten att lyckas litterärt och en vilja att agera som en offentlig person.",
+            "Minimal: En mental konflikt grep Herzl, mellan lusten för litterär succé och en vilja att agera som en offentlig person."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3238,
+        "text": " Vid ett tillfälle antyds det att han är en agent under [[täckmantel]] , vars mål är Homer .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01109120",
+        "current_id": "43",
+        "raw_text": "Vid ett tillfälle antyds det att han är en agent under täckmantel, vars mål är Homer.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Vid ett tillfälle antyds det att han är en spion, vars mål är Homer.",
+            "Minimal: Vid ett tillfälle antyds det att han är en hemlig agent, vars mål är Homer."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3239,
+        "text": " Disney [[fick]] också [[reda på]] att Universal ägde upphovsrätten till Oswald .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01112060",
+        "current_id": "44",
+        "raw_text": "Disney fick också reda på att Universal ägde upphovsrätten till Oswald.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Disney informerades också om att Universal ägde upphovsrätten till Oswald.",
+            "Minimal: Disney fick också veta att Universal ägde upphovsrätten till Oswald."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3240,
+        "text": " Rafferty släppte två album till under 1990-talet i vad musikern Tom Robinson senare beskrev som ” en ordentlig återkomst till [[högform]] ” .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01130099",
+        "current_id": "45",
+        "raw_text": "Rafferty släppte två album till under 1990-talet i vad musikern Tom Robinson senare beskrev som ”en ordentlig återkomst till högform”.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Rafferty släppte två album till under 1990-talet i vad musikern Tom Robinson senare beskrev som att han verkligen kommit tillbaka i sin bästa form.",
+            "Minimal: Rafferty släppte två album till under 1990-talet i vad musikern Tom Robinson senare beskrev som ”en ordentlig återkomst till god form”."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3241,
+        "text": " Blunt spelade [[huvudrollen]] 2011 i den brittiska komedin Laxfiske i Jemen regisserad av Lasse Hallström och med Ewan McGregor och Kristin Scott Thomas som motspelare .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01135035",
+        "current_id": "46",
+        "raw_text": "Blunt spelade huvudrollen 2011 i den brittiska komedin Laxfiske i Jemen regisserad av Lasse Hallström och med Ewan McGregor och Kristin Scott Thomas som motspelare.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Blunt spelade den viktigaste rollen 2011 i den brittiska komedin Laxfiske i Jemen regisserad av Lasse Hallström och med Ewan McGregor och Kristin Scott Thomas som motspelare.",
+            "Minimal: Blunt spelade den ledande rollen 2011 i den brittiska komedin Laxfiske i Jemen regisserad av Lasse Hallström och med Ewan McGregor och Kristin Scott Thomas som motspelare."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3242,
+        "text": " Hon spelade [[huvudrollen]] i filmen The Five-Year Engagement från 2012 , regisserad av Nicholas Stoller och med Jason Segel som motspelare .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01135037",
+        "current_id": "47",
+        "raw_text": "Hon spelade huvudrollen i filmen The Five-Year Engagement från 2012, regisserad av Nicholas Stoller och med Jason Segel som motspelare.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Hon spelade den största rollen i filmen The Five-Year Engagement från 2012, regisserad av Nicholas Stoller och med Jason Segel som motspelare.",
+            "Minimal: Hon spelade den ledande rollen i filmen The Five-Year Engagement från 2012, regisserad av Nicholas Stoller och med Jason Segel som motspelare."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3243,
+        "text": " Då hon fått ett rykte som en expert i ämnet [[tog]] hon [[med sig]] de färdigheterna tillbaka till Radiuminstitutet tillsammans med en liten skiva polonium .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01140033",
+        "current_id": "48",
+        "raw_text": "Då hon fått ett rykte som en expert i ämnet tog hon med sig de färdigheterna tillbaka till Radiuminstitutet tillsammans med en liten skiva polonium.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Då hon fått ett rykte som en expert i ämnet packade hon de färdigheterna  tillsammans med en liten skiva polonium, och åkte tillbaka till Radiuminstitutet."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3244,
+        "text": " Med 71 mål på 137 internationella matcher har han [[slagit rekord]] i antal mål för DFB .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02007010",
+        "current_id": "49",
+        "raw_text": "Med 71 mål på 137 internationella matcher har han slagit rekord i antal mål för DFB.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Med 71 mål på 137 internationella matcher har han gjort fler mål än någon annan tidigare gjort för DFB.",
+            "Minimal: Med 71 mål på 137 internationella matcher har han gjort flest mål någonsin för DFB."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3245,
+        "text": " Bilden visar tydligt den smala pekskärmsstrimman ovanför tangentbordet som har [[förutsetts]] i rykten .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02017008",
+        "current_id": "50",
+        "raw_text": "Bilden visar tydligt den smala pekskärmsstrimman ovanför tangentbordet som har förutsetts i rykten.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Bilden visar tydligt den smala pekskärmsstrimman ovanför tangentbordet som man har hört genom rykten att den ska komma.",
+            "Minimal: Bilden visar tydligt den smala pekskärmsstrimman ovanför tangentbordet som har gissats på i rykten."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3246,
+        "text": " Ryssland [[tillkännagav]] ett inställande av kontraktet i början av oktober .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02027019",
+        "current_id": "51",
+        "raw_text": "Ryssland tillkännagav ett inställande av kontraktet i början av oktober.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Ryssland meddelade officiellt att kontraktet skulle ställas in i början av oktober.",
+            "Minimal: Ryssland meddelade ett inställande av kontraktet i början av oktober."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3247,
+        "text": " Ur denna [[synvinkel]] är förlegade strukturer och en självbelåten elit anledningen till varför sjukvårdssystemet , utbildningen och utrikeshandeln i USA är i så dåligt skick .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02032022",
+        "current_id": "52",
+        "raw_text": "Ur denna synvinkel är förlegade strukturer och en självbelåten elit anledningen till varför sjukvårdssystemet, utbildningen och utrikeshandeln i USA är i så dåligt skick.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Vi anser att det är förlegade strukturer och en självbelåten elit som är anledningen till varför sjukvårdssystemet, utbildningen och utrikeshandeln i USA är i så dåligt skick.",
+            "Minimal: Ur detta perspektiv är förlegade strukturer och en självbelåten elit anledningen till varför sjukvårdssystemet, utbildningen och utrikeshandeln i USA är i så dåligt skick."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3248,
+        "text": " Tidningen ” Die ZEIT ” förhörde sig först med fastighetsföretaget om dess tveksamma [[kassaflöden]] och hotet om insolvens i juli .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02033113",
+        "current_id": "53",
+        "raw_text": "Tidningen ”Die ZEIT” förhörde sig först med fastighetsföretaget om dess tveksamma kassaflöden och hotet om insolvens i juli.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Tidningen ”Die ZEIT” förhörde sig först med fastighetsföretaget om dess tveksamma hantering av likvida medel och hotet om insolvens i juli.",
+            "Minimal: Tidningen ” Die ZEIT ” förhörde sig först med fastighetsföretaget om dess tveksamma transaktioner och hotet om insolvens i juli ."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3249,
+        "text": " Simon Krätschmer famlar runt ensam genom den [[fallfärdiga]] , olycksbådande baracken .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02038007",
+        "current_id": "54",
+        "raw_text": "Simon Krätschmer famlar runt ensam genom den fallfärdiga, olycksbådande baracken.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Simon Krätschmer famlar runt ensam genom den olycksbådande baracken, som är i mycket dåligt skick.",
+            "Minimal: Simon Krätschmer famlar runt ensam genom den trasiga, olycksbådande baracken."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3250,
+        "text": " ETA är [[på väg]] ut , avslöjade den franska kontingenten .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n03008011",
+        "current_id": "55",
+        "raw_text": "ETA är på väg ut, avslöjade den franska kontingenten.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: ETA ska bort inom en snar framtid, avslöjade den franska kontingenten.",
+            "Minimal: ETA ska snart bort, avslöjade den franska kontingenten."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3251,
+        "text": " De som [[har åldern inne]] kommer att erbjudas 500 euro av staten , att spendera före 31 december 2017 .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04005003",
+        "current_id": "56",
+        "raw_text": "De som har åldern inne kommer att erbjudas 500 euro av staten, att spendera före 31 december 2017.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: De som är äldre än vad riktlinjen anger kommer att erbjudas 500 euro av staten, att spendera före 31 december 2017.",
+            "Minimal: De som är tillräckligt gamla kommer att erbjudas 500 euro av staten, att spendera före 31 december 2017."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3252,
+        "text": " Den senaste siffran hänför sig till 24 oktober förra året och säger oss att vår diesel kostar 1,335 euro per liter jämfört med eurozonens [[genomsnitt]] på 1,165 euro .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04006014",
+        "current_id": "57",
+        "raw_text": "Den senaste siffran hänför sig till 24 oktober förra året och säger oss att vår diesel kostar 1,335 euro per liter jämfört med eurozonens genomsnitt på 1,165 euro.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Den senaste siffran hänför sig till 24 oktober förra året och säger oss att vår diesel kostar 1,335 euro per liter jämfört med eurozonens där medel är 1,165 euro.",
+            "Minimal: Den senaste siffran hänför sig till 24 oktober förra året och säger oss att vår diesel kostar 1,335 euro per liter jämfört med eurozonens medel på 1,165 euro."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3253,
+        "text": " En betydligt högre kostnad vilken klart överskrider [[genomsnittet]] för de länder som använder den enda valutan , vilket motsvarar 1,365 euro per liter .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04006016",
+        "current_id": "58",
+        "raw_text": "En betydligt högre kostnad vilken klart överskrider genomsnittet för de länder som använder den enda valutan, vilket motsvarar 1,365 euro per liter.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: En betydligt högre kostnad, som klart överskrider medel för de länder som använder den enda valutan, vilket motsvarar 1,365 euro per liter.",
+            "Minimal: En betydligt högre kostnad vilken klart överskrider snittet för de länder som använder den enda valutan, vilket motsvarar 1,365 euro per liter."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3254,
+        "text": " Den kommer att [[gå ut på]] beskattning .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04007023",
+        "current_id": "59",
+        "raw_text": "Den kommer att gå ut på beskattning.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Beskattning kommer att vara temat i den.",
+            "Minimal: Den kommer att behandla beskattning."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3255,
+        "text": " Studenter vid LUISS University meddelades under ett möte som [[ägde rum]] i Rom .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04008007",
+        "current_id": "60",
+        "raw_text": "Studenter vid LUISS University meddelades under ett möte som ägde rum i Rom.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Studenter vid LUISS University meddelades under ett möte i Rom.",
+            "Minimal: Studenter vid LUISS University meddelades under ett möte som hölls i Rom."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3256,
+        "text": " I krigsfilmer eller cowboy och indianfilmer var slagen , slagsmålen och misshandeln [[inte av denna värld]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n05006002",
+        "current_id": "61",
+        "raw_text": "I krigsfilmer eller cowboy och indianfilmer var slagen, slagsmålen och misshandeln inte av denna värld.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: I krigsfilmer eller cowboy och indianfilmer var slagen, slagsmålen och misshandeln overkligt bra.",
+            "Minimal: I krigsfilmer eller cowboy och indianfilmer var slagen, slagsmålen och misshandeln makalösa."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3257,
+        "text": " Den festliga dedikationen [[ägde rum]] den 30 april 1955 .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02001069",
+        "current_id": "62",
+        "raw_text": "Den festliga dedikationen ägde rum den 30 april 1955.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Den festliga dedikationen gjordes den 30 april 1955.",
+            "Minimal: Den festliga dedikationen skedde den 30 april 1955."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3258,
+        "text": " 1832 såldes det [[före detta]] klostret till fabrikören Georg Reichenbach av staten Württemberg under villkoret att etablera en bomullsfabrik där .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02003037",
+        "current_id": "63",
+        "raw_text": "1832 såldes det före detta klostret till fabrikören Georg Reichenbach av staten Württemberg under villkoret att etablera en bomullsfabrik där.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: 1832 såldes byggnaden som tidigare varit ett kloster till fabrikören Georg Reichenbach av staten Württemberg under villkoret att etablera en bomullsfabrik där.",
+            "Minimal: 1832 såldes det tidigare klostret till fabrikören Georg Reichenbach av staten Württemberg under villkoret att etablera en bomullsfabrik där."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3259,
+        "text": " Bland dem finns det [[före detta]] klostret till klosterkyrkan för St. Petrus och Paulus .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02004008",
+        "current_id": "64",
+        "raw_text": "Bland dem finns det före detta klostret till klosterkyrkan för St. Petrus och Paulus.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Bland dem finns en byggnad som tidigare varit kloster till klosterkyrkan för St. Petrus och Paulus.",
+            "Minimal: Bland dem finns det tidigare klostret till klosterkyrkan för St. Petrus och Paulus."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3260,
+        "text": " Både [[tidpunkten]] och händelseföljden för incidenten diskuterades energiskt .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02007008",
+        "current_id": "65",
+        "raw_text": "Både tidpunkten och händelseföljden för incidenten diskuterades energiskt.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Både tillfället och händelseföljden för incidenten diskuterades energiskt.",
+            "Creative: Både när och hur incidenten inträffade diskuterades energiskt."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3261,
+        "text": " I april 2012 [[tillkännagav]] den turkiske presidenten Erdogan sina regeringsplaner på att frigöra Bosporen genom att bygga Istanbulkanalen parallellt med den .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02007032",
+        "current_id": "66",
+        "raw_text": "I april 2012 tillkännagav den turkiske presidenten Erdogan sina regeringsplaner på att frigöra Bosporen genom att bygga Istanbulkanalen parallellt med den.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: I april 2012 informerade den turkiske presidenten Erdogan allmänheten om sina regeringsplaner på att frigöra Bosporen genom att bygga Istanbulkanalen parallellt med den.",
+            "Minimal: I april 2012 offentliggjorde den turkiske presidenten Erdogan sina regeringsplaner på att frigöra Bosporen genom att bygga Istanbulkanalen parallellt med den."
+        ],
+        "Comments": []
+    }
+]
