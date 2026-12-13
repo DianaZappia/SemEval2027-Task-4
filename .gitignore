@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# Model checkpoints
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# Hugging Face cache
+.cache/
+
+# Local archive
+/_archive/
