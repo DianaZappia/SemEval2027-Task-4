@@ -1,0 +1,16 @@
+# Python 3.12 (3.11 is the version recommended by the organisers)
+
+# Official evaluator (par-parseme/tools/evaluate.py)
+bert-score==0.3.13
+transformers>=4.44,<5
+torch>=2.4
+numpy>=2.0,<2.5
+regex
+spacy>=3.8,<3.9
+ja_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/ja_core_news_sm-3.8.0/ja_core_news_sm-3.8.0-py3-none-any.whl
+
+# Official format validator (`json validate`)
+json-spec[cli]
+
+# Not listed: diversutils. Its installer needs the Linux-only "rt" library
+# and edits ~/.bashrc.

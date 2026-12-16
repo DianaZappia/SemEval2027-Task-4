@@ -3,3 +3,7 @@
 /.claude/
 /knowledge/
 /knowledge_log/
+
+# Python environment
+/.venv/
+__pycache__/
