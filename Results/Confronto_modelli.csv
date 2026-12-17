@@ -1,0 +1,20 @@
+﻿Modello,Metodo,BERTScore,Zeri,% zeri,Media non-zero,Frasi valutate,Esempi,Retry,Temperatura,Seed,Tempo (s),Data,Note
+gpt-oss-120b (baseline ufficiale),"Prompt RACAI, un passo","74,74",21,15%,"88,3",116,0,0,"0,01",,,,"Pubblicata dagli organizzatori (baseline-results/RO). Manuale medio 5,54 su 12."
+gpt-oss:20b,Prompt ufficiale RACAI (--mode official),"49,99",60,44%,"88,9",77,0,0,"0,01",,904,2026-12-13,Stesso modello del nostro sistema ma con il prompt della baseline: il prompt non spiega il divario.
+gpt-oss:20b,Nostro prompt ONE,"52,98",56,41%,"89,6",81,0,0,"0,30",,738,2026-12-13,
+gpt-oss:20b,ONE + retry,"60,94",45,33%,"90,7",92,0,2,"0,30",,1487,2026-12-13,"Il retry usa l'espressione trovata dal modello, non il gold."
+gpt-oss:20b,ONE + retry + esempi,"65,59",38,28%,"90,8",99,4,2,"0,30",,1393,2026-12-13,"Miglior sistema finora. Temperatura 0,3: da rifare a 0,01 con seed per il confronto diretto con i qwen."
+qwen2.5:1.5b,ONE + retry,"47,47",58,42%,"82,3",79,0,2,"0,01",42,,,"File già presente e riusato dallo script: parametri non verificati, punto poco affidabile."
+qwen2.5:1.5b,ONE + retry + esempi,"43,35",67,49%,"84,8",70,4,2,"0,01",42,868,2026-12-14,
+qwen2.5:3b,ONE + retry,"44,86",67,49%,"87,8",70,0,2,"0,01",42,964,2026-12-14,
+qwen2.5:3b,ONE + retry + esempi,"34,15",85,62%,"90,0",52,4,2,"0,01",42,976,2026-12-14,"Gli esempi peggiorano molto il modello piccolo (-10,7 punti)."
+qwen2.5:7b,ONE + retry,"39,60",77,56%,"90,4",60,0,2,"0,01",42,943,2026-12-14,"Peggiore del 1,5B a zero esempi: la dimensione da sola non basta."
+qwen2.5:7b,ONE + retry + esempi,"46,01",67,49%,"90,0",70,4,2,"0,01",42,899,2026-12-14,
+qwen2.5:14b,ONE + retry,"56,39",48,35%,"86,8",89,0,2,"0,01",42,922,2026-12-14,Miglior qwen a parità di condizioni.
+qwen2.5:14b,ONE + retry + esempi,"52,40",56,41%,"88,6",81,4,2,"0,01",42,1026,2026-12-14,
+gemma3:4b,ONE + retry,"56,80",47,34%,"86,5",90,0,2,"0,01",42,763,2026-12-15,Quasi al livello di qwen2.5:14b con meno di un terzo dei parametri.
+gemma3:4b,ONE + retry + esempi,"44,28",69,50%,"89,2",68,4,2,"0,01",42,789,2026-12-15,"Gli esempi peggiorano di 12,5 punti."
+gemma3:12b,ONE + retry,"59,30",43,31%,"86,4",94,0,2,"0,01",42,817,2026-12-15,Miglior modello non gpt-oss.
+gemma3:12b,ONE + retry + esempi,"57,01",49,36%,"88,8",88,4,2,"0,01",42,841,2026-12-15,
+gpt-oss:20b,ONE + retry,"63,51",41,30%,"90,6",96,0,2,"0,01",42,1551,2026-12-15,"Stesse condizioni dei qwen e dei gemma (temp 0,01, seed 42): confronto diretto."
+gpt-oss:20b,ONE + retry + esempi,"62,37",43,31%,"90,9",94,4,2,"0,01",42,1457,2026-12-15,"Con temp 0,01 e seed il vantaggio degli esempi (65,59 a temp 0,3) non si ripete: era rumore."

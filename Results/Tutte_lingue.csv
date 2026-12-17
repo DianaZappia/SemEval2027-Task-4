@@ -1,0 +1,14 @@
+﻿Modello,EL,FA,FR,HE,JA,KA,LV,PL,PT,RO,SL,SV,UK,Media,N. lingue,Media senza HE,Note
+gemma4:12b,76,"67,92","68,09","52,32","69,98","81,09","71,2","81,1","73,52","62,82",85,"72,49","76,02","72,1192307692308",13,"73,7691666666667","Migliore su JA, KA, PL, PT, SL (5 lingue su 13). Zeri 20,1%."
+ministral-3:14b,"73,08","71,21","81,72","52,6","66,97","66,23","69,34","76,24","70,39","75,5","79,33","71,89","76,18","71,5907692307692",13,"73,1733333333333","A 0,5 punti da gemma4:12b (differenza non significativa). Migliore su FA, FR, RO. Zeri 14,6%."
+ministral-3:3b,"72,33","69,33","78,64","62,99","64,91","59,97","76,18","73,56","65,44","65,62","79,86","72,67","78,3","70,7538461538462",13,"71,4008333333333","Modello piccolo, 1,4 punti sotto gemma4:12b. Migliore su HE, LV, UK. Zeri 15,1%."
+ministral-3:8b,"74,76","65,63","73,91","54,99","58,55","62,06","74,91","75,55","70,02","72,88","78,64","68,63","77,4","69,8407692307692",13,"71,0783333333333","Sotto il 3b in media, ma dentro il rumore. Zeri 16,4%."
+gemma3:12b,"76,27","69,34","64,2","49,3","66,74","69,42","75,25","71,91","63,7","59,3","82,78","69,13","74,51","68,6038461538461",13,"70,2125","Migliore su EL. Rumeno identico al 14/12: riproducibile. Zeri 21,4%."
+aya-expanse:8b,"75,51","68,75",66,"43,17","61,25","66,03","70,56","72,76","63,48","65,6","77,69","76,24","75,87","67,9161538461539",13,"69,9783333333333","Dichiara 23 lingue, ma solo 9 delle nostre. Migliore su SV (76,2). Zeri 18,9%."
+qwen3.5:9b,"70,62","68,44","70,47","47,86","64,3","57,11","64,94","75,11","66,67",59,"81,37","65,05","75,74","66,6676923076923",13,"68,235","Debole sul georgiano (57,1). Zeri 24,7%."
+gemma3:4b,"70,29","70,45","57,29","47,6","65,96","51,7","72,19","71,46","57,71","56,8","78,33","61,8","72,93","64,1930769230769",13,"65,5758333333333","Rumeno identico al 14/12. Zeri 25,4%."
+gemma4:e4b,"68,17","65,28","61,15","38,07","67,25","58,98","63,33","70,62","62,14","57,55","71,36","71,76","77,5","64,0892307692308",13,"66,2575","Zeri 29,2%."
+gpt-oss:20b,"67,25","61,59","62,62","43,89","57,92","56,77","66,19","72,21","66,17","59,32","80,28","58,38","70,74","63,3330769230769",13,"64,9533333333333","Ebraico: una risposta vuota sostituita con la frase originale (vale 0). Rumeno 59,32 contro 63,51 del 14/12 con gli stessi parametri: non riproducibile. Zeri 29,7%."
+qwen3:14b,62,"51,38","47,98","33,2","57,16","33,83","50,7","54,63","52,32","48,34","68,66","48,86","67,19","52,0192307692308",13,"53,5875","Il peggiore; ragionamento spento. Zeri 43,2%."
+,,,,,,,,,,,,,,,,,
+Condizioni,"BERTScore con filtro (evaluate_nodiv.py), tutte le frasi del train di ogni lingua (1.601 in tutto), --mode one, retry 2, 0 esempi, temperatura 0,01, seed 42. Giro del 15-16/12 (sette modelli) e del 16-17/12 (quattro candidati più il recupero dell'ebraico di gpt-oss), con confronta_lingue.py. Media = media semplice sulle lingue. Zeri = frasi in cui l'espressione resta nella parafrasi (valgono 0). Ordine per media.",,,,,,,,,,,,,,,,

@@ -1,0 +1,7 @@
+﻿Configurazione,EL,FA,FR,HE,JA,KA,LV,PL,PT,RO,SL,SV,UK,Media,Zeri su 1.601,Ore,Note
+"retry 0, temp 0,01","70,93","63,37","70,15","43,69","68,38","72,75","61,87","71,54","62,81","56,49","84,33","80,84","68,38","67,3484615384615",417,"1,17","Senza ripetizione: 4,8 punti in meno (errore 1,5), peggio in 11 lingue su 13."
+"retry 2, temp 0,01 (riferimento)",76,"67,92","68,09","52,32","69,98","81,09","71,2","81,1","73,52","62,82",85,"72,49","76,02","72,1192307692308",322,"2,5",Configurazione usata per il confronto tra modelli.
+"retry 3, temp 0,01",76,"67,92","68,09","52,32","69,98","81,42","71,2","81,1","73,52","62,82",85,"72,49","76,02","72,1446153846154",322,"2,51",Identico al retry 2 in 12 lingue su 13 (cambia una frase in KA): il terzo tentativo non serve.
+"retry 2, temp 0,3","75,9","66,94","68,07","52,71",71,"81,67","72,07","82,32","72,22","65,38","85,4","71,14","75,92","72,3646153846154",316,"2,46","'+0,25 rispetto a temp 0,01 (errore 0,30): nessuna differenza reale."
+,,,,,,,,,,,,,,,,,
+Condizioni,"gemma4:12b, tutte le frasi del train di ogni lingua (1.601), --mode one, 0 esempi, seed 42, stesso BERTScore con filtro della scheda Tutte le lingue. Giro del 16-17/12. Ore = somma dei tempi delle 13 lingue.",,,,,,,,,,,,,,,,
