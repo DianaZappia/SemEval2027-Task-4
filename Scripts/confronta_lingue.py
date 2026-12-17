@@ -18,6 +18,34 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ALL = "EL,FA,FR,HE,JA,KA,LV,PL,PT,RO,SL,SV,UK"
 
 
+def find_train(root, L):
+    """Il file di train si chiama train.json (zip vecchio) o train.gold.json (release nuova)."""
+    for name in ("train.json", "train.gold.json"):
+        p = os.path.join(root, L, name)
+        if os.path.exists(p):
+            return p
+    return None
+
+
+def ensure_eval(tools):
+    """Controlla che tools\\evaluate_nodiv.py esista; se manca lo crea da evaluate.py con make_evaluate_nodiv.py."""
+    if os.path.exists(os.path.join(tools, "evaluate_nodiv.py")):
+        return True
+    mk = os.path.join(HERE, "make_evaluate_nodiv.py")
+    if not os.path.exists(os.path.join(tools, "evaluate.py")):
+        print(f"ERRORE: non trovo {os.path.join(tools, 'evaluate.py')}: --root deve puntare alla cartella par-parseme "
+              "(quella con le cartelle delle lingue e 'tools'). I dati ufficiali non sono nel repo.", flush=True)
+        return False
+    if not os.path.exists(mk):
+        print("ERRORE: manca make_evaluate_nodiv.py accanto agli script.", flush=True)
+        return False
+    print("evaluate_nodiv.py non c'e': lo creo da evaluate.py ...", flush=True)
+    r = subprocess.run([sys.executable, mk], cwd=tools, capture_output=True, text=True, encoding="utf-8",
+                       errors="replace", env=dict(os.environ, PYTHONUTF8="1"))
+    print("  " + (r.stdout + r.stderr).strip().replace("\n", "\n  "), flush=True)
+    return os.path.exists(os.path.join(tools, "evaluate_nodiv.py"))
+
+
 def installed(host):
     try:
         with urllib.request.urlopen(host + "/api/tags", timeout=10) as r:
@@ -83,20 +111,26 @@ def main():
     shots = [int(x) for x in a.shots_list.split(",")]
     retries = [int(x) for x in a.retry_list.split(",")]
     temps = [float(x) for x in a.temperatures.split(",")]
+    if not a.no_eval and not ensure_eval(tools):
+        sys.exit(1)
     os.makedirs(a.out_dir, exist_ok=True)
     have = installed(a.host)
+    if have is None and not a.report_only:
+        print(f"ATTENZIONE: Ollama non risponde su {a.host}. Avvialo (ollama serve) o controlla --host: "
+              "senza, i file mancanti non possono essere generati.", flush=True)
     env = dict(os.environ, PYTHONUTF8="1")
     cache_path = os.path.join(a.out_dir, "valutazioni.json")
     cache = json.load(open(cache_path, encoding="utf-8")) if os.path.exists(cache_path) else {}
 
     # frasi usate: una ogni K (stesso insieme per generazione e per valutazione)
-    gold_paths, sizes = {}, {}
+    gold_paths, sizes, train_paths = {}, {}, {}
     for L in list(langs):
-        p = os.path.join(root, L, "train.json")
-        if not os.path.exists(p):
-            print(f"Lingua {L}: manca {p}, salto")
+        p = find_train(root, L)
+        if p is None:
+            print(f"Lingua {L}: non trovo {os.path.join(root, L, 'train.json')} (ne' train.gold.json): controlla --root, salto")
             langs.remove(L)
             continue
+        train_paths[L] = p
         data = json.load(open(p, encoding="utf-8"))[::a.every]
         if a.n:
             data = data[: a.n]
@@ -121,7 +155,7 @@ def main():
             if not os.path.exists(base + ".json") and a.report_only:
                 continue
             if not os.path.exists(base + ".json"):
-                cmd = [sys.executable, os.path.join(HERE, "paraphrase.py"), "--data", os.path.join(root, L, "train.json"),
+                cmd = [sys.executable, os.path.join(HERE, "paraphrase.py"), "--data", train_paths[L],
                        "--lang", L, "--model", model, "--mode", "one", "--retry", str(rt), "--shots", str(sh),
                        "--every", str(a.every), "--n", str(a.n), "--temperature", str(tp), "--seed", str(a.seed),
                        "--host", a.host, "--out", base]
@@ -186,7 +220,7 @@ def main():
         w.writerow(["configurazione"] + cols + ["media", "n_lingue"])
         for lab, sc, mean in table:
             w.writerow([lab] + [sc.get(L, "") for L in cols] + [round(mean, 2) if mean is not None else "", len(sc)])
-    print(f"\nSalvati: {a.out_dir}\\risultati_lingue.csv  e  {a.out_dir}\\pivot_lingue.csv")
+    print("\nSalvati: " + os.path.join(a.out_dir, "risultati_lingue.csv") + "  e  " + os.path.join(a.out_dir, "pivot_lingue.csv"))
     print("Le medie sono confrontabili solo tra configurazioni con lo stesso numero di lingue.")
 
 

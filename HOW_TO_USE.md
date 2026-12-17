@@ -11,13 +11,19 @@ This is the order we use. Commands are PowerShell, on Linux/Mac swap `\` with `/
 ## 1. Install the Python packages (once)
 
 ```powershell
-pip install bert-score spacy regex
+pip install -r requirements.txt
 python -m spacy download ja_core_news_sm      # only if you evaluate Japanese
 ```
 
-## 2. Create the evaluation script (once)
+## 2. Check your setup (once, 10 seconds)
 
-The official `evaluate.py` needs `diversutils`, which doesn't build on Windows. `make_evaluate_nodiv.py` makes a copy without the diversity part (BERTScore is identical). Run it from the data's `tools` folder:
+```powershell
+python scripts\setup_check.py --root "<path>\par-parseme" --models gemma4:12b,ministral-3:14b,ministral-3:3b --fix
+```
+
+It lists what is missing (packages, Ollama, models, data, `evaluate_nodiv.py`) and how to fix each thing. With `--fix` it also creates `evaluate_nodiv.py`. The runners do that automatically too if it is missing, so this step is a safety net, not a must.
+
+What `evaluate_nodiv.py` is: the official `evaluate.py` needs `diversutils`, which doesn't build on Windows. `make_evaluate_nodiv.py` makes a copy without the diversity part (BERTScore is identical). To do it by hand, from the data's `tools` folder:
 
 ```powershell
 cd "<path>\par-parseme\tools"
@@ -44,7 +50,7 @@ One language, one sentence out of ten, a small model:
 python scripts\confronta_lingue.py --root "<path>\par-parseme" --models gemma3:4b --langs RO --every 10
 ```
 
-If it prints a table with a BERTScore, the setup works. If it says `manca ...train.json`, see "Known problems".
+If it prints a table with a BERTScore, the setup works. If something is wrong it says what, see "Known problems".
 
 ## 5. Full run (hours)
 
@@ -72,7 +78,8 @@ See `NOTES.md`. Short version: `.json` = what you submit, `.csv` = same rows wit
 
 ## Known problems
 
-- **`manca ...\train.json`, language skipped**: the runner looks for `<LANG>\train.json`. In the newer data release the file is called `train.gold.json`. Copy or rename it to `train.json` for now.
+- **`non trovo ...train.json (ne' train.gold.json)`, language skipped**: `--root` is wrong. It must be the `par-parseme` folder, with one folder per language inside. Both `train.json` (old zip) and `train.gold.json` (new release) are accepted.
+- **`Ollama non risponde`**: start Ollama (`ollama serve`) or pass `--host`. You only need it to generate; evaluating and chains work without it.
 - **Output names don't contain the seed**: to try another seed use another `--out-dir`, otherwise existing files are reused.
 - **`valutazione non riuscita`**: run `evaluate_nodiv.py` by hand from `tools` to see the real error (usually a missing package, or Japanese without `ja_core_news_sm`).
 - **gpt-oss:20b is not reproducible** (same config, different scores). The Gemma and Ministral runs we did are.

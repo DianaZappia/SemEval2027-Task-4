@@ -1,0 +1,6 @@
+# Needed to EVALUATE (BERTScore with the idiom filter), also inside the chain script unless you pass --no-eval. Generating uses only the standard library.
+# Ollama is a separate install: https://ollama.com
+bert-score
+spacy
+regex
+# Japanese only, after installing spacy:  python -m spacy download ja_core_news_sm

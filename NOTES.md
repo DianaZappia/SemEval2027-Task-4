@@ -13,6 +13,7 @@ results\outputs\    raw paraphrases of gemma4:12b and gemma3:12b, one folder per
 docs\               exact prompts and config (Summary_prompt_config.md)
 latex\              the report
 HOW_TO_USE.md       step by step to run it
+requirements.txt    Python packages for the evaluation
 NOTES.md            this file
 ```
 
@@ -21,7 +22,8 @@ NOTES.md            this file
 - `paraphrase.py`: the generator, one language and one model per call. Rewrites each sentence; if the result is empty, unchanged, or still contains the expression the model itself found, it asks again (`--retry`, never uses the gold). Careful: run alone its defaults are temperature 0.3, no seed, retry 0. Our setup (retry 2, temp 0.01, seed 42, thinking off for gemma4/qwen3) is set by `confronta_lingue.py`, so use that one to be comparable.
 - `confronta_lingue.py`: the main runner. Loops models x languages, calls `paraphrase.py`, evaluates, writes `confronto_lingue\<LANG>\...` and the tables `risultati_lingue.csv` / `pivot_lingue.csv`. You can stop and restart it, it reuses what is done. `--report-only` only prints the table. Output names do NOT contain the seed: to change the seed use another `--out-dir`.
 - `combina_modelli.py`: the chain. Generates nothing, only reads outputs already made. For each sentence it takes model A's paraphrase and, if it still contains the expression found by any model in the chain (`--incrociata`), it moves to the next model. No gold, so it works on the blind test. `--chain a,b,c` (order matters, best first), `--no-eval` (counts only), `--oracolo` (uses the gold: upper bound only, never report it as a result).
-- `make_evaluate_nodiv.py`: makes `evaluate_nodiv.py` next to the official `evaluate.py` (same BERTScore, no diversity part because `diversutils` doesn't build on Windows). Run it once from the data's `tools` folder. Japanese needs spaCy `ja_core_news_sm` and `--is_JA`.
+- `setup_check.py`: checks Python, packages, Ollama, models, data and `evaluate_nodiv.py` and says how to fix what is missing (`--fix` creates `evaluate_nodiv.py`).
+- `make_evaluate_nodiv.py`: makes `evaluate_nodiv.py` next to the official `evaluate.py` (same BERTScore, no diversity part because `diversutils` doesn't build on Windows). `confronta_lingue.py` and `combina_modelli.py` run it for you if `evaluate_nodiv.py` is missing. Japanese needs spaCy `ja_core_news_sm` and `--is_JA`.
 - `confronta_modelli.py`: older Romanian-only runner (model x number of examples), needs `paraphrase_ro.py` in the same folder. Kept for the Romanian table; use `confronta_lingue.py` for anything new.
 
 ## Result tables (`results\tables\`, CSV exports of our Sheets, decimal comma)

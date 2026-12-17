@@ -135,6 +135,8 @@ def main():
 
     root = os.path.abspath(a.root)
     tools = os.path.join(root, "tools")
+    if not a.no_eval and not C.ensure_eval(tools):
+        sys.exit(1)
     chain = [m.strip() for m in a.chain.split(",") if m.strip()]
     if len(chain) < 2:
         sys.exit("--chain vuole almeno due modelli")
