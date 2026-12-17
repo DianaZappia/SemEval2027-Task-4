@@ -2,32 +2,46 @@
 
 Task: SemEval-2027 Task 4 (Par-PARSEME), paraphrase a sentence so the idiom is gone. All scores are BERTScore with the idiom filter (0 if the idiom is still there). They are on the public train (we tuned on it too), so treat them as a proxy: the final ranking is the manual one.
 
-Everything is plain Python (standard library) and talks to Ollama on localhost. Run from the folder where the scripts are.
+To run something, read `HOW_TO_USE.md` first. Everything is plain Python (standard library) and talks to Ollama on localhost.
 
-## Scripts
+## Layout
+
+```
+scripts\            the code
+results\tables\     result tables (CSV)
+results\outputs\    raw paraphrases of gemma4:12b and gemma3:12b, one folder per language
+docs\               exact prompts and config (Summary_prompt_config.md)
+latex\              the report
+HOW_TO_USE.md       step by step to run it
+NOTES.md            this file
+```
+
+## Scripts (`scripts\`)
 
 - `paraphrase.py`: the generator, one language and one model per call. Rewrites each sentence; if the result is empty, unchanged, or still contains the expression the model itself found, it asks again (`--retry`, never uses the gold). Careful: run alone its defaults are temperature 0.3, no seed, retry 0. Our setup (retry 2, temp 0.01, seed 42, thinking off for gemma4/qwen3) is set by `confronta_lingue.py`, so use that one to be comparable.
 - `confronta_lingue.py`: the main runner. Loops models x languages, calls `paraphrase.py`, evaluates, writes `confronto_lingue\<LANG>\...` and the tables `risultati_lingue.csv` / `pivot_lingue.csv`. You can stop and restart it, it reuses what is done. `--report-only` only prints the table. Output names do NOT contain the seed: to change the seed use another `--out-dir`.
 - `combina_modelli.py`: the chain. Generates nothing, only reads outputs already made. For each sentence it takes model A's paraphrase and, if it still contains the expression found by any model in the chain (`--incrociata`), it moves to the next model. No gold, so it works on the blind test. `--chain a,b,c` (order matters, best first), `--no-eval` (counts only), `--oracolo` (uses the gold: upper bound only, never report it as a result).
-- `make_evaluate_nodiv.py`: makes `evaluate_nodiv.py` next to the official `evaluate.py` (same BERTScore, no diversity part because `diversutils` doesn't build on Windows). Run it once from the `tools` folder. Japanese needs spaCy `ja_core_news_sm` and `--is_JA`.
-- `confronta_modelli.py`: older Romanian-only version of the runner (model x number of examples), it needs `paraphrase_ro.py`. Kept for the Romanian tables, use `confronta_lingue.py` for anything new.
+- `make_evaluate_nodiv.py`: makes `evaluate_nodiv.py` next to the official `evaluate.py` (same BERTScore, no diversity part because `diversutils` doesn't build on Windows). Run it once from the data's `tools` folder. Japanese needs spaCy `ja_core_news_sm` and `--is_JA`.
+- `confronta_modelli.py`: older Romanian-only runner (model x number of examples), needs `paraphrase_ro.py` in the same folder. Kept for the Romanian table; use `confronta_lingue.py` for anything new.
 
-## Result tables (CSV exports of our Sheets, numbers with decimal comma)
+## Result tables (`results\tables\`, CSV exports of our Sheets, decimal comma)
 
-- `Tutte_lingue.csv`: 11 models x 13 languages + mean, same config for all (retry 2, 0 examples, temp 0.01, seed 42). This is the table to compare against.
+- `Tutte_lingue.csv`: 11 models x 13 languages + mean, same config for all (retry 2, 0 examples, temp 0.01, seed 42). The table to compare against.
+- `Catene_modelli.csv`: the chains (2, 3 and 6 models, reverse order) per language, plus the gold upper bound (not usable).
 - `Parametri_gemma4_12b.csv`: gemma4:12b with retry 0/2/3 and temp 0.01/0.3. Retry 2 matters (+4.8), retry 3 and temperature don't.
 - `Confronto_modelli.csv`: Romanian only, 137 sentences, early models with and without examples. Examples did not help, and the first gpt-oss rows used temp 0.3, so they are not comparable with the rest.
 
-## How to read the output files
+## Raw outputs (`results\outputs\<LANG>\`)
 
-For every run, `confronto_lingue\<LANG>\<model>_s0_r2_t0.01_e1_n0`:
+For gemma4:12b and gemma3:12b, files named `<model>_s0_r2_t0.01_e1_n0`:
 - `.json`: official format, `{ "source_sent_id" (or "sent_id"), "prediction" }`. This is what gets submitted and evaluated.
 - `.csv` (`;` separated): same rows with original sentence, expression found by the model, paraphrase, retries used. Columns with `gold`/`auto` in the name use the gold: analysis only.
-- `valutazioni.json` caches the scores. `combo_*` are chain results.
 
-Evaluate from `...\par-parseme\tools`: `python evaluate_nodiv.py <gold.json> <pred.json>`.
+When you run things yourself, everything lands in `confronto_lingue\<LANG>\` (also `valutazioni.json` = score cache, `combo_*` = chain results, `.log`, `_eval.json`: not needed in the repo).
 
-## Main results (train, 13 languages)
+Evaluate by hand from `...\par-parseme\tools`: `python evaluate_nodiv.py <gold.json> <pred.json>`.
+
+## Main results (train, 13 languages, mean)
 
 | System | Mean |
 |---|---|
@@ -35,9 +49,10 @@ Evaluate from `...\par-parseme\tools`: `python evaluate_nodiv.py <gold.json> <pr
 | ministral-3:14b alone | 71.59 |
 | chain gemma4:12b, ministral-3:14b | 73.72 |
 | chain gemma4:12b, ministral-3:14b, ministral-3:3b | 75.68 |
+| chain with 6 models | 76.53 |
 | reverse order (ministral-3:14b first) | 73.08 |
 
-Caveats: measured on the train we tuned on, manual evaluation may weigh fidelity differently, and the chain needs the generations of every model in it.
+Caveats: measured on the train we tuned on (several chains tried on the same data, so slightly optimistic), manual evaluation may weigh fidelity differently, about 7 of 10 replacements swap an already fine paraphrase for another, and a chain needs the generations of every model in it. We'd go with the 3-model chain: 6 models add less than 1 point for double the compute.
 
 ## Don't forget
 
