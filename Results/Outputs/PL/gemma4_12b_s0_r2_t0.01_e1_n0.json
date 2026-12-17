@@ -1,0 +1,318 @@
+[
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s267",
+  "prediction": "W poprzednim numerze podawaliśmy informacje o organizacjach pracowniczych w naszym mieście."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s575",
+  "prediction": "Potrafi ono odróżnić to, co jest bezużyteczne, od tego, co wartościowe."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s671",
+  "prediction": "A Mafia to ponoć bardzo silny i wytrzymały mężczyzna."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s941",
+  "prediction": "Większa liczba emerytów oznacza przecież, że osoby pracujące będą musiały pracować efektywniej, wzrośnie również presja na system opieki medycznej i pomocy społecznej."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s997",
+  "prediction": "OJ: Lata mijają i sport jest moją fascynacją, moim hobby, moim życiem, ale kiedyś będę chciała mieć rodzinę i żyć w sposób zwyczajny, nie ciągle się przemieszczając."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1079",
+  "prediction": "Jesienią 1937 Stroop zostaje członkiem wyższej grupy SS-owskiej."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1151",
+  "prediction": "W strukturze współczesnego systemu edukacji wyższej w Polsce państwowe i niepaństwowe uczelnie dzielimy na dwie kategorie."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1440",
+  "prediction": "Naprawdę liczy Pan na to, że ktoś Panu uwierzy bez żadnych dowodów, przecież rezultat będzie dokładnie inny, bo każdy sobie pomyśli - tam musi być coś ciekawego, ale to może tak jak z UPR-owską agitacją, która zamiast przyciągać skutecznie odstrasza."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1492",
+  "prediction": "Biała przestrzeń została wypełniona, cała ziemia była połączona przez system wspólnot."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1620",
+  "prediction": "Jednak już wkrótce Nizioł i Wapiński ze zdumieniem odkryli, że Łapiński nie spełnia wcześniej złożonej obietnicy."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s277",
+  "prediction": "Dlaczego mam sympatię do tej starszej kobiety?"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s719",
+  "prediction": "Zakończenie pięknej piłkarskiej kariery wcale nie oznaczało końca przygody z tym sportem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1101",
+  "prediction": "Nie można marnować powierzchni."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1222",
+  "prediction": "Myślałem, że jest nieaktywny, że wykorzystał sprzyjające okoliczności."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1331",
+  "prediction": "Zyskało ponownie uznanie w 1960 r."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1521",
+  "prediction": "Dyskrecja, takt i skromność to główne elementy dobrych manier."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1709",
+  "prediction": "- Byliśmy bardzo zdenerwowani, on nas uspokajał."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1731",
+  "prediction": "Rozpoczęto pożar i powstał duży ogień na górnych piętrach."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1757",
+  "prediction": "Realizacja planu wymaga uchwalenia bądź zmiany kilkunastu ustaw."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1944",
+  "prediction": "Panna młoda wystąpiła w białej, włoskiej kreacji."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2006",
+  "prediction": "Teraz tylko Bóg może to wiedzieć."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2031",
+  "prediction": "Twoje słowa spotkały się z dużą aprobatą."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2054",
+  "prediction": "Trudno zachować całkowity spokój."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2114",
+  "prediction": "Zwracajmy dużą uwagę na to, czy dzieci są bezpieczne."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3487",
+  "prediction": "Zapotrzebowanie na brunatne koszule maleje."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3525",
+  "prediction": "Biegnę do pokojówki z tą bardzo złą wiadomością."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3705",
+  "prediction": "Poczułem nagły brak sił."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3769",
+  "prediction": "Ale to nie znaczy, że świat przestał się zmieniać."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3798",
+  "prediction": "I nie uważam, że Twoje zachowanie było niewłaściwe."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4531",
+  "prediction": "Świadomość rzeczywistości, praktyczności oraz korzyści państwa wymaga wskazywania konkretnych błędów i zaniechań rządu Jerzego Buzka."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4571",
+  "prediction": "NIK sprawdziła także 21 obiektów medycznych."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4967",
+  "prediction": "Z ich perspektywy zabraliśmy tylko liście od marchewki, pozostawiając główną część w ziemi."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5067",
+  "prediction": "W uliczce nie ma nikogo."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5070",
+  "prediction": "W dniu Debaty zostaję razem ze stosem dokumentacji w pokoju redakcyjnym, wyłączam telefon komórkowy i nie jestem dostępny dla nikogo."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5146",
+  "prediction": "Tylko w takim państwie - przyjaznym obywatelom, przejrzystym, z jasnymi zasadami postępowania - może rozwijać się demokracja, społeczeństwo obywatelskie, przedsiębiorczość."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5168",
+  "prediction": "Używaj zawsze identycznych słów i określeń."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5242",
+  "prediction": "- Czy czarny scenariusz jest uwzględniany w zachodnich kręgach finansowych?"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5504",
+  "prediction": "Są ponadto zależni od społeczności wyższych, które mają regularne prawo wpływania na życie tych ludzi."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5554",
+  "prediction": "Przeszłeś połowę drogi astrologicznej."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5744",
+  "prediction": "Nie trzeba wyolbrzymiać sytuacji, jest jeszcze news:pl.rec.kuchnia :-)"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5747",
+  "prediction": "Za nimi znalazło się Ministerstwo Finansów, które jako jedyne w całej stawce prognozowało wzrost PKB na poziomie niższym, niż to faktycznie się wydarzyło."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5806",
+  "prediction": "Pokonał nieznane, ale nie miał możliwości, aby opowiedzieć o tym..."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5898",
+  "prediction": "Zwyciężył SLD-UP uzyskując 8 mandatów, a indywidualnie wicemarszałek Marek Borowski - 149233 głosy, przekraczając dotychczasową najwyższą liczbę głosów Aleksandra Kwaśniewskiego z 1993 r."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5960",
+  "prediction": "Tymczasem w liceach prowadzonych przez Społeczne Towarzystwo Oświatowe zdanie egzaminu dojrzałości nie jest bardzo proste."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5984",
+  "prediction": "Wcześniej jednak poddały analizie przedstawiony przez Zarząd Gminy projekt budżetu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6014",
+  "prediction": "Tylko uważaj, żeby Twoja maszynka do golenia przestała działać, bo jeśli pojawisz się bez zarostu w roku 2000 - to będzie bardzo źle!"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6302",
+  "prediction": "Ten obraz szybko się poprawi - jeśli historia przestanie nas wreszcie tarmosić, jeśli dwie lub trzy generacje Polaków pożyją wreszcie w spokoju, wolności i dobrobycie."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6424",
+  "prediction": "Czemu wyniki tej ankiety są takie rozczarowujące skoro dyr. personalny Andrzej Piętka w FWN twierdzi, że w FAP jest tak dobrze jak w miejscu pełnym dostatku i spokoju?"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6672",
+  "prediction": "Leki współczesne dostępne są w miejscach nielegalnych."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6859",
+  "prediction": "Gdy po spożyciu alkoholu siedlczanin chciał odejść od grupy ludzi, został prawdopodobnie uderzony w głowę i przestał być świadomy."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7433",
+  "prediction": "Polacy kochają brak jakichkolwiek zakłóceń, nieprawdaż?"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7510",
+  "prediction": "Przez cały czas trwania ćwiczenia oddychaj, skupiając dużą uwagę na wydychaniu powietrza."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7738",
+  "prediction": "Reszta prawdopodobnie przeznaczona jest na propagandę i może na jedzenie oraz wyposażenie, bo przecież państwo to nie posiada wielkich możliwości produkcyjnych i ekonomicznych i nie posiadało ich."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7867",
+  "prediction": "Pokora sprawiła, że stał się cichy i tylko miłość w nim jest obecna, dlatego patrzy na wszystkie rzeczy w ten sam sposób."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7899",
+  "prediction": "W naszym kraju funkcjonuje 391 państwowych placówek dla dzieci oraz 117 rodzinnych."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8017",
+  "prediction": "Do dziś dziękuję Bogu, że spotkałem takich dobrych ludzi, którzy zapewnili nam miejsce do mieszkania i jedzenie."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8539",
+  "prediction": "Mażoretki, które zdobyły tytuły mistrzowskie w Polsce, pojechały na europejski championat do Bratysławy."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8589",
+  "prediction": "- Patrząc z tej perspektywy kryzys może być przydatnym ograniczeniem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8849",
+  "prediction": "Skutecznym sposobem na rozładowanie napięcia jest gimnastyka."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9006",
+  "prediction": "Dla Związku Radzieckiego było to również mniej szkodliwe rozwiązanie."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9012",
+  "prediction": "W 2000 r. na światowych giełdach nastąpił krach, a zawyżone kursy akcji spółek internetowych gwałtownie zmalały."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9457",
+  "prediction": "W niedzielę 7 czerwca o godzinie 17 Odra zaczyna mecz z Iną, a Mieszko w tym samym czasie rozgrywa spotkanie z Dąbrowią na własnym boisku."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9465",
+  "prediction": "W znaki weszły też niewyczyszczone przed zimą przewody kominowe."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9819",
+  "prediction": "Uwzględnij to."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9974",
+  "prediction": "Rifamycyny są szczególnie użyteczne w terapii mykobakterioz takich jak: gruźlica, trąd czy zakażenia bakteriami należącymi do grupy mycobacterium avium complex (MAC)."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10107",
+  "prediction": "Chyba z tych samych powodów zatrzymano prace naprawcze w Synagodze pod Białym Bocianem we Wrocławiu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10545",
+  "prediction": "- Robię to samo co ojciec, on też kucharzy."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10843",
+  "prediction": "Robert czekał już na mnie przy tym stoliku, przy którym spotkaliśmy się wczoraj rano."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10860",
+  "prediction": "Zdarzenie nastąpiło 20 kwietnia tego roku."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11040",
+  "prediction": "Założył Centralne Biuro Śledcze."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11051",
+  "prediction": "Dzięki jego zaangażowaniu w naszym mieście nadal funkcjonuje sekcja sportowa na odpowiednim poziomie, promująca Jarosław na terenie Polski południowo-wschodniej."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11225",
+  "prediction": "Właściwie tylko Białostockie Przedsiębiorstwo Budownictwa Przemysłowego posiada laboratorium o wysokim standardzie."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11463",
+  "prediction": "Adam po pobycie w Nowym Jorku nie mógł już w Krośnie odpocząć, postanowił zbudować dom pod Krakowem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11688",
+  "prediction": "Przed tygodniem tłumy mieszkańców Ostrzeszowa odprowadziły go do miejsca, gdzie pozostanie on na zawsze."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11735",
+  "prediction": "W tym samym miejscu będzie także miejsce rejestracji aktów stanu cywilnego."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11839",
+  "prediction": "Ale lepsi byli tylko w rozmowie przed kamerą."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12063",
+  "prediction": "Wtedy wypowiedź odebrali kompetentni krytycy."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12157",
+  "prediction": "Temat ten na dzień dzisiejszy, jako jedno z haseł wyborczych, jest już nieaktualny i niepotrzebny."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12913",
+  "prediction": "Uważałem je i dalej uważam za decyzję wydaną przez grupę ludzi w kapturach."
+ }
+]

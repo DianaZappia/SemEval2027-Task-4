@@ -1,0 +1,266 @@
+[
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02009002",
+  "prediction": "Tydligheten och uppmärksamheten kring revolutionen på landsbygden skrämde hovet och nationalförsamlingen i Versailles."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02012042",
+  "prediction": "Det första världskriget medförde förändringar och nya framsteg i kolonialpolitiken."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02013015",
+  "prediction": "Den industriella revolutionen hände i Storbritannien före alla andra länder."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03001058",
+  "prediction": "Historien om Carcassonne är direkt kopplad till historien om dess murade stad."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03005012",
+  "prediction": "Under 700-talet f.Kr. började Grekland återhämta sig från den svåra perioden som kom efter Mykenska civilisationens slut."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03006024",
+  "prediction": "Under medeltiden hade de flesta kristna inte bibeln på sina egna språk."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03008011",
+  "prediction": "Denna händelse kan betraktas som början på hans karriär som en person som vill förändra samhället på ett drastiskt sätt."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03010097",
+  "prediction": "När de kom tillbaka övervägde de att bo i Sydamerika, långt ifrån svårigheterna i Belgien efter kriget."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01002032",
+  "prediction": "Så jag är ledsen att lägga lite ansvar på er, men landets framtid är beroende av er, sade han till folkmassan som samlats på en idrottsplan vid University of North Carolina."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01010042",
+  "prediction": "Det var en stund, sade herr Panvalkar, då han tyckte att de skulle gå från huset."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01016032",
+  "prediction": "Mate-9-telefonerna saknar ett gränssnitt med artificiell intelligens, som den typen som finns i Apples Siri."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01024010",
+  "prediction": "Något över 70 % av plantorna som odlats med jordfröer levde efter 17 dagar – ungefär lika många som plantorna som odlats från rymdfröer – precis över 66 %."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01032032",
+  "prediction": "Dock är det många MLA-medlemmar med starka religiösa övertygelser som är emot all ny lag."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01044009",
+  "prediction": "Det resulterade i uppenbaranden under de senaste två dagarna att minst sex andra journalister i Quebec var föremål för provinspolisens spaningsarbete."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01062049",
+  "prediction": "Sedan upphör annonsen."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01089007",
+  "prediction": "Självklart ger arbetsplatsens öppna planlösning plats för många plagg men ger lite för mat."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01091019",
+  "prediction": "RSPB:s åsikt har också lett till att det uppstått problem med flera framstående naturvårdare, från namninsamlingens skapare Mark Avery till TV-programledaren Chris Packham."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01095009",
+  "prediction": "Jag anser inte att det är lämpligt att benämna det så."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01097041",
+  "prediction": "Jag såg några."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01101007",
+  "prediction": "Eden innebär att lagstiftarna lovar lojalitet till Hong Kong som en del av Folkrepubliken Kina."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01116035",
+  "prediction": "Men att ha tillåtit Glenda att få ett sådant lyckträff, vem kan då ifrågasätta det?"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01119011",
+  "prediction": "Ur regissörens perspektiv är filmen en osäker kombination av glad familjeunderhållning och kraftfull samhällsskildring."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01119012",
+  "prediction": "På ett sätt fungerar den som en trevlig och enkel film som verkar gjord för att ses en söndagseftermiddag."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01131007",
+  "prediction": "Över 5,7 miljoner invånare i Florida har redan deltagit i omröstningen efter ungefär två veckor med möjlighet att rösta personligen i förväg."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01134015",
+  "prediction": "Han tillskrivs äran för att ha hjälpt ansträngningar för att hantera de stora skulderna som uppstått genom lokala myndigheters agerande i Kina."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01139016",
+  "prediction": "Insatsen på internet ansågs vara den viktigaste orsaken till enhetens kapitalutgifter."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01145015",
+  "prediction": "Alejandra González Anaya, en av paraden ledande kreativa personer, förklarade för CNN varför Mexiko har bestämt att det är lämpligt nu att erbjuda en sådan uppvisning."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01148035",
+  "prediction": "Vissa omvandlingar i regionen har inte varit framgångsrika."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01149027",
+  "prediction": "I Pyongyang såg jag några personer använda smarttelefoner, men betydligt färre."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01150007",
+  "prediction": "Men arkitektur kan skapa förbindelser mellan de levande och de döda och, i viss utsträckning, sudda ut gränsen."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01006081",
+  "prediction": "År 2007 var filmen El Greco, regisserad av Yannis Smaragdis, den mest lyckade."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01009027",
+  "prediction": "En monsun är en vind som är stark under en viss tid på året och varar i många månader, och som ger en regions regn."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01025085",
+  "prediction": "Det ledde dock till att betydande artilleripjäser lämnades kvar, och det är en fråga för historisk diskussion varför järnvägen till Flensburg inte användes tillräckligt för utrymningen."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01053015",
+  "prediction": "Det specifika året för äktenskapet mellan Herodes Antipas och Herodias är en fråga om diskussion bland forskare."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01056103",
+  "prediction": "Det lade grunden för integration där statens ekonomiska och juridiska maskineri kunde tillämpas över hela Medelhavet, likt tidigare från Latium för hela Italien."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01060041",
+  "prediction": "Khitanerna hade genomfört många hårda samtal om att öka sina gränser söderut, medan de utnyttjade flera oförmögna kinesiska ambassadörer som accepterade Liao-kungadömets anspråk."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01065022",
+  "prediction": "Berättelserna i Amarna-breven, som kommer från 1300-talet före Kristus, innehåller tio brev från kungarna i Gezer som lovar lojalitet till den egyptiske kungen."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01079057",
+  "prediction": "Tvångsdop stod i strid med den katolska kyrkans lag, och teoretiskt sett kunde alla som hade tvingats döpas lagligen återgå till judendomen."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01094066",
+  "prediction": "American Motors lyckade Rambler, som var liten i storlek, fick GM och Ford att börja erbjuda mindre bilar 1960."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01100047",
+  "prediction": "Kina förlorade och 1842 accepterade de avtalets bestämmelser i Nanking."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01105057",
+  "prediction": "Det var så lyckat att militären fortsatte att använda det under många år efter kriget, och det användes fortfarande i vissa länder på 1980-talet."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01108036",
+  "prediction": "En inre motsättning plågade Herzl, mellan önskan om litterär framgång och en önskan att vara en offentlig person."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01109120",
+  "prediction": "Vid en tidpunkt ges det en ledtråd om att han är en hemlig utredare, vars uppgift är Homer."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01112060",
+  "prediction": "Disney fick också veta att Universal hade rättigheterna till Oswald."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01130099",
+  "prediction": "Rafferty gav ut två album till under 1990-talet, vilket musikern Tom Robinson senare beskrev som ”en betydande återgång till hög kvalitet”."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01135035",
+  "prediction": "Blunt hade den viktigaste rollen 2011 i den brittiska komedin Laxfiske i Jemen, regisserad av Lasse Hallström, och med Ewan McGregor och Kristin Scott Thomas som medskådespelare."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01135037",
+  "prediction": "Hon spelade huvudrollen i filmen från 2012, regisserad av Nicholas Stoller och med Jason Segel som motspelare."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01140033",
+  "prediction": "Då hon fått ett rykte som en expert i ämnet tog hon med sig de färdigheterna till Radiuminstitutet tillsammans med en liten skiva polonium."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02007010",
+  "prediction": "Med 71 mål på 137 internationella matcher har han satt ett nytt toppresultat för DFB i antalet mål."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02017008",
+  "prediction": "Bilden visar tydligt den smala pekskärmsstrimman som ryktats vara placerad över tangentbordet."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02027019",
+  "prediction": "Ryssland meddelade att avtalet hade stoppats i början av oktober."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02032022",
+  "prediction": "Ur denna synvinkel är förlegade strukturer och en självbelåten elit anledningen till varför sjukvårdssystemet, utbildningen och utrikeshandeln i USA har stora problem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02033113",
+  "prediction": "Tidningen ”Die ZEIT” frågade först företaget om dess osäkra penningströmmar och risken för konkurs i juli."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02038007",
+  "prediction": "Simon Krätschmer söker sig hjälplöst ensam genom den dåliga, oroande byggnaden."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n03008011",
+  "prediction": "Den franska styrkan bekräftade att ETA upplöses."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04005003",
+  "prediction": "Personer som är tillräckligt gamla kommer att få 500 euro från staten, att använda innan 31 december 2017."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04006014",
+  "prediction": "Den nyaste uppgiften avser 24 oktober föregående år och visar att vår diesel kostar 1,335 euro per liter, vilket är mer än eurozonens medelvärde på 1,165 euro."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04006016",
+  "prediction": "En mycket större kostnad som tydligt är över det normala för de länder som använder en enda valuta, vilket är 1,365 euro per liter."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04007023",
+  "prediction": "Den kommer att handla om beskattning."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04008007",
+  "prediction": "Studenterna på LUISS University meddelades under ett möte som ägde rum i Rom."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n05006002",
+  "prediction": "I krigsfilmer eller cowboy och indianfilmer var våldet, bråken och misshandeln mycket ovanligt."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02001069",
+  "prediction": "Den glädjefyllda invigningen skedde den 30 april 1955."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02003037",
+  "prediction": "1832 såldes det före detta klostret till Georg Reichenbach av staten Württemberg, under villkoret att en bomullsfabrik skulle etableras där."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02004008",
+  "prediction": "Däribland är det gamla klostret som blev klosterkyrka för Sankt Petrus och Paulus."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02007008",
+  "prediction": "Både när incidenten hände och ordningen på vad som hände diskuterades med mycket kraft."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02007032",
+  "prediction": "I april 2012 tillkännagav den turkiske presidenten Erdogan sina regeringsplaner om att frigöra Bosporen genom att anlägga Istanbulkanalen parallellt med den."
+ }
+]
