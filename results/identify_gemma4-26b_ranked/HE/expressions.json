@@ -1,0 +1,954 @@
+[
+  {
+    "source_sent_id": ". . autogen--87",
+    "expressions": [
+      "אנשי הגרעין הצעיר",
+      "העלייה לקרקע"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2002",
+    "expressions": [
+      "בתפיסה שלי"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1639",
+    "expressions": [
+      "בקנה מידה מיליונרי"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3712",
+    "expressions": [
+      "ראש העיר",
+      "הגרוע מכל",
+      "עוד לפנינו"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2138",
+    "expressions": [
+      "כוחות משטרה",
+      "לזירה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1402",
+    "expressions": [
+      "אמת לא נוחה",
+      "בקנה מידה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--565",
+    "expressions": [
+      "קורעת לב"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--114",
+    "expressions": [
+      "את חייו"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3128",
+    "expressions": [
+      "בסך הכול"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2416",
+    "expressions": [
+      "ראש הממשלה",
+      "צילומי המסך",
+      "מעשרות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3369",
+    "expressions": [
+      "שר התרבות והספורט",
+      "הספורטאים והספורטאיות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--812",
+    "expressions": [
+      "מערכת החינוך",
+      "לכאורה",
+      "החברה הישראלית"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3963",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". . autogen--1389",
+    "expressions": [
+      "אצטדיון בלומפילד"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4305",
+    "expressions": [
+      "אי אפשר"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1696",
+    "expressions": [
+      "בתי העלמין הצבאיים",
+      "תקנות החירום"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3403",
+    "expressions": [
+      "מוטיב מרכזי",
+      "ניסיון שיטתי"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3135",
+    "expressions": [
+      "בני משפחה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1255",
+    "expressions": [
+      "בשנה שעברה",
+      "הקלטות נדירות",
+      "במלואן"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2874",
+    "expressions": [
+      "בתום המלחמה",
+      "חזרה לעצמה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--602",
+    "expressions": [
+      "עלו לרגל",
+      "אנשי הדת",
+      "חילונים מיעטו"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3260",
+    "expressions": [
+      "חלק מהמועצה האזורית"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1082",
+    "expressions": [
+      "ועדת החינוך",
+      "קבינט הקורונה",
+      "לראשונה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2643",
+    "expressions": [
+      "משרד האוצר",
+      "חברות חשובות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--976",
+    "expressions": [
+      "לפי שעה",
+      "התקררות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--763",
+    "expressions": [
+      "בימים אלה",
+      "מה שניתן"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--860",
+    "expressions": [
+      "חברות תעופה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--5000",
+    "expressions": [
+      "חסינות עדר",
+      "ארוך טווח",
+      "לאורך זמן"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2883",
+    "expressions": [
+      "כלי תקשורת",
+      "מספר גדול",
+      "סוכני נסיעות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1005",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". . autogen--361",
+    "expressions": [
+      "תחנת משטרה",
+      "כל היודע דבר"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3604",
+    "expressions": [
+      "שירותי הבריאות",
+      "לנקוט באמצעי"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1217",
+    "expressions": [
+      "כוח אדם"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--48",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". . autogen--2346",
+    "expressions": [
+      "ראש הממשלה",
+      "הצלחה מדהימה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1705",
+    "expressions": [
+      "משרד החינוך",
+      "איכות ההוראה",
+      "באופן קבוע ורציף"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--741",
+    "expressions": [
+      "מוצרי היגיינה אישית",
+      "מוצרים חיוניים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1187",
+    "expressions": [
+      "פעילי ימין",
+      "קריאה להטריד"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--372",
+    "expressions": [
+      "אין תשובות",
+      "בענייני בטיחות",
+      "באופן עצמאי"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4295",
+    "expressions": [
+      "בתי הכנסת",
+      "צריך לסגור"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4486",
+    "expressions": [
+      "מפשילה שרוולים",
+      "סירות בצק"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1692",
+    "expressions": [
+      "בכל גיל"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2979",
+    "expressions": [
+      "בית אבות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1112",
+    "expressions": [
+      "מחקר רב-תחומי",
+      "העידן הניאו-ליברלי",
+      "חשיבה חברתית"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--929",
+    "expressions": [
+      "הגיע להסכם",
+      "התרת חוזהו",
+      "קשיים אישיים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--5032",
+    "expressions": [
+      "בית חולים",
+      "הדסה",
+      "בדיקות ביום"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2891",
+    "expressions": [
+      "במצב טוב",
+      "לזמן מה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4955",
+    "expressions": [
+      "בעלי הקבוצות",
+      "הבודדות מבין"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2472",
+    "expressions": [
+      "ראשי ממשלה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4928",
+    "expressions": [
+      "מנכ\"ל המשרד"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3119",
+    "expressions": [
+      "הפכה לוויראלית"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--903",
+    "expressions": [
+      "הדקה או שתיים",
+      "זה פשוט אסון"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--5197",
+    "expressions": [
+      "לקחת אחריות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4423",
+    "expressions": [
+      "מתקני הכליאה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--704",
+    "expressions": [
+      "אירועי התרבות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3012",
+    "expressions": [
+      "מזג האוויר",
+      "חמישי",
+      "ירידה בלחות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3101",
+    "expressions": [
+      "משבר הקורונה",
+      "בימים האלו",
+      "הבריחה המושלמת"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--67",
+    "expressions": [
+      "תחבורה ציבורית",
+      "רכבת ישראל",
+      "בעשורים האחרונים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--627",
+    "expressions": [
+      "משרד הבריאות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--500",
+    "expressions": [
+      "אפקט דומינו",
+      "יצאו לחל\"ת",
+      "זה היה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--28",
+    "expressions": [
+      "נושאת בחובה",
+      "בגדה המערבית"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3979",
+    "expressions": [
+      "פתרון שתי המדינות",
+      "אשליית שתי המדינות",
+      "נתיב אמיתי לשלום"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1770",
+    "expressions": [
+      "מערכות הבריאות",
+      "על סף התמוטטות",
+      "במדינה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1006",
+    "expressions": [
+      "משרד המשפטים",
+      "מאגר נתוני האשראי"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4401",
+    "expressions": [
+      "עונשי המאסר",
+      "בית המשפט"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3906",
+    "expressions": [
+      "לפני כמה ימים",
+      "עד להודעה חדשה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--166",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". . autogen--4093",
+    "expressions": [
+      "מערכת יחסים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--5101",
+    "expressions": [
+      "ירח הדבש"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2012",
+    "expressions": [
+      "מחלף לטרון"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4507",
+    "expressions": [
+      "במשא ומתן"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--503",
+    "expressions": [
+      "תפיסת הרשות",
+      "ולאור כך",
+      "אנחנו פועלים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1307",
+    "expressions": [
+      "השנה האזרחית"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2590",
+    "expressions": [
+      "הגנים הפרטיים",
+      "החלטת הממשלה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--470",
+    "expressions": [
+      "מנהיג הציבור",
+      "מערכת החינוך"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4008",
+    "expressions": [
+      "משרד הבריאות",
+      "מספר המתים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--605",
+    "expressions": [
+      "ביקורת בקונוטציה שלילית"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3110",
+    "expressions": [
+      "ויכוח ער",
+      "החברות מי"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--208",
+    "expressions": [
+      "התחרות היא זו שבוערת בהם"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4547",
+    "expressions": [
+      "לפי שעה",
+      "המנצח הנכון"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3380",
+    "expressions": [
+      "בית המשפט לתביעות קטנות",
+      "חוק המעצרים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3744",
+    "expressions": [
+      "בזמן אמת",
+      "שירותי תקשורת",
+      "פנים-ארגונית"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1049",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". . autogen--4620",
+    "expressions": [
+      "מחלה נפשית",
+      "אנשי מקצוע"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2901",
+    "expressions": [
+      "תופעות לוואי"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4065",
+    "expressions": [
+      "ועדת החקירה",
+      "אירועי אוקטובר"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3272",
+    "expressions": [
+      "חוזרות ונשנות",
+      "בשנים האחרונות",
+      "מנהלי מכבי ת\"א"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4299",
+    "expressions": [
+      "משרד הבריאות",
+      "חדרי התצוגה",
+      "מתחמי המזון"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1514",
+    "expressions": [
+      "מסלול ההברחות",
+      "פלגה 916",
+      "כלי שיט"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--38",
+    "expressions": [
+      "תפוחי האדמה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4155",
+    "expressions": [
+      "השירות לבריאות הציבור",
+      "בניין היכולת",
+      "כשל מקצועי"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3590",
+    "expressions": [
+      "משרד הבריאות",
+      "הרבנות",
+      "חופות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4102",
+    "expressions": [
+      "הפרנסה של העובדים",
+      "לא משחקים עם"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4968",
+    "expressions": [
+      "אחד מילדיה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2819",
+    "expressions": [
+      "עצם העובדה",
+      "המחצית השנייה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2807",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". . autogen--3194",
+    "expressions": [
+      "נגיף הקורונה",
+      "ביבשת אמריקה",
+      "מכירות הקנאביס"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1001",
+    "expressions": [
+      "1 בספטמבר"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3864",
+    "expressions": [
+      "באופן מוחלט",
+      "איילון דרום"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--749",
+    "expressions": [
+      "עצירות ביניים",
+      "מטוס מנהלים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3867",
+    "expressions": [
+      "הממשלה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2935",
+    "expressions": [
+      "הניסוי הקליני"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1998",
+    "expressions": [
+      "משרד הפנים",
+      "פעיל שמאל",
+      "מאה אלף שקלים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2413",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". . autogen--4349",
+    "expressions": [
+      "מזג האוויר"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1305",
+    "expressions": [
+      "לעשות את ההבדל",
+      "היחסים הבעייתיים",
+      "מינוי ברק בכר"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3927",
+    "expressions": [
+      "נקבע מותו"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2107",
+    "expressions": [
+      "ענף הבנייה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--691",
+    "expressions": [
+      "הפגיעה באיכות החיים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--532",
+    "expressions": [
+      "שר התחבורה",
+      "שר הדואר",
+      "שר הקליטה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1159",
+    "expressions": [
+      "שעה קלה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4914",
+    "expressions": [
+      "ראש הממשלה",
+      "המדינות הדמוקרטיות",
+      "סגר נוסף"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2269",
+    "expressions": [
+      "משרד הבריאות",
+      "רמת גן"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2406",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". . autogen--1233",
+    "expressions": [
+      "הרשות הלאומית לבטיחות בדרכים",
+      "הסכנה לנהגים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3836",
+    "expressions": [
+      "אמות השקעות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3573",
+    "expressions": [
+      "איש הצוות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4829",
+    "expressions": [
+      "משרד הבריאות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2126",
+    "expressions": [
+      "ראש הממשלה",
+      "עד מחר"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3511",
+    "expressions": [
+      "תיק ניירות הערך"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1769",
+    "expressions": [
+      "משרד החינוך"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3",
+    "expressions": [
+      "רצועת הבטחון",
+      "יהודה ושומרון",
+      "ישראל"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4459",
+    "expressions": [
+      "אי אפשר"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4713",
+    "expressions": [
+      "חברי משלחת",
+      "דרום קוריאנית",
+      "בסכנה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1868",
+    "expressions": [
+      "ניירות ערך"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4132",
+    "expressions": [
+      "משרד הבריאות",
+      "ריחוק חברתי"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3406",
+    "expressions": [
+      "היועץ לשעבר",
+      "מחיר המובלעות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4162",
+    "expressions": [
+      "ישיבת הקבינט",
+      "עסקים קטנים"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4335",
+    "expressions": [
+      "טיפול בשפכים",
+      "מתצרוכת החשמל"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3342",
+    "expressions": [
+      "אין להם ברירה",
+      "להקשיב לו"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2958",
+    "expressions": [
+      "מזג האוויר",
+      "השפה הבלתי מובנת"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1843",
+    "expressions": [
+      "אנשי צבא",
+      "החל מחודש"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--999",
+    "expressions": [
+      "משבר הקורונה",
+      "כתב אישום",
+      "התקהלויות בלתי חוקיות"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3130",
+    "expressions": [
+      "לבני המשפחה",
+      "שאלות ענייניות",
+      "האם אתה בטוח"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4056",
+    "expressions": [
+      "מבקר המדינה",
+      "איכות הסביבה"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--111",
+    "expressions": [
+      "סמסטר קיץ",
+      "שיש לו"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--3301",
+    "expressions": [
+      "חזק ממני"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--1759",
+    "expressions": [
+      "בני משפחת"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--4562",
+    "expressions": [
+      "מזג האוויר",
+      "מעונן חלקית"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--2091",
+    "expressions": [
+      "לוחות הזמנים",
+      "המנכ\"ל"
+    ]
+  },
+  {
+    "source_sent_id": ". . autogen--198",
+    "expressions": [
+      "ניתן לראות",
+      "יום החופש",
+      "חודש מאי"
+    ]
+  }
+]

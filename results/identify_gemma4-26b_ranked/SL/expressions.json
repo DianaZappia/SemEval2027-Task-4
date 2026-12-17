@@ -1,0 +1,899 @@
+[
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj797.3967.14086",
+    "expressions": [
+      "na grbi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj801.3977.14115",
+    "expressions": [
+      "v božjih rokah"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj801.3980.14122",
+    "expressions": [
+      "v najlepših letih"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj804.3995.14171",
+    "expressions": [
+      "zlezla v posteljo"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj808.4013.14215",
+    "expressions": [
+      "obrnili hrbet",
+      "vsem oblikam kriminala",
+      "črnogorski osamosvojitvi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj808.4019.14232",
+    "expressions": [
+      "matičnega kluba",
+      "šahovski klub",
+      "tehnično organizacijo"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj809.4020.14233",
+    "expressions": [
+      "srednje bogatih nacij",
+      "življenjsko pomembno",
+      "maščobnimi kislinami"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj811.4023.14239",
+    "expressions": [
+      "zvezdno skupino Plejade",
+      "zvezdno skupino"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj811.4026.14248",
+    "expressions": [
+      "svet zase"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj816.4038.14287",
+    "expressions": [
+      "postavili po robu",
+      "predsednici uprave"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj817.4045.14304",
+    "expressions": [
+      "sekali drva"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj819.4051.14323",
+    "expressions": [
+      "desnica in tudi opozicija",
+      "podpirata desnica in tudi opozicija",
+      "smolo ima"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj824.4073.14398",
+    "expressions": [
+      "mati modrosti"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj824.4079.14411",
+    "expressions": [
+      "ustavil se je čas",
+      "pred dobrim tednom",
+      "deset pred deveto"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj827.4090.14442",
+    "expressions": [
+      "toka, proti kateremu plavamo"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj831.4106.14498",
+    "expressions": [
+      "vrabci na veji"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.38.sl.130852",
+    "expressions": [
+      "pustila močan pečat"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.806.sl.131624",
+    "expressions": [
+      "sama po sebi",
+      "zajetnost ni le bolezen",
+      "glasnica drugih bolezni"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.820.sl.131638",
+    "expressions": [
+      "Sedeči način življenja",
+      "pomembno vlogo",
+      "igra pomembno vlogo"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.931.sl.131750",
+    "expressions": [
+      "rosnih letih",
+      "različnih mestih"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1353.sl.132175",
+    "expressions": [
+      "imel v mislih"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1733.sl.132559",
+    "expressions": [
+      "v rokah polkovnikov",
+      "jutranjih ur",
+      "vsa Grčija"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1742.sl.132568",
+    "expressions": [
+      "svojega sina"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0036038.10490.2",
+    "expressions": [
+      "paradnega konja",
+      "najljubše sopotnike",
+      "podserije 5, 7 in 9"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0020215.248.2",
+    "expressions": [
+      "črna pika",
+      "Žige Jegliča"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF5267126.144.9",
+    "expressions": [
+      "v imenu evropskosti",
+      "črni oblak",
+      "zakonodajni eksperimenti"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0220655.1444.1",
+    "expressions": [
+      "slepa ulica",
+      "socialne zaščite",
+      "je treba"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0136811.176.7",
+    "expressions": [
+      "Janševa vlada",
+      "trojanskega konja",
+      "Evropski uniji"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0356698.28921.4",
+    "expressions": [
+      "ni treba",
+      "status evroligaša"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF2853730.764.9",
+    "expressions": [
+      "gnilo jajce",
+      "Poznavalci trga",
+      "evropskimi telekomi"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0026458.517.3",
+    "expressions": [
+      "rdečih številk"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0588511.21436.18",
+    "expressions": [
+      "na štartu",
+      "na stopalih",
+      "nejeverni Tomaži"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF4477857.113.1",
+    "expressions": [
+      "fant od fare"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF2502931.341.1",
+    "expressions": [
+      "človek na mestu"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0790202.968.2",
+    "expressions": [
+      "mož beseda"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0162051.31239.8",
+    "expressions": [
+      "desetletni zakon",
+      "izredno globok",
+      "Oči široko zaprte"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0085915.570.24",
+    "expressions": [
+      "Panamski dokumenti",
+      "tajnih računov",
+      "slamnatih podjetij"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0433410.194.4",
+    "expressions": [
+      "Živa duša"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0014184.373.6",
+    "expressions": []
+  },
+  {
+    "source_sent_id": "_ _ GF1792064.49496.1",
+    "expressions": [
+      "zadnjih dneh maja",
+      "ženskem rokometu",
+      "padel v zadnjih dneh"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF2442805.3555.2",
+    "expressions": [
+      "obrnil želodec"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1638971.449.6",
+    "expressions": [
+      "debelo kožo",
+      "prijaznega sogovornika",
+      "zelo lepo"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1292920.1629.2",
+    "expressions": [
+      "javnem sektorju"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0192564.1816.8",
+    "expressions": [
+      "držali vrečo"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0816564.1927.1",
+    "expressions": [
+      "ima ta čas",
+      "močan želodec",
+      "sijajno priložnost"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0101381.426.1",
+    "expressions": [
+      "jemala dih"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9697538.1663.3",
+    "expressions": [
+      "rodila sadove"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF3037023.554.6",
+    "expressions": []
+  },
+  {
+    "source_sent_id": "_ _ GF9553014.45667.2",
+    "expressions": [
+      "iz svoje kože",
+      "pobegne v Pariz",
+      "prevara svoje partnerje"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF8519603.69.2",
+    "expressions": [
+      "po juhi priplaval"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1668785.1069.1",
+    "expressions": [
+      "sedla v dušo"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0185002.9700.6",
+    "expressions": [
+      "zabiti gol",
+      "zadnja tekma",
+      "riniti z glavo skozi zid"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0162051.54396.1",
+    "expressions": [
+      "črna ovca"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF2420445.21063.8",
+    "expressions": [
+      "Nuvolarijev znak"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0539938.55830.1",
+    "expressions": [
+      "demokratične poti",
+      "remek delo",
+      "vzpostavljanja samostojne republike"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0220655.728.3",
+    "expressions": [
+      "na belem konju"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0600768.1727.1",
+    "expressions": [
+      "židane volje",
+      "južnoameriške turneje",
+      "Rajko Rotman"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0154193.191.1",
+    "expressions": [
+      "v službi",
+      "med ženami",
+      "čaka na"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF5008130.3364.2",
+    "expressions": [
+      "nič kriv nič dolžan",
+      "množico najrazličnejših oseb",
+      "odgovarjati na njihova vprašanja"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF3783977.1000.2",
+    "expressions": [
+      "javni podatki",
+      "pet minut",
+      "streljajo kozle"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0131136.12200.2",
+    "expressions": [
+      "slabo voljo",
+      "začaran krog",
+      "poskrbeti zase"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9614081.6922.4",
+    "expressions": [
+      "za petami",
+      "otroškim bontonom",
+      "prodanih izvodov"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9354022.45909.6",
+    "expressions": [
+      "spravi skupaj"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1792064.54840.2",
+    "expressions": [
+      "stisnili rep med noge",
+      "točke",
+      "iz Madžarske"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF2811772.333.2",
+    "expressions": [
+      "ustavimo konje",
+      "politično klimo",
+      "slabo politično klimo"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0185002.993.3",
+    "expressions": [
+      "Kot na dlani",
+      "da domačine čaka",
+      "zahtevna preizkušnja"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9025058.1763.7",
+    "expressions": [
+      "za rep ujela",
+      "razmerje 4:3",
+      "računalniško zmogljivost"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1723141.317.14",
+    "expressions": [
+      "zadnjih letih",
+      "hude bolezni"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0156544.971.10",
+    "expressions": [
+      "vsako tekmo",
+      "vsaj 1500 gledalcev",
+      "Goričani"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9042342.452.2",
+    "expressions": [
+      "s tujim perjem se kiti"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0475431.465.1",
+    "expressions": [
+      "knjižni molj",
+      "Miklošičevi cesti",
+      "finančnimi težavami"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0951771.169.1",
+    "expressions": [
+      "Kocka je padla",
+      "predčasnih volitev",
+      "ni dobil"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF3167579.19202.2",
+    "expressions": [
+      "preštejem na prste",
+      "na prste",
+      "preštejem na prste ene roke"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF2337049.4102.2",
+    "expressions": [
+      "oblila kurja polt"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0366551.883.4",
+    "expressions": [
+      "tekmi sezone",
+      "veliki met",
+      "bi bilo lepo"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1624885.854.6",
+    "expressions": [
+      "Kolumbovo jajce"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF8190029.616.3",
+    "expressions": [
+      "nebeška mana"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1928008.576.1",
+    "expressions": [
+      "ne cvetijo rožice"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0127599.73.2",
+    "expressions": [
+      "kot po maslu",
+      "vladno proceduro",
+      "Ministrov izbranec"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0036638.115.5",
+    "expressions": [
+      "slaba stran",
+      "kroji usodo",
+      "letošnjega prizorišča"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0185002.96400.7",
+    "expressions": [
+      "trda predla"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF2948478.40233.2",
+    "expressions": [
+      "dalmatinskih šansonov",
+      "volk samotar",
+      "zagrebški festival"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF7145816.54.9",
+    "expressions": [
+      "serijske izdelave",
+      "ni daleč od",
+      "med vrsticami"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF7602418.979.2",
+    "expressions": [
+      "jezik mu dobro teče"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9616998.20915.1",
+    "expressions": [
+      "med in mleko"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9535991.5213.3",
+    "expressions": [
+      "ne sanja"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF4153659.48.4",
+    "expressions": [
+      "veli srce",
+      "zaukaže koledar"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9594476.751.3",
+    "expressions": [
+      "V glavi ji je vrelo",
+      "odklepala vrata"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF2044250.5609.6",
+    "expressions": [
+      "Brcni me v rit"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF4774340.5240.1",
+    "expressions": [
+      "zastal dah"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1370217.92205.3",
+    "expressions": [
+      "zrasla krila",
+      "haaški preiskovalci",
+      "območju Gospića"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF6574965.74.1",
+    "expressions": []
+  },
+  {
+    "source_sent_id": "_ _ GF0706476.1849.1",
+    "expressions": [
+      "boj na vsej črti"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0185002.80627.4",
+    "expressions": [
+      "bela zastava",
+      "uradni izjavi",
+      "na temo"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1897055.109.5",
+    "expressions": [
+      "gori za petami",
+      "mobilnimi napravami",
+      "Črno goro"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9377021.276.2",
+    "expressions": [
+      "zasuli z nagradami"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF2535005.522.11",
+    "expressions": [
+      "ne bo uspelo",
+      "poln samega sebe",
+      "je bil skromen"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF5748176.863.1",
+    "expressions": [
+      "v nedeljo popoldan",
+      "državne rekorde",
+      "zadnjih štirih nastopih"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF2762099.2601.4",
+    "expressions": [
+      "skrbno čuvano",
+      "avstralsko vesoljstvo",
+      "osvajalska oblast"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0199653.13294.3",
+    "expressions": [
+      "hišo kot iz škatlice"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0898898.631.3",
+    "expressions": [
+      "vsebinske rešitve",
+      "kozmetične popravke"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0962525.1488.2",
+    "expressions": [
+      "državni organi",
+      "upoštevati mnenja",
+      "zakonske podlage"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0199653.4799.2",
+    "expressions": [
+      "z vseh vetrov",
+      "kužnih bolezni"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0110147.1207.2",
+    "expressions": [
+      "prekrižati načrte"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9614081.6942.4",
+    "expressions": [
+      "padla krona z glave",
+      "priznate napako"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF5767956.931.3",
+    "expressions": [
+      "kuha mulo"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF3990305.128.2",
+    "expressions": [
+      "brihtna buča"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF4748138.16.8",
+    "expressions": [
+      "mačka v žaklju"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0495621.242.3",
+    "expressions": [
+      "nakup falcona",
+      "kurji tat",
+      "dvajset let zapora"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1937648.205.3",
+    "expressions": [
+      "okoljevarstvenega ministrstva",
+      "gredo ob tem lasje pokonci",
+      "veliko bolj"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF9555457.1028.8",
+    "expressions": [
+      "brije norce"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF6610667.897.3",
+    "expressions": [
+      "lomiš jezik"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF7599791.1146.1",
+    "expressions": [
+      "ni mačji kašelj"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0539938.28846.1",
+    "expressions": [
+      "trenerski sceni",
+      "starega lisjaka",
+      "Bojan Prašnikar"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0074483.2321.1",
+    "expressions": [
+      "drugo mesto",
+      "olimpijsko kolajno"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0021844.1367.2",
+    "expressions": [
+      "pol urice",
+      "obmorski biser",
+      "krog po mestu"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1647716.8399.2",
+    "expressions": [
+      "druga violina",
+      "rdeči šele"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0467248.2681.3",
+    "expressions": [
+      "sovražnika asociacije",
+      "pasjo procesijo",
+      "ni župana"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0181331.428.7",
+    "expressions": [
+      "križev pot",
+      "takrat do danes",
+      "v Sloveniji"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF1382383.495.3",
+    "expressions": [
+      "glavo mešajo"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF6225923.12516.1",
+    "expressions": [
+      "krokodilje solze",
+      "izbiranju urednika",
+      "primer sprevrženosti"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0386916.4498.6",
+    "expressions": [
+      "potegnili za nos"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0028884.512.1",
+    "expressions": [
+      "zakon o financiranju občin",
+      "ima dolgo brado",
+      "Sporen zakon"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0005126.1433.2",
+    "expressions": [
+      "telekomunikacijsko omrežje",
+      "mandata prejšnjega župana",
+      "spora je vračilo"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0259861.10.9",
+    "expressions": [
+      "sveto kravo",
+      "je vredna vsega",
+      "ne prav pametnega"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF5773000.117265.1",
+    "expressions": [
+      "pasje vreme",
+      "slovensko nogometno reprezentanco",
+      "Genku"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF0171827.16.7",
+    "expressions": [
+      "španska vas",
+      "glasbene zvrsti",
+      "klasičnega glasbenika"
+    ]
+  },
+  {
+    "source_sent_id": "_ _ GF3298766.168.9",
+    "expressions": [
+      "nedeljski voznik",
+      "ogromno kilometrov",
+      "imel nesreče"
+    ]
+  }
+]

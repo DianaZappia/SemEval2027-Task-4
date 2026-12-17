@@ -1,0 +1,136 @@
+{"id": ". . news-42-112", "expressions": ["пройшли цей шлях"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "пройшли цей шлях"}
+{"id": ". . news-82-59", "expressions": ["ні про яке мистецтво не може бути й мови"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "ні про яке мистецтво не може бути й мови"}
+{"id": ". . news-39-69", "expressions": ["загнано під килим"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "загнано під килим"}
+{"id": ". . news-62-53", "expressions": ["свої плюси і свої мінуси"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "свої плюси і свої мінуси"}
+{"id": ". . news-28-160", "expressions": ["порядку денного"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "порядку денного"}
+{"id": ". . news-35-144", "expressions": ["цвітом Нації"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "цвітом Нації"}
+{"id": ". . news-16-75", "expressions": ["відчуваємо спинним мозком"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "відчуваємо спинним мозком"}
+{"id": ". . news-2-71", "expressions": ["на місцях"], "status": "ok", "attempts": 1, "seconds": 0.12, "output": "на місцях"}
+{"id": ". . news-37-53", "expressions": ["чорного піару"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "чорного піару"}
+{"id": ". . news-48-87", "expressions": ["відходить на другий план"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "відходить на другий план"}
+{"id": ". . news-83-62", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.35, "output": "ловую себе на думці"}
+{"id": ". . news-71-81", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.29, "output": "ловля себе на думці"}
+{"id": ". . news-73-71", "expressions": ["культурної спадщини"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "культурної спадщини"}
+{"id": ". . news-2-33", "expressions": ["лінії зіткнення"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "лінії зіткнення"}
+{"id": ". . news-36-71", "expressions": ["посилила тиск"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "посилила тиск"}
+{"id": ". . news-6-118", "expressions": ["з ніг на голову"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "з ніг на голову"}
+{"id": ". . news-22-190", "expressions": ["прийшла на посаду"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "прийшла на посаду"}
+{"id": ". . news-17-78", "expressions": ["може бути"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "може бути"}
+{"id": ". . news-95-107", "expressions": ["як такий"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "як такий"}
+{"id": ". . news-83-130", "expressions": ["валити звідси"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "валити звідси"}
+{"id": ". . news-17-41", "expressions": ["на долі"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "на долі"}
+{"id": ". . news-91-54", "expressions": ["поставилося до цього з розумінням"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "поставилося до цього з розумінням"}
+{"id": ". . news-35-15", "expressions": ["підкилимні домовленості"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "підкилимні домовленості"}
+{"id": ". . news-56-51", "expressions": ["на трьох китах тримається"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "на трьох китах тримається"}
+{"id": ". . news-99-8", "expressions": ["за кордоном"], "status": "ok", "attempts": 1, "seconds": 0.12, "output": "за кордоном"}
+{"id": ". . news-39-42", "expressions": ["взяти на себе"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "взяти на себе"}
+{"id": ". . news-38-55", "expressions": ["з поля зору"], "status": "ok", "attempts": 1, "seconds": 0.1, "output": "з поля зору"}
+{"id": ". . news-39-141", "expressions": ["йти у відставку"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "йти у відставку"}
+{"id": ". . news-95-95", "expressions": ["йдеться про"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "йдеться про"}
+{"id": ". . news-31-120", "expressions": ["все-таки"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "все-таки"}
+{"id": ". . news-97-33", "expressions": ["багато в чому"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "багато в чому"}
+{"id": ". . news-14-149", "expressions": ["відбувся 10-добовим арештом"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "відбувся 10-добовим арештом"}
+{"id": ". . news-2-93", "expressions": ["лінії зіткнення"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "лінії зіткнення"}
+{"id": ". . news-40-23", "expressions": ["тісна співпраця"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "тісна співпраця"}
+{"id": ". . news-58-57", "expressions": ["розвернувся б до неї спиною"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "розвернувся б до неї спиною"}
+{"id": ". . news-36-96", "expressions": ["широкому загалу"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "широкому загалу"}
+{"id": ". . news-12-82", "expressions": ["світової змови"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "світової змови"}
+{"id": ". . news-53-98", "expressions": ["киваємо головою"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "киваємо головою"}
+{"id": ". . news-58-31", "expressions": ["розплющимо очі"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "розплющимо очі"}
+{"id": ". . news-83-138", "expressions": ["усе в їхніх руках"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "усе в їхніх руках"}
+{"id": ". . news-51-44", "expressions": ["найвищі місця"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "найвищі місця"}
+{"id": ". . news-99-42", "expressions": ["тримає в руках"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "тримає в руках"}
+{"id": ". . news-47-64", "expressions": ["керування особовим складом"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "керування особовим складом"}
+{"id": ". . news-71-2", "expressions": ["зіграв у двох п’єсах"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "зіграв у двох п’єсах"}
+{"id": ". . news-56-81", "expressions": ["побачили світ"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "побачили світ"}
+{"id": ". . news-86-70", "expressions": ["як такий"], "status": "ok", "attempts": 1, "seconds": 0.12, "output": "як такий"}
+{"id": ". . news-20-144", "expressions": ["бойових дій"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "бойових дій"}
+{"id": ". . news-13-87", "expressions": ["посідає друге місце"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "посідає друге місце"}
+{"id": ". . news-35-155", "expressions": ["золотими літерами"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "золотими літерами"}
+{"id": ". . news-42-3", "expressions": ["переломного моменту"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "переломного моменту"}
+{"id": ". . news-35-170", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.38, "output": "краплею за каплею"}
+{"id": ". . news-28-176", "expressions": ["без лапок"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "без лапок"}
+{"id": ". . news-89-27", "expressions": ["помаранчевої чуми"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "помаранчевої чуми"}
+{"id": ". . news-73-13", "expressions": ["співвідношення сил"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "співвідношення сил"}
+{"id": ". . news-3-7", "expressions": ["верховенством права"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "верховенством права"}
+{"id": ". . news-66-75", "expressions": ["так звані"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "так звані"}
+{"id": ". . news-76-22", "expressions": ["конституційне поле"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "конституційне поле"}
+{"id": ". . news-46-18", "expressions": ["відігравав роль"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "відігравав роль"}
+{"id": ". . news-23-48", "expressions": ["говорить сам за себе"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "говорить сам за себе"}
+{"id": ". . news-42-26", "expressions": ["так звана"], "status": "ok", "attempts": 1, "seconds": 0.1, "output": "так звана"}
+{"id": ". . news-58-6", "expressions": ["вийти на спільну позицію"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "вийти на спільну позицію"}
+{"id": ". . news-49-66", "expressions": ["предметом гордості"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "предметом гордості"}
+{"id": ". . news-83-128", "expressions": ["хоч трава не рости"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "хоч трава не рости"}
+{"id": ". . news-18-94", "expressions": ["не так і важко"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "не так і важко"}
+{"id": ". . news-20-111", "expressions": ["внутрішньо переміщених осіб"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "внутрішньо переміщених осіб"}
+{"id": ". . news-91-51", "expressions": ["викликати присяжних засідателів"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "викликати присяжних засідателів"}
+{"id": ". . news-77-90", "expressions": ["програмних продуктів"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "програмних продуктів"}
+{"id": ". . news-4-155", "expressions": ["винаходити велосипед"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "винаходити велосипед"}
+{"id": ". . news-76-29", "expressions": ["заклало підвалини"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "заклало підвалини"}
+{"id": ". . news-79-115", "expressions": ["відкрила шквальний вогонь"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "відкрила шквальний вогонь"}
+{"id": ". . news-35-16", "expressions": ["формат роботи"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "формат роботи"}
+{"id": ". . news-42-75", "expressions": ["загне ціну"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "загне ціну"}
+{"id": ". . news-96-1", "expressions": ["Революція гідності"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "Революція гідності"}
+{"id": ". . news-90-64", "expressions": ["йдеться про"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "йдеться про"}
+{"id": ". . news-16-78", "expressions": ["беруть гору"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "беруть гору"}
+{"id": ". . news-6-116", "expressions": ["на гачок"], "status": "ok", "attempts": 1, "seconds": 0.12, "output": "на гачок"}
+{"id": ". . news-12-8", "expressions": ["правовою державою"], "status": "ok", "attempts": 1, "seconds": 0.12, "output": "правовою державою"}
+{"id": ". . news-52-10", "expressions": ["цапами-відбувайлами"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "цапами-відбувайлами"}
+{"id": ". . news-7-62", "expressions": ["у справах сім’ї"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "у справах сім’ї"}
+{"id": ". . news-22-138", "expressions": ["впадемо в її обійми"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "впадемо в її обійми"}
+{"id": ". . news-19-42", "expressions": ["загнано в кут"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "загнано в кут"}
+{"id": ". . news-99-123", "expressions": ["від божевільних"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "від божевільних"}
+{"id": ". . news-2-22", "expressions": ["так званих"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "так званих"}
+{"id": ". . news-78-31", "expressions": ["робочих місць"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "робочих місць"}
+{"id": ". . news-67-21", "expressions": ["ось такий парадокс"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "ось такий парадокс"}
+{"id": ". . news-23-26", "expressions": ["сторожовий пес"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "сторожовий пес"}
+{"id": ". . news-99-132", "expressions": ["вийдуть на вулиці"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "вийдуть на вулиці"}
+{"id": ". . news-60-11", "expressions": ["дружні відносини"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "дружні відносини"}
+{"id": ". . news-37-94", "expressions": ["може згодом стати"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "може згодом стати"}
+{"id": ". . news-15-27", "expressions": ["дорожню карту"], "status": "ok", "attempts": 1, "seconds": 0.12, "output": "дорожню карту"}
+{"id": ". . news-36-13", "expressions": ["докладають зусиль"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "докладають зусиль"}
+{"id": ". . news-7-60", "expressions": ["відомо і про"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "відомо і про"}
+{"id": ". . news-14-17", "expressions": ["посіяти розбрат"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "посіяти розбрат"}
+{"id": ". . news-64-34", "expressions": ["на почесному місці"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "на почесному місці"}
+{"id": ". . news-91-77", "expressions": ["у вищих ешелонах влади"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "у вищих ешелонах влади"}
+{"id": ". . news-59-89", "expressions": ["знайде свого місця"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "знайде свого місця"}
+{"id": ". . news-22-185", "expressions": ["причетні до того процесу"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "причетні до того процесу"}
+{"id": ". . news-63-49", "expressions": ["розраховувати на самих себе"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "розраховувати на самих себе"}
+{"id": ". . news-98-121", "expressions": ["рушійною силою"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "рушійною силою"}
+{"id": ". . news-21-8", "expressions": ["вертатися до цього питання"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "вертатися до цього питання"}
+{"id": ". . news-73-48", "expressions": ["потрапив у пастку"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "потрапив у пастку"}
+{"id": ". . news-73-66", "expressions": ["від початку"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "від початку"}
+{"id": ". . news-37-15", "expressions": ["що таке"], "status": "ok", "attempts": 1, "seconds": 0.1, "output": "що таке"}
+{"id": ". . news-28-106", "expressions": ["поклав своє життя"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "поклав своє життя"}
+{"id": ". . news-11-69", "expressions": ["патову ситуацію"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "патову ситуацію"}
+{"id": ". . news-39-56", "expressions": ["на першому місці"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "на першому місці"}
+{"id": ". . news-71-112", "expressions": ["щелепа падає"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "щелепа падає"}
+{"id": ". . news-51-26", "expressions": ["У такий спосіб"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "У такий спосіб"}
+{"id": ". . news-51-49", "expressions": ["правове поле"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "правове поле"}
+{"id": ". . news-32-77", "expressions": ["у нас в кишені"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "у нас в кишені"}
+{"id": ". . news-6-75", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.27, "output": "повність влади"}
+{"id": ". . news-48-46", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.34, "output": "мати сантиментів"}
+{"id": ". . news-75-6", "expressions": ["ідеєю фікс"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "ідеєю фікс"}
+{"id": ". . news-28-32", "expressions": ["ранкову зірку Реформації"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "ранкову зірку Реформації"}
+{"id": ". . news-43-101", "expressions": ["промивали людям мізки"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "промивали людям мізки"}
+{"id": ". . news-92-141", "expressions": ["не випускає з рук"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "не випускає з рук"}
+{"id": ". . news-11-83", "expressions": ["червона лінія"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "червона лінія"}
+{"id": ". . news-34-30", "expressions": ["на лінії фронту"], "status": "ok", "attempts": 1, "seconds": 0.1, "output": "на лінії фронту"}
+{"id": ". . news-51-57", "expressions": ["частина інформаційної війни"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "частина інформаційної війни"}
+{"id": ". . news-96-137", "expressions": ["білі плями"], "status": "ok", "attempts": 1, "seconds": 0.12, "output": "білі плями"}
+{"id": ". . news-43-125", "expressions": ["ставили б на місце"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "ставили б на місце"}
+{"id": ". . news-82-127", "expressions": ["до дитячого будинку"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "до дитячого будинку"}
+{"id": ". . news-43-147", "expressions": ["на думку не спало"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "на думку не спало"}
+{"id": ". . news-93-81", "expressions": ["історії мистецтва"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "історії мистецтва"}
+{"id": ". . news-59-3", "expressions": ["виходять на передній план"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "виходять на передній план"}
+{"id": ". . news-40-72", "expressions": ["Обіймав посади"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "Обіймав посади"}
+{"id": ". . news-88-18", "expressions": ["інфузорій туфельок"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "інфузорій туфельок"}
+{"id": ". . news-27-114", "expressions": ["максимальна стеля"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "максимальна стеля"}
+{"id": ". . news-14-96", "expressions": ["трудовій книжці"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "трудовій книжці"}
+{"id": ". . news-16-154", "expressions": ["сидить за ґратами"], "status": "ok", "attempts": 1, "seconds": 0.14, "output": "сидить за ґратами"}
+{"id": ". . news-96-131", "expressions": ["йдеться не про"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "йдеться не про"}
+{"id": ". . news-9-66", "expressions": ["зони вільної торгівлі"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "зони вільної торгівлі"}
+{"id": ". . news-16-130", "expressions": ["іншим шляхом"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "іншим шляхом"}
+{"id": ". . news-38-14", "expressions": ["так звані"], "status": "ok", "attempts": 1, "seconds": 0.12, "output": "так звані"}
+{"id": ". . news-61-37", "expressions": ["на руку"], "status": "ok", "attempts": 1, "seconds": 0.1, "output": "на руку"}
+{"id": ". . news-59-7", "expressions": ["козирну карту"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "козирну карту"}

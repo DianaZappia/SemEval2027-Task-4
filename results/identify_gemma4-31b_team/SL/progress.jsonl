@@ -1,0 +1,128 @@
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj797.3967.14086", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.55, "output": "imeti na grbi"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj801.3977.14115", "expressions": ["v božjih rokah"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "v božjih rokah"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj801.3980.14122", "expressions": ["v najlepših letih"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "v najlepših letih"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj804.3995.14171", "expressions": ["zlezla v posteljo"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "zlezla v posteljo"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj808.4013.14215", "expressions": ["obrnili hrbet"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "obrnili hrbet"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj808.4019.14232", "expressions": ["na pomoč priskočili"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "na pomoč priskočili"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj809.4020.14233", "expressions": ["zli duh"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "zli duh"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj811.4023.14239", "expressions": ["zvezdno skupino"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "zvezdno skupino"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj811.4026.14248", "expressions": ["svet zase"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "svet zase"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj816.4038.14287", "expressions": ["postavili po robu"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "postavili po robu"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj817.4045.14304", "expressions": ["sekali drva"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "sekali drva"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj819.4051.14323", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.51, "output": "imeti smolo"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj824.4073.14398", "expressions": ["previdnost mati modrosti"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "previdnost mati modrosti"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj824.4079.14411", "expressions": ["ustavil čas"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "ustavil čas"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj827.4090.14442", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.61, "output": "plavamo proti toku"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj831.4106.14498", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.74, "output": "vrabci na veji pravijo"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.38.sl.130852", "expressions": ["pustila močan pečat"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "pustila močan pečat"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.806.sl.131624", "expressions": ["sama po sebi"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "sama po sebi"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.820.sl.131638", "expressions": ["sedeči način življenja"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "sedeči način življenja"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.931.sl.131750", "expressions": ["pri rosnih letih"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "pri rosnih letih"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1353.sl.132175", "expressions": ["imel v mislih"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "imel v mislih"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1733.sl.132559", "expressions": ["v rokah polkovnikov"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "v rokah polkovnikov"}
+{"id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1742.sl.132568", "expressions": ["zelo rad ima"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "zelo rad ima"}
+{"id": "_ _ GF0036038.10490.2", "expressions": ["paradnega konja"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "paradnega konja"}
+{"id": "_ _ GF0020215.248.2", "expressions": ["črna pika"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "črna pika"}
+{"id": "_ _ GF5267126.144.9", "expressions": ["črni oblak na obzorju"], "status": "ok", "attempts": 1, "seconds": 0.36, "output": "črni oblak na obzorju"}
+{"id": "_ _ GF0220655.1444.1", "expressions": ["slepa ulica"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "slepa ulica"}
+{"id": "_ _ GF0136811.176.7", "expressions": ["trojanskega konja"], "status": "ok", "attempts": 1, "seconds": 0.36, "output": "trojanskega konja"}
+{"id": "_ _ GF0356698.28921.4", "expressions": ["vlečnemu konju"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "vlečnemu konju"}
+{"id": "_ _ GF2853730.764.9", "expressions": ["gnilo jajce"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "gnilo jajce"}
+{"id": "_ _ GF0026458.517.3", "expressions": ["rdečih številk"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "rdečih številk"}
+{"id": "_ _ GF0588511.21436.18", "expressions": ["nejeverni Tomaži"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "nejeverni Tomaži"}
+{"id": "_ _ GF4477857.113.1", "expressions": ["fant od fare"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "fant od fare"}
+{"id": "_ _ GF2502931.341.1", "expressions": ["človek na mestu"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "človek na mestu"}
+{"id": "_ _ GF0790202.968.2", "expressions": ["mož beseda"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "mož beseda"}
+{"id": "_ _ GF0162051.31239.8", "expressions": ["labodji spev"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "labodji spev"}
+{"id": "_ _ GF0085915.570.24", "expressions": ["slamnatih podjetij"], "status": "ok", "attempts": 1, "seconds": 0.43, "output": "slamnatih podjetij"}
+{"id": "_ _ GF0433410.194.4", "expressions": ["Živa duša"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "Živa duša"}
+{"id": "_ _ GF0014184.373.6", "expressions": ["medvedja usluga"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "medvedja usluga"}
+{"id": "_ _ GF1792064.49496.1", "expressions": ["zastor bo padel"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "zastor bo padel"}
+{"id": "_ _ GF2442805.3555.2", "expressions": ["obrnil želodec"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "obrnil želodec"}
+{"id": "_ _ GF1638971.449.6", "expressions": ["debelo kožo"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "debelo kožo"}
+{"id": "_ _ GF1292920.1629.2", "expressions": ["dobim ošpice"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "dobim ošpice"}
+{"id": "_ _ GF0192564.1816.8", "expressions": ["držali vrečo"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "držali vrečo"}
+{"id": "_ _ GF0816564.1927.1", "expressions": ["brca nemočno institucijo"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "brca nemočno institucijo"}
+{"id": "_ _ GF0101381.426.1", "expressions": ["jemala dih"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "jemala dih"}
+{"id": "_ _ GF9697538.1663.3", "expressions": ["rodila sadove"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "rodila sadove"}
+{"id": "_ _ GF3037023.554.6", "expressions": ["obliznil vse prste"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "obliznil vse prste"}
+{"id": "_ _ GF9553014.45667.2", "expressions": ["iz svoje kože"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "iz svoje kože"}
+{"id": "_ _ GF8519603.69.2", "expressions": ["po juhi priplaval"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "po juhi priplaval"}
+{"id": "_ _ GF1668785.1069.1", "expressions": ["sedla ljudem v dušo"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "sedla ljudem v dušo"}
+{"id": "_ _ GF0185002.9700.6", "expressions": ["riniti z glavo skozi zid"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "riniti z glavo skozi zid"}
+{"id": "_ _ GF0162051.54396.1", "expressions": ["mala črna ovca"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "mala črna ovca"}
+{"id": "_ _ GF2420445.21063.8", "expressions": ["dragulj v kroni"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "dragulj v kroni"}
+{"id": "_ _ GF0539938.55830.1", "expressions": ["zgodovinska ironija"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "zgodovinska ironija"}
+{"id": "_ _ GF0220655.728.3", "expressions": ["princu na belem konju"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "princu na belem konju"}
+{"id": "_ _ GF0600768.1727.1", "expressions": ["židane volje"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "židane volje"}
+{"id": "_ _ GF0154193.191.1", "expressions": ["blažen med ženami"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "blažen med ženami"}
+{"id": "_ _ GF5008130.3364.2", "expressions": ["nič kriv nič dolžan"], "status": "ok", "attempts": 1, "seconds": 0.36, "output": "nič kriv nič dolžan"}
+{"id": "_ _ GF3783977.1000.2", "expressions": ["streljajo kozle"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "streljajo kozle"}
+{"id": "_ _ GF0131136.12200.2", "expressions": ["začaran krog"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "začaran krog"}
+{"id": "_ _ GF9614081.6922.4", "expressions": ["tesno za petami"], "status": "ok", "attempts": 1, "seconds": 0.41, "output": "tesno za petami"}
+{"id": "_ _ GF9354022.45909.6", "expressions": ["spravi skupaj"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "spravi skupaj"}
+{"id": "_ _ GF1792064.54840.2", "expressions": ["stisnili rep med noge"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "stisnili rep med noge"}
+{"id": "_ _ GF2811772.333.2", "expressions": ["ustavimo konje"], "status": "ok", "attempts": 1, "seconds": 0.43, "output": "ustavimo konje"}
+{"id": "_ _ GF0185002.993.3", "expressions": ["Kot na dlani"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "Kot na dlani"}
+{"id": "_ _ GF9025058.1763.7", "expressions": ["za rep ujela"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "za rep ujela"}
+{"id": "_ _ GF1723141.317.14", "expressions": ["veselega srca"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "veselega srca"}
+{"id": "_ _ GF0156544.971.10", "expressions": ["ugrizniti v kislo jabolko"], "status": "ok", "attempts": 1, "seconds": 0.44, "output": "ugrizniti v kislo jabolko"}
+{"id": "_ _ GF9042342.452.2", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.85, "output": "s tujim perjem se kititi"}
+{"id": "_ _ GF0475431.465.1", "expressions": ["knjižni molj"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "knjižni molj"}
+{"id": "_ _ GF0951771.169.1", "expressions": ["Kocka je padla"], "status": "ok", "attempts": 1, "seconds": 0.36, "output": "Kocka je padla"}
+{"id": "_ _ GF3167579.19202.2", "expressions": ["preštejem na prste ene roke"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "preštejem na prste ene roke"}
+{"id": "_ _ GF2337049.4102.2", "expressions": ["oblila kurja polt"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "oblila kurja polt"}
+{"id": "_ _ GF0366551.883.4", "expressions": ["veliki met"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "veliki met"}
+{"id": "_ _ GF1624885.854.6", "expressions": ["Kolumbovo jajce"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "Kolumbovo jajce"}
+{"id": "_ _ GF8190029.616.3", "expressions": ["nebeška mana"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "nebeška mana"}
+{"id": "_ _ GF1928008.576.1", "expressions": ["ne cvetijo rožice"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "ne cvetijo rožice"}
+{"id": "_ _ GF0127599.73.2", "expressions": ["kot po maslu"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "kot po maslu"}
+{"id": "_ _ GF0036638.115.5", "expressions": ["kroji usodo"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "kroji usodo"}
+{"id": "_ _ GF0185002.96400.7", "expressions": ["trda predla"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "trda predla"}
+{"id": "_ _ GF2948478.40233.2", "expressions": ["volk samotar"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "volk samotar"}
+{"id": "_ _ GF7145816.54.9", "expressions": ["med vrsticami beremo"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "med vrsticami beremo"}
+{"id": "_ _ GF7602418.979.2", "expressions": ["jezik mu dobro teče"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "jezik mu dobro teče"}
+{"id": "_ _ GF9616998.20915.1", "expressions": ["cedita med in mleko"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "cedita med in mleko"}
+{"id": "_ _ GF9535991.5213.3", "expressions": ["se mu ne sanja"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "se mu ne sanja"}
+{"id": "_ _ GF4153659.48.4", "expressions": ["veli srce"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "veli srce"}
+{"id": "_ _ GF9594476.751.3", "expressions": ["vrelo v glavi"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "vrelo v glavi"}
+{"id": "_ _ GF2044250.5609.6", "expressions": ["brcni me v rit"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "brcni me v rit"}
+{"id": "_ _ GF4774340.5240.1", "expressions": ["zastal dah"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "zastal dah"}
+{"id": "_ _ GF1370217.92205.3", "expressions": ["zrasla krila"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "zrasla krila"}
+{"id": "_ _ GF6574965.74.1", "expressions": ["proračunske pogače"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "proračunske pogače"}
+{"id": "_ _ GF0706476.1849.1", "expressions": ["boj na vsej črti"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "boj na vsej črti"}
+{"id": "_ _ GF0185002.80627.4", "expressions": ["bela zastava"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "bela zastava"}
+{"id": "_ _ GF1897055.109.5", "expressions": ["gori za petami"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "gori za petami"}
+{"id": "_ _ GF9377021.276.2", "expressions": ["kovali v zvezde"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "kovali v zvezde"}
+{"id": "_ _ GF2535005.522.11", "expressions": ["poln samega sebe"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "poln samega sebe"}
+{"id": "_ _ GF5748176.863.1", "expressions": ["v ognju"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "v ognju"}
+{"id": "_ _ GF2762099.2601.4", "expressions": ["koža se mi ježi"], "status": "ok", "attempts": 1, "seconds": 0.36, "output": "koža se mi ježi"}
+{"id": "_ _ GF0199653.13294.3", "expressions": ["kot iz škatlice"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "kot iz škatlice"}
+{"id": "_ _ GF0898898.631.3", "expressions": ["kozmetične popravke"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "kozmetične popravke"}
+{"id": "_ _ GF0962525.1488.2", "expressions": ["brezzobi tiger"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "brezzobi tiger"}
+{"id": "_ _ GF0199653.4799.2", "expressions": ["z vseh vetrov"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "z vseh vetrov"}
+{"id": "_ _ GF0110147.1207.2", "expressions": ["prekrižati načrte"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "prekrižati načrte"}
+{"id": "_ _ GF9614081.6942.4", "expressions": ["padla krona z glave"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "padla krona z glave"}
+{"id": "_ _ GF5767956.931.3", "expressions": ["kuha mulo"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "kuha mulo"}
+{"id": "_ _ GF3990305.128.2", "expressions": ["brihtna buča"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "brihtna buča"}
+{"id": "_ _ GF4748138.16.8", "expressions": ["mačka v žaklju"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "mačka v žaklju"}
+{"id": "_ _ GF0495621.242.3", "expressions": ["kurji tat"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "kurji tat"}
+{"id": "_ _ GF1937648.205.3", "expressions": ["gredo lasje pokonci"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "gredo lasje pokonci"}
+{"id": "_ _ GF9555457.1028.8", "expressions": ["brije norce"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "brije norce"}
+{"id": "_ _ GF6610667.897.3", "expressions": ["lomiš jezik"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "lomiš jezik"}
+{"id": "_ _ GF7599791.1146.1", "expressions": ["ni mačji kašelj"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "ni mačji kašelj"}
+{"id": "_ _ GF0539938.28846.1", "expressions": ["starega lisjaka"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "starega lisjaka"}
+{"id": "_ _ GF0074483.2321.1", "expressions": ["morskemu volku"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "morskemu volku"}
+{"id": "_ _ GF0021844.1367.2", "expressions": ["jara kača vozil"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "jara kača vozil"}
+{"id": "_ _ GF1647716.8399.2", "expressions": ["druga violina"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "druga violina"}
+{"id": "_ _ GF0467248.2681.3", "expressions": ["na vsako pasjo procesijo"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "na vsako pasjo procesijo"}
+{"id": "_ _ GF0181331.428.7", "expressions": ["križev pot"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "križev pot"}
+{"id": "_ _ GF1382383.495.3", "expressions": ["glavo mešajo"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "glavo mešajo"}
+{"id": "_ _ GF6225923.12516.1", "expressions": ["krokodilje solze"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "krokodilje solze"}
+{"id": "_ _ GF0386916.4498.6", "expressions": ["potegnili za nos"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "potegnili za nos"}
+{"id": "_ _ GF0028884.512.1", "expressions": ["ima že dolgo brado"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "ima že dolgo brado"}
+{"id": "_ _ GF0005126.1433.2", "expressions": ["Jabolko spora"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "Jabolko spora"}
+{"id": "_ _ GF0259861.10.9", "expressions": ["sveto kravo"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "sveto kravo"}
+{"id": "_ _ GF5773000.117265.1", "expressions": ["pasje vreme"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "pasje vreme"}
+{"id": "_ _ GF0171827.16.7", "expressions": ["španska vas"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "španska vas"}
+{"id": "_ _ GF3298766.168.9", "expressions": ["nedeljski voznik"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "nedeljski voznik"}

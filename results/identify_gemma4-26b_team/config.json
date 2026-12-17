@@ -1,0 +1,15 @@
+{
+  "task": "identify",
+  "model": "gemma4:26b",
+  "model_digest": "001e5dafc3c77684c2307ebc6ab8e336e10c9b18eca52acf547d72fc83c3ca8c",
+  "ollama_version": "0.40.22",
+  "prompt": "identify_team",
+  "prompt_sha256": "8bb32df0a5d40e835635152b9d543e110479a1a1e79a6cb372816196b6dd412f",
+  "split": "train",
+  "temperature": 0.01,
+  "seed": 42,
+  "retries": 1,
+  "num_ctx": 4096,
+  "num_predict": 256,
+  "think": "off"
+}

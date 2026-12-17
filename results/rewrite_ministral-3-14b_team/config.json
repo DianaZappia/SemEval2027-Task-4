@@ -1,0 +1,20 @@
+{
+  "task": "rewrite",
+  "model": "ministral-3:14b",
+  "model_digest": "4760c35aeb9d9e9c6174c2492562c0b999e80a222804fd96b1915ab72bbcdcf7",
+  "ollama_version": "0.40.22",
+  "prompt": "rewrite_team",
+  "prompt_sha256": "9a0cf5509155a00983a5d1fe733f20eec67380989c8455c2462d8a480daaa803",
+  "expressions": [
+    "identify_gemma4-31b_team",
+    "identify_gemma4-31b_ranked"
+  ],
+  "expressions_sha256": "356fa2102468bb4976d7402cce05b2f9fd50d21a8a781259ba78b7d10f5bbf74",
+  "split": "train",
+  "temperature": 0.01,
+  "seed": 42,
+  "retries": 2,
+  "num_ctx": 4096,
+  "num_predict": 1500,
+  "think": "default"
+}

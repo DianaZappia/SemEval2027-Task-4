@@ -1,0 +1,398 @@
+[
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02009002",
+    "expressions": [
+      "nationalförsamlingen"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02012042",
+    "expressions": [
+      "förde med sig"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02013015",
+    "expressions": [
+      "ägde rum"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03001058",
+    "expressions": [
+      "direkt knuten till"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03005012",
+    "expressions": [
+      "den mörka tidsålder"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03006024",
+    "expressions": [
+      "tillgång till"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03008011",
+    "expressions": [
+      "startpunkten för"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03010097",
+    "expressions": [
+      "lekte med tanken"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01002032",
+    "expressions": [
+      "vilar på era axlar"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01010042",
+    "expressions": [
+      "en tidpunkt"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01016032",
+    "expressions": [
+      "artificiellt intelligens-gränssnitt"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01024010",
+    "expressions": [
+      "vid liv"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01032032",
+    "expressions": [
+      "djupt hållna"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01044009",
+    "expressions": [
+      "övervakningsverksamhet"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01062049",
+    "expressions": [
+      "tar slut"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01089007",
+    "expressions": [
+      "i matväg"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01091019",
+    "expressions": [
+      "kommit i konflikt med"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01095009",
+    "expressions": [
+      "tar inte lätt på"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01097041",
+    "expressions": [
+      "lade märke till"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01101007",
+    "expressions": [
+      "svär trohet till"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01116035",
+    "expressions": [
+      "fullträff"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01119011",
+    "expressions": [
+      "synvinkel"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01119012",
+    "expressions": [
+      "hjärtevärmare"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01131007",
+    "expressions": [
+      "gått och röstat"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01134015",
+    "expressions": [
+      "skuldberg"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01139016",
+    "expressions": [
+      "kapitalutgifter"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01145015",
+    "expressions": [
+      "bjuda på"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01148035",
+    "expressions": [
+      "framgångsrika"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01149027",
+    "expressions": [
+      "långt färre"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01150007",
+    "expressions": [
+      "bygga broar"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01006081",
+    "expressions": [
+      "mest framgångsrika"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01009027",
+    "expressions": [
+      "håller i sig"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01025085",
+    "expressions": [
+      "tunga artilleripjäser"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01053015",
+    "expressions": [
+      "föremål för debatt"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01056103",
+    "expressions": [
+      "lade grunden för"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01060041",
+    "expressions": [
+      "gick med på"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01065022",
+    "expressions": [
+      "svär trohet"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01079057",
+    "expressions": [
+      "stod i strid med"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01094066",
+    "expressions": [
+      "storleksmässigt kompakta"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01100047",
+    "expressions": [
+      "gick med på"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01105057",
+    "expressions": [
+      "i bruk"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01108036",
+    "expressions": [
+      "offentlig person"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01109120",
+    "expressions": [
+      "under täckmantel"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01112060",
+    "expressions": [
+      "fick reda på"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01130099",
+    "expressions": [
+      "återkomst till högform"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01135035",
+    "expressions": [
+      "huvudrollen"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01135037",
+    "expressions": [
+      "spelade huvudrollen"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01140033",
+    "expressions": [
+      "tog med sig"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02007010",
+    "expressions": [
+      "slagit rekord"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02017008",
+    "expressions": [
+      "pekskärmsstrimman"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02027019",
+    "expressions": [
+      "i början av"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02032022",
+    "expressions": [
+      "i så dåligt skick"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02033113",
+    "expressions": [
+      "förhörde sig"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02038007",
+    "expressions": [
+      "famlar runt"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n03008011",
+    "expressions": [
+      "på väg ut"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04005003",
+    "expressions": [
+      "har åldern inne"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04006014",
+    "expressions": [
+      "hänför sig till"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04006016",
+    "expressions": [
+      "den enda valutan"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04007023",
+    "expressions": [
+      "gå ut på"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04008007",
+    "expressions": [
+      "ägde rum"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n05006002",
+    "expressions": [
+      "inte av denna värld"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02001069",
+    "expressions": [
+      "ägde rum"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02003037",
+    "expressions": [
+      "före detta"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02004008",
+    "expressions": [
+      "före detta"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02007008",
+    "expressions": [
+      "händelseföljden"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02007032",
+    "expressions": [
+      "regeringsplaner"
+    ]
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "complete": true,
+  "macro": {
+    "exact": 43.37,
+    "found": 69.6,
+    "f1": 64.01,
+    "found_any": 69.6
+  },
+  "dev": {
+    "exact": 42.4,
+    "found": 69.26,
+    "f1": 63.14,
+    "found_any": 69.26
+  },
+  "holdout": {
+    "exact": 44.19,
+    "found": 69.96,
+    "f1": 64.94,
+    "found_any": 69.96
+  },
+  "types": {
+    "AdjID": {
+      "sentences": 150,
+      "exact": 38.67,
+      "found": 72.67,
+      "f1": 65.94,
+      "found_any": 72.67
+    },
+    "NID": {
+      "sentences": 744,
+      "exact": 39.78,
+      "found": 58.2,
+      "f1": 53.81,
+      "found_any": 58.2
+    },
+    "VID": {
+      "sentences": 707,
+      "exact": 49.5,
+      "found": 81.05,
+      "f1": 74.86,
+      "found_any": 81.05
+    }
+  },
+  "languages": {
+    "EL": {
+      "sentences": 147,
+      "exact": 34.01,
+      "found": 70.75,
+      "f1": 62.55,
+      "found_any": 70.75
+    },
+    "FA": {
+      "sentences": 104,
+      "exact": 37.5,
+      "found": 67.31,
+      "f1": 59.92,
+      "found_any": 67.31
+    },
+    "FR": {
+      "sentences": 95,
+      "exact": 30.53,
+      "found": 62.11,
+      "f1": 55.43,
+      "found_any": 62.11
+    },
+    "HE": {
+      "sentences": 141,
+      "exact": 34.04,
+      "found": 39.01,
+      "f1": 38.46,
+      "found_any": 39.01
+    },
+    "JA": {
+      "sentences": 128,
+      "exact": 35.94,
+      "found": 69.53,
+      "f1": 61.22,
+      "found_any": 69.53
+    },
+    "KA": {
+      "sentences": 150,
+      "exact": 73.33,
+      "found": 82.0,
+      "f1": 79.91,
+      "found_any": 82.0
+    },
+    "LV": {
+      "sentences": 142,
+      "exact": 47.89,
+      "found": 68.31,
+      "f1": 65.05,
+      "found_any": 68.31
+    },
+    "PL": {
+      "sentences": 79,
+      "exact": 55.7,
+      "found": 91.14,
+      "f1": 81.62,
+      "found_any": 91.14
+    },
+    "PT": {
+      "sentences": 148,
+      "exact": 47.97,
+      "found": 74.32,
+      "f1": 68.95,
+      "found_any": 74.32
+    },
+    "RO": {
+      "sentences": 137,
+      "exact": 32.85,
+      "found": 64.96,
+      "f1": 58.95,
+      "found_any": 64.96
+    },
+    "SL": {
+      "sentences": 128,
+      "exact": 49.22,
+      "found": 82.81,
+      "f1": 77.07,
+      "found_any": 82.81
+    },
+    "SV": {
+      "sentences": 66,
+      "exact": 34.85,
+      "found": 56.06,
+      "f1": 52.01,
+      "found_any": 56.06
+    },
+    "UK": {
+      "sentences": 136,
+      "exact": 50.0,
+      "found": 76.47,
+      "f1": 70.98,
+      "found_any": 76.47
+    }
+  }
+}

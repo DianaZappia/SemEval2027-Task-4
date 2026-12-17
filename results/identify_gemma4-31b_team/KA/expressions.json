@@ -1,0 +1,894 @@
+[
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-004.folia.xml 343",
+    "expressions": [
+      "წინააღმდეგობის გაწევა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-002.folia.xml 775",
+    "expressions": [
+      "აქეთ და იქით"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-PHILOSOPHY-002.folia.xml 625",
+    "expressions": [
+      "ხაზს უსვამდნენ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-003.folia.xml 448",
+    "expressions": [
+      "ხელს უწყობენ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-003.folia.xml 268",
+    "expressions": [
+      "უარი თქვა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 86",
+    "expressions": [
+      "ხელი შეუწყო"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 434",
+    "expressions": [
+      "მხარს დაუჭერდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-GEORGIA-002.folia.xml 845",
+    "expressions": [
+      "ხელი მოაწერეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-EDUCATION-001.folia.xml 289",
+    "expressions": [
+      "საფუძველი ჩაუყარა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-011.folia.xml 797",
+    "expressions": [
+      "მოქმედებაში მოიყვანა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 540",
+    "expressions": [
+      "მოიყარეს თავი"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-011.folia.xml 21",
+    "expressions": [
+      "გულის სწორი"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-003.folia.xml 789",
+    "expressions": [
+      "სალიტერატურო ასპარეზზე"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 333",
+    "expressions": [
+      "თავს იყრიან"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-001.folia.xml 684",
+    "expressions": [
+      "თავს იმართლებდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-005.folia.xml 996",
+    "expressions": [
+      "ხაზს უსვამდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-006.folia.xml 927",
+    "expressions": [
+      "ხელი შეუწყო"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 437",
+    "expressions": [
+      "ხელი მოაწერეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-009.folia.xml 437",
+    "expressions": [
+      "შეერთო ცოლად"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 713",
+    "expressions": [
+      "უარი თქვა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-004.folia.xml 310",
+    "expressions": [
+      "დადებითი პასუხი"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-004.folia.xml 510",
+    "expressions": [
+      "უარი თქვა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-002.folia.xml 710",
+    "expressions": [
+      "მძიმე დაღი დაასვა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-006.folia.xml 590",
+    "expressions": [
+      "ფეხს იკიდებს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-014.folia.xml 654",
+    "expressions": [
+      "უარი თქვა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-GEOGRAPHY-001.folia.xml 36",
+    "expressions": [
+      "ხელს უშლის"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-013.folia.xml 482",
+    "expressions": [
+      "წვლილი შეიტანა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SPORT-004.folia.xml 719",
+    "expressions": [
+      "თავს იჩენს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-007.folia.xml 240",
+    "expressions": [
+      "ფეხის დადგმა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-001.folia.xml 230",
+    "expressions": [
+      "დღის წესრიგში დაყენებას"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-006.folia.xml 36",
+    "expressions": [
+      "უარი თქვა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 518",
+    "expressions": [
+      "ხელი მიჰყვეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-007.folia.xml 723",
+    "expressions": [
+      "წვლილი შეიტანა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-008.folia.xml 822",
+    "expressions": [
+      "ხელისუფლება გადავიდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-006.folia.xml 237",
+    "expressions": [
+      "თავი შეიკავონ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-001.folia.xml 563",
+    "expressions": [
+      "გულის ხმაური"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-015.folia.xml 336",
+    "expressions": [
+      "გეზს თავისუფალი სვანეთისკენ აიღებს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-004.folia.xml 353",
+    "expressions": [
+      "ყურადღებას აქცევდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-004.folia.xml 615",
+    "expressions": [
+      "პოლიტიკური პრიორიტეტის მინიჭებაში"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-010.folia.xml 561",
+    "expressions": [
+      "ომი გამოუცხადა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 50",
+    "expressions": [
+      "როლს ასრულებს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-013.folia.xml 853",
+    "expressions": [
+      "ხელი შეეშალა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-GEOGRAPHY-005.folia.xml 40",
+    "expressions": [
+      "როლს თამაშობს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-005.folia.xml 749",
+    "expressions": [
+      "ადგილი დაიკავეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SPORT-005.folia.xml 693",
+    "expressions": [
+      "ჟურნალ-გაზეთები"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-013.folia.xml 52",
+    "expressions": [
+      "ტახტზე ავიდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 269",
+    "expressions": [
+      "ვაზის ტირილი"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-008.folia.xml 589",
+    "expressions": [
+      "თავს მოიკლავს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-009.folia.xml 836",
+    "expressions": [
+      "აქვს აგებული"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 790",
+    "expressions": [
+      "უკან დაიხიეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-009.folia.xml 477",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-002.folia.xml 13",
+    "expressions": [
+      "თავშესაყრელ ადგილად"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-006.folia.xml 34",
+    "expressions": [
+      "მხარს უჭერდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 64",
+    "expressions": [
+      "ხელი შეუწყო"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 280",
+    "expressions": [
+      "თაყვანს სცემდნენ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-010.folia.xml 75",
+    "expressions": [
+      "დაატყდა თავს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-003.folia.xml 661",
+    "expressions": [
+      "სულით და ხორცით"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 448",
+    "expressions": [
+      "ხელი მოაწერეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-007.folia.xml 525",
+    "expressions": [
+      "სამოღვაწეო არენაზე"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 520",
+    "expressions": [
+      "მხარს უჭერენ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 399",
+    "expressions": [
+      "ბაბილონის გოდოლი"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 296",
+    "expressions": [
+      "ხაზს უსვამდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-011.folia.xml 530",
+    "expressions": [
+      "ხელს უწყობს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-PHILOSOPHY-002.folia.xml 332",
+    "expressions": [
+      "ბიძგი მისცა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-GEOGRAPHY-001.folia.xml 725",
+    "expressions": [
+      "ნათელი გახდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-006.folia.xml 185",
+    "expressions": [
+      "ყურადღება გაამახვილა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-009.folia.xml 561",
+    "expressions": [
+      "თავს მოიყრის"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-005.folia.xml 529",
+    "expressions": [
+      "ხელი შესთავაზეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-010.folia.xml 844",
+    "expressions": [
+      "უარი განაცხადა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-010.folia.xml 379",
+    "expressions": [
+      "ხელი მოეწერა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-007.folia.xml 164",
+    "expressions": [
+      "როლს თამაშობს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 18",
+    "expressions": [
+      "United Buddy Bears"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 226",
+    "expressions": [
+      "ხელს უწყობს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-003.folia.xml 392",
+    "expressions": [
+      "ხმა გავარდება"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-015.folia.xml 165",
+    "expressions": [
+      "შური იძია"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-003.folia.xml 313",
+    "expressions": [
+      "ხელს უწყობენ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-001.folia.xml 718",
+    "expressions": [
+      "უარი უთქვამს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-EDUCATION-002.folia.xml 977",
+    "expressions": [
+      "ხელს უწყობს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-006.folia.xml 488",
+    "expressions": [
+      "ხოტბას ასხამს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-EDUCATION-001.folia.xml 837",
+    "expressions": [
+      "დღევანდელი დღით"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 608",
+    "expressions": [
+      "ნათელს ხდის"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-008.folia.xml 363",
+    "expressions": [
+      "სიკვდილ-სიცოცხლის საკითხი"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 697",
+    "expressions": [
+      "მოიერიშე რაზმების"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-GEOGRAPHY-004.folia.xml 234",
+    "expressions": [
+      "უწყობს ხელს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 49",
+    "expressions": [
+      "საშუალებას გვაძლევს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 942",
+    "expressions": [
+      "თაყვანს სცემენ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-PHILOSOPHY-002.folia.xml 963",
+    "expressions": [
+      "საფუძვლად უდევს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-007.folia.xml 595",
+    "expressions": [
+      "ხელში გადავიდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 86",
+    "expressions": [
+      "საშუალებას გვაძლევს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 703",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-010.folia.xml 430",
+    "expressions": [
+      "უარი თქვა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 412",
+    "expressions": [
+      "თავის თავს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-EDUCATION-001.folia.xml 545",
+    "expressions": [
+      "ხელს უშლიდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-001.folia.xml 906",
+    "expressions": [
+      "მრგვალი მაგიდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 206",
+    "expressions": [
+      "მესიანური სახეხატი"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-010.folia.xml 505",
+    "expressions": [
+      "წარმოადგენდა საფუძველს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-005.folia.xml 425",
+    "expressions": [
+      "თავი დაიძვრინეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 182",
+    "expressions": [
+      "ხაზს უსვამენ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 269",
+    "expressions": [
+      "სალიტერატურო ენას"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-005.folia.xml 295",
+    "expressions": [
+      "ხელი შეუწყო"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-004.folia.xml 294",
+    "expressions": [
+      "ხაზს უსვამს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-006.folia.xml 200",
+    "expressions": [
+      "დემოკრატიული ფასეულობების დამცველს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 585",
+    "expressions": [
+      "ხაზს უსვამს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-004.folia.xml 673",
+    "expressions": [
+      "უარი თქვეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 452",
+    "expressions": [
+      "ხელს უწყობდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 445",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 326",
+    "expressions": [
+      "მახეში გაბმა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-006.folia.xml 332",
+    "expressions": [
+      "ოქროს ხანის"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-006.folia.xml 987",
+    "expressions": [
+      "მხარს უჭერს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-005.folia.xml 127",
+    "expressions": [
+      "ეჭვქვეშ აყენებს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-007.folia.xml 728",
+    "expressions": [
+      "მხარს უჭერს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-013.folia.xml 466",
+    "expressions": [
+      "ხელი შეუწყო"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-GEOGRAPHY-003.folia.xml 352",
+    "expressions": [
+      "უჭერს მხარს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 19",
+    "expressions": [
+      "საქმე ეხება"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-GEOGRAPHY-001.folia.xml 807",
+    "expressions": [
+      "გონიერი ადამიანის"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 454",
+    "expressions": [
+      "ხელები გახსნოდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-004.folia.xml 312",
+    "expressions": [
+      "ხელი მოაწერეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-002.folia.xml 249",
+    "expressions": [
+      "მოაწერა ხელი"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-011.folia.xml 681",
+    "expressions": [
+      "უარი თქვა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SPORT-005.folia.xml 829",
+    "expressions": [
+      "ოქროს ხანაში"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-002.folia.xml 214",
+    "expressions": [
+      "ხელი მოაწერეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 130",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-011.folia.xml 557",
+    "expressions": [
+      "ხელს უწყობს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-010.folia.xml 829",
+    "expressions": [
+      "იყრიდა თავს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-006.folia.xml 44",
+    "expressions": [
+      "ხაზს უსვამდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-012.folia.xml 606",
+    "expressions": [
+      "მხარს უჭერდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-EDUCATION-002.folia.xml 628",
+    "expressions": [
+      "ხმა მისცეს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-010.folia.xml 453",
+    "expressions": [
+      "ხელი შეუწყო"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 988",
+    "expressions": [
+      "მხარს უჭერდნენ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-006.folia.xml 188",
+    "expressions": [
+      "მხარს უჭერს"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-004.folia.xml 263",
+    "expressions": [
+      "ხელის მომკიდე"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-009.folia.xml 873",
+    "expressions": [
+      "მხარი დაუჭირა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-012.folia.xml 395",
+    "expressions": [
+      "ხელი შეუწყონ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 730",
+    "expressions": [
+      "ხელს უწყობდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-010.folia.xml 38",
+    "expressions": [
+      "შეუწყო ხელი"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 290",
+    "expressions": [
+      "ხელი შეუწყო"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-004.folia.xml 795",
+    "expressions": [
+      "ხელი შეუწყო"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-004.folia.xml 566",
+    "expressions": [
+      "მხარს დაუჭერდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-007.folia.xml 988",
+    "expressions": [
+      "ფერხულში ჩაება"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-003.folia.xml 68",
+    "expressions": [
+      "ყურადღებას აქცევდა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 292",
+    "expressions": [
+      "ხელი შეუწყო"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 839",
+    "expressions": [
+      "ადგილი დაიკავა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-003.folia.xml 221",
+    "expressions": [
+      "ხალხთა დიდი გადასახლება"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-006.folia.xml 679",
+    "expressions": [
+      "ხელში ჩაიგდო"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-006.folia.xml 610",
+    "expressions": [
+      "შავმა ჭირმა შეიწირა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-003.folia.xml 154",
+    "expressions": [
+      "პირველ ადგილს იკავებდნენ"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-SOCIETY-007.folia.xml 525",
+    "expressions": [
+      "უარი თქვა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-LITERATURE-007.folia.xml 198",
+    "expressions": [
+      "ხელი მოაწერა"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 28",
+    "expressions": [
+      "ცხოვრების წესი"
+    ]
+  },
+  {
+    "source_sent_id": ". KA-WIKIPEDIA-HISTORY-014.folia.xml 931",
+    "expressions": [
+      "უარს განაცხადებდა"
+    ]
+  }
+]

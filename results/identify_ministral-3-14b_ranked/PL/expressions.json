@@ -1,0 +1,591 @@
+[
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s267",
+    "expressions": [
+      "poprzednim numerze",
+      "naszym mieście"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s575",
+    "expressions": [
+      "plewy od ziarna"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s671",
+    "expressions": [
+      "A Mafia",
+      "chłop jak dąb"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s941",
+    "expressions": [
+      "służby socjalnych",
+      "wydajniej pracować"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s997",
+    "expressions": [
+      "na walizkach",
+      "moim hobby",
+      "moim życiem"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1079",
+    "expressions": [
+      "w skład wyższej elity",
+      "SS-owskiej elity",
+      "wyższej elity SS-owskiej"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1151",
+    "expressions": [
+      "państwowe uczelnie"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1440",
+    "expressions": [
+      "liczy Pan na to",
+      "na słowo"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1492",
+    "expressions": [
+      "Biała plama",
+      "opasany siecią",
+      "wspólnot"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1620",
+    "expressions": [
+      "danego słowa",
+      "ze zdumieniem"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s277",
+    "expressions": [
+      "miętę do tej starszej kobiety"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s719",
+    "expressions": [
+      "końca przygody",
+      "przygody z piłką",
+      "piłkarskiej kariery"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1101",
+    "expressions": [
+      "Nie ma mowy",
+      "ma mowy",
+      "marnowaniu powierzchni"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1222",
+    "expressions": [
+      "wypłynął na fali",
+      "bierny",
+      "jest"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1331",
+    "expressions": [
+      "do łask"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1521",
+    "expressions": [
+      "bon tonu",
+      "podstawowe pojęcia",
+      "pojęcia bon tonu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1709",
+    "expressions": [
+      "nas tonował"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1731",
+    "expressions": [
+      "wybuchł pożar",
+      "poważny pożar"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1757",
+    "expressions": [
+      "w życie",
+      "uchwalenia",
+      "zmiany"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1944",
+    "expressions": [
+      "włoskiej kreacji",
+      "białej kreacji",
+      "kreacji"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2006",
+    "expressions": [
+      "Bóg jeden",
+      "raczy wiedzieć"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2031",
+    "expressions": [
+      "podatny grunt"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2054",
+    "expressions": [
+      "olimpijski spokój"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2114",
+    "expressions": [
+      "szczególną uwagę",
+      "bezpieczeństwo dzieci"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3487",
+    "expressions": [
+      "spada koniunktura",
+      "brunatnych koszul",
+      "koniunktura dla brunatnych koszul"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3525",
+    "expressions": [
+      "pędzę do pokojówki",
+      "hiobową wieścią"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3705",
+    "expressions": [
+      "Opadły mi ręce",
+      "mi ręce",
+      "ręce"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3769",
+    "expressions": [
+      "Ale to nie znaczy, że świat **stanął w miejscu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3798",
+    "expressions": [
+      "I nie myśl",
+      "mam to za złe"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4531",
+    "expressions": [
+      "Poczucie realizmu",
+      "pragmatyzmu",
+      "interesu narodowego"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4571",
+    "expressions": [
+      "NIK skontrolowała",
+      "służby zdrowia"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4967",
+    "expressions": [
+      "Z ich punktu widzenia",
+      "wyrwaliśmy tylko natkę od marchewki",
+      "pozostawiając korzeń w ziemi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5067",
+    "expressions": [
+      "W uliczce",
+      "ma żywego ducha",
+      "żywego ducha"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5070",
+    "expressions": [
+      "W dniu Debaty",
+      "zamykam się razem ze stosem",
+      "nie ma mnie praktycznie"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5146",
+    "expressions": [
+      "państwie przyjaznym obywatelom",
+      "społeczeństwo obywatelskie",
+      "regułami gry"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5168",
+    "expressions": [
+      "Używaj zawsze",
+      "tych samych",
+      "słów i określeń"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5242",
+    "expressions": [
+      "brany pod uwagę",
+      "kołach finansowych",
+      "scenariusz jest brany"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5504",
+    "expressions": [
+      "mają zwyczajowe prawo",
+      "ingerowania w życie",
+      "zwyczajowe prawo ingerowania"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5554",
+    "expressions": [
+      "Masz za sobą",
+      "astrologiczny półmetek"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5744",
+    "expressions": [
+      "Nie ma co",
+      "jest news"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5747",
+    "expressions": [
+      "Ministerstwo Finansów",
+      "miało miejsce",
+      "wzrost PKB"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5806",
+    "expressions": [
+      "nie było mu dane",
+      "opowiedzieć o tym"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5898",
+    "expressions": [
+      "wicemarszałek",
+      "rekord Polski",
+      "dotychczasowy rekord"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5960",
+    "expressions": [
+      "zdanie egzaminu dojrzałości",
+      "przez Społeczne Towarzystwo Oświatowe",
+      "w liceach prowadzonych"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5984",
+    "expressions": [
+      "na tapetę wzięły",
+      "przedstawiony przez Zarząd Gminy projekt budżetu",
+      "projekt budżetu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6014",
+    "expressions": [
+      "maszynka do golenia",
+      "wejść nieogolonym"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6302",
+    "expressions": [
+      "tarmosić nas",
+      "pożyją wreszcie",
+      "wreszcie dobrobycie"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6424",
+    "expressions": [
+      "dyr. personalny",
+      "Krainie mlekiem i miodem płynącym",
+      "FAP"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6672",
+    "expressions": [
+      "czarnym rynku",
+      "współczesne dostępne",
+      "dostępne są"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6859",
+    "expressions": [
+      "stracił przytomność",
+      "siedlczanin",
+      "uderzony w głowę"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7433",
+    "expressions": [
+      "święty spokój"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7510",
+    "expressions": [
+      "oddychaj przez cały czas",
+      "trwania ćwiczenia",
+      "zwracając szczególną uwagę na wydech"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7738",
+    "expressions": [
+      "przemysłowo-gospodarczą",
+      "wikt i opierunek",
+      "potęgą"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7867",
+    "expressions": [
+      "płonie w nim",
+      "takimi samymi oczami",
+      "cichym i tylko"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7899",
+    "expressions": [
+      "państwowych domów dziecka",
+      "rodzinnych domów dziecka",
+      "państwowych rodzinnych domów dziecka"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8017",
+    "expressions": [
+      "dach nad głową",
+      "przysłowiowy talerz",
+      "takich porządnych ludzi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8539",
+    "expressions": [
+      "mażoretki mistrzowskie",
+      "tytuły mistrzowskie",
+      "europejski championat"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8589",
+    "expressions": [
+      "kryzys może być",
+      "punktu widzenia",
+      "pożytecznym ograniczeniem"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8849",
+    "expressions": [
+      "gimnastyka",
+      "jest wentylem",
+      "wentylem bezpieczeństwa"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9006",
+    "expressions": [
+      "Dla Związku Radzieckiego",
+      "było to",
+      "mniejsze zło"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9012",
+    "expressions": [
+      "na światowych giełdach",
+      "kursy akcji",
+      "spadły na łeb"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9457",
+    "expressions": [
+      "W niedzielę 7 czerwca",
+      "o godz. 17",
+      "gra z"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9465",
+    "expressions": [
+      "dały się",
+      "przewody kominowe"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9819",
+    "expressions": [
+      "weź pod uwagę"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9974",
+    "expressions": [
+      "mycobacterium avium complex",
+      "w skład wchodzącymi",
+      "zakażenia bakteriami"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10107",
+    "expressions": [
+      "Synagogi pod Białym Bocianem",
+      "z tych samych względów",
+      "został wstrzymany"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10545",
+    "expressions": [
+      "Idę w ślady",
+      "kucharzy",
+      "w ślady ojca"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10843",
+    "expressions": [
+      "czekał na mnie",
+      "spotkaliśmy się",
+      "tym samym stoliku"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10860",
+    "expressions": [
+      "miało miejsce"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11040",
+    "expressions": [
+      "Powołał do życia",
+      "Centralne Biuro Śledcze"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11051",
+    "expressions": [
+      "dzięki jego zaangażowaniu",
+      "piłki nożnej",
+      "poziomie sportowym"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11225",
+    "expressions": [
+      "Białostockie Przedsiębiorstwo Budownictwa Przemysłowego",
+      "laboratorium z prawdziwego zdarzenia",
+      "prawdziwego zdarzenia"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11463",
+    "expressions": [
+      "po pobycie w Nowym Jorku",
+      "nie mógł już złapać oddechu",
+      "postanowił zbudować dom"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11688",
+    "expressions": [
+      "rzesze ostrzeszowian",
+      "miejsce wiecznego spoczynku"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11735",
+    "expressions": [
+      "Urząd Stanu Cywilnego",
+      "Urząd Stanu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11839",
+    "expressions": [
+      "Ale lepsi byli tylko w gadu-gadu przed kamerą",
+      "gadu-gadu",
+      "przed kamerą"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12063",
+    "expressions": [
+      "krytycy solidni"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12157",
+    "expressions": [
+      "na dzień dzisiejszy",
+      "przysłowiową musztardą",
+      "haseł wyborczych"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12913",
+    "expressions": [
+      "Uważam za",
+      "wyrok sądu",
+      "sądu kapturowego"
+    ]
+  }
+]

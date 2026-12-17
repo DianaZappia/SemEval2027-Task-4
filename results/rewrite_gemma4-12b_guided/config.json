@@ -1,0 +1,20 @@
+{
+  "task": "rewrite",
+  "model": "gemma4:12b",
+  "model_digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b",
+  "ollama_version": "0.40.22",
+  "prompt": "rewrite_guided",
+  "prompt_sha256": "6c6b3d46192d5b461b0ff085d195f7279add988fe78929d5339688d1995e2006",
+  "expressions": [
+    "identify_gemma4-31b_team",
+    "identify_gemma4-31b_ranked"
+  ],
+  "expressions_sha256": "356fa2102468bb4976d7402cce05b2f9fd50d21a8a781259ba78b7d10f5bbf74",
+  "split": "train",
+  "temperature": 0.01,
+  "seed": 42,
+  "retries": 2,
+  "num_ctx": 4096,
+  "num_predict": 1500,
+  "think": "off"
+}

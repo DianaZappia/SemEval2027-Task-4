@@ -1,0 +1,732 @@
+[
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_11.conllu 31629_17",
+    "expressions": [
+      "musique sacrée"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_0.conllu 116_1326",
+    "expressions": [
+      "année internationale",
+      "Nations Unies",
+      "l'élimination de la pauvreté"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_20",
+    "expressions": [
+      "animation touristique",
+      "reproductions destinées",
+      "sculpte des"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_20.conllu 57392_61",
+    "expressions": [
+      "jour de l'anniversaire",
+      "2nd Guerre Mondiale",
+      "mis fin"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_73",
+    "expressions": [
+      "Il a fallu",
+      "deuxième ligne",
+      "planter un poteau"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_20.conllu 56607_5",
+    "expressions": [
+      "de vraies corridas",
+      "le meilleur matador",
+      "un film sur"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_9.conllu 27251_6",
+    "expressions": [
+      "des compagnies",
+      "des familles nobles",
+      "issus de"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_16.conllu 45605_10",
+    "expressions": [
+      "ne garder que les simples bases",
+      "passe plusieurs jours",
+      "Bear Creek Studios"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_26.conllu 74803_182",
+    "expressions": [
+      "fait partie",
+      "partie du comté"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 81481_18",
+    "expressions": [
+      "rails à gorge",
+      "type Broca"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_1.conllu 208_506",
+    "expressions": [
+      "Monsieur le Président",
+      "lignes budgétaires",
+      "n'est pas véritablement associée"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_15.conllu 42853_200",
+    "expressions": [
+      "Troisième recrue",
+      "latéral gauche",
+      "un dernier défi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00003_7.conllu 65331_128",
+    "expressions": [
+      "manifestations culturelles",
+      "festivités",
+      "manifestations et festivités"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_2.conllu 394_4330",
+    "expressions": [
+      "taxes d'infrastructure routière",
+      "harmonisation progressive",
+      "étape à franchir"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_23.conllu 65122_2",
+    "expressions": [
+      "militaire de carrière",
+      "avant-guerre"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_25.conllu 72099_18",
+    "expressions": [
+      "pouvoir suprême",
+      "Pontife romain"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_34.conllu 94917_4",
+    "expressions": [
+      "premier anniversaire",
+      "autorisation de diffusion",
+      "heure tunisienne"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_13.conllu 37985_5",
+    "expressions": [
+      "site internet",
+      "équipe"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_12.conllu 34792_6",
+    "expressions": [
+      "cours de magie",
+      "autodidacte",
+      "habileté pour la manipulation"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_4.conllu 686_2739",
+    "expressions": [
+      "être optimiste",
+      "Monsieur le Président",
+      "il faut"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_21.conllu 58255_7",
+    "expressions": [
+      "abbé commendataire",
+      "abbaye Saint-Pierre",
+      "abbaye de Perseigne"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 93555_5",
+    "expressions": [
+      "En carrosse",
+      "Juive fréquentant",
+      "milieux aisés"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_15.conllu 43649_12",
+    "expressions": [
+      "porter la khamsa",
+      "symbole d'une communauté",
+      "communauté d'origine"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 89247_80",
+    "expressions": [
+      "système d'information",
+      "Central Opération",
+      "Combat Management System"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00005_8.conllu 91_34",
+    "expressions": [
+      "l'autre partie des tribuns",
+      "poursuite judiciaire",
+      "s'opposent à"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_302",
+    "expressions": [
+      "gagner du temps",
+      "se justifier"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 88816_6",
+    "expressions": [
+      "chef-lieu de son district",
+      "regroupant les cantons",
+      "de Dun-le-Roi à Ourouer-les-Bourdelins"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_13.conllu 36633_3",
+    "expressions": [
+      "Première République",
+      "législation linguistique"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_6.conllu 17105_14",
+    "expressions": [
+      "est lancée",
+      "Sa carrière",
+      "lancée"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_22.conllu 60958_6",
+    "expressions": [
+      "île du Nouvel An",
+      "1ᵉʳ janvier",
+      "touché terre"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_9.conllu 1354_922",
+    "expressions": [
+      "Conférence des présidents",
+      "grand nombre",
+      "personnalités politiques"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 88816_4",
+    "expressions": [
+      "nom de personne",
+      "origine gauloise",
+      "personne d’origine"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_3.conllu 11051_4",
+    "expressions": [
+      "Académie militaire",
+      "déménage à",
+      "entre à"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_1",
+    "expressions": [
+      "Association nationale",
+      "étudiants universitaires",
+      "fédérative nationale des étudiants"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_22.conllu 61690_7",
+    "expressions": [
+      "poste d'administrateur",
+      "administrateur à Aurich",
+      "obtient un poste"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 66468_70",
+    "expressions": [
+      "article programme",
+      "Das Banner der Conservativen",
+      "le principe monarchique"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_4",
+    "expressions": [
+      "Pilote d'essai"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 80790_53",
+    "expressions": [
+      "voie rapide",
+      "a été inaugurée",
+      "déviation en"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_2",
+    "expressions": [
+      "Syndicat Français des Ostéopathes",
+      "syndicat professionnel",
+      "défense et promotion"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00001_8.conllu 520_53",
+    "expressions": [
+      "Loi 4",
+      "équipement de base",
+      "maillot et short"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_20.conllu 57392_64",
+    "expressions": [
+      "Toru Hashimoto",
+      "concernant les femmes",
+      "femmes de réconfort"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_2.conllu 6379_75",
+    "expressions": [
+      "régimes politiques",
+      "pays de l'archipel",
+      "différents pays"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_12.conllu 34913_19",
+    "expressions": [
+      "il remporte la course",
+      "record personnel",
+      "record de la course"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_13.conllu 37288_29",
+    "expressions": [
+      "réseau routier",
+      "gestion de l'eau",
+      "environnement difficile"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_29.conllu 80401_124",
+    "expressions": [
+      "version anglaise",
+      "Mr vampire",
+      "faible qualité"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_2.conllu 312_2839",
+    "expressions": [
+      "caractère cancérigène",
+      "toxicité",
+      "expériences sur les animaux"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 75516_2",
+    "expressions": [
+      "peine de mort",
+      "pays pratiquant",
+      "Arabie saoudite"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_5.conllu 14908_35",
+    "expressions": [
+      "bon sauvage",
+      "Jacques Cartier",
+      "autochtones d’Hochelaga"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_0.conllu 116_1329",
+    "expressions": [
+      "gouvernements conservateurs",
+      "quatrième programme",
+      "contre la pauvreté"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_3",
+    "expressions": [
+      "Erik Bye",
+      "né à Brooklyn",
+      "chanteur d'opéra"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_9.conllu 27263_12",
+    "expressions": [
+      "Filmarchiv Austria",
+      "d'origine néerlandaise",
+      "une version non expurgée"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_9.conllu 24458_98",
+    "expressions": [
+      "route des Flandres",
+      "relais de poste",
+      "tavernes sur la route"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 24811_5",
+    "expressions": [
+      "tenter sa chance",
+      "venir tenter sa chance"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_30.conllu 83360_3",
+    "expressions": [
+      "accède à",
+      "baccalauréat",
+      "entretien jugeant"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 81481_16",
+    "expressions": [
+      "mises en service",
+      "six lignes",
+      "lignes mises en service"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_2.conllu 6379_77",
+    "expressions": [
+      "régimes républicains",
+      "République dominicaine",
+      "Haïti"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_28.conllu 79749_29",
+    "expressions": [
+      "courant continu",
+      "point d'entrée",
+      "point de sortie"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 22258_34",
+    "expressions": [
+      "point de vue",
+      "vue du réalisateur",
+      "point du réalisateur"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_28.conllu 77922_106",
+    "expressions": [
+      "mouvement antinucléaire",
+      "Le Diable",
+      "t'emportera demain"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_18",
+    "expressions": [
+      "jeu d'échecs",
+      "école des sorciers",
+      "reine rouge"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 74568_7",
+    "expressions": [
+      "Il dispute son premier match",
+      "ne dispute son premier match",
+      "premier match"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_5",
+    "expressions": [
+      "bed and breakfast"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_2",
+    "expressions": [
+      "Développer une réflexion",
+      "une réflexion scientifique"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_22.conllu 61869_6",
+    "expressions": [
+      "accède en",
+      "antichambre de l'élite"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_28.conllu 78296_3",
+    "expressions": [
+      "centre de formation",
+      "Dynamo Moscou"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_16",
+    "expressions": [
+      "culture populaire"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_15.conllu 41798_7",
+    "expressions": [
+      "faire partie",
+      "du Fifi show"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_10.conllu 28464_7",
+    "expressions": [
+      "une carrière de comédienne",
+      "à l’aise",
+      "Sylvie-Catherine Beaudoin"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_3",
+    "expressions": [
+      "Petit-fils d’émigrants",
+      "Première Guerre mondiale",
+      "région de Chicago"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_11.conllu 33369_5",
+    "expressions": [
+      "First League",
+      "Second League",
+      "Third League"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_22.conllu 63213_118",
+    "expressions": [
+      "Fort Ticonderoga",
+      "artillerie lourde",
+      "traîneaux"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_9.conllu 27555_204",
+    "expressions": [
+      "a lieu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_26.conllu 73068_7",
+    "expressions": [
+      "site web",
+      "module SCORM",
+      "type polycopié"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_6.conllu 18721_7",
+    "expressions": [
+      "prend part",
+      "part à l'événement",
+      "prend part à l'événement"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_9.conllu 25256_4",
+    "expressions": [
+      "mis en service",
+      "1ᵉʳ juillet",
+      "Bouzonville et Dillingen"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_7.conllu 21353_81",
+    "expressions": [
+      "classes populaires",
+      "recrute largement"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_17",
+    "expressions": [
+      "série d'animation",
+      "cache de Lewis",
+      "Noggin the Nog"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_26.conllu 73145_4",
+    "expressions": [
+      "effets négatifs",
+      "rétention d'information"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_300",
+    "expressions": [
+      "les violences reprennent",
+      "s’en rejettent la responsabilité",
+      "gardes territoriaux républicains"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_16.conllu 45141_2",
+    "expressions": [
+      "inventio reliquarum",
+      "découverte miraculeuse",
+      "brandeum"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 24669_142",
+    "expressions": [
+      "commandement éprouvant",
+      "à l'abattoir",
+      "une année"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_28.conllu 78296_4",
+    "expressions": [
+      "équipe réserve",
+      "troisième division"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_16.conllu 45141_3",
+    "expressions": [
+      "prendre dans le sens de",
+      "mises au jour",
+      "invenire signifiant"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_0.conllu 1754_6",
+    "expressions": [
+      "l'Ensemble Elyma",
+      "du répertoire",
+      "la flûte douce"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 92692_92",
+    "expressions": [
+      "il y a",
+      "nombre d’œufs",
+      "survie de ceux-ci"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_31.conllu 86546_160",
+    "expressions": [
+      "faculté de droit",
+      "la ville d’Olinda",
+      "transféré de ... vers"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_12.conllu 1711_392",
+    "expressions": [
+      "centre de gravité",
+      "l'élargissement",
+      "profil de l'Europe"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_7",
+    "expressions": [
+      "cycle universitaire",
+      "université de Purdue",
+      "à l'université"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_74",
+    "expressions": [
+      "une demie-heure"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_6",
+    "expressions": [
+      "siège social",
+      "arrondissement de Paris"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 82994_12",
+    "expressions": [
+      "Cinéma indépendant",
+      "rôles secondaires",
+      "années 2000"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_27.conllu 75087_112",
+    "expressions": [
+      "énergie électrique",
+      "de façon continue",
+      "tension de 12 volts"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_32.conllu 89044_64",
+    "expressions": [
+      "le grand public",
+      "Les Enfants du rock",
+      "touchait le grand public"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_13.conllu 38384_2",
+    "expressions": [
+      "Structure protéique",
+      "virus"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_20.conllu 57615_4",
+    "expressions": [
+      "producteur de films",
+      "productrice de films"
+    ]
+  }
+]

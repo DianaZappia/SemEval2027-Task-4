@@ -1,0 +1,608 @@
+[
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s2",
+    "expressions": [
+      "خبرگزاری جمهوری اسلامی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s3",
+    "expressions": [
+      "منظومه شمسی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s17",
+    "expressions": [
+      "الیاف‌ مصنوعی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s28",
+    "expressions": [
+      "تأمین معاش"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s30",
+    "expressions": [
+      "هنرهای زیبا"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s51",
+    "expressions": [
+      "خیره‌کننده"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s57",
+    "expressions": [
+      "فیلمنامه کوتاه"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s61",
+    "expressions": [
+      "پا شو"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s63",
+    "expressions": [
+      "پا شو"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s87",
+    "expressions": [
+      "دلم داره یه جوری می‌شه"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s99",
+    "expressions": [
+      "نخودی می‌خندد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s123",
+    "expressions": [
+      "متوقف می‌کند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s141",
+    "expressions": [
+      "ردیف میانی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s171",
+    "expressions": [
+      "حاکم می‌شود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s175",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s195",
+    "expressions": [
+      "جای می‌دهد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s209",
+    "expressions": [
+      "دهانش آب افتاده است"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s210",
+    "expressions": [
+      "گوشه زرورق را پاره می‌کند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s211",
+    "expressions": [
+      "صدای زرورق"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s256",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s270",
+    "expressions": [
+      "دور می‌شود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s285",
+    "expressions": [
+      "چشم می‌بندد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s296",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s313",
+    "expressions": [
+      "آبلیمو"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s328",
+    "expressions": [
+      "دست و رادیو در دست دیگر"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s329",
+    "expressions": [
+      "آبلیمو"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s340",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s350",
+    "expressions": [
+      "دست را پس می‌زند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s362",
+    "expressions": [
+      "لب به خنده می‌گشاید"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s363",
+    "expressions": [
+      "متوجه احمد می‌کند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s375",
+    "expressions": [
+      "دلمو خون نکن"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s385",
+    "expressions": [
+      "متوجه مریم می‌شوند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s399",
+    "expressions": [
+      "بر پا می‌شود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s437",
+    "expressions": [
+      "دست به ... می‌زنند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s445",
+    "expressions": [
+      "می‌زند بیرون"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s454",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s469",
+    "expressions": [
+      "نشستم ببینم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s481",
+    "expressions": [
+      "دلم می‌خواست"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s498",
+    "expressions": [
+      "منصرف شدم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s499",
+    "expressions": [
+      "متوجه نشدم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s531",
+    "expressions": [
+      "تیتراژ پایانی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s552",
+    "expressions": [
+      "ممکن بود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s604",
+    "expressions": [
+      "دو بخش می‌کنم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s608",
+    "expressions": [
+      "به دست آوردیم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s621",
+    "expressions": [
+      "صاحب‌نظران"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s644",
+    "expressions": [
+      "خط قرمز"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s650",
+    "expressions": [
+      "در جریان هستند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s708",
+    "expressions": [
+      "معطوف به"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s759",
+    "expressions": [
+      "بچه‌های جدید"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s764",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s766",
+    "expressions": [
+      "درگیری کمتر شد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s775",
+    "expressions": [
+      "قهرمان‌بازی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s783",
+    "expressions": [
+      "یک مورد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s831",
+    "expressions": [
+      "ادبیات جوانهای ما"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s849",
+    "expressions": [
+      "خیلی داشتیم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s911",
+    "expressions": [
+      "جمع فرهنگی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s921",
+    "expressions": [
+      "برعکس شد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s957",
+    "expressions": [
+      "سراغ این موضوع نباید بروید"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s964",
+    "expressions": [
+      "سراغ موضوعی می‌روید"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s978",
+    "expressions": [
+      "برعکس شد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s981",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s989",
+    "expressions": [
+      "قابل پیش‌بینی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1023",
+    "expressions": [
+      "به هم می‌رسند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1029",
+    "expressions": [
+      "این جوری"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1038",
+    "expressions": [
+      "خوش‌فرجام"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1043",
+    "expressions": [
+      "خوش‌فرجام"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1051",
+    "expressions": [
+      "اتفاقا"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1057",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1069",
+    "expressions": [
+      "متوجه هستید"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1091",
+    "expressions": [
+      "مد نظرتان"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1100",
+    "expressions": [
+      "پیش بیاید"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1114",
+    "expressions": [
+      "پیدا شد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1128",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1129",
+    "expressions": [
+      "دستشویی رفتن"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1133",
+    "expressions": [
+      "دستشویی می‌روند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1138",
+    "expressions": [
+      "داستان یک شهر"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1164",
+    "expressions": [
+      "چه طور است"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1246",
+    "expressions": [
+      "عقب مانده است"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1257",
+    "expressions": [
+      "از این قرار بود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1303",
+    "expressions": [
+      "خوش‌خاطرگی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1316",
+    "expressions": [
+      "چهره‌های شاخص"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1358",
+    "expressions": [
+      "پس‌پریروز"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1367",
+    "expressions": [
+      "بگذارد سر کار"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1371",
+    "expressions": [
+      "حوصله‌مان سر رفت"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1432",
+    "expressions": [
+      "منصوب کرده بود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1461",
+    "expressions": [
+      "درآمد آن"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1470",
+    "expressions": [
+      "عبدالله‌بن‌زبیر"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1543",
+    "expressions": [
+      "تیم ملی داخل سالن"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1544",
+    "expressions": [
+      "پشت سر گذاشت"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1554",
+    "expressions": [
+      "دست یافتند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1556",
+    "expressions": [
+      "به دست آوردند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1644",
+    "expressions": [
+      "میراث فرهنگی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1729",
+    "expressions": [
+      "ناهنجاری ریختی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1731",
+    "expressions": [
+      "پیش‌پا‌افتاده"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1781",
+    "expressions": [
+      "منبع اصلی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1832",
+    "expressions": [
+      "شیربها"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1861",
+    "expressions": [
+      "دو هفته یک بار"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1884",
+    "expressions": [
+      "نم‌نم باران"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1888",
+    "expressions": [
+      "دیدهٔ نمناک"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1895",
+    "expressions": [
+      "به دنیا آمد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1927",
+    "expressions": [
+      "راه‌آهن"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1949",
+    "expressions": [
+      "گفت و گو"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1964",
+    "expressions": [
+      "روشن و آشکار می‌سازد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1977",
+    "expressions": [
+      "قوه قهریه"
+    ]
+  }
+]

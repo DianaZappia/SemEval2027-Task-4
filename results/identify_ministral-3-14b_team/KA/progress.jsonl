@@ -1,0 +1,150 @@
+{"id": ". KA-WIKIPEDIA-HISTORY-004.folia.xml 343", "expressions": ["წინააღმდეგობის გაწევა"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "წინააღმდეგობის გაწევა"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-002.folia.xml 775", "expressions": ["ამოდის თუ ჩადის მზე?!"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "ამოდის თუ ჩადის მზე?!"}
+{"id": ". KA-WIKIPEDIA-PHILOSOPHY-002.folia.xml 625", "expressions": ["ხაზს უსვამდნენ"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "ხაზს უსვამდნენ"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-003.folia.xml 448", "expressions": ["გენდერულ თანასწორობას"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "გენდერულ თანასწორობას"}
+{"id": ". KA-WIKIPEDIA-CULTURE-003.folia.xml 268", "expressions": ["ფაქტობრივ მეფედ"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "ფაქტობრივ მეფედ"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 86", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.34, "output": "ტანის დინასტია"}
+{"id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 434", "expressions": ["მხარს დაუჭერდა"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "მხარს დაუჭერდა"}
+{"id": ". KA-WIKIPEDIA-GEORGIA-002.folia.xml 845", "expressions": ["ხელი მოაწერეს"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "ხელი მოაწერეს"}
+{"id": ". KA-WIKIPEDIA-EDUCATION-001.folia.xml 289", "expressions": ["ყაზახური ჟურნალისტიკის თეორიის ბევრმა ფუძემდებელმა"], "status": "ok", "attempts": 1, "seconds": 0.53, "output": "ყაზახური ჟურნალისტიკის თეორიის ბევრმა ფუძემდებელმა"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-011.folia.xml 797", "expressions": ["ხელისუფლება მოიყვანა"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "ხელისუფლება მოიყვანა"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 540", "expressions": ["ერთნაირი ხილვა"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "ერთნაირი ხილვა"}
+{"id": ". KA-WIKIPEDIA-HISTORY-011.folia.xml 21", "expressions": ["გულის სწორი"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "გულის სწორი"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-003.folia.xml 789", "expressions": ["ეგრეთ წოდებული"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "ეგრეთ წოდებული"}
+{"id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 333", "expressions": ["ვიტგენშტაინური სიმპოზიუმები"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "ვიტგენშტაინური სიმპოზიუმები"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-001.folia.xml 684", "expressions": ["მეტი მომჭირნეობა"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "მეტი მომჭირნეობა"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-005.folia.xml 996", "expressions": ["გამსახურდია"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "გამსახურდია"}
+{"id": ". KA-WIKIPEDIA-CULTURE-006.folia.xml 927", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.65, "output": "სამუზეუმო სივრცის გამოყოფა"}
+{"id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 437", "expressions": ["ხელი მოაწერეს"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "ხელი მოაწერეს"}
+{"id": ". KA-WIKIPEDIA-HISTORY-009.folia.xml 437", "expressions": ["შეერთო ცოლად"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "შეერთო ცოლად"}
+{"id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 713", "expressions": ["საბჭოთა რუსეთთან დიპლომატიური ურთიერთობების ქონაზე"], "status": "ok", "attempts": 1, "seconds": 0.46, "output": "საბჭოთა რუსეთთან დიპლომატიური ურთიერთობების ქონაზე"}
+{"id": ". KA-WIKIPEDIA-HISTORY-004.folia.xml 310", "expressions": ["დადებითი პასუხი"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "დადებითი პასუხი"}
+{"id": ". KA-WIKIPEDIA-HISTORY-004.folia.xml 510", "expressions": ["გერმანულ-პოლონურ თავდაუსხმელობის პაქტზე"], "status": "ok", "attempts": 1, "seconds": 0.4, "output": "გერმანულ-პოლონურ თავდაუსხმელობის პაქტზე"}
+{"id": ". KA-WIKIPEDIA-CULTURE-002.folia.xml 710", "expressions": ["მძიმე დაღი დაასვა"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "მძიმე დაღი დაასვა"}
+{"id": ". KA-WIKIPEDIA-CULTURE-006.folia.xml 590", "expressions": ["აფხაზოლოგიის ფეხს"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "აფხაზოლოგიის ფეხს"}
+{"id": ". KA-WIKIPEDIA-HISTORY-014.folia.xml 654", "expressions": ["მხარეს გადავიდა"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "მხარეს გადავიდა"}
+{"id": ". KA-WIKIPEDIA-GEOGRAPHY-001.folia.xml 36", "expressions": ["ყოფილი სახმელეთო კავშირია"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "ყოფილი სახმელეთო კავშირია"}
+{"id": ". KA-WIKIPEDIA-HISTORY-013.folia.xml 482", "expressions": ["ჰოლოკოსტში წვლილი შეიტანა"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "ჰოლოკოსტში წვლილი შეიტანა"}
+{"id": ". KA-WIKIPEDIA-SPORT-004.folia.xml 719", "expressions": ["რეტიარების კატეგორია"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "რეტიარების კატეგორია"}
+{"id": ". KA-WIKIPEDIA-CULTURE-007.folia.xml 240", "expressions": ["მთვარეზე ფეხის დადგმა"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "მთვარეზე ფეხის დადგმა"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-001.folia.xml 230", "expressions": ["მდგრადობა და ადამიანის განვითარება"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "„მდგრადობა და ადამიანის განვითარება“"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-006.folia.xml 36", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.34, "output": "გამსახურდია"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 518", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.38, "output": "მეთამბაქოეობა"}
+{"id": ". KA-WIKIPEDIA-CULTURE-007.folia.xml 723", "expressions": ["ათწლეულში"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "ათწლეულში"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-008.folia.xml 822", "expressions": ["მტერ ურთიერთას"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "„მტერ ურთიერთას“"}
+{"id": ". KA-WIKIPEDIA-CULTURE-006.folia.xml 237", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.36, "output": "მთავი შეიკავონ"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-001.folia.xml 563", "expressions": ["სიცხოველით"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "სიცხოველით"}
+{"id": ". KA-WIKIPEDIA-HISTORY-015.folia.xml 336", "expressions": ["თავს დაესხმის"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "თავს დაესხმის"}
+{"id": ". KA-WIKIPEDIA-HISTORY-004.folia.xml 353", "expressions": ["ჰიპერინფლაციითა და ეკონომიკური კრიზისით დაშავებულ ადამიანებს"], "status": "ok", "attempts": 1, "seconds": 0.51, "output": "ჰიპერინფლაციითა და ეკონომიკური კრიზისით დაშავებულ ადამიანებს"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-004.folia.xml 615", "expressions": ["ერთიან სახელმწიფოში"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "ერთიან სახელმწიფოში"}
+{"id": ". KA-WIKIPEDIA-HISTORY-010.folia.xml 561", "expressions": ["არაგონელებიც მიემხრნენ"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "არაგონელებიც მიემხრნენ"}
+{"id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 50", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.55, "output": "მემკვიდრეობის შენარჩუნება"}
+{"id": ". KA-WIKIPEDIA-HISTORY-013.folia.xml 853", "expressions": ["ხელი შეეშალა"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "ხელი შეეშალა"}
+{"id": ". KA-WIKIPEDIA-GEOGRAPHY-005.folia.xml 40", "expressions": ["დიდ როლს თამაშობს"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "დიდ როლს თამაშობს"}
+{"id": ". KA-WIKIPEDIA-HISTORY-005.folia.xml 749", "expressions": ["ერთი წელი მეორისგან"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "ერთი წელი მეორისგან"}
+{"id": ". KA-WIKIPEDIA-SPORT-005.folia.xml 693", "expressions": ["ქართულ ჭიდაობას"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "ქართულ ჭიდაობას"}
+{"id": ". KA-WIKIPEDIA-HISTORY-013.folia.xml 52", "expressions": ["ტახტზე ავიდა"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "ტახტზე ავიდა"}
+{"id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 269", "expressions": ["ჭრილობიდან წვენის დენა"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "ჭრილობიდან წვენის დენა"}
+{"id": ". KA-WIKIPEDIA-HISTORY-008.folia.xml 589", "expressions": ["თავს მოიკლავს"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "თავს მოიკლავს"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-009.folia.xml 836", "expressions": ["შურის მაძიებელი"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "„შურის მაძიებელი“"}
+{"id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 790", "expressions": ["ევრომაიდანის დროს"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "ევრომაიდანის დროს"}
+{"id": ". KA-WIKIPEDIA-CULTURE-009.folia.xml 477", "expressions": ["ცეცხლის გაჩენის შედეგად"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "ცეცხლის გაჩენის შედეგად"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-002.folia.xml 13", "expressions": ["თავშესაყრელ ადგილად"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "თავშესაყრელ ადგილად"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-006.folia.xml 34", "expressions": ["შერეულ ეკონომიკას"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "შერეულ ეკონომიკას"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 64", "expressions": ["საფრანგეთის, შვეიცარიისა და პორტუგალიის"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "საფრანგეთის, შვეიცარიისა და პორტუგალიის"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 280", "expressions": ["საცხოვრებლის კერას"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "საცხოვრებლის კერას"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-010.folia.xml 75", "expressions": ["მძიმე კრიზისი"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "**მძიმე კრიზისი**"}
+{"id": ". KA-WIKIPEDIA-CULTURE-003.folia.xml 661", "expressions": ["სულით და ხორცით"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "სულით და ხორცით"}
+{"id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 448", "expressions": ["ხელი მოაწერეს"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "ხელი მოაწერეს"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-007.folia.xml 525", "expressions": ["ცისკარში"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "„ცისკარში“"}
+{"id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 520", "expressions": ["მხარს უჭერენ"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "მხარს უჭერენ"}
+{"id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 399", "expressions": ["ბაბილონის გოდოლი"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "ბაბილონის გოდოლი"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 296", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.62, "output": "ქრისტიანულ რელიგიაში მოქცევა"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-011.folia.xml 530", "expressions": ["სამოქალაქო საზოგადოება"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "სამოქალაქო საზოგადოება"}
+{"id": ". KA-WIKIPEDIA-PHILOSOPHY-002.folia.xml 332", "expressions": ["სასემინარო ნამუშევარი"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "**სასემინარო ნამუშევარი**"}
+{"id": ". KA-WIKIPEDIA-GEOGRAPHY-001.folia.xml 725", "expressions": ["დიდი მონაპოვარი"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "დიდი მონაპოვარი"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-006.folia.xml 185", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.57, "output": "მუდმივმოქმედი კომიტეტი"}
+{"id": ". KA-WIKIPEDIA-CULTURE-009.folia.xml 561", "expressions": ["ისტორიასა და კულტურაზე არსებული"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "ისტორიასა და კულტურაზე არსებული"}
+{"id": ". KA-WIKIPEDIA-HISTORY-005.folia.xml 529", "expressions": ["საღვთო რომის იმპერატორ"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "საღვთო რომის იმპერატორ"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-010.folia.xml 844", "expressions": ["როგმა"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "როგმა"}
+{"id": ". KA-WIKIPEDIA-HISTORY-010.folia.xml 379", "expressions": ["ხელი მოეწერა"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "ხელი მოეწერა"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-007.folia.xml 164", "expressions": ["კულტურათა ურთიერთქმედებასა და ურთიერთგამდიდრებას"], "status": "ok", "attempts": 1, "seconds": 0.53, "output": "კულტურათა ურთიერთქმედებასა და ურთიერთგამდიდრებას"}
+{"id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 18", "expressions": ["იდეა დაიბადა"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "იდეა დაიბადა"}
+{"id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 226", "expressions": ["მუშაობა ხელს უწყობს"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "მუშაობა ხელს უწყობს"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-003.folia.xml 392", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.44, "output": "სასწაულმოქმედი"}
+{"id": ". KA-WIKIPEDIA-HISTORY-015.folia.xml 165", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.33, "output": "მხარი იძია"}
+{"id": ". KA-WIKIPEDIA-CULTURE-003.folia.xml 313", "expressions": ["გენდერულ თანასწორობას"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "გენდერულ თანასწორობას"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-001.folia.xml 718", "expressions": ["ძიძიას წარმომავლობა"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "ძიძიას წარმომავლობა"}
+{"id": ". KA-WIKIPEDIA-EDUCATION-002.folia.xml 977", "expressions": ["ჯგუფურ დავალებებზე"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "ჯგუფურ დავალებებზე"}
+{"id": ". KA-WIKIPEDIA-CULTURE-006.folia.xml 488", "expressions": ["თავდადებულ ადამიანებს"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "თავდადებულ ადამიანებს"}
+{"id": ". KA-WIKIPEDIA-EDUCATION-001.folia.xml 837", "expressions": ["მისი დირექტორი"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "მისი დირექტორი"}
+{"id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 608", "expressions": ["ნათელს ხდის"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "ნათელს ხდის"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-008.folia.xml 363", "expressions": ["ხელში იყო"], "status": "ok", "attempts": 1, "seconds": 0.13, "output": "ხელში იყო"}
+{"id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 697", "expressions": ["მთელ ქვეყანაში"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "მთელ ქვეყანაში"}
+{"id": ". KA-WIKIPEDIA-GEOGRAPHY-004.folia.xml 234", "expressions": ["შრეები"], "status": "ok", "attempts": 1, "seconds": 0.12, "output": "შრეები"}
+{"id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 49", "expressions": ["წმინდა სახით"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "„წმინდა სახით“"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 942", "expressions": ["მუკურუს"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "მუკურუს"}
+{"id": ". KA-WIKIPEDIA-PHILOSOPHY-002.folia.xml 963", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.58, "output": "ღმერთის ტელეოლოგიური დასაბუთება"}
+{"id": ". KA-WIKIPEDIA-HISTORY-007.folia.xml 595", "expressions": ["ხელში გადავიდა"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "ხელში გადავიდა"}
+{"id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 86", "expressions": ["წმინდა სახით"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "„წმინდა სახით“"}
+{"id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 703", "expressions": ["მე ვარ ლეგენდა"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "მე ვარ ლეგენდა"}
+{"id": ". KA-WIKIPEDIA-HISTORY-010.folia.xml 430", "expressions": ["გეგმის განხორციელებაზე"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "გეგმის განხორციელებაზე"}
+{"id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 412", "expressions": ["სამოთხის სწორად"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "სამოთხის სწორად"}
+{"id": ". KA-WIKIPEDIA-EDUCATION-001.folia.xml 545", "expressions": ["გამოწვეული მოუწესრიგებელი პოლიტიკური პირობები"], "status": "ok", "attempts": 1, "seconds": 0.4, "output": "გამოწვეული მოუწესრიგებელი პოლიტიკური პირობები"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-001.folia.xml 906", "expressions": ["მრგვალი მაგიდა"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "„მრგვალი მაგიდა“"}
+{"id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 206", "expressions": ["მესიანური სახეხატი"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "მესიანური სახეხატი"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-010.folia.xml 505", "expressions": ["კეჩუას ტომი"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "კეჩუას ტომი"}
+{"id": ". KA-WIKIPEDIA-HISTORY-005.folia.xml 425", "expressions": ["თავი დაიძვრინეს"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "თავი დაიძვრინეს"}
+{"id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 182", "expressions": ["უსაფრთხოებასა და თავისუფლებას"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "უსაფრთხოებასა და თავისუფლებას"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 269", "expressions": ["აბჟუური დიალექტი"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "აბჟუური დიალექტი"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-005.folia.xml 295", "expressions": ["ქართული სტამბა"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "ქართული სტამბა"}
+{"id": ". KA-WIKIPEDIA-CULTURE-004.folia.xml 294", "expressions": ["ბიზანტინიზაციით"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "\"ბიზანტინიზაციით\""}
+{"id": ". KA-WIKIPEDIA-SOCIETY-006.folia.xml 200", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.44, "output": "სა�მიანობა აძლიერებს"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 585", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.71, "output": "აფხაზეთში სტუმართმოყვარეობის ტრადიცია"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-004.folia.xml 673", "expressions": ["ნებისმიერ პროდუქციაზე"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "„ნებისმიერ პროდუქციაზე“"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 452", "expressions": ["აფხაზთა იძულებით გადასახლების შედეგად"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "აფხაზთა იძულებით გადასახლების შედეგად"}
+{"id": ". KA-WIKIPEDIA-CULTURE-005.folia.xml 445", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.45, "output": "ცეცხლის შეწყვეტა"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 326", "expressions": ["მახეში გაბმა"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "მახეში გაბმა"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-006.folia.xml 332", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.27, "output": "ოქროს ხანა"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-006.folia.xml 987", "expressions": ["არაძალადობრივ ქმედებას"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "არაძალადობრივ ქმედებას"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-005.folia.xml 127", "expressions": ["საკუთარი თავის განკითხვას"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "საკუთარი თავის განკითხვას"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-007.folia.xml 728", "expressions": ["მხარს უჭერს"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "მხარს უჭერს"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-013.folia.xml 466", "expressions": ["ხელი შეუწყო"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "ხელი შეუწყო"}
+{"id": ". KA-WIKIPEDIA-GEOGRAPHY-003.folia.xml 352", "expressions": ["დღეისათვის"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "დღეისათვის"}
+{"id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 19", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.37, "output": "გაგების მშვიდობა"}
+{"id": ". KA-WIKIPEDIA-GEOGRAPHY-001.folia.xml 807", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.32, "output": "გონიერი ადამიანი"}
+{"id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 454", "expressions": ["ხელები გახსნოდა"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "„ხელები გახსნოდა“"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-004.folia.xml 312", "expressions": ["დატოვა"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "დატოვა"}
+{"id": ". KA-WIKIPEDIA-HISTORY-002.folia.xml 249", "expressions": ["მოაწერა ხელი"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "მოაწერა ხელი"}
+{"id": ". KA-WIKIPEDIA-HISTORY-011.folia.xml 681", "expressions": ["ტახტზე უარი"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "ტახტზე უარი"}
+{"id": ". KA-WIKIPEDIA-SPORT-005.folia.xml 829", "expressions": ["იჯსკოლფი"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "იჯსკოლფი"}
+{"id": ". KA-WIKIPEDIA-HISTORY-002.folia.xml 214", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.78, "output": "ქუჩუკ-კაინარჯის საზავო ხელშეკრულება"}
+{"id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 130", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.46, "output": "მმართველობის ამგვარი წესი"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-011.folia.xml 557", "expressions": ["პოლიტიკური ელემენტი"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "პოლიტიკური ელემენტი"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-010.folia.xml 829", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.32, "output": "ტავს იყრიდა"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-006.folia.xml 44", "expressions": ["თავად გამსახურდია"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "თავად გამსახურდია"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-012.folia.xml 606", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.43, "output": "„იტალია ცოცხალი“"}
+{"id": ". KA-WIKIPEDIA-EDUCATION-002.folia.xml 628", "expressions": ["მეტწილად"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "„მეტწილად“"}
+{"id": ". KA-WIKIPEDIA-HISTORY-010.folia.xml 453", "expressions": ["უიტნი სმიტის გამოკვლევებმა"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "უიტნი სმიტის გამოკვლევებმა"}
+{"id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 988", "expressions": ["AAMA"], "status": "ok", "attempts": 1, "seconds": 0.11, "output": "AAMA"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-006.folia.xml 188", "expressions": ["მხარს უჭერს"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "მხარს უჭერს"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-004.folia.xml 263", "expressions": ["ხელის მომკიდე"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "ხელის მომკიდე"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-009.folia.xml 873", "expressions": ["მხარი დაუჭირა"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "მხარი დაუჭირა"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-012.folia.xml 395", "expressions": ["ფესვგადგმული ჩვევა"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "ფესვგადგმული ჩვევა"}
+{"id": ". KA-WIKIPEDIA-CULTURE-001.folia.xml 730", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.25, "output": "განვითარებას"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-010.folia.xml 38", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.35, "output": "თავი შეუწყო"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 290", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.31, "output": "ჯერ კიდევ"}
+{"id": ". KA-WIKIPEDIA-CULTURE-004.folia.xml 795", "expressions": ["პირველადი სტრუქტურები"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "პირველადი სტრუქტურები"}
+{"id": ". KA-WIKIPEDIA-CULTURE-004.folia.xml 566", "expressions": ["ჰპირდებოდა"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "ჰპირდებოდა"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-007.folia.xml 988", "expressions": ["საერთო ფერხულში"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "საერთო ფერხულში"}
+{"id": ". KA-WIKIPEDIA-CULTURE-003.folia.xml 68", "expressions": ["მეტ ყურადღებას აქცევდა"], "status": "ok", "attempts": 2, "seconds": 0.77, "output": "„მეტ ყურადღებას აქცევდა“"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 292", "expressions": ["საგაზეთო მომოხილვები"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "საგაზეთო მომოხილვები"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 839", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.62, "output": "ჰარის ეპამინონდას შემოქმედება"}
+{"id": ". KA-WIKIPEDIA-HISTORY-003.folia.xml 221", "expressions": ["თავს დაესხნენ"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "**თავს დაესხნენ**"}
+{"id": ". KA-WIKIPEDIA-HISTORY-006.folia.xml 679", "expressions": ["მოახერხა და ძალაუფლება ხელში ჩაიგდო"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "მოახერხა და ძალაუფლება ხელში ჩაიგდო"}
+{"id": ". KA-WIKIPEDIA-HISTORY-006.folia.xml 610", "expressions": ["შავმა ჭირმა"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "შავმა ჭირმა"}
+{"id": ". KA-WIKIPEDIA-CULTURE-003.folia.xml 154", "expressions": ["პირველ ადგილს იკავებდნენ"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "პირველ ადგილს იკავებდნენ"}
+{"id": ". KA-WIKIPEDIA-SOCIETY-007.folia.xml 525", "expressions": ["გაათავისუფლეს"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "გაათავისუფლეს"}
+{"id": ". KA-WIKIPEDIA-LITERATURE-007.folia.xml 198", "expressions": ["სათათბიროს ხელი მოაწერა"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "სათათბიროს ხელი მოაწერა"}
+{"id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 28", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.51, "output": "„კულტურული ჯაჭვი“"}
+{"id": ". KA-WIKIPEDIA-HISTORY-014.folia.xml 931", "expressions": ["საკუთარ პრეტენზიაზე უარს განაცხადებდა"], "status": "ok", "attempts": 1, "seconds": 0.36, "output": "საკუთარ პრეტენზიაზე უარს განაცხადებდა"}

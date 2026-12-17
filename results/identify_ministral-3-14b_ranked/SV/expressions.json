@@ -1,0 +1,513 @@
+[
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02009002",
+    "expressions": [
+      "nationalförsamlingen",
+      "landsbygden",
+      "revolutionen på landsbygden"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02012042",
+    "expressions": [
+      "världskriget",
+      "kolonialpolitik"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02013015",
+    "expressions": [
+      "ägde rum",
+      "industriella revolutionen",
+      "något annat land"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03001058",
+    "expressions": [
+      "befästa stad",
+      "knuten till",
+      "för dess"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03005012",
+    "expressions": [
+      "tidsålder",
+      "mykenska civilisationens fall",
+      "komma ut ur"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03006024",
+    "expressions": [
+      "tillgång till",
+      "på sina modersmål"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03008011",
+    "expressions": [
+      "startpunkten",
+      "radikal revolutionär"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w03010097",
+    "expressions": [
+      "efterkrigstidens",
+      "långt borta",
+      "bo i"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01002032",
+    "expressions": [
+      "folksamlingen",
+      "University of North Carolina",
+      "liten börda"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01010042",
+    "expressions": [
+      "tidpunkt",
+      "mr Panvalkar",
+      "lämna byggnaden"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01016032",
+    "expressions": [
+      "artificiellt intelligens-gränssnitt",
+      "Google Assistant",
+      "Apples Siri"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01024010",
+    "expressions": [
+      "jordfröer",
+      "rymdfröer",
+      "vid liv"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01032032",
+    "expressions": [
+      "religiösa trosuppfattningar",
+      "lagstiftning",
+      "MLA:er"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01044009",
+    "expressions": [
+      "provinspolisens övervakningsverksamhet",
+      "de senaste två dagarna",
+      "åtminstone sex andra journalister"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01062049",
+    "expressions": [
+      "tar slut",
+      "reklamen slut"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01089007",
+    "expressions": [
+      "kontorslandskapet",
+      "matväg",
+      "bjuder på"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01091019",
+    "expressions": [
+      "RSPB:s ståndpunkt",
+      "naturvårdare",
+      "namninsamlingens författare"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01095009",
+    "expressions": [
+      "Jag tar inte lätt på",
+      "att kalla det för",
+      "en best"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01097041",
+    "expressions": [
+      "lade märke till",
+      "några stycken",
+      "lade till"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01101007",
+    "expressions": [
+      "lagstiftarna svär trohet",
+      "del av",
+      "Folkrepubliken Kina"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01116035",
+    "expressions": [
+      "att ha låtit",
+      "låtit få"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01119011",
+    "expressions": [
+      "från synvinkel",
+      "gladlynt familjestoj",
+      "balansakt mellan gladlynt familjestoj och slagkraftigt samhällsdrama"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01119012",
+    "expressions": [
+      "På en nivå",
+      "skräddarsydd för att ses"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01131007",
+    "expressions": [
+      "förtidsröstande",
+      "personligt förtidsröstande"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01134015",
+    "expressions": [
+      "tillskrivs äran",
+      "skuldberg",
+      "lokala ledningar"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01139016",
+    "expressions": [
+      "kapitalutgifter",
+      "drivkraften",
+      "främsta"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01145015",
+    "expressions": [
+      "kreativa chefer",
+      "bjuda på",
+      "paradens"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01148035",
+    "expressions": [
+      "varit framgångsrika",
+      "omvandlingar i regionen",
+      "Inte alla"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01149027",
+    "expressions": [
+      "smarttelefoner",
+      "långt färre",
+      "såg jag"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01150007",
+    "expressions": [
+      "bygga broar",
+      "göra gränsen",
+      "i någon mån"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01006081",
+    "expressions": [
+      "var den mest framgångsrika",
+      "regisserad av"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01009027",
+    "expressions": [
+      "årstidsbunden",
+      "regnperiod"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01025085",
+    "expressions": [
+      "historisk diskussion",
+      "tunga artilleripjäser",
+      "järnvägen till Flensburg"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01053015",
+    "expressions": [
+      "föremål för debatt",
+      "exakta året"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01056103",
+    "expressions": [
+      "ekonomiska och juridiska maskineri",
+      "statens ekonomiska och juridiska maskineri",
+      "lade grunden"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01060041",
+    "expressions": [
+      "kinesiska ambassadörer",
+      "aggressiva förhandlingar"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01065022",
+    "expressions": [
+      "Amarna-breven",
+      "1300-talet fvt",
+      "kungarna i Gezer"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01079057",
+    "expressions": [
+      "Tvångsdop",
+      "lagligen återgå"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01094066",
+    "expressions": [
+      "storleksmässigt kompakta",
+      "storleksminskade",
+      "American Motors"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01100047",
+    "expressions": [
+      "Kina besegrades",
+      "gick med på villkoren",
+      "Nankingfördraget"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01105057",
+    "expressions": [
+      "militären",
+      "i bruk",
+      "på 1980-talet"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01108036",
+    "expressions": [
+      "mental konflikt",
+      "offentlig person"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01109120",
+    "expressions": [
+      "Vid ett tillfälle",
+      "antyds det",
+      "agent under täckmantel"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01112060",
+    "expressions": [
+      "fick reda på",
+      "ägde upphovsrätten till"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01130099",
+    "expressions": [
+      "släppte till",
+      "återkomst till högform",
+      "ordentlig återkomst"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01135035",
+    "expressions": [
+      "huvudrollen",
+      "Laxfiske i Jemen",
+      "motspelare"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01135037",
+    "expressions": [
+      "huvudrollen",
+      "motspelare"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01140033",
+    "expressions": [
+      "ett rykte som",
+      "tog med sig",
+      "en liten skiva"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02007010",
+    "expressions": [
+      "internationella matcher",
+      "slagit rekord",
+      "DFB"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02017008",
+    "expressions": [
+      "tangentbordet",
+      "pekskärmsstrimman",
+      "förutsetts i rykten"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02027019",
+    "expressions": [
+      "Ryssland tillkännagav",
+      "ett inställande",
+      "i början av oktober"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02032022",
+    "expressions": [
+      "utrikeshandeln",
+      "i så dåligt skick",
+      "självbelåten elit"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02033113",
+    "expressions": [
+      "kassaflöden",
+      "fastighetsföretaget",
+      "tveksamma"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02038007",
+    "expressions": [
+      "famlar runt",
+      "fallfärdiga baracken",
+      "olycksbådande baracken"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n03008011",
+    "expressions": [
+      "ETA är på väg ut",
+      "franska kontingenten",
+      "den franska kontingenten"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04005003",
+    "expressions": [
+      "åldern inne",
+      "500 euro",
+      "31 december"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04006014",
+    "expressions": [
+      "eurozonens genomsnitt",
+      "förra året",
+      "den senaste siffran"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04006016",
+    "expressions": [
+      "genomsnittet för de länder",
+      "den enda valutan",
+      "per liter"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04007023",
+    "expressions": [
+      "gå ut på",
+      "beskattning"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n04008007",
+    "expressions": [
+      "LUISS University",
+      "ett möte",
+      "ägde rum"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n05006002",
+    "expressions": [
+      "krigsfilmer",
+      "cowboy och indianfilmer",
+      "denna värld"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02001069",
+    "expressions": [
+      "den festliga dedikationen",
+      "ägde rum",
+      "den 30 april"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02003037",
+    "expressions": [
+      "före detta",
+      "bomullsfabrik"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02004008",
+    "expressions": [
+      "före detta",
+      "klosterkyrkan",
+      "St. Petrus och Paulus"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02007008",
+    "expressions": [
+      "händelseföljden",
+      "tidpunkten",
+      "diskuterades energiskt"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w02007032",
+    "expressions": [
+      "april",
+      "presidenten",
+      "Istanbulkanalen"
+    ]
+  }
+]

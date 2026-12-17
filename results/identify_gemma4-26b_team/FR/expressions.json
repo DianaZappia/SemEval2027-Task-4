@@ -1,0 +1,570 @@
+[
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_11.conllu 31629_17",
+    "expressions": [
+      "La musique sacrée"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_0.conllu 116_1326",
+    "expressions": [
+      "l'élimination de la pauvreté"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_20",
+    "expressions": [
+      "animation touristique"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_20.conllu 57392_61",
+    "expressions": [
+      "mis fin à"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_73",
+    "expressions": [
+      "deuxième ligne"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_20.conllu 56607_5",
+    "expressions": [
+      "au monde"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_9.conllu 27251_6",
+    "expressions": [
+      "issus des familles nobles"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_16.conllu 45605_10",
+    "expressions": [
+      "ne garder que les simples bases"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_26.conllu 74803_182",
+    "expressions": [
+      "fait partie de"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 81481_18",
+    "expressions": [
+      "rails à gorge"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_1.conllu 208_506",
+    "expressions": [
+      "lignes budgétaires spécifiques"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_15.conllu 42853_200",
+    "expressions": [
+      "mercato estival"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00003_7.conllu 65331_128",
+    "expressions": [
+      "Manifestations culturelles"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_2.conllu 394_4330",
+    "expressions": [
+      "étape à franchir"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_23.conllu 65122_2",
+    "expressions": [
+      "militaire de carrière"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_25.conllu 72099_18",
+    "expressions": [
+      "pouvoir suprême"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_34.conllu 94917_4",
+    "expressions": [
+      "n'a lieu que"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_13.conllu 37985_5",
+    "expressions": [
+      "Le site internet"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_12.conllu 34792_6",
+    "expressions": [
+      "manipulation de cartes et de pièces"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_4.conllu 686_2739",
+    "expressions": [
+      "il faut être optimiste"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_21.conllu 58255_7",
+    "expressions": [
+      "abbé commendataire"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 93555_5",
+    "expressions": [
+      "les milieux aisés"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_15.conllu 43649_12",
+    "expressions": [
+      "promoteurs de la paix"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 89247_80",
+    "expressions": [
+      "système d'information"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00005_8.conllu 91_34",
+    "expressions": [
+      "poursuite judiciaire"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_302",
+    "expressions": [
+      "gagner du temps"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 88816_6",
+    "expressions": [
+      "chef-lieu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_13.conllu 36633_3",
+    "expressions": [
+      "Première République"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_6.conllu 17105_14",
+    "expressions": [
+      "est lancée"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_22.conllu 60958_6",
+    "expressions": [
+      "touché terre"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_9.conllu 1354_922",
+    "expressions": [
+      "un grand nombre d’"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 88816_4",
+    "expressions": [
+      "nom de personne"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_3.conllu 11051_4",
+    "expressions": [
+      "entre à l'Académie militaire"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_1",
+    "expressions": [
+      "étudiants universitaires scientifiques"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_22.conllu 61690_7",
+    "expressions": [
+      "un poste d'administrateur"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 66468_70",
+    "expressions": [
+      "article programme"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_4",
+    "expressions": [
+      "Pilote d'essai"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 80790_53",
+    "expressions": [
+      "voie rapide"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_2",
+    "expressions": [
+      "syndicat professionnel"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00001_8.conllu 520_53",
+    "expressions": [
+      "équipement de base"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_20.conllu 57392_64",
+    "expressions": [
+      "femmes de réconfort"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_2.conllu 6379_75",
+    "expressions": [
+      "régimes politiques"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_12.conllu 34913_19",
+    "expressions": [
+      "record personnel"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_13.conllu 37288_29",
+    "expressions": [
+      "réseau routier"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_29.conllu 80401_124",
+    "expressions": [
+      "de faible qualité"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_2.conllu 312_2839",
+    "expressions": [
+      "le caractère cancérigène"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 75516_2",
+    "expressions": [
+      "la peine de mort"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_5.conllu 14908_35",
+    "expressions": [
+      "le bon sauvage"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_0.conllu 116_1329",
+    "expressions": [
+      "programme contre la pauvreté"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_3",
+    "expressions": [
+      "chanteur d'opéra"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_9.conllu 27263_12",
+    "expressions": [
+      "des années 1930"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_9.conllu 24458_98",
+    "expressions": [
+      "relais de poste"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 24811_5",
+    "expressions": [
+      "tenter sa chance"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_30.conllu 83360_3",
+    "expressions": [
+      "culture générale"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 81481_16",
+    "expressions": [
+      "mises en service"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_2.conllu 6379_77",
+    "expressions": [
+      "La République dominicaine"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_28.conllu 79749_29",
+    "expressions": [
+      "courant continu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 22258_34",
+    "expressions": [
+      "Le point de vue"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_28.conllu 77922_106",
+    "expressions": [
+      "le mouvement antinucléaire"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_18",
+    "expressions": [
+      "jeu d'échecs"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 74568_7",
+    "expressions": [
+      "dispute son premier match"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_5",
+    "expressions": [
+      "bed and breakfast"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_2",
+    "expressions": [
+      "développer une réflexion"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_22.conllu 61869_6",
+    "expressions": [
+      "gravit les échelons"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_28.conllu 78296_3",
+    "expressions": [
+      "centre de formation"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_16",
+    "expressions": [
+      "la culture populaire"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_15.conllu 41798_7",
+    "expressions": []
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_10.conllu 28464_7",
+    "expressions": [
+      "carrière de comédienne"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_3",
+    "expressions": [
+      "Première Guerre mondiale"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_11.conllu 33369_5",
+    "expressions": [
+      "la 1ʳᵉ ligue"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_22.conllu 63213_118",
+    "expressions": [
+      "artillerie lourde"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_9.conllu 27555_204",
+    "expressions": [
+      "a lieu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_26.conllu 73068_7",
+    "expressions": [
+      "de type polycopié"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_6.conllu 18721_7",
+    "expressions": [
+      "prend part à"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_9.conllu 25256_4",
+    "expressions": [
+      "mis en service"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_7.conllu 21353_81",
+    "expressions": [
+      "les classes populaires"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_17",
+    "expressions": [
+      "série d'animation"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_26.conllu 73145_4",
+    "expressions": [
+      "rétention d'information"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_300",
+    "expressions": [
+      "s’en rejettent la responsabilité"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_16.conllu 45141_2",
+    "expressions": [
+      "un récit portant sur"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 24669_142",
+    "expressions": [
+      "envoyé ses hommes à l'abattoir"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_28.conllu 78296_4",
+    "expressions": [
+      "équipe réserve"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_16.conllu 45141_3",
+    "expressions": [
+      "mises au jour"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_0.conllu 1754_6",
+    "expressions": [
+      "s'est fait connaître"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 92692_92",
+    "expressions": [
+      "il y a"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_31.conllu 86546_160",
+    "expressions": [
+      "faculté de droit"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_12.conllu 1711_392",
+    "expressions": [
+      "centre de gravité"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_7",
+    "expressions": [
+      "un cycle universitaire"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_74",
+    "expressions": [
+      "une demie-heure"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_6",
+    "expressions": [
+      "siège social"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 82994_12",
+    "expressions": [
+      "rôles secondaires"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_27.conllu 75087_112",
+    "expressions": [
+      "de façon continue"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_32.conllu 89044_64",
+    "expressions": [
+      "le grand public"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_13.conllu 38384_2",
+    "expressions": [
+      "Structure protéique"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_20.conllu 57615_4",
+    "expressions": [
+      "producteur de films"
+    ]
+  }
+]

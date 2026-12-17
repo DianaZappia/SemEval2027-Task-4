@@ -1,0 +1,1412 @@
+[
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9817",
+    "expressions": [
+      "cea din urmă",
+      "În cea din urmă",
+      "în cea din urmă",
+      "În cea din urmă opintire",
+      "mana-i grea",
+      "Și-a nfipt în coama",
+      "coama mana-i grea",
+      "nfipt în coama",
+      "grea"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-4927",
+    "expressions": [
+      "moment de vârf",
+      "de vârf",
+      "viața politică",
+      "de colaborare cu fosta securitate",
+      "distinsa doamnă",
+      "fosta securitate",
+      "într-un anonimat"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2728",
+    "expressions": [
+      "comunicatul de presă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2928",
+    "expressions": [
+      "capacitate de bază",
+      "Industria 4.0",
+      "analiza datelor",
+      "Data&Analytics"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6013",
+    "expressions": [
+      "scena politică",
+      "pe scena politică",
+      "repusă în drepturi",
+      "Constituția din 1923",
+      "PNL",
+      "După Armistițiu"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10995",
+    "expressions": [
+      "punct de vedere",
+      "din acest punct de vedere",
+      "România din acest punct de vedere",
+      "economii europene",
+      "cele mai importate",
+      "nu putea să nu resimtă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6459",
+    "expressions": [
+      "nivelul de trai",
+      "nivelul lor de trai",
+      "statutul social",
+      "nou-sosiți",
+      "țările europene"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-425",
+    "expressions": [
+      "bandă desenată",
+      "povestire tip bandă desenată",
+      "antologie de bloguri",
+      "Editura Pantheon"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-4051",
+    "expressions": [
+      "Colegiului Director",
+      "au în vedere",
+      "se au în vedere",
+      "în vedere",
+      "în data de",
+      "președintele Traian Băsescu",
+      "19 august",
+      "înaintea"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3584",
+    "expressions": [
+      "Uniunea Europeană",
+      "conștiința europeană",
+      "Zilei Europei",
+      "idealuri comune",
+      "spațiu coerent"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3488",
+    "expressions": [
+      "de seamă",
+      "personalitățile de seamă",
+      "de dicolo de ocean",
+      "dicolo de ocean",
+      "cca"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2793",
+    "expressions": [
+      "în măsură",
+      "în măsură să",
+      "în acest moment",
+      "o scurtă informare",
+      "scurtă informare",
+      "să vă prezint"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4188",
+    "expressions": [
+      "bunului simț",
+      "ia fața",
+      "să ia fața",
+      "minți modeste",
+      "modeste, compensate"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4358",
+    "expressions": [
+      "prim-ministru"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2737",
+    "expressions": [
+      "devotamentul fără margini",
+      "fără margini",
+      "neînvins respect",
+      "respect către lege",
+      "noua mea patrie",
+      "exemplul alor mei"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8606",
+    "expressions": [
+      "descărcări electrice",
+      "intensificări ale vântului",
+      "data de 11 august",
+      "data de"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9790",
+    "expressions": [
+      "în lung convoi",
+      "lung convoi",
+      "în stânci tăiate",
+      "pe urmă lui",
+      "pe urmă",
+      "pasul liniștit",
+      "clopoțeii lin"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6137",
+    "expressions": [
+      "Vor avea loc",
+      "vor avea loc",
+      "avea loc",
+      "Uniunea Europeană",
+      "vreme de 2 ani",
+      "vreme de"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8741",
+    "expressions": [
+      "purtătorul de cuvânt",
+      "Premierul",
+      "premierul",
+      "parte a presei",
+      "o parte a presei",
+      "Guvernului",
+      "Victor Ponta"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-893",
+    "expressions": [
+      "frontiera de est",
+      "spațiu de stabilitate",
+      "interesul nostru legitim"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3368",
+    "expressions": [
+      "conștiinței de sine",
+      "limpezitor al conștiinței de sine",
+      "pandantul în proză",
+      "limpezitor al conștiinței",
+      "este pandantul",
+      "în proză",
+      "al românilor",
+      "alt Mihai"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3618",
+    "expressions": [
+      "națiune de sine stătătoare",
+      "de sine stătătoare",
+      "suntem independenți"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6124",
+    "expressions": [
+      "opinia publică",
+      "gradul de popularitate",
+      "gradul de popularitate al UE",
+      "UE",
+      "acum 10 ani"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2778",
+    "expressions": [
+      "bursa de mărfuri",
+      "vânzarea la bursa de mărfuri",
+      "preț de fier vechi",
+      "valoarea reală"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.21.folia.xml DCN-corola-3293",
+    "expressions": [
+      "Data limită",
+      "Data limită de afișare a rezultatelor",
+      "Sesiunea IULIE",
+      "afișare a rezultatelor",
+      "rezultatelor"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4683",
+    "expressions": [
+      "schimbat fața României",
+      "fața României",
+      "buni de schimbat",
+      "politicieni proaspeți",
+      "echipa nouă",
+      "echipa nouă fabuloasă",
+      "oameni noi"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2387",
+    "expressions": [
+      "supremației legii",
+      "separației puterilor în stat",
+      "separației puterilor",
+      "toată lumea",
+      "este evident",
+      "inițaitive"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4359",
+    "expressions": [
+      "prim-ministru",
+      "șef al Guvernului",
+      "domnul Băsescu",
+      "actualul șef",
+      "o să fie"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1622",
+    "expressions": [
+      "va avea loc",
+      "caracter strict privat",
+      "ceremonia religioasă",
+      "ora 15,30",
+      "Noua Catedrală"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8403",
+    "expressions": [
+      "cetățean de onoare",
+      "parlamentul regional",
+      "land federal",
+      "Berliner Morgenpost"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3084",
+    "expressions": [
+      "cadrele didactice",
+      "învățământul preuniversitar",
+      "cadrelor didactice",
+      "limba română",
+      "limba română minorităților naționale",
+      "Proiectului strategic",
+      "mediul etnic"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6137",
+    "expressions": [
+      "Vor avea loc",
+      "vor avea loc",
+      "avea loc",
+      "Uniunea Europeană",
+      "vreme de 2 ani",
+      "vreme de"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4333",
+    "expressions": [
+      "ministru de Externe",
+      "fost ministru de Externe",
+      "prezidențiabilul partidului",
+      "consilier prezidențial",
+      "La finele",
+      "finele Congresului",
+      "finele Congresului PMP"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-522",
+    "expressions": [
+      "teatru de repertoriu",
+      "școală de excelență",
+      "trupă de actori",
+      "actori permanenți",
+      "scene internaționale"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6206",
+    "expressions": [
+      "opinia publică",
+      "Rusia utilizează",
+      "mijloacele pentru"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8348",
+    "expressions": [
+      "adus aminte",
+      "să le folosească",
+      "să le folosească în altă parte",
+      "în altă parte",
+      "ar avea nevoie",
+      "în oraș"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2777",
+    "expressions": [
+      "grupului infracțional organizat",
+      "Primul nivel al grupului infracțional organizat",
+      "conducerea executivă",
+      "directorul general",
+      "directorul Operațiuni Dezvoltare",
+      "managerul juridic"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3920",
+    "expressions": [
+      "comunicat de presă",
+      "de presă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6853",
+    "expressions": [
+      "a avut loc",
+      "AFI Palace Cotroceni",
+      "publisherul volumului"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5720",
+    "expressions": [
+      "extremă dreapta",
+      "de extremă dreapta",
+      "formațiune de extremă dreapta",
+      "The New York Times",
+      "anul trecut"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10845",
+    "expressions": [
+      "disponibilitatea de cash-flow",
+      "La nivel declarativ",
+      "la nivel declarativ",
+      "cash-flow",
+      "este disponibilitatea",
+      "autoritățile",
+      "foarte importantă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6065",
+    "expressions": [
+      "datorie de onoare",
+      "investiția în cultură",
+      "în cultură"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4570",
+    "expressions": [
+      "Asociației „Astra Română” pentru Banat-Porțile de Fier și Românii de Pretutindeni",
+      "Românii de Pretutindeni",
+      "lider al Asociației",
+      "atrage atenția",
+      "n-aveau aprobare",
+      "lider al",
+      "întindă mesele",
+      "pe iarbă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-10235",
+    "expressions": [
+      "Conferința de presă",
+      "s-a terminat",
+      "în 15 minute",
+      "interferând cu declarațiile"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1584",
+    "expressions": [
+      "Bisericii Ortodoxe",
+      "viața Bisericii Ortodoxe",
+      "teoria pierderii unității Bisericii",
+      "teoria pierderii unității",
+      "pierderii unității",
+      "viața Bisericii",
+      "rugăciunea în comun"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2792",
+    "expressions": [
+      "bărbat de succes",
+      "femeie lider",
+      "depună un efort",
+      "mai rapidă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6130",
+    "expressions": [
+      "politica externă",
+      "se reinventeze",
+      "trebuie să se reinventeze",
+      "destul de",
+      "destul de sumbru",
+      "României"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1697",
+    "expressions": [
+      "armele de foc",
+      "așa-zisul intermediar",
+      "intermediar",
+      "spre vânzare",
+      "material",
+      "persoane care"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4707",
+    "expressions": [
+      "schimbat fața României",
+      "fața României",
+      "buni de schimbat",
+      "politicieni proaspeți",
+      "echipa nouă",
+      "echipa nouă fabuloasă",
+      "oameni noi"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5657",
+    "expressions": [
+      "purtătorul de cuvânt",
+      "Marea Britanie",
+      "Uniunii Europene"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4609",
+    "expressions": [
+      "presiuni politice",
+      "s-a pus problema",
+      "presiuni",
+      "pus problema"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2593",
+    "expressions": [
+      "nevoilor de bază",
+      "atracții erotice",
+      "nevoia de siguranță",
+      "împlinirea nevoilor",
+      "deschiderea sufletului",
+      "Iubirea adevărată"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3052",
+    "expressions": [
+      "Uniunii Europene",
+      "Zona balcanică",
+      "țări membre",
+      "învăluire rusă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml BsE-corola-6762",
+    "expressions": [
+      "deschis focul",
+      "a deschis focul",
+      "militarismul japonez",
+      "18 septembrie",
+      "incidentul „18 septembrie",
+      "anul 1931",
+      "prima țară",
+      "Orient"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1802",
+    "expressions": [
+      "treceri de pietoni",
+      "pistolul-laser radar",
+      "ambuteiaje nedirijate",
+      "porțiuni drepte"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4361",
+    "expressions": [
+      "din punctul ăsta de vedere",
+      "punctul de vedere",
+      "celor zece ani",
+      "continuarea celor zece ani",
+      "zece ani",
+      "toată trupa",
+      "s-au limpezit"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-2186",
+    "expressions": [
+      "sistemul public",
+      "în sistemul public",
+      "să facă asta",
+      "pot să facă",
+      "în anul"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml BsE-corola-6791",
+    "expressions": [
+      "vocația democratică",
+      "partidelor istorice",
+      "Occidentul",
+      "era foarte neîncrezător"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4210",
+    "expressions": [
+      "revenirea la normalitate",
+      "literaturii române",
+      "în mod hotărâtor",
+      "atrage atenția",
+      "semn bun",
+      "generații literare"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-4674",
+    "expressions": [
+      "dreptul la educație",
+      "limba maternă",
+      "Academia Română",
+      "Institutul de Economie Mondială"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2468",
+    "expressions": [
+      "Înaltei Curți de Casație și Justiție",
+      "arestare preventivă",
+      "data de",
+      "la data de"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8460",
+    "expressions": [
+      "SFERTURI DE FINALĂ",
+      "sferturi de finală",
+      "în SFERTURI DE FINALĂ",
+      "MARIA SHARAPOVA"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.30.folia.xml DCN-corola-9006",
+    "expressions": [
+      "descărcări electrice",
+      "aspect de vijelie",
+      "cu aspect de vijelie",
+      "în aceste regiuni",
+      "intensificări ale vântului",
+      "se vor semnala"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.27.folia.xml DCN-corola-7278",
+    "expressions": [
+      "purtător de cuvânt",
+      "purtător de cuvânt al PDL",
+      "critică dur"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-68",
+    "expressions": [
+      "pe măsură",
+      "lansare cinematografică",
+      "eveniment pentru publicul",
+      "real eveniment",
+      "demnă de",
+      "lansarea filmului",
+      "Animale fantastice și unde le poți găsi"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3113",
+    "expressions": [
+      "lider regional",
+      "a pus la punct",
+      "pus la punct",
+      "agenție dedicată",
+      "investițiilor poloneze"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3242",
+    "expressions": [
+      "jocuri olimpice",
+      "tenis de masă",
+      "caiac-canoe"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4073",
+    "expressions": [
+      "este de părere",
+      "nu există",
+      "Analistul Bogdan Chirieac",
+      "război",
+      "război între",
+      "Traian Băsescu"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-19",
+    "expressions": [
+      "mass media",
+      "numit mass media",
+      "monstrul numit mass media"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4307",
+    "expressions": [
+      "Corpului de Control",
+      "Corpului de Control al guvernului",
+      "persoanele fizice",
+      "sumă totală",
+      "în sumă totală"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.28.folia.xml DCN-corola-8051",
+    "expressions": [
+      "în cazul de față",
+      "mai înțelept să previi decât să vindeci",
+      "să previi",
+      "împieta asupra",
+      "să vindeci",
+      "să corectezi un abuz",
+      "un abuz",
+      "activității unor jurnaliști"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6056",
+    "expressions": [
+      "închisoare pe viață",
+      "pe viață",
+      "lideri ai partidului",
+      "pedepse grele",
+      "au fost condamnați",
+      "au primit"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1671",
+    "expressions": [
+      "arme de foc",
+      "traficanții de arme",
+      "realizeze un documentar",
+      "să realizeze un documentar",
+      "persoane dispuse"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8654",
+    "expressions": [
+      "Mării Marmara",
+      "capătul de sud",
+      "Închisoarea celor Șapte Turnuri",
+      "Yedicule temniță",
+      "Șapte Turnuri",
+      "Temnița Yedicule",
+      "ultimele zile"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2905",
+    "expressions": [
+      "de lungă durată",
+      "lua o turnură",
+      "Se consideră că",
+      "divergențele acute"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9975",
+    "expressions": [
+      "disprețul rece",
+      "Al vieții duse",
+      "vieții duse",
+      "adio lumii",
+      "de multe lucruri triste",
+      "Al sufletului",
+      "Al gândului",
+      "Al gândului din urmă",
+      "de-a ei tăcere",
+      "când vară trece"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3792",
+    "expressions": [
+      "bun simț",
+      "cămin al lui",
+      "construiască un cămin",
+      "să-și construiască",
+      "un băiat liniștit"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1793",
+    "expressions": [
+      "evul mediu",
+      "ca în evul mediu",
+      "uniformă-ștoc",
+      "uniformă-ștoc de vară",
+      "în uniformă",
+      "de vară",
+      "ca afară"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5511",
+    "expressions": [
+      "ia în calcul",
+      "forțe terestre"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4190",
+    "expressions": [
+      "funcția supremă",
+      "funcția supremă în stat",
+      "membru fondator",
+      "Mișcarea Populară",
+      "Fundației Mișcarea Populară"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3655",
+    "expressions": [
+      "ministrul de externe",
+      "sfârșitul capitalismului",
+      "începutul comunitarianismului"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5321",
+    "expressions": [
+      "Directorul General pentru România",
+      "Directorul General",
+      "România",
+      "NIS Petrol",
+      "al NIS Petrol"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnouvb35.folia.xml DCN-corola-11424",
+    "expressions": [
+      "cod portocaliu",
+      "cod portocaliu de caniculă",
+      "Avertizarea cod portocaliu",
+      "avertizarea cod portocaliu",
+      "de caniculă",
+      "caniculă",
+      "județele Mehedinți"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2886",
+    "expressions": [
+      "arme de foc",
+      "infracționalitatea cu arme de foc",
+      "state dezvoltate",
+      "urmarea în SUA",
+      "în SUA"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4605",
+    "expressions": [
+      "abuz în serviciu",
+      "contracte de consultanță juridică",
+      "consultanță juridică",
+      "cabinetul de avocatură"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10292",
+    "expressions": [
+      "Scrisoarea deschisă",
+      "fostul ministru",
+      "deschisă trimista",
+      "post scriptum",
+      "doamna Kovesi"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6016",
+    "expressions": [
+      "ia calea exilului",
+      "ia calea",
+      "calea exilului",
+      "să ia",
+      "au fost forțați"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10923",
+    "expressions": [
+      "lipsa aerului condiționat",
+      "aerului condiționat",
+      "În acest timp",
+      "căldura"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-1870",
+    "expressions": [
+      "Prim Ministru",
+      "mai vechi culturi",
+      "mai grav",
+      "vechi culturi",
+      "mult mai grav",
+      "este cazul",
+      "în Europa"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4106",
+    "expressions": [
+      "ministrul de stat",
+      "ministrul britanic de stat",
+      "ministrul de stat pentru Europa",
+      "ministrul britanic",
+      "ministrul pentru Europa"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4108",
+    "expressions": [
+      "Director Executiv",
+      "Director Executiv al Camerei de Comerț",
+      "Camerei de Comerț și Industrie",
+      "Comerț și Industrie",
+      "Camerei de Comerț",
+      "din Londra"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-3978",
+    "expressions": [
+      "Vom trăi și vom vedea",
+      "vom trăi și vom vedea",
+      "și vom vedea",
+      "vom vedea",
+      "vom trăi"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-10150",
+    "expressions": [
+      "infracțiuni contra umanității",
+      "contra umanității",
+      "în judecată",
+      "Institutul de Investigare a Crimelor Comunismului și Memoria Exilului Românesc",
+      "trimis în judecată",
+      "având ca obiect"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5525",
+    "expressions": [
+      "fără precedent",
+      "pe bilet",
+      "banii pe bilet",
+      "au cerut înapoi",
+      "mărturie stă",
+      "cerut înapoi",
+      "înregistrarea unui număr",
+      "au părăsit sala"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10368",
+    "expressions": [
+      "carte de vizită",
+      "ce gândire",
+      "ce am făcut"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-92",
+    "expressions": [
+      "face tot posibilul",
+      "tot posibilul",
+      "crudul adevăr",
+      "actor diplomat",
+      "Clair Bayfield",
+      "managerul"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4111",
+    "expressions": [
+      "statul britanic",
+      "situație economică-financiară",
+      "criza economică",
+      "pieței muncii"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5803",
+    "expressions": [
+      "așezaminte culturale",
+      "așezaminte culturale de excepție",
+      "de excepție",
+      "Vasile Pârvan",
+      "Nicolae Iorga"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4654",
+    "expressions": [
+      "Comisia Europeană",
+      "Înaltul Comisar",
+      "Înaltul Comisar OSCE pentru Minorități Naționale",
+      "Minorități Naționale"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2567",
+    "expressions": [
+      "bugetul de stat",
+      "licențele de utilizare",
+      "spectrului de frecvențe radio",
+      "contravaloarea amenzilor contravenționale",
+      "obligațiile de acoperire",
+      "contravaloarea amenzilor",
+      "comunicații electronice"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-11219",
+    "expressions": [
+      "nașii de cununie",
+      "pună capăt",
+      "să pună capăt",
+      "au decis",
+      "căsătoriei",
+      "Elenei Băsescu"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.31.folia.xml DCN-corola-9523",
+    "expressions": [
+      "președinte de stânga",
+      "de stânga",
+      "rezultat cât mai bun",
+      "cât mai bun",
+      "să obținem un rezultat",
+      "nu ne putem permite",
+      "la alegeri",
+      "să lăsăm țara"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10319",
+    "expressions": [
+      "limba și literatura maternă",
+      "proba la limba și literatura maternă",
+      "limba maternă",
+      "literatura maternă",
+      "Pe 26 august",
+      "26 august"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8488",
+    "expressions": [
+      "Sferturi de finală",
+      "sferturi de finală",
+      "SFERTURI DE FINALĂ",
+      "MARIA SHARAPOVA",
+      "SIMONA HALEP"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6988",
+    "expressions": [
+      "cotă de piață",
+      "cotă de piață medie",
+      "rating mediu",
+      "la nivel urban",
+      "nivel urban",
+      "finalele de ieri"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6286",
+    "expressions": [
+      "facem față",
+      "să facem față",
+      "recesiuni economice",
+      "vom putea",
+      "noi europenii",
+      "europenii"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-1299",
+    "expressions": [
+      "descărcări electrice",
+      "ploi slabe",
+      "săptămâni de prognoză",
+      "ale celor două săptămâni",
+      "în celelalte zile",
+      "în intervalele"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10719",
+    "expressions": [
+      "centru-stânga",
+      "reprezentant al centru-stânga",
+      "reprezentant al",
+      "reprezentanții domnului Băsescu"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8760",
+    "expressions": [
+      "purtătorul de cuvânt",
+      "Sâmbătă dimineață",
+      "vineri seară"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9876",
+    "expressions": [
+      "prima întâlnire",
+      "ca-n prima întâlnire",
+      "s-au cunoscut",
+      "așteptării clocotire",
+      "cea de neștiut",
+      "sufletu-i"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3790",
+    "expressions": [
+      "Președinte și Director General",
+      "Director General",
+      "Președinte"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.21.folia.xml DCN-corola-3538",
+    "expressions": [
+      "Cod Galben",
+      "Alerta meteo de Cod Galben",
+      "Alerta meteo",
+      "Cod de caniculă",
+      "caniculă",
+      "de caniculă",
+      "miercuri și joi"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3074",
+    "expressions": [
+      "drumul respectării drepturilor minorităților naționale",
+      "drepturilor minorităților naționale",
+      "minorităților naționale",
+      "drepturilor minorităților"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3210",
+    "expressions": [
+      "oază de ortodoxie",
+      "locașuri de închinare",
+      "arborele neamului",
+      "arborele neamului românesc",
+      "Sfintele Femei Mironosițe",
+      "Sfântul Mucenic Pantelimon",
+      "Sfinții Arhangheli Mihail și Gavriil"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5683",
+    "expressions": [
+      "starea durabilă de pace",
+      "starea de pace",
+      "libera circulație",
+      "libera circulație a oamenilor",
+      "dezvoltare economică",
+      "încălzirea globală",
+      "proiectului european",
+      "adevăratele teme"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4636",
+    "expressions": [
+      "cursurilor de limbă maternă",
+      "limbă maternă",
+      "Șerbia de Nord-Est",
+      "privind introducerea cursurilor de limbă maternă",
+      "Determinarea practicilor educaționale",
+      "mai multe etape",
+      "practicilor educaționale",
+      "mai mulți actori",
+      "actori implicați"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4436",
+    "expressions": [
+      "Certificatul de naștere"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2852",
+    "expressions": [
+      "arme de foc",
+      "milioane de",
+      "sfârșitul anului",
+      "condiții",
+      "autoritățile germane"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-181",
+    "expressions": [
+      "de anvergură internațională",
+      "festival de anvergură",
+      "deosebit de important",
+      "pentru mine"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.30.folia.xml DCN-corola-9056",
+    "expressions": [
+      "de această părere",
+      "de părere",
+      "sunt de părere"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-5151",
+    "expressions": [
+      "domnia legii",
+      "comisarul european pentru Extindere",
+      "comisarul european",
+      "administrație publică",
+      "crimă organizată",
+      "drepturi fundamentale"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5504",
+    "expressions": [
+      "ia în calcul",
+      "forțe terestre"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2567",
+    "expressions": [
+      "bugetul de stat",
+      "licențele de utilizare",
+      "spectrului de frecvențe radio",
+      "contravaloarea amenzilor contravenționale",
+      "obligațiile de acoperire",
+      "contravaloarea amenzilor",
+      "comunicații electronice"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3146",
+    "expressions": [
+      "Limba română de predare",
+      "Departamentului Învățământ și Știință",
+      "Administrației Regionale de Stat",
+      "anul de învățământ",
+      "școli mixte"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-635",
+    "expressions": [
+      "Europa de Est",
+      "Un secol de istorie",
+      "marilor familii",
+      "a marilor familii",
+      "destinelor europene",
+      "o memorie regăsită"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.28.folia.xml DCN-corola-8107",
+    "expressions": [
+      "Omul de afaceri",
+      "omul de afaceri",
+      "joi dimineață",
+      "scurtă conversație",
+      "blogul său",
+      "pe blogul său",
+      "jurnalistului Cătălin Tolontan"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2947",
+    "expressions": [
+      "aer condiționat",
+      "plase contra țânțarilor",
+      "Plase contra",
+      "în camera"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-1837",
+    "expressions": [
+      "pun mâinile la spate",
+      "mâinile la spate",
+      "să-i încătușezi",
+      "trebuie să",
+      "ca în filme"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-1000",
+    "expressions": [
+      "redactor șef",
+      "fotograf de natură",
+      "politici de protecția mediului",
+      "protecția mediului",
+      "revistei Național Geographic",
+      "Companiei Konica Minolta"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5704",
+    "expressions": [
+      "mass-media",
+      "mari părți",
+      "este exploatată",
+      "corul unor mari părți",
+      "însoțiți de corul",
+      "ca întotdeauna",
+      "asmut cetățenii"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10588",
+    "expressions": [
+      "Partidului Mișcarea Populară",
+      "Mișcarea Populară",
+      "să sancționeze",
+      "o astfel de exprimare",
+      "să limiteze",
+      "lucruri neadevărate",
+      "s-au spus"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10727",
+    "expressions": [
+      "visul cu ochii",
+      "văzut visul cu ochii",
+      "a văzut visul cu ochii",
+      "cu ochii",
+      "conducerii Alianței Creștin Liberale",
+      "Alianței Creștin Liberale",
+      "conducerii Alianței",
+      "electoratul bucureștean",
+      "Vasile Blaga"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5546",
+    "expressions": [
+      "imagine de efigie",
+      "a luat calea politicii",
+      "a luat calea",
+      "efigie a Revoluției",
+      "calea politicii",
+      "democrației în România",
+      "țara natală",
+      "instaurarea democrației"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3616",
+    "expressions": [
+      "Ziua Independenței de stat",
+      "Ziua Independenței",
+      "Independenței de stat",
+      "de stat",
+      "la data de",
+      "data de 9 Mai",
+      "recunoștință că"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3510",
+    "expressions": [
+      "micii omuleți verzi",
+      "omuleți verzi",
+      "micii omuleți"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5341",
+    "expressions": [
+      "alimentația publică",
+      "lucrătorii sezonieri",
+      "sistemului de taxare"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6947",
+    "expressions": [
+      "cod galben",
+      "avertizare cod galben",
+      "instabilitate atmosferică"
+    ]
+  }
+]

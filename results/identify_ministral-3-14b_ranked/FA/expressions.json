@@ -1,0 +1,784 @@
+[
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s2",
+    "expressions": [
+      "واشنگتن",
+      "خبرگزاری جمهوری اسلامی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s3",
+    "expressions": [
+      "ستاره‌شناسان",
+      "سیاره خارج از منظومه شمسی",
+      "دیده باشند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s17",
+    "expressions": [
+      "استفاده از",
+      "بیماران مبتلا به آسم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s28",
+    "expressions": [
+      "پدرش کارگر راه‌آهن بود",
+      "تأمین معاش زندگی",
+      "سخت"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s30",
+    "expressions": [
+      "در دانشگاه چارلز پراگ",
+      "به تحصیل در رشته هنرهای زیبا"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s51",
+    "expressions": [
+      "قدرت خیره‌کننده",
+      "مهارت فنی",
+      "کارهای ساده"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s57",
+    "expressions": [
+      "فیلمنامه کوتاه",
+      "وسوسه نسرین صالحی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s61",
+    "expressions": [
+      "پا شو",
+      "شو"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s63",
+    "expressions": [
+      "مدرسه‌ات دیر شد",
+      "پا شو",
+      "مدرسه‌ات"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s87",
+    "expressions": [
+      "دلم می‌شه",
+      "دلم داره",
+      "یه جوری می‌شه"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s99",
+    "expressions": [
+      "دندانهای کرم‌خورده",
+      "نازش نمایان",
+      "می‌خندد و دندانهای"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s123",
+    "expressions": [
+      "یک مغازه",
+      "او را متوقف کند",
+      "متوقف می‌کند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s141",
+    "expressions": [
+      "ردیف میانی نیمکت‌ها",
+      "اولی",
+      "منم هستم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s171",
+    "expressions": [
+      "سکوت بر کلاس",
+      "حاکم می‌شود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s175",
+    "expressions": [
+      "معلم بچه‌ها",
+      "زیر نگاه",
+      "نگاه می‌گذراند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s195",
+    "expressions": [
+      "جای می‌دهد",
+      "به بچه‌ها می‌نگرد",
+      "در نیمکت"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s209",
+    "expressions": [
+      "دهانش افتاده است",
+      "آب افتاده است",
+      "افتاده است"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s210",
+    "expressions": [
+      "با دست",
+      "با سری",
+      "گوشه زرورق"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s211",
+    "expressions": [
+      "صدای او را نگران می‌کند",
+      "صدای او نگران می‌کند",
+      "صدای او را نگران کند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s256",
+    "expressions": [
+      "به نرده",
+      "راهشان جدا می‌شود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s270",
+    "expressions": [
+      "دور می‌شود",
+      "دختربچه دور می‌شود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s285",
+    "expressions": [
+      "چشم می‌بندد",
+      "حضور را در ذهن مجسم می‌کند",
+      "بهتر ببیند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s296",
+    "expressions": [
+      "مادر سفره را میان تخت پهن کرده است",
+      "مادر سفره",
+      "میان تخت"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s313",
+    "expressions": [
+      "مادر",
+      "آبلیمو"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s328",
+    "expressions": [
+      "مادر آبلیمو",
+      "به یک دست",
+      "رادیو در دست دیگر"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s329",
+    "expressions": [
+      "رادیو کنار تخت",
+      "شیشه آبلیمو",
+      "در سفره"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s340",
+    "expressions": [
+      "پدر متوجه می‌شود",
+      "نگاه مادر",
+      "به احمد می‌نگرد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s350",
+    "expressions": [
+      "شانه دست",
+      "با شانه",
+      "دست پس"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s362",
+    "expressions": [
+      "لب خنده",
+      "نازش نمایان"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s363",
+    "expressions": [
+      "پدر لحظه‌ای",
+      "صدای مادر",
+      "متوجه احمد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s375",
+    "expressions": [
+      "] مکث دلمو خون نکن [",
+      "دم غروبی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s385",
+    "expressions": [
+      "لحظه‌ای همگی",
+      "متوجه مریم",
+      "همگی متوجه"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s399",
+    "expressions": [
+      "دست پدر"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s437",
+    "expressions": [
+      "واقعا",
+      "جاهایی بزرگترین",
+      "جرائم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s445",
+    "expressions": [
+      "می‌بیند می‌زند",
+      "بچه تا این‌ها",
+      "می‌بیند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s454",
+    "expressions": [
+      "منابع تحقیقات دانشگاهی",
+      "نظریات جامعه‌شناسی",
+      "منابع تحقیقات آکادمیک"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s469",
+    "expressions": [
+      "چون این سؤالی است که خودم نشستم",
+      "راهکاری در برنامه",
+      "ببینم یا نه"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s481",
+    "expressions": [
+      "دلم می‌خواست",
+      "ما آمدیم",
+      "گفتیم آقا"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s498",
+    "expressions": [
+      "اما دیشب",
+      "برنامه شما را",
+      "منصرف شدم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s499",
+    "expressions": [
+      "خوب است",
+      "یکی هم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s531",
+    "expressions": [
+      "تیتراژ پایانی",
+      "نوازنده نوجوان",
+      "غده دارد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s552",
+    "expressions": [
+      "آیا ممکن بود این‌ها **ورزشکار باشند",
+      "مثلا",
+      "ممکن بود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s604",
+    "expressions": [
+      "تصویربرداری",
+      "مونتاژ",
+      "دو بخش می‌کنم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s608",
+    "expressions": [
+      "به جرات"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s621",
+    "expressions": [
+      "صاحب‌نظران معتقدند",
+      "تحقیق اجتماعی",
+      "شرط موفق"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s644",
+    "expressions": [
+      "خط قرمز",
+      "لازمه",
+      "قانونمندش کنند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s650",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s708",
+    "expressions": [
+      "معطوف به تجربه",
+      "بخش از تحقیقات",
+      "پخش مذهبی از شبکه‌های جدید تلویزیون"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s759",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s764",
+    "expressions": [
+      "درگیر آن آدمها",
+      "آن آدمها",
+      "می‌گیرند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s766",
+    "expressions": [
+      "درگیری شد",
+      "کمتر شد",
+      "شد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s775",
+    "expressions": [
+      "دوره قهرمان‌بازی",
+      "گذشته"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s783",
+    "expressions": [
+      "در پنجاه سال",
+      "یک مورد این جوری",
+      "خاص است"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s831",
+    "expressions": [
+      "چون",
+      "جوانهای ما"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s849",
+    "expressions": [
+      "سریال داشتیم",
+      "این جوری داشتیم",
+      "داشتیم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s911",
+    "expressions": [
+      "رایس این جمع فرهنگی",
+      "تصور این حالت",
+      "خیلی مشکل است"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s921",
+    "expressions": [
+      "برعکس شد",
+      "اتفاقا"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s957",
+    "expressions": [
+      "قانون نوشته‌شده",
+      "سازمان صداوسیما",
+      "سراغ این موضوع"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s964",
+    "expressions": [
+      "پول حسابی",
+      "محله‌ای فقیرنشین"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s978",
+    "expressions": [
+      "برعکس شد",
+      "قسمت چهارم",
+      "شد برعکس"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s981",
+    "expressions": [
+      "یک نفر می‌رود خواستگاری",
+      "هفت‌تیر می‌کشد",
+      "می‌کشد و یکی را"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s989",
+    "expressions": [
+      "آن فضای **گزندگی",
+      "قابل **پیش‌بینی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1023",
+    "expressions": [
+      "تماشاگر راضی‌تر بود",
+      "به هم می‌رسند",
+      "اتفاقا دیده بود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1029",
+    "expressions": [
+      "سریال‌های دیگر",
+      "این جوری",
+      "حالا"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1038",
+    "expressions": [
+      "ببینید ما",
+      "قسمتی داشتیم",
+      "خوش‌فرجام بود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1043",
+    "expressions": [
+      "در آن مورد",
+      "لازم بود",
+      "قصه خوش‌فرجام"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1051",
+    "expressions": [
+      "اتفاقا",
+      "خوب است",
+      "سؤال است"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1057",
+    "expressions": [
+      "در دادگاه",
+      "از هم جدا می‌شوند",
+      "زن و شوهری هستند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1069",
+    "expressions": [
+      "متوجه هستید"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1091",
+    "expressions": [
+      "حالا چیزی اصلا",
+      "نبوده"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1100",
+    "expressions": [
+      "با این شرایط",
+      "باید استحاله",
+      "در دلش پیش بیاید"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1114",
+    "expressions": [
+      "نفرتی بین",
+      "پیدا شد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1128",
+    "expressions": [
+      "روزمرگی",
+      "چیز دیگری در کار این‌ها هست",
+      "چیزی به اسم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1129",
+    "expressions": [
+      "دستشویی رفتن"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1133",
+    "expressions": [
+      "در کارهای من",
+      "دستشویی می‌روند"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1138",
+    "expressions": [
+      "داستان یک شهر",
+      "یکی از بچه‌ها",
+      "می‌افتد در دستشویی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1164",
+    "expressions": [
+      "در داستان",
+      "چه طور است"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1246",
+    "expressions": [
+      "عقب مانده است",
+      "آقای خاتمی",
+      "جریان اصلاحات"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1257",
+    "expressions": [
+      "ماجرا بود",
+      "این قرار بود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1303",
+    "expressions": [
+      "نسل دوم انقلاب",
+      "این خوش‌خاطرگی",
+      "محروم است"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1316",
+    "expressions": [
+      "یکی از چهره‌های شاخص",
+      "شاخص فرهنگی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1358",
+    "expressions": [
+      "پس‌پریروز",
+      "۱۶ ساله"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1367",
+    "expressions": [
+      "هشتاد روز",
+      "می‌خواهد بگذارد",
+      "آدم را بگذارد سر کار"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1371",
+    "expressions": [
+      "حوصله‌مان سر رفت"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1432",
+    "expressions": [
+      "معاویه نماینده منصوب کرده بود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1461",
+    "expressions": [
+      "مزرعه‌ای که در **عقیق بود",
+      "دینار بود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1470",
+    "expressions": [
+      "به عبدالله‌بن‌زبیر گفت",
+      "سه پیشنهاد",
+      "دارم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1543",
+    "expressions": [
+      "تیم ملی داخل سالن",
+      "رقابتهای دور مقدماتی جام جهانی",
+      "هم‌گروه بود"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1544",
+    "expressions": [
+      "تیم فوتسال ایران",
+      "مرحله مقدماتی",
+      "پشت سر گذاشت"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1554",
+    "expressions": [
+      "در رقابتهای دونفره مردان",
+      "تیم دونفره",
+      "مقام نخست آسیا"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1556",
+    "expressions": [
+      "تیم‌های کره جنوبی و ژاپن",
+      "به دست آوردند",
+      "عنوان سوم را"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1644",
+    "expressions": [
+      "مجسمه‌های مرمرین",
+      "معبد پارتنون",
+      "لرد آلجین"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1729",
+    "expressions": [
+      "دارای ناهنجاری ریختی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1731",
+    "expressions": [
+      "فراتر از این مسائل",
+      "پیش‌پا‌افتاده است"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1781",
+    "expressions": [
+      "منبع اصلی کربوهیدرات",
+      "کربوهیدرات جانوری",
+      "شیر حاوی لاکتوز"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1832",
+    "expressions": [
+      "بارزی‌برون",
+      "میزان شیربها",
+      "هزینهٔ برگزاری مراسم عروسی"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1861",
+    "expressions": [
+      "تعداد مراجعات",
+      "هفته‌ای یک بار",
+      "دو هفته یک بار"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1884",
+    "expressions": [
+      "کلک بهار",
+      "نگاه پگاه",
+      "گرده‌های نم‌نم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1888",
+    "expressions": [
+      "لبخند او",
+      "به دیده",
+      "شکوفهٔ باران"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1895",
+    "expressions": [
+      "خانواده‌ای اصیل و روحانی",
+      "به دنیا آمد",
+      "سال ۶۱۳۱"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1927",
+    "expressions": [
+      "حق ترانزیت"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1949",
+    "expressions": [
+      "این که نمی‌شود",
+      "در گفت و گو",
+      "همه‌اش گو باشد"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1964",
+    "expressions": [
+      "مروری بر نتایج",
+      "شوراهای اسلامی",
+      "مجلس ششم"
+    ]
+  },
+  {
+    "source_sent_id": ". formal-Persian-train.folia.xml train-s1977",
+    "expressions": [
+      "قدرت واقعی",
+      "قوه قهریه",
+      "سرنیزه و زور"
+    ]
+  }
+]

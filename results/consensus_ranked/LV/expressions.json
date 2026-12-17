@@ -1,0 +1,1528 @@
+[
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12611-p1s11",
+    "expressions": [
+      "izaicināt likteni",
+      "nevajag",
+      "paveiksies",
+      "aizsalst nevienmērīgi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2273-p3s2",
+    "expressions": [
+      "lika lietā",
+      "Francisku I",
+      "Angulēmas Margarita",
+      "diplomātes un stāstnieces talantu",
+      "Margarita",
+      "talantu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6735-p1s1",
+    "expressions": [
+      "par sesto sievu",
+      "par sievu",
+      "sesto sievu",
+      "Maija beigās",
+      "beigās",
+      "latviešu režisors",
+      "apņēma Ingu Grencberu",
+      "Dž.Dž.Džilindžers"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9013-p2s13",
+    "expressions": [
+      "latiņa dalībniekiem",
+      "latiņa pacelta",
+      "latiņa bija pacelta",
+      "pacelta ievērojami augstāk",
+      "bija pacelta",
+      "ievērojami augstāk",
+      "vērtēju jau",
+      "pagājušogad"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p134-p19s1",
+    "expressions": [
+      "Ņemot vērā",
+      "Administratīvā procesa likuma",
+      "pirmajai daļai"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2519-p6s1",
+    "expressions": [
+      "ievērojamu daļu",
+      "tiešā nozīmē",
+      "daļu no",
+      "par augiem",
+      "par vietu zem Saules",
+      "valdība vai dārznieki"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3770-p7s2",
+    "expressions": [
+      "darba kārtībā",
+      "satiksmes drošības",
+      "satiksmes drošības uzlabojumu projektu",
+      "Ministra vizītes ietvaros",
+      "vizītes ietvaros",
+      "uzlabojumu projektu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9038-p13s1",
+    "expressions": [
+      "jāvēro",
+      "Ir jāvēro",
+      "krusteniskā alerģija",
+      "pret pārtiku",
+      "tā saucamā"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3312-p47s1",
+    "expressions": [
+      "Damokla zobens",
+      "jauno sezonu",
+      "sākot jauno sezonu",
+      "gaisotne bija padrūma",
+      "gaisotne"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3297-p18s6",
+    "expressions": [
+      "no divām pusēm",
+      "divām pusēm",
+      "no vienas pusēm",
+      "vienas pusēm",
+      "no vienas",
+      "tas, ka"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p154-p18s2",
+    "expressions": [
+      "priekšroku dodam",
+      "priekšroku mēs dodam",
+      "izglītotiem cilvēkiem"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p10182-p2s7",
+    "expressions": [
+      "Dzejas dienas",
+      "spalvas brāļiem",
+      "tikšanās ar"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p216-p38s7",
+    "expressions": [
+      "labi apmaksāto vietu",
+      "vidusslāņa",
+      "no vidusslāņa",
+      "nedod, Dievs",
+      "nedod Dievs",
+      "viena doma"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d8-p127s2",
+    "expressions": [
+      "karalienes gultai",
+      "taisns kā olekti",
+      "kā olekti norijis",
+      "gludos matus",
+      "kabatlakatu rokās",
+      "baltu kabatlakatu",
+      "pa brīdim"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9-p4s3",
+    "expressions": [
+      "atpakaļceļa vairs nav",
+      "atpakaļceļa nav",
+      "atpakaļceļa",
+      "vairs nav",
+      "Šajā brīdī"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2790-p6s5",
+    "expressions": [
+      "derīguma termiņa beigas",
+      "zāļu derīguma termiņa beigas",
+      "īstermiņa pasākumus",
+      "palīdzības programmas",
+      "pašizmaksas",
+      "iespējas logs"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p5341-p3s1",
+    "expressions": [
+      "nervi jābojā",
+      "jābojā braucot",
+      "savā valodā",
+      "situācija sekojoša",
+      "dzemdē bērnus"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3297-p19s16",
+    "expressions": [
+      "pie vārda",
+      "jātiek pie vārda",
+      "jāizsaka savs viedoklis",
+      "jātiek"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6768-p6s1",
+    "expressions": [
+      "nebija ne jausmas",
+      "anulēt laulību",
+      "jausmas ka",
+      "jausmas",
+      "pamest laulību",
+      "māc šaubas",
+      "sievu māc"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2985-p3s5",
+    "expressions": [
+      "veselības traucējumi",
+      "slikta dūša",
+      "vēdersāpes",
+      "jūtās labi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-d87-p90s5",
+    "expressions": [
+      "zemē nomests",
+      "naudas dēļ",
+      "cik naudas"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-d197-p124s2",
+    "expressions": [
+      "pilnā",
+      "esi pilnā",
+      "Tu esi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6933-p1s1",
+    "expressions": [
+      "ziepju operu",
+      "Realitātes šovu zvaigznes",
+      "Realitātes šovu",
+      "realitātes šovu",
+      "zvaigznes Klojas Kardašjanas",
+      "basketbola zvaigznes",
+      "zvaigznes Lamara Odoma"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p1094-p9s3",
+    "expressions": [
+      "kur dziļāk",
+      "Zivis meklē, kur dziļāk, sportisti, kur lētāk",
+      "kur lētāk",
+      "Zivis meklē",
+      "sportisti meklē",
+      "meklē"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13850-p14s2",
+    "expressions": [
+      "dzīvesveids",
+      "sakāpinātajai misionāra apziņai",
+      "misionāra apziņai",
+      "izlaidīgais dzīvesveids",
+      "dziļi personiski",
+      "personiski",
+      "novedis kapā",
+      "māti ko"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p154-p30s2",
+    "expressions": [
+      "lielo brāli",
+      "lielu tirgu",
+      "vispirms",
+      "tagad savu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p154-p1s1",
+    "expressions": [
+      "Zivs meklē, kur dziļāk",
+      "kur dziļāk",
+      "meklē kur",
+      "dziļāk",
+      "Zivs meklē"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2422-p23s1",
+    "expressions": [
+      "arābu valstīs",
+      "ASV karogus",
+      "karogus",
+      "Izraēlas arābi",
+      "Izraēlas un ASV karogus",
+      "simtiem protestētāju",
+      "protestētāju"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d60-p4s5",
+    "expressions": [
+      "no rīta",
+      "rīta ārā",
+      "ledus kārtiņa",
+      "ūdens vannītes",
+      "daudzmaz kārtībā",
+      "sakarsušo ādu",
+      "gultas siltums",
+      "flaneļa audumu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12384-p3s1",
+    "expressions": [
+      "vadības sirdsapziņu",
+      "gulstas uz tās vadības sirdsapziņu",
+      "sirdsapziņu",
+      "biznesa restrukturizāciju",
+      "gulstas uz",
+      "privātuzņēmums",
+      "SEB banka"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p5549-p3s1",
+    "expressions": [
+      "vēsu prātu",
+      "nekas neizdevās",
+      "rokmūzikas izpildītāju"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2801-p3s9",
+    "expressions": [
+      "sajukt prātā",
+      "dzīvojot",
+      "Bailēs"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d60-p137s3",
+    "expressions": [
+      "kā slotas kātu norijusi",
+      "slotas kātu norijusi",
+      "no jūras vēja",
+      "jūras vēja",
+      "tieši acīs",
+      "nekad tieši acīs",
+      "ar' tā ieslīpi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d184-p148s2",
+    "expressions": [
+      "pie miera",
+      "pie miera vienos",
+      "pa dienu",
+      "nočīkst vēlreiz",
+      "vēlreiz",
+      "vecā gulta",
+      "pēc brīža"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d129-p513s3",
+    "expressions": [
+      "atraut ne acu",
+      "ne acu",
+      "no jaunizceptās rakstnieces",
+      "acu atraut",
+      "jaunizceptās rakstnieces",
+      "Katrīnas romāna līdzautoru",
+      "no jaunizceptās",
+      "līdzautoru",
+      "Katrīnas romāna",
+      "uzskatīt par līdzautoru",
+      "visu iemīļotais kritiķis"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9084-p5s3",
+    "expressions": [
+      "ņemot vērā",
+      "vairāk kā nekas",
+      "ir vairāk",
+      "slinkumu",
+      "daudz, taču"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3427-p8s14",
+    "expressions": [
+      "jāpadomā",
+      "zināmu mūsu skumju objektam",
+      "skumju objektam",
+      "darīt zināmu",
+      "zināmu mūsu",
+      "iegrimuši skumjās"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6008-p3s1",
+    "expressions": [
+      "dubultos standartus",
+      "filmēšanas grupu",
+      "zvaigžņu slimību",
+      "dīvas titulu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p154-p23s1",
+    "expressions": [
+      "Veiksmes stāsta cena",
+      "veiksmes stāsta patiesā cena",
+      "veiksmes stāsta",
+      "Veiksmes stāsta",
+      "patiesā cena"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d221-p3s1",
+    "expressions": [
+      "pasaules malā",
+      "panīka un attapās",
+      "Drīz ciems"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d221-p8s4",
+    "expressions": [
+      "Dieva pamestajā nostūrī",
+      "Dieva pamestajā",
+      "skujas",
+      "būtu vēl vairāk darba",
+      "patiesi žēl"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p2899-p3s1",
+    "expressions": [
+      "Ņemot vērā",
+      "ņemot vērā",
+      "izrēķināties ar",
+      "negodīgā veidā",
+      "nepamatotu prasību",
+      "liela konkurence",
+      "iznīcinot savus konkurentus"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d204-p437s5",
+    "expressions": [
+      "nosit cenu",
+      "juvelierizstrādājumus",
+      "juvelierizstrādājumus oficiāli",
+      "izrādās, ka",
+      "padomā ir",
+      "pircējam padomā",
+      "desmitiem paņēmienu",
+      "cer dabūt"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p8035-p1s1",
+    "expressions": [
+      "Zaļo pakalnu kora",
+      "Zaļo pakalnu kora solists",
+      "tautā iemīļotā",
+      "mūžībā aizgājis",
+      "Mūžībā aizgājis",
+      "Rēzeknes Zaļo pakalnu",
+      "solists",
+      "solists Lauris Komuls"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6610-p1s3",
+    "expressions": [
+      "letāla iznākuma",
+      "uzņemas skandalozas lietas",
+      "uzņemas lietas",
+      "skaļas» lietas",
+      "novest pie"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p9308-p19s1",
+    "expressions": [
+      "lēnas uguns",
+      "uz lēnas uguns",
+      "pievieno pusi",
+      "pusi piena",
+      "vaniļas cukuru",
+      "turpina vārīt",
+      "vienmērīgi maisot"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p7602-p6s1",
+    "expressions": [
+      "par ko ir runa",
+      "ir runa",
+      "uzreiz saprata",
+      "neviltoti sapriecājās",
+      "sapriecājās"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-d197-p156s1",
+    "expressions": [
+      "turējās kājās",
+      "dušas kabīnes",
+      "kājās",
+      "uz dušas kabīnes flīzēm",
+      "flīzēm",
+      "jāuzmana"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p5756-p3s1",
+    "expressions": [
+      "pilnībā salūzt",
+      "tēva nāvi",
+      "nepareizās sliedēs",
+      "šīs lietas",
+      "mātes nāve"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p539-p13s1",
+    "expressions": [
+      "stājušies spēkā",
+      "tabakas izstrādājumu realizācijas",
+      "tabakas izstrādājumu realizācijas, reklāmas un smēķēšanas ierobežošanas likumā",
+      "tabakas izstrādājumu",
+      "smēķēšanas ierobežošanas likumā",
+      "smēķēšanas ierobežošanas",
+      "grozījumi likumā"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9774-p6s1",
+    "expressions": [
+      "septembra sākumā",
+      "iet bojā",
+      "augustā un septembra sākumā",
+      "dzīves galveno misiju",
+      "galveno misiju",
+      "dzīves misiju"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d218-p2s2",
+    "expressions": [
+      "uzmet acis",
+      "uzmet acis pulkstenim",
+      "noelšas",
+      "atvieglots noelšas",
+      "atvieglots",
+      "pulkstenim"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12782-p9s2",
+    "expressions": [
+      "ņem vērā",
+      "Latvijas politiskās elites",
+      "Latvijas politiskās elites attieksmi",
+      "politiskās elites",
+      "Austrumlatviju"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13850-p14s1",
+    "expressions": [
+      "pasaules lāpītāja",
+      "pēc predestinēta pasaules lāpītāja",
+      "predestinēta pasaules",
+      "vējjakā ģērbies",
+      "noplukušā vējjakā",
+      "predestinēta"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p147-p3s3",
+    "expressions": [
+      "atskaites punkts",
+      "atskaites punkts ņemts",
+      "dzīvību zaudēja",
+      "2001.gads"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d207-p717s9",
+    "expressions": [
+      "neņemot vērā",
+      "divu dienu",
+      "puspliku izraut",
+      "divu dienu ekskursijā",
+      "pašai savi plāni",
+      "savi plāni",
+      "no mājas"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p13513-p2s9",
+    "expressions": [
+      "vasaras dienu",
+      "šefpavārs",
+      "meža aveņu medus",
+      "dārza salātus",
+      "maltītes baudīšanā"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13269-p1s2",
+    "expressions": [
+      "lauzīt galvu",
+      "nospiest pogu",
+      "pāris pogu",
+      "daudz ātrāk",
+      "būs ātrāk",
+      "vieglāk ir"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p5341-p3s9",
+    "expressions": [
+      "aizņem vietu",
+      "krīti uz nerviem",
+      "uz nerviem",
+      "bērnu te"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3084-p9s4",
+    "expressions": [
+      "dziļāko dziņu apmierinājums",
+      "dziļāko dziņu",
+      "trakajiem jau pieder pasaule",
+      "pieder pasaule",
+      "trakajiem pieder",
+      "Neprāta cena",
+      "pretstati Ģirta tēlotajam",
+      "jāatzīst"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p9296-p5s3",
+    "expressions": [
+      "spēlē svarīgu lomu",
+      "svarīgu lomu",
+      "laimes un labsajūtas hormonu",
+      "seksa laikā",
+      "sajūtas un izstrādājot",
+      "ķermenī"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p170-p20s2",
+    "expressions": [
+      "ir spēkā",
+      "spēkā ir",
+      "brīvi pārvietoties",
+      "uzturēties un brīvi pārvietoties",
+      "ierobežojums uzturēties",
+      "Ierobežojums uzturēties"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p11532-p3s4",
+    "expressions": [
+      "lidojošo šķīvīšu",
+      "lidojošo šķīvīšu golfu",
+      "Ufo golfu",
+      "Ufo"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3312-p13s7",
+    "expressions": [
+      "meklēt risinājumu",
+      "sākām meklēt",
+      "vadzis lūzīs"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3297-p10s4",
+    "expressions": [
+      "piliens jūrā",
+      "šajā gadījumā",
+      "mēnesis vai divi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13078-p8s1",
+    "expressions": [
+      "Austrumeiropas līgas",
+      "Austrumeiropas līgas fināliem",
+      "tiks piešauti",
+      "Daugavas sporta nama",
+      "Daugavas sporta nama grozi",
+      "sporta nama",
+      "piešauti"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12821-p8s1",
+    "expressions": [
+      "Latvijas Finanšu ministrija",
+      "Finanšu ministrija",
+      "Pievienotās vērtības nodokļa likumu",
+      "nāca klajā",
+      "mājas pārvaldniekus",
+      "dzīvokļu īpašnieku kooperatīvās sabiedrības"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6098-p6s4",
+    "expressions": [
+      "klupšanas akmens",
+      "labu izrunu",
+      "runāt angliski",
+      "kaunējos runāt"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-d197-p34s1",
+    "expressions": [
+      "iepazīšanās dienestu",
+      "pirmo randiņu",
+      "piecdesmit un piecdesmit pieci",
+      "piecdesmit pieci",
+      "krietni gados"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p155-p1s1",
+    "expressions": [
+      "Devītais vilnis",
+      "dzima brīvība",
+      "brīvība dzima",
+      "vilnis dzima",
+      "brīvība"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p155-p24s1",
+    "expressions": [
+      "neņēma vērā",
+      "atklātības gadi",
+      "Gorbačova atklātības gadi",
+      "vērā",
+      "neņēma"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3259-p20s1",
+    "expressions": [
+      "uz savas ādas",
+      "Jaungadu ar vīru",
+      "Jaungadu",
+      "pie mūsu draugiem",
+      "sagaidījām"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p10738-p1s1",
+    "expressions": [
+      "mūžībā aizgājis",
+      "73 gadu vecumā",
+      "Šorīt 73 gadu vecumā",
+      "gadu vecumā",
+      "estrādes dziedātājs",
+      "latviešu estrādes dziedātājs"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6370-p2s1",
+    "expressions": [
+      "vecā sastāva ietvaros",
+      "tiek kalti plāni",
+      "vecā sastāva",
+      "kalti plāni",
+      "sazinās ar abiem aktierim",
+      "sazinās ar",
+      "atklājis, ka"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3736-p2s2",
+    "expressions": [
+      "Kultūras ministrijā",
+      "mūžībā aizgājis",
+      "Trešdienas vakarā",
+      "tautā mīlētais"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13273-p13s15",
+    "expressions": [
+      "noklāj galdu",
+      "pasēž",
+      "atceras aizgājēju"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p11002-p8s2",
+    "expressions": [
+      "Nobela prēmijas piešķiršanas komitejas",
+      "Nobela prēmijas piešķiršanas komitejas locekļiem",
+      "piešķiršanas komitejas",
+      "Nobela prēmijas",
+      "prēmijas piešķiršanai",
+      "šķēršļus liktu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d204-p129s4",
+    "expressions": [
+      "Monkey King zaļo tēju",
+      "melno vai Monkey King zaļo tēju",
+      "zaļo tēju",
+      "pa reizei",
+      "melno tēju",
+      "pa malkam",
+      "tējas cienītājs",
+      "izvilkt no bāriņa",
+      "stāva veikaliņa",
+      "labprāt"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p7814-p8s1",
+    "expressions": [
+      "sava amata brāļus",
+      "amata brāļus",
+      "sava amata",
+      "tik kuplā lokā",
+      "kuplā lokā",
+      "nenākas bieži",
+      "visu vakaru",
+      "pa kluba zāli",
+      "no vienas sarunas pārejot uz nākamo"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p142-p1s1",
+    "expressions": [
+      "sit devītā viļņa augstumus",
+      "devītā viļņa augstumus",
+      "sit devītā viļņa",
+      "devītā viļņa",
+      "sit devītā",
+      "viļņa augstumus",
+      "sit augstumus",
+      "Inflācija sit"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2790-p8s2",
+    "expressions": [
+      "Eiropas Komisija",
+      "karu zāļu viltojumiem",
+      "karu zāļu",
+      "pieteikusi karu zāļu",
+      "zāļu viltojumiem",
+      "pieteikusi karu",
+      "viltojumiem"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9793-p1s1",
+    "expressions": [
+      "ilggadējo draudzeni",
+      "grupas The Hobos līderis",
+      "grupas līderis",
+      "pavēstījis grupas",
+      "par sievu",
+      "līderis Rolands Ūdris",
+      "ventspilnieci dziedātāju",
+      "Ilonu Balodi",
+      "dziedātāju rakstnieci"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p1189-p5s4",
+    "expressions": [
+      "kaukt uz debesīm",
+      "nonākt tur",
+      "varējām tur",
+      "kur esam"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-z29-p4s1",
+    "expressions": [
+      "ilgtermiņa un vidēja termiņa",
+      "ilgtermiņa un vidēja termiņa sadales",
+      "vidēja termiņa",
+      "ņemot vērā",
+      "ilgtermiņa",
+      "tīkla attīstības stratēģiju",
+      "plānošanas perioda laikā",
+      "ekspluatācijas ierobežojumus"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d1191-p19s2",
+    "expressions": [
+      "ēd ar acīm",
+      "ar acīm",
+      "burtiski ēd",
+      "nāk klāt",
+      "iepazīties"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d53-p31s7",
+    "expressions": [
+      "atdusas vietu",
+      "Sabīnes atdusas vietu",
+      "Skuiviņš zina",
+      "čukstētu «Skuiviņš zina",
+      "zina",
+      "plūda uz",
+      "Sabīnes"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9007-p10s1",
+    "expressions": [
+      "dzīvību zaudējuši",
+      "pasaules augstākā kalna",
+      "Everestā",
+      "Everestā 1953.gadā",
+      "1953.gadā",
+      "pirmo reizi",
+      "nogāzēs"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p8061-p11s3",
+    "expressions": [
+      "vārdu apmaiņā",
+      "iesaistījies vārdu apmaiņā",
+      "apturējis automašīnu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12703-p3s5",
+    "expressions": [
+      "melnajā caurumā",
+      "būtu svētīgi aprēķināt",
+      "svētīgi aprēķināt",
+      "par reformām",
+      "ko sauc par",
+      "reformām",
+      "25 gados"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p6240-p6s1",
+    "expressions": [
+      "otro pusīšu ķermeņiem",
+      "otro pusīšu",
+      "priecāties par otro pusīšu ķermeņiem",
+      "priecāties par savu ķermeni",
+      "priecāties par",
+      "Basketboliste iesaka",
+      "novērtēt atšķirības",
+      "atšķirības liek"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12749-p16s3",
+    "expressions": [
+      "lielās skatuves",
+      "noslaukot no lielās skatuves",
+      "noslaukot no skatuves",
+      "ar vārdiem",
+      "ar vārdiem Eiropā",
+      "rīkoties savu dzīvi",
+      "ar darbiem",
+      "negodprātīgus politiķus"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p381-p3s2",
+    "expressions": [
+      "ņemot vērā",
+      "dzīves un darba ritmu",
+      "dzīves ritmu",
+      "nav tik vienkārši",
+      "solokoncertu",
+      "saņemties uz"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d223-p7s3",
+    "expressions": [
+      "saulsardzenes",
+      "vēlās vieses",
+      "eleganti kā franti",
+      "bērzu beciņas",
+      "lepnas kundzenes",
+      "rudmieses"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12259-p3s1",
+    "expressions": [
+      "kā skudriņas",
+      "tekalēja kā skudriņas",
+      "ēdienu bagātības",
+      "lūza no",
+      "līdzpaņemto"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d60-p105s6",
+    "expressions": [
+      "jāpiš smadzenes",
+      "kā saka",
+      "vai kā saka",
+      "kaimiņiene",
+      "mana kaimiņiene",
+      "apkārt lēkās",
+      "večiem"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9311-p4s1",
+    "expressions": [
+      "sezonas aktuālo modes izlasi",
+      "sirdij sisties straujāk",
+      "modes izlasi",
+      "sisties straujāk",
+      "pavasara toņiem",
+      "tavai sirdij",
+      "košiem un pamanāmiem pavasara toņiem"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3764-p1s1",
+    "expressions": [
+      "Valsts pirmā lēdija",
+      "pirmā lēdija",
+      "Latvijas Audžuģimeņu biedrību",
+      "Audžuģimeņu biedrību"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d198-p57s1",
+    "expressions": [
+      "tieku galā",
+      "vannasistabas",
+      "nav gluži īsts",
+      "gluži īsts",
+      "pamostas vīrs"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p5341-p3s6",
+    "expressions": [
+      "paceļot balsi",
+      "nesaprotu ko tu saki",
+      "nesaprotu ko",
+      "nesaprotu un negribu saprast",
+      "negribu saprast",
+      "tavu valodu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-d197-p75s2",
+    "expressions": [
+      "paraustīja plecus",
+      "paraustīja",
+      "meitene plecus"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d16-p41s10",
+    "expressions": [
+      "Kaktusa zieds",
+      "drusku pavicināt dūres",
+      "pavicināt dūres",
+      "gatavi drusku pavicināt",
+      "dāmu dēļ",
+      "iespiedzās",
+      "pačalojuši"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p9296-p5s4",
+    "expressions": [
+      "novērš uzmanību",
+      "sīkums, kas novērš uzmanību",
+      "izsit tavas smadzenes no sliedēm",
+      "izsit no sliedēm",
+      "izsit tavas smadzenes",
+      "no sliedēm",
+      "tavas smadzenes"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p14185-p5s7",
+    "expressions": [
+      "baltu patiesību",
+      "labāka pieeja",
+      "pieeja",
+      "uztvert visu",
+      "uztvert par"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6907-p3s3",
+    "expressions": [
+      "palēlinātā filmā",
+      "kā palēlinātā filmā",
+      "notika kā palēlinātā filmā",
+      "lūdz manu roku",
+      "manu roku",
+      "nometās uz viena ceļa",
+      "uz viena ceļa",
+      "teicu JĀ",
+      "JĀ"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13842-p18s4",
+    "expressions": [
+      "otrā galā",
+      "dabū trieku",
+      "telefona būdā",
+      "tādas lietas"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p5699-p3s1",
+    "expressions": [
+      "jauno pāri",
+      "līgavas tēvs",
+      "jaunlaulātajiem",
+      "jaunlaulātajiem laimi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p1494-p5s9",
+    "expressions": [
+      "tikt galā",
+      "jāievēl cits",
+      "jāievēl",
+      "ar steigu",
+      "ar šiem pienākumiem"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p7915-p1s1",
+    "expressions": [
+      "Igaunijas prezidents",
+      "Igaunijas dienvidos",
+      "latviešu ierēdni",
+      "Hallistes baznīcā",
+      "Sestdien"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d1027-p18s2",
+    "expressions": [
+      "jautājuma zīmi",
+      "lielu jautājuma zīmi",
+      "augstu griestos",
+      "augstu, augstu griestos",
+      "dūmu tērcītei",
+      "uzmetis kūkumu",
+      "iestiepjoties augstu",
+      "izvilka elegantu iemuti"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p10802-p6s2",
+    "expressions": [
+      "gādāt par",
+      "ģimenes pieaugumu",
+      "nesteidz gādāt",
+      "ģimenes pieaugumu izmaksu",
+      "izmaksu dēļ",
+      "daudzi vecāki",
+      "atzīst, ka"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p12700-p1s2",
+    "expressions": [
+      "Valsts ieņēmumu dienesta",
+      "augstākās amatpersonas",
+      "ierindas darbiniece",
+      "Cēsu VIDa"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p147-p3s1",
+    "expressions": [
+      "ņemot vērā",
+      "Ministru kabinetā",
+      "Satiksmes ministrijas",
+      "ceļu satiksmes negadījumos",
+      "Ceļu satiksmes drošības",
+      "Eiropas Savienības",
+      "Eiropas Savienības transporta Baltajā grāmatā"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2313-p15s1",
+    "expressions": [
+      "stājas spēkā",
+      "nākamajā dienā",
+      "izsludināšanas",
+      "tā izsludināšanas"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d128-p13s7",
+    "expressions": [
+      "nolaist ūdeni",
+      "ūdeni",
+      "stabiņa nolaist",
+      "pie ceļa",
+      "pie ceļa stabiņa",
+      "Apstājās"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2323-p8s1",
+    "expressions": [
+      "runa ir par",
+      "jaunās māmiņas",
+      "dārgāko, kas mums ir",
+      "dārgāko",
+      "mūsu bērniem",
+      "nav vienaldzīgi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p1094-p2s3",
+    "expressions": [
+      "tikt lejā",
+      "nav ko domāt",
+      "bez bremzēšanas"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-c61-p64s7",
+    "expressions": [
+      "Baltijas jūras",
+      "Baltijas jūras un Rīgas līča piekrastē",
+      "Rīgas līča",
+      "zemes iekšieni",
+      "mežu izciršanas rezultātā",
+      "vēja iedarbības dēļ"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p8078-p23s2",
+    "expressions": [
+      "aizgāja aizsaulē",
+      "pilnvaru laiks",
+      "nākamo termiņu",
+      "tika ievēlēts"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12458-p1s1",
+    "expressions": [
+      "profilakses līdzekļi",
+      "galvenie profilakses līdzekļi",
+      "galvenie līdzekļi",
+      "zāļu tēja",
+      "cīņā ar vīrusiem",
+      "cīņā ar",
+      "uzskata pirtniece",
+      "labs noskaņojums"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p11216-p1s2",
+    "expressions": [
+      "Latvijas olimpiešu spilgtākie mirkļi",
+      "spilgtākie mirkļi",
+      "Latvijas olimpiešu",
+      "Soču spēlēs",
+      "šogad februārī"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12449-p1s5",
+    "expressions": [
+      "sirds velk",
+      "gribas uzcakot",
+      "uzcakot skaistu šalli",
+      "skaistu šalli",
+      "mazuļu zābaciņu adīšanu",
+      "Vienu dienu",
+      "citu dienu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-z46-p9s1",
+    "expressions": [
+      "ekonomiskā situācija",
+      "lomu spēlē",
+      "spēlē lomu",
+      "skolotāju skaita",
+      "skolotāju skaita izmaiņās",
+      "lomu skolotāju"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d221-p5s2",
+    "expressions": [
+      "darīja zināmu",
+      "karjeras iespējas",
+      "zināmu",
+      "kļūt gudriem un bagātiem",
+      "neiebilstot pret",
+      "neiebilstot pret vēlmi",
+      "vēlmi kļūt",
+      "neesot iespējams",
+      "pagāja gadsimts"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p715-p16s3",
+    "expressions": [
+      "joka lieta",
+      "parādnieku cietumā",
+      "kredītu nomaksas",
+      "Izvairīšanās no kredītu nomaksas",
+      "ieslodzīt cietumā",
+      "nav nekāda"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d102-p66s2",
+    "expressions": [
+      "roku pielika",
+      "pielika roku",
+      "sev roku pielika",
+      "sev roku",
+      "pati sev"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p10112-p4s2",
+    "expressions": [
+      "rīta rosme",
+      "no rīta ir rīta rosme",
+      "no rīta",
+      "rīta treniņi",
+      "gadās arī svelmainie treniņi",
+      "no 9.00 līdz 12.30",
+      "treniņnometnēs",
+      "no 16.00 vai 16.30 līdz 18.00"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3365-p2s3",
+    "expressions": [
+      "Ventspils mēra",
+      "Latvijas dziedātājas",
+      "liek aizrauties",
+      "elpai"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d102-p56s4",
+    "expressions": [
+      "nebija visi mājās",
+      "visi mājās",
+      "nebija mājās",
+      "vispār",
+      "Ellasprāt"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p6536-p3s1",
+    "expressions": [
+      "licis mieru",
+      "licis dziedātājam mieru",
+      "atpūties bārā",
+      "bāra apmeklētāju",
+      "kauties ar",
+      "devies ārā"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p10954-p11s3",
+    "expressions": [
+      "īsinot laiku",
+      "garāmbraucošo cilvēku reakciju",
+      "garāmbraucošo cilvēku",
+      "ir iespēja",
+      "laiks ir labs"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d1191-p4s6",
+    "expressions": [
+      "iet uz augšu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d1270-p14s1",
+    "expressions": [
+      "viens kā pirksts",
+      "nedēdēšu viens kā pirksts",
+      "viens kā pirksts tajā teātrī",
+      "nedēdēšu viens",
+      "pirksts tajā teātrī"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p8230-p2s2",
+    "expressions": [
+      "ātrās palīdzības",
+      "ārsts no ātrās palīdzības",
+      "mākslīgi",
+      "Ārsts",
+      "piedzērušos pataisīja"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p134-p25s1",
+    "expressions": [
+      "administratīvā akta darbības apturēšanas institūts",
+      "administratīvā akta darbības apturēšanas institūtu",
+      "ņemot vērā",
+      "tiesu instancēs",
+      "pagaidu noregulējuma institūts"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d223-p4s1",
+    "expressions": [
+      "nedodamās rokās",
+      "no nazīša",
+      "bēgdamas no nazīša",
+      "nazīša",
+      "lapās un damakšņās",
+      "slēpjas lapās"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p8575-p3s1",
+    "expressions": [
+      "laiž klajā",
+      "dziedātāja Jenny May",
+      "videoklips",
+      "jaunu singlu",
+      "singlu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d60-p109s7",
+    "expressions": [
+      "ar uzbļāvienu muti",
+      "uzbļāvienu muti neaizbāzīsi",
+      "uzbļāvienu muti",
+      "ar uzbļāvienu",
+      "muti neaizbāzīsi",
+      "neaizbāzīsi"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3735-p14s2",
+    "expressions": [
+      "saukt pie atbildības",
+      "pie atbildības",
+      "noziedzīgi iegūtu līdzekļu legalizēšanu",
+      "komercuzņēmumu pilnvarotos pārstāvjus",
+      "pilnvarotos pārstāvjus",
+      "izdarīta atkārtoti",
+      "kukuļdošanu"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p5670-p3s1",
+    "expressions": [
+      "pirmā reize",
+      "parādā nepaliek",
+      "atbildi parādā nepaliek",
+      "nav pirmā reize",
+      "atbildi parādā",
+      "publiski aizvaino",
+      "parasti"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p1927-p6s6",
+    "expressions": [
+      "ēnas puses",
+      "Atzinīgi vērtējot",
+      "Zemgales kolēģes",
+      "pārsteigties",
+      "šinšillu audzēšanu",
+      "šīs jomas"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p1966-p8s1",
+    "expressions": [
+      "Ņemot vērā",
+      "ņemot vērā",
+      "ES minimālās degvielas akcīzes likmes",
+      "degvielas akcīzes likmes",
+      "akcīzes nodokļa",
+      "akcīzes nodokļa pamatlikmes",
+      "pārejas periodu",
+      "bezsvina benzīnam",
+      "dīzeļdegvielai"
+    ]
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p133-p5s5",
+    "expressions": [
+      "goda lieta",
+      "katra tiesneša goda lieta",
+      "saturiskā piepildīšanā",
+      "judikatūras datu bāzes saturiskā piepildīšanā",
+      "datu bāzes",
+      "savām domām un atziņām"
+    ]
+  }
+]

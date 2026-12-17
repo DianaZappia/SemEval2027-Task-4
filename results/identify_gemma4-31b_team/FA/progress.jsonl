@@ -1,0 +1,104 @@
+{"id": ". formal-Persian-train.folia.xml train-s2", "expressions": ["خبرگزاری جمهوری اسلامی"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "خبرگزاری جمهوری اسلامی"}
+{"id": ". formal-Persian-train.folia.xml train-s3", "expressions": ["منظومه شمسی"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "منظومه شمسی"}
+{"id": ". formal-Persian-train.folia.xml train-s17", "expressions": ["الیاف‌ مصنوعی"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "الیاف‌ مصنوعی"}
+{"id": ". formal-Persian-train.folia.xml train-s28", "expressions": ["تأمین معاش"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "تأمین معاش"}
+{"id": ". formal-Persian-train.folia.xml train-s30", "expressions": ["هنرهای زیبا"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "هنرهای زیبا"}
+{"id": ". formal-Persian-train.folia.xml train-s51", "expressions": ["خیره‌کننده"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "خیره‌کننده"}
+{"id": ". formal-Persian-train.folia.xml train-s57", "expressions": ["فیلمنامه کوتاه"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "فیلمنامه کوتاه"}
+{"id": ". formal-Persian-train.folia.xml train-s61", "expressions": ["پا شو"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "پا شو"}
+{"id": ". formal-Persian-train.folia.xml train-s63", "expressions": ["پا شو"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "پا شو"}
+{"id": ". formal-Persian-train.folia.xml train-s87", "expressions": ["دلم داره یه جوری می‌شه"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "دلم داره یه جوری می‌شه"}
+{"id": ". formal-Persian-train.folia.xml train-s99", "expressions": ["نخودی می‌خندد"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "نخودی می‌خندد"}
+{"id": ". formal-Persian-train.folia.xml train-s123", "expressions": ["متوقف می‌کند"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "متوقف می‌کند"}
+{"id": ". formal-Persian-train.folia.xml train-s141", "expressions": ["ردیف میانی"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "ردیف میانی"}
+{"id": ". formal-Persian-train.folia.xml train-s171", "expressions": ["حاکم می‌شود"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "حاکم می‌شود"}
+{"id": ". formal-Persian-train.folia.xml train-s175", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.65, "output": "از زیر نگاه گذراندن"}
+{"id": ". formal-Persian-train.folia.xml train-s195", "expressions": ["جای می‌دهد"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "جای می‌دهد"}
+{"id": ". formal-Persian-train.folia.xml train-s209", "expressions": ["دهانش آب افتاده است"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "دهانش آب افتاده است"}
+{"id": ". formal-Persian-train.folia.xml train-s210", "expressions": ["گوشه زرورق را پاره می‌کند"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "گوشه زرورق را پاره می‌کند"}
+{"id": ". formal-Persian-train.folia.xml train-s211", "expressions": ["صدای زرورق"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "صدای زرورق"}
+{"id": ". formal-Persian-train.folia.xml train-s256", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.56, "output": "از هم جدا شدن"}
+{"id": ". formal-Persian-train.folia.xml train-s270", "expressions": ["دور می‌شود"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "دور می‌شود"}
+{"id": ". formal-Persian-train.folia.xml train-s285", "expressions": ["چشم می‌بندد"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "چشم می‌بندد"}
+{"id": ". formal-Persian-train.folia.xml train-s296", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.6, "output": "سفره پهن کردن"}
+{"id": ". formal-Persian-train.folia.xml train-s313", "expressions": ["آبلیمو"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "آبلیمو"}
+{"id": ". formal-Persian-train.folia.xml train-s328", "expressions": ["دست و رادیو در دست دیگر"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "دست و رادیو در دست دیگر"}
+{"id": ". formal-Persian-train.folia.xml train-s329", "expressions": ["آبلیمو"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "آبلیمو"}
+{"id": ". formal-Persian-train.folia.xml train-s340", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.54, "output": "متوجه شدن"}
+{"id": ". formal-Persian-train.folia.xml train-s350", "expressions": ["دست را پس می‌زند"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "دست را پس می‌زند"}
+{"id": ". formal-Persian-train.folia.xml train-s362", "expressions": ["لب به خنده می‌گشاید"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "لب به خنده می‌گشاید"}
+{"id": ". formal-Persian-train.folia.xml train-s363", "expressions": ["متوجه احمد می‌کند"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "متوجه احمد می‌کند"}
+{"id": ". formal-Persian-train.folia.xml train-s375", "expressions": ["دلمو خون نکن"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "دلمو خون نکن"}
+{"id": ". formal-Persian-train.folia.xml train-s385", "expressions": ["متوجه مریم می‌شوند"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "متوجه مریم می‌شوند"}
+{"id": ". formal-Persian-train.folia.xml train-s399", "expressions": ["بر پا می‌شود"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "بر پا می‌شود"}
+{"id": ". formal-Persian-train.folia.xml train-s437", "expressions": ["دست به ... می‌زنند"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "دست به ... می‌زنند"}
+{"id": ". formal-Persian-train.folia.xml train-s445", "expressions": ["می‌زند بیرون"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "می‌زند بیرون"}
+{"id": ". formal-Persian-train.folia.xml train-s454", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.49, "output": "منابع تحقیقاتی"}
+{"id": ". formal-Persian-train.folia.xml train-s469", "expressions": ["نشستم ببینم"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "نشستم ببینم"}
+{"id": ". formal-Persian-train.folia.xml train-s481", "expressions": ["دلم می‌خواست"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "دلم می‌خواست"}
+{"id": ". formal-Persian-train.folia.xml train-s498", "expressions": ["منصرف شدم"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "منصرف شدم"}
+{"id": ". formal-Persian-train.folia.xml train-s499", "expressions": ["متوجه نشدم"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "متوجه نشدم"}
+{"id": ". formal-Persian-train.folia.xml train-s531", "expressions": ["تیتراژ پایانی"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "تیتراژ پایانی"}
+{"id": ". formal-Persian-train.folia.xml train-s552", "expressions": ["ممکن بود"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "ممکن بود"}
+{"id": ". formal-Persian-train.folia.xml train-s604", "expressions": ["دو بخش می‌کنم"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "دو بخش می‌کنم"}
+{"id": ". formal-Persian-train.folia.xml train-s608", "expressions": ["به دست آوردیم"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "به دست آوردیم"}
+{"id": ". formal-Persian-train.folia.xml train-s621", "expressions": ["صاحب‌نظران"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "صاحب‌نظران"}
+{"id": ". formal-Persian-train.folia.xml train-s644", "expressions": ["خط قرمز"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "خط قرمز"}
+{"id": ". formal-Persian-train.folia.xml train-s650", "expressions": ["در جریان هستند"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "در جریان هستند"}
+{"id": ". formal-Persian-train.folia.xml train-s708", "expressions": ["معطوف به"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "معطوف به"}
+{"id": ". formal-Persian-train.folia.xml train-s759", "expressions": ["بچه‌های جدید"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "بچه‌های جدید"}
+{"id": ". formal-Persian-train.folia.xml train-s764", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.52, "output": "درگیر شدن"}
+{"id": ". formal-Persian-train.folia.xml train-s766", "expressions": ["درگیری کمتر شد"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "درگیری کمتر شد"}
+{"id": ". formal-Persian-train.folia.xml train-s775", "expressions": ["قهرمان‌بازی"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "قهرمان‌بازی"}
+{"id": ". formal-Persian-train.folia.xml train-s783", "expressions": ["یک مورد"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "یک مورد"}
+{"id": ". formal-Persian-train.folia.xml train-s831", "expressions": ["ادبیات جوانهای ما"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "ادبیات جوانهای ما"}
+{"id": ". formal-Persian-train.folia.xml train-s849", "expressions": ["خیلی داشتیم"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "خیلی داشتیم"}
+{"id": ". formal-Persian-train.folia.xml train-s911", "expressions": ["جمع فرهنگی"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "جمع فرهنگی"}
+{"id": ". formal-Persian-train.folia.xml train-s921", "expressions": ["برعکس شد"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "برعکس شد"}
+{"id": ". formal-Persian-train.folia.xml train-s957", "expressions": ["سراغ این موضوع نباید بروید"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "سراغ این موضوع نباید بروید"}
+{"id": ". formal-Persian-train.folia.xml train-s964", "expressions": ["سراغ موضوعی می‌روید"], "status": "ok", "attempts": 1, "seconds": 0.38, "output": "سراغ موضوعی می‌روید"}
+{"id": ". formal-Persian-train.folia.xml train-s978", "expressions": ["برعکس شد"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "برعکس شد"}
+{"id": ". formal-Persian-train.folia.xml train-s981", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.56, "output": "خواستگاری رفتن"}
+{"id": ". formal-Persian-train.folia.xml train-s989", "expressions": ["قابل پیش‌بینی"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "قابل پیش‌بینی"}
+{"id": ". formal-Persian-train.folia.xml train-s1023", "expressions": ["به هم می‌رسند"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "به هم می‌رسند"}
+{"id": ". formal-Persian-train.folia.xml train-s1029", "expressions": ["این جوری"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "این جوری"}
+{"id": ". formal-Persian-train.folia.xml train-s1038", "expressions": ["خوش‌فرجام"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "خوش‌فرجام"}
+{"id": ". formal-Persian-train.folia.xml train-s1043", "expressions": ["خوش‌فرجام"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "خوش‌فرجام"}
+{"id": ". formal-Persian-train.folia.xml train-s1051", "expressions": ["اتفاقا"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "اتفاقا"}
+{"id": ". formal-Persian-train.folia.xml train-s1057", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.52, "output": "زن و شوهر"}
+{"id": ". formal-Persian-train.folia.xml train-s1069", "expressions": ["متوجه هستید"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "متوجه هستید"}
+{"id": ". formal-Persian-train.folia.xml train-s1091", "expressions": ["مد نظرتان"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "مد نظرتان"}
+{"id": ". formal-Persian-train.folia.xml train-s1100", "expressions": ["پیش بیاید"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "پیش بیاید"}
+{"id": ". formal-Persian-train.folia.xml train-s1114", "expressions": ["پیدا شد"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "پیدا شد"}
+{"id": ". formal-Persian-train.folia.xml train-s1128", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.57, "output": "در کار بودن"}
+{"id": ". formal-Persian-train.folia.xml train-s1129", "expressions": ["دستشویی رفتن"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "دستشویی رفتن"}
+{"id": ". formal-Persian-train.folia.xml train-s1133", "expressions": ["دستشویی می‌روند"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "دستشویی می‌روند"}
+{"id": ". formal-Persian-train.folia.xml train-s1138", "expressions": ["داستان یک شهر"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "داستان یک شهر"}
+{"id": ". formal-Persian-train.folia.xml train-s1164", "expressions": ["چه طور است"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "چه طور است"}
+{"id": ". formal-Persian-train.folia.xml train-s1246", "expressions": ["عقب مانده است"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "عقب مانده است"}
+{"id": ". formal-Persian-train.folia.xml train-s1257", "expressions": ["از این قرار بود"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "از این قرار بود"}
+{"id": ". formal-Persian-train.folia.xml train-s1303", "expressions": ["خوش‌خاطرگی"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "خوش‌خاطرگی"}
+{"id": ". formal-Persian-train.folia.xml train-s1316", "expressions": ["چهره‌های شاخص"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "چهره‌های شاخص"}
+{"id": ". formal-Persian-train.folia.xml train-s1358", "expressions": ["پس‌پریروز"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "پس‌پریروز"}
+{"id": ". formal-Persian-train.folia.xml train-s1367", "expressions": ["بگذارد سر کار"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "بگذارد سر کار"}
+{"id": ". formal-Persian-train.folia.xml train-s1371", "expressions": ["حوصله‌مان سر رفت"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "حوصله‌مان سر رفت"}
+{"id": ". formal-Persian-train.folia.xml train-s1432", "expressions": ["منصوب کرده بود"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "منصوب کرده بود"}
+{"id": ". formal-Persian-train.folia.xml train-s1461", "expressions": ["درآمد آن"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "درآمد آن"}
+{"id": ". formal-Persian-train.folia.xml train-s1470", "expressions": ["عبدالله‌بن‌زبیر"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "عبدالله‌بن‌زبیر"}
+{"id": ". formal-Persian-train.folia.xml train-s1543", "expressions": ["تیم ملی داخل سالن"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "تیم ملی داخل سالن"}
+{"id": ". formal-Persian-train.folia.xml train-s1544", "expressions": ["پشت سر گذاشت"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "پشت سر گذاشت"}
+{"id": ". formal-Persian-train.folia.xml train-s1554", "expressions": ["دست یافتند"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "دست یافتند"}
+{"id": ". formal-Persian-train.folia.xml train-s1556", "expressions": ["به دست آوردند"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "به دست آوردند"}
+{"id": ". formal-Persian-train.folia.xml train-s1644", "expressions": ["میراث فرهنگی"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "میراث فرهنگی"}
+{"id": ". formal-Persian-train.folia.xml train-s1729", "expressions": ["ناهنجاری ریختی"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "ناهنجاری ریختی"}
+{"id": ". formal-Persian-train.folia.xml train-s1731", "expressions": ["پیش‌پا‌افتاده"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "پیش‌پا‌افتاده"}
+{"id": ". formal-Persian-train.folia.xml train-s1781", "expressions": ["منبع اصلی"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "منبع اصلی"}
+{"id": ". formal-Persian-train.folia.xml train-s1832", "expressions": ["شیربها"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "شیربها"}
+{"id": ". formal-Persian-train.folia.xml train-s1861", "expressions": ["دو هفته یک بار"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "دو هفته یک بار"}
+{"id": ". formal-Persian-train.folia.xml train-s1884", "expressions": ["نم‌نم باران"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "نم‌نم باران"}
+{"id": ". formal-Persian-train.folia.xml train-s1888", "expressions": ["دیدهٔ نمناک"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "دیدهٔ نمناک"}
+{"id": ". formal-Persian-train.folia.xml train-s1895", "expressions": ["به دنیا آمد"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "به دنیا آمد"}
+{"id": ". formal-Persian-train.folia.xml train-s1927", "expressions": ["راه‌آهن"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "راه‌آهن"}
+{"id": ". formal-Persian-train.folia.xml train-s1949", "expressions": ["گفت و گو"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "گفت و گو"}
+{"id": ". formal-Persian-train.folia.xml train-s1964", "expressions": ["روشن و آشکار می‌سازد"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "روشن و آشکار می‌سازد"}
+{"id": ". formal-Persian-train.folia.xml train-s1977", "expressions": ["قوه قهریه"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "قوه قهریه"}

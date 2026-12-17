@@ -1,0 +1,137 @@
+{"id": ". RO-testnou.32.folia.xml DCN-corola-9817", "expressions": ["mana-i grea"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "mana-i grea"}
+{"id": ". RO-testnou.10.folia.xml BsE-corola-4927", "expressions": ["moment de vârf"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "moment de vârf"}
+{"id": ". RO-testnou.20.folia.xml DCN-corola-2728", "expressions": ["comunicatul de presă"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "comunicatul de presă"}
+{"id": ". RO-testnou.20.folia.xml DCN-corola-2928", "expressions": ["capacitate de bază"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "capacitate de bază"}
+{"id": ". RO-testnou.12.folia.xml BsE-corola-6013", "expressions": ["revine pe scena politică"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "revine pe scena politică"}
+{"id": ". RO-testnou.34.folia.xml DCN-corola-10995", "expressions": ["din acest punct de vedere"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "din acest punct de vedere"}
+{"id": ". RO-testnou.13.folia.xml BsE-corola-6459", "expressions": ["nivelul de trai"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "nivelul de trai"}
+{"id": ". RO-testnou.15.folia.xml DCN-corola-425", "expressions": ["bandă desenată"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "bandă desenată"}
+{"id": ". RO-testnou.22.folia.xml DCN-corola-4051", "expressions": ["au în vedere"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "au în vedere"}
+{"id": ". RO-testnou.7.folia.xml BsE-corola-3584", "expressions": ["Uniunea Europeană"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "Uniunea Europeană"}
+{"id": ". RO-testnou.7.folia.xml BsE-corola-3488", "expressions": ["de seamă"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "de seamă"}
+{"id": ". RO-testnou.20.folia.xml DCN-corola-2793", "expressions": ["sunt în măsură"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "sunt în măsură"}
+{"id": ". RO-testnou.23.folia.xml DCN-corola-4188", "expressions": ["ia fața"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "ia fața"}
+{"id": ". RO-testnou.23.folia.xml DCN-corola-4358", "expressions": ["prim-ministru"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "prim-ministru"}
+{"id": ". RO-testnou.6.folia.xml BsE-corola-2737", "expressions": ["devotamentul fără margini"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "devotamentul fără margini"}
+{"id": ". RO-testnou.29.folia.xml DCN-corola-8606", "expressions": ["descărcări electrice"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "descărcări electrice"}
+{"id": ". RO-testnou.32.folia.xml DCN-corola-9790", "expressions": ["în lung convoi"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "în lung convoi"}
+{"id": ". RO-testnou.13.folia.xml BsE-corola-6137", "expressions": ["avea loc"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "avea loc"}
+{"id": ". RO-testnou.29.folia.xml DCN-corola-8741", "expressions": ["purtătorul de cuvânt"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "purtătorul de cuvânt"}
+{"id": ". RO-testnou.16.folia.xml DCN-corola-893", "expressions": ["spațiu de stabilitate"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "spațiu de stabilitate"}
+{"id": ". RO-testnou.7.folia.xml BsE-corola-3368", "expressions": ["limpezitor al conștiinței"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "limpezitor al conștiinței"}
+{"id": ". RO-testnou.7.folia.xml BsE-corola-3618", "expressions": ["de sine stătătoare"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "de sine stătătoare"}
+{"id": ". RO-testnou.13.folia.xml BsE-corola-6124", "expressions": ["opinia publică"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "opinia publică"}
+{"id": ". RO-testnou.19.folia.xml DCN-corola-2778", "expressions": ["preț de fier vechi"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "preț de fier vechi"}
+{"id": ". RO-testnou.21.folia.xml DCN-corola-3293", "expressions": ["Data limită"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "Data limită"}
+{"id": ". RO-testnou.24.folia.xml DCN-corola-4683", "expressions": ["schimbat fața României"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "schimbat fața României"}
+{"id": ". RO-testnou.19.folia.xml DCN-corola-2387", "expressions": ["supremației legii"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "supremației legii"}
+{"id": ". RO-testnou.23.folia.xml DCN-corola-4359", "expressions": ["prim-ministru"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "prim-ministru"}
+{"id": ". RO-testnou.17.folia.xml DCN-corola-1622", "expressions": ["va avea loc"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "va avea loc"}
+{"id": ". RO-testnou.29.folia.xml DCN-corola-8403", "expressions": ["cetățean de onoare"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "cetățean de onoare"}
+{"id": ". RO-testnou.6.folia.xml BsE-corola-3084", "expressions": ["cadrele didactice"], "status": "ok", "attempts": 1, "seconds": 0.4, "output": "cadrele didactice"}
+{"id": ". RO-testnou.12.folia.xml BsE-corola-6137", "expressions": ["avea loc"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "avea loc"}
+{"id": ". RO-testnou.23.folia.xml DCN-corola-4333", "expressions": ["ministru de Externe"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "ministru de Externe"}
+{"id": ". RO-testnou.15.folia.xml DCN-corola-522", "expressions": ["teatru de repertoriu"], "status": "ok", "attempts": 1, "seconds": 0.38, "output": "teatru de repertoriu"}
+{"id": ". RO-testnou.12.folia.xml BsE-corola-6206", "expressions": ["opinia publică"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "opinia publică"}
+{"id": ". RO-testnou.29.folia.xml DCN-corola-8348", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.62, "output": "și-au adus aminte"}
+{"id": ". RO-testnou.19.folia.xml DCN-corola-2777", "expressions": ["grupului infracțional organizat"], "status": "ok", "attempts": 1, "seconds": 0.44, "output": "grupului infracțional organizat"}
+{"id": ". RO-testnou.22.folia.xml DCN-corola-3920", "expressions": ["comunicat de presă"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "comunicat de presă"}
+{"id": ". RO-testnou.26.folia.xml DCN-corola-6853", "expressions": ["AFI Palace Cotroceni"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "AFI Palace Cotroceni"}
+{"id": ". RO-testnou.12.folia.xml BsE-corola-5720", "expressions": ["extremă dreapta"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "extremă dreapta"}
+{"id": ". RO-testnou.34.folia.xml DCN-corola-10845", "expressions": ["cash-flow"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "cash-flow"}
+{"id": ". RO-testnou.12.folia.xml BsE-corola-6065", "expressions": ["datorie de onoare"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "datorie de onoare"}
+{"id": ". RO-testnou.9.folia.xml BsE-corola-4570", "expressions": ["atrage atenția"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "atrage atenția"}
+{"id": ". RO-testnou.32.folia.xml DCN-corola-10235", "expressions": ["Conferința de presă"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "Conferința de presă"}
+{"id": ". RO-testnou.17.folia.xml DCN-corola-1584", "expressions": ["rugăciunea în comun"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "rugăciunea în comun"}
+{"id": ". RO-testnou.6.folia.xml BsE-corola-2792", "expressions": ["depună un efort"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "depună un efort"}
+{"id": ". RO-testnou.12.folia.xml BsE-corola-6130", "expressions": ["politica externă"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "politica externă"}
+{"id": ". RO-testnou.17.folia.xml DCN-corola-1697", "expressions": ["armele de foc"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "armele de foc"}
+{"id": ". RO-testnou.24.folia.xml DCN-corola-4707", "expressions": ["schimbat fața României"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "schimbat fața României"}
+{"id": ". RO-testnou.11.folia.xml BsE-corola-5657", "expressions": ["purtătorul de cuvânt"], "status": "ok", "attempts": 1, "seconds": 0.4, "output": "purtătorul de cuvânt"}
+{"id": ". RO-testnou.24.folia.xml DCN-corola-4609", "expressions": ["s-a pus problema"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "s-a pus problema"}
+{"id": ". RO-testnou.19.folia.xml DCN-corola-2593", "expressions": ["nevoilor de bază"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "nevoilor de bază"}
+{"id": ". RO-testnou.6.folia.xml BsE-corola-3052", "expressions": ["învăluire rusă"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "învăluire rusă"}
+{"id": ". RO-testnou.14.folia.xml BsE-corola-6762", "expressions": ["a deschis focul"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "a deschis focul"}
+{"id": ". RO-testnou.17.folia.xml DCN-corola-1802", "expressions": ["tirul cu pistolul-laser radar"], "status": "ok", "attempts": 1, "seconds": 0.41, "output": "tirul cu pistolul-laser radar"}
+{"id": ". RO-testnou.23.folia.xml DCN-corola-4361", "expressions": ["punctul ăsta de vedere"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "punctul ăsta de vedere"}
+{"id": ". RO-testnou.18.folia.xml DCN-corola-2186", "expressions": ["sistemul public"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "sistemul public"}
+{"id": ". RO-testnou.14.folia.xml BsE-corola-6791", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.6, "output": "partidele istorice"}
+{"id": ". RO-testnou.9.folia.xml BsE-corola-4210", "expressions": ["atrage atenția"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "atrage atenția"}
+{"id": ". RO-testnou.10.folia.xml BsE-corola-4674", "expressions": ["limba maternă"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "limba maternă"}
+{"id": ". RO-testnou.19.folia.xml DCN-corola-2468", "expressions": ["arestare preventivă"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "arestare preventivă"}
+{"id": ". RO-testnou.29.folia.xml DCN-corola-8460", "expressions": ["SFERTURI DE FINALĂ"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "SFERTURI DE FINALĂ"}
+{"id": ". RO-testnou.30.folia.xml DCN-corola-9006", "expressions": ["descărcări electrice"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "descărcări electrice"}
+{"id": ". RO-testnou.27.folia.xml DCN-corola-7278", "expressions": ["purtător de cuvânt"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "purtător de cuvânt"}
+{"id": ". RO-testnou.14.folia.xml DCN-corola-68", "expressions": ["pe măsură"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "pe măsură"}
+{"id": ". RO-testnou.6.folia.xml BsE-corola-3113", "expressions": ["a pus la punct"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "a pus la punct"}
+{"id": ". RO-testnou.7.folia.xml BsE-corola-3242", "expressions": ["tenis de masă"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "tenis de masă"}
+{"id": ". RO-testnou.23.folia.xml DCN-corola-4073", "expressions": ["este de părere"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "este de părere"}
+{"id": ". RO-testnou.14.folia.xml DCN-corola-19", "expressions": ["mass media"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "mass media"}
+{"id": ". RO-testnou.23.folia.xml DCN-corola-4307", "expressions": ["Corpului de Control"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "Corpului de Control"}
+{"id": ". RO-testnou.28.folia.xml DCN-corola-8051", "expressions": ["în cazul de față"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "în cazul de față"}
+{"id": ". RO-testnou.13.folia.xml BsE-corola-6056", "expressions": ["pe viață"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "pe viață"}
+{"id": ". RO-testnou.17.folia.xml DCN-corola-1671", "expressions": ["arme de foc"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "arme de foc"}
+{"id": ". RO-testnou.29.folia.xml DCN-corola-8654", "expressions": ["Închisoarea celor Șapte Turnuri"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "Închisoarea celor Șapte Turnuri"}
+{"id": ". RO-testnou.6.folia.xml BsE-corola-2905", "expressions": ["lua o turnură"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "lua o turnură"}
+{"id": ". RO-testnou.32.folia.xml DCN-corola-9975", "expressions": ["disprețul rece"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "disprețul rece"}
+{"id": ". RO-testnou.22.folia.xml DCN-corola-3792", "expressions": ["bun simț"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "bun simț"}
+{"id": ". RO-testnou.17.folia.xml DCN-corola-1793", "expressions": ["ca afară"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "ca afară"}
+{"id": ". RO-testnou.25.folia.xml DCN-corola-5511", "expressions": ["ia în calcul"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "ia în calcul"}
+{"id": ". RO-testnou.23.folia.xml DCN-corola-4190", "expressions": ["funcția supremă"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "funcția supremă"}
+{"id": ". RO-testnou.22.folia.xml DCN-corola-3655", "expressions": ["ministrul de externe"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "ministrul de externe"}
+{"id": ". RO-testnou.25.folia.xml DCN-corola-5321", "expressions": ["Directorul General"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "Directorul General"}
+{"id": ". RO-testnouvb35.folia.xml DCN-corola-11424", "expressions": ["cod portocaliu"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "cod portocaliu"}
+{"id": ". RO-testnou.6.folia.xml BsE-corola-2886", "expressions": ["arme de foc"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "arme de foc"}
+{"id": ". RO-testnou.24.folia.xml DCN-corola-4605", "expressions": ["abuz în serviciu"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "abuz în serviciu"}
+{"id": ". RO-testnou.33.folia.xml DCN-corola-10292", "expressions": ["Scrisoarea deschisă"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "Scrisoarea deschisă"}
+{"id": ". RO-testnou.13.folia.xml BsE-corola-6016", "expressions": ["ia calea exilului"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "ia calea exilului"}
+{"id": ". RO-testnou.34.folia.xml DCN-corola-10923", "expressions": ["aerului condiționat"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "aerului condiționat"}
+{"id": ". RO-testnou.18.folia.xml DCN-corola-1870", "expressions": ["Prim Ministru"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "Prim Ministru"}
+{"id": ". RO-testnou.8.folia.xml BsE-corola-4106", "expressions": ["ministrul de stat"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "ministrul de stat"}
+{"id": ". RO-testnou.8.folia.xml BsE-corola-4108", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.52, "output": "Camera de Comerț și Industrie"}
+{"id": ". RO-testnou.8.folia.xml BsE-corola-3978", "expressions": ["Vom trăi și vom vedea"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "Vom trăi și vom vedea"}
+{"id": ". RO-testnou.32.folia.xml DCN-corola-10150", "expressions": ["trimis în judecată"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "trimis în judecată"}
+{"id": ". RO-testnou.25.folia.xml DCN-corola-5525", "expressions": ["fără precedent"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "fără precedent"}
+{"id": ". RO-testnou.33.folia.xml DCN-corola-10368", "expressions": ["carte de vizită"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "carte de vizită"}
+{"id": ". RO-testnou.14.folia.xml DCN-corola-92", "expressions": ["face tot posibilul"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "face tot posibilul"}
+{"id": ". RO-testnou.8.folia.xml BsE-corola-4111", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.56, "output": "piața muncii"}
+{"id": ". RO-testnou.12.folia.xml BsE-corola-5803", "expressions": ["de excepție"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "de excepție"}
+{"id": ". RO-testnou.9.folia.xml BsE-corola-4654", "expressions": ["Înaltul Comisar OSCE pentru Minorități Naționale"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "Înaltul Comisar OSCE pentru Minorități Naționale"}
+{"id": ". RO-testnou.20.folia.xml DCN-corola-2567", "expressions": ["bugetul de stat"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "bugetul de stat"}
+{"id": ". RO-testnou.34.folia.xml DCN-corola-11219", "expressions": ["pună capăt"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "pună capăt"}
+{"id": ". RO-testnou.31.folia.xml DCN-corola-9523", "expressions": ["cât mai bun"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "cât mai bun"}
+{"id": ". RO-testnou.33.folia.xml DCN-corola-10319", "expressions": ["limba și literatura maternă"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "limba și literatura maternă"}
+{"id": ". RO-testnou.29.folia.xml DCN-corola-8488", "expressions": ["sferturi de finală"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "sferturi de finală"}
+{"id": ". RO-testnou.26.folia.xml DCN-corola-6988", "expressions": ["cotă de piață"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "cotă de piață"}
+{"id": ". RO-testnou.13.folia.xml BsE-corola-6286", "expressions": ["să facem față"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "să facem față"}
+{"id": ". RO-testnou.16.folia.xml DCN-corola-1299", "expressions": ["descărcări electrice"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "descărcări electrice"}
+{"id": ". RO-testnou.33.folia.xml DCN-corola-10719", "expressions": ["centru-stânga"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "centru-stânga"}
+{"id": ". RO-testnou.29.folia.xml DCN-corola-8760", "expressions": ["purtătorul de cuvânt"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "purtătorul de cuvânt"}
+{"id": ". RO-testnou.32.folia.xml DCN-corola-9876", "expressions": ["prima întâlnire"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "prima întâlnire"}
+{"id": ". RO-testnou.22.folia.xml DCN-corola-3790", "expressions": ["Director General"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "Director General"}
+{"id": ". RO-testnou.21.folia.xml DCN-corola-3538", "expressions": ["Cod Galben"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "Cod Galben"}
+{"id": ". RO-testnou.6.folia.xml BsE-corola-3074", "expressions": ["pe drumul"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "pe drumul"}
+{"id": ". RO-testnou.7.folia.xml BsE-corola-3210", "expressions": ["o oază de ortodoxie"], "status": "ok", "attempts": 1, "seconds": 0.41, "output": "o oază de ortodoxie"}
+{"id": ". RO-testnou.11.folia.xml BsE-corola-5683", "expressions": ["libera circulație"], "status": "ok", "attempts": 1, "seconds": 0.44, "output": "libera circulație"}
+{"id": ". RO-testnou.9.folia.xml BsE-corola-4636", "expressions": ["limbă maternă"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "limbă maternă"}
+{"id": ". RO-testnou.9.folia.xml BsE-corola-4436", "expressions": ["Certificatul de naștere"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "Certificatul de naștere"}
+{"id": ". RO-testnou.6.folia.xml BsE-corola-2852", "expressions": ["arme de foc"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "arme de foc"}
+{"id": ". RO-testnou.14.folia.xml DCN-corola-181", "expressions": ["de anvergură internațională"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "de anvergură internațională"}
+{"id": ". RO-testnou.30.folia.xml DCN-corola-9056", "expressions": ["de această părere"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "de această părere"}
+{"id": ". RO-testnou.10.folia.xml BsE-corola-5151", "expressions": ["domnia legii"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "domnia legii"}
+{"id": ". RO-testnou.25.folia.xml DCN-corola-5504", "expressions": ["ia în calcul"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "ia în calcul"}
+{"id": ". RO-testnou.19.folia.xml DCN-corola-2567", "expressions": ["bugetul de stat"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "bugetul de stat"}
+{"id": ". RO-testnou.7.folia.xml BsE-corola-3146", "expressions": ["Limba română de predare"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "Limba română de predare"}
+{"id": ". RO-testnou.15.folia.xml DCN-corola-635", "expressions": ["Europa de Est"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "Europa de Est"}
+{"id": ". RO-testnou.28.folia.xml DCN-corola-8107", "expressions": ["omul de afaceri"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "omul de afaceri"}
+{"id": ". RO-testnou.20.folia.xml DCN-corola-2947", "expressions": ["aer condiționat"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "aer condiționat"}
+{"id": ". RO-testnou.18.folia.xml DCN-corola-1837", "expressions": ["pun mâinile la spate"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "pun mâinile la spate"}
+{"id": ". RO-testnou.16.folia.xml DCN-corola-1000", "expressions": ["redactor șef"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "redactor șef"}
+{"id": ". RO-testnou.12.folia.xml BsE-corola-5704", "expressions": ["corul unor mari părți din mass-media"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "corul unor mari părți din mass-media"}
+{"id": ". RO-testnou.33.folia.xml DCN-corola-10588", "expressions": ["Mișcarea Populară"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "Mișcarea Populară"}
+{"id": ". RO-testnou.33.folia.xml DCN-corola-10727", "expressions": ["văzut visul cu ochii"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "văzut visul cu ochii"}
+{"id": ". RO-testnou.11.folia.xml BsE-corola-5546", "expressions": ["a luat calea politicii"], "status": "ok", "attempts": 1, "seconds": 0.38, "output": "a luat calea politicii"}
+{"id": ". RO-testnou.7.folia.xml BsE-corola-3616", "expressions": ["Ziua Independenței"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "Ziua Independenței"}
+{"id": ". RO-testnou.7.folia.xml BsE-corola-3510", "expressions": ["omuleți verzi"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "omuleți verzi"}
+{"id": ". RO-testnou.25.folia.xml DCN-corola-5341", "expressions": ["alimentația publică"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "alimentația publică"}
+{"id": ". RO-testnou.26.folia.xml DCN-corola-6947", "expressions": ["cod galben"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "cod galben"}

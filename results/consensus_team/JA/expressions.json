@@ -1,0 +1,915 @@
+[
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2208",
+    "expressions": [
+      "気に入っている",
+      "暴力団の娘",
+      "当初から"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2217",
+    "expressions": [
+      "1か月前から",
+      "1か月前から当日まで",
+      "1か月前",
+      "発売日"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2224",
+    "expressions": [
+      "秋の夜長",
+      "ピッタリ"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2238",
+    "expressions": [
+      "わいわい楽しく",
+      "わいわい"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2240",
+    "expressions": [
+      "ロシアより愛をこめて"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2241",
+    "expressions": [
+      "メインを張ってる",
+      "豚バラ丼"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2252",
+    "expressions": [
+      "一点突破",
+      "一点"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2301",
+    "expressions": [
+      "手がける",
+      "シナリオを手がける"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2303",
+    "expressions": [
+      "物心ついた",
+      "物心ついたころ"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2370",
+    "expressions": [
+      "短大生",
+      "医学生",
+      "医学生の彼がいる"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2392",
+    "expressions": [
+      "先端と吸い口",
+      "先端と吸い口から",
+      "吸い口",
+      "特徴がある"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2417",
+    "expressions": [
+      "卒業生を輩出した",
+      "輩出した"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2420",
+    "expressions": [
+      "結構なお値段",
+      "お値段",
+      "食べて飲んだら"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2427",
+    "expressions": [
+      "家族の存在"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2468",
+    "expressions": [
+      "文壇に出て",
+      "横光利一に師事"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2483",
+    "expressions": [
+      "mixi日記",
+      "アップされています",
+      "同じ文章"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2508",
+    "expressions": [
+      "サラリーマンの友",
+      "サラリーマン"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2511",
+    "expressions": [
+      "居心地がイイ"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2514",
+    "expressions": [
+      "党本部",
+      "陳謝"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2546",
+    "expressions": [
+      "気になった",
+      "占い"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2547",
+    "expressions": [
+      "当たり前"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2580",
+    "expressions": [
+      "似たような",
+      "サイフォン式レコーダー"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2609",
+    "expressions": [
+      "出勤途中",
+      "とみられる",
+      "手提げバッグ"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2616",
+    "expressions": [
+      "稲作が中心となっている",
+      "中心となっている",
+      "稲作"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2645",
+    "expressions": [
+      "電話を切ってしまいました",
+      "切ってしまいました"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2647",
+    "expressions": [
+      "時間の問題",
+      "宇宙全土"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2652",
+    "expressions": [
+      "高校野球",
+      "しか知らなかった",
+      "柳川"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2684",
+    "expressions": [
+      "季節を大切にした",
+      "感じも良い"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2686",
+    "expressions": [
+      "放物線を描いて"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2712",
+    "expressions": [
+      "となっている",
+      "自由通路"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2724",
+    "expressions": [
+      "タイ王国中部",
+      "タイ王国",
+      "位置する",
+      "ムワックレック郡"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2745",
+    "expressions": [
+      "憮然とした表情",
+      "憮然とした"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2768",
+    "expressions": [
+      "名乗ったとする",
+      "名乗った"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2771",
+    "expressions": [
+      "戦い方",
+      "戦い方ができるようになります",
+      "ソウルのコレクション"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2784",
+    "expressions": [
+      "重宝しています",
+      "布佐に重宝"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2786",
+    "expressions": [
+      "手打ちパスタ"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2800",
+    "expressions": [
+      "タラス河畔の戦い",
+      "紙職人"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2802",
+    "expressions": [
+      "気に入っちゃいます",
+      "かなりの確率で"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2810",
+    "expressions": [
+      "皆無に等しい"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2815",
+    "expressions": [
+      "テンション上がりまくり"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2824",
+    "expressions": [
+      "抗争の地",
+      "マラーター諸族間の抗争"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2842",
+    "expressions": [
+      "発行額",
+      "未定"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2852",
+    "expressions": [
+      "度が過ぎる",
+      "呆れさせてしまう"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2857",
+    "expressions": [
+      "人の営み",
+      "古くからの人の営み"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2874",
+    "expressions": [
+      "替えの手",
+      "替えの手が多い"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2920",
+    "expressions": [
+      "折込チラシ",
+      "見て行きました"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2944",
+    "expressions": [
+      "屈辱と絶望の日々",
+      "売春窟"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2947",
+    "expressions": [
+      "お世話になっている",
+      "お世話になる"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2978",
+    "expressions": [
+      "芸能界デビュー",
+      "デビューまもない"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3034",
+    "expressions": [
+      "のらっせ号",
+      "蔵の街循環",
+      "以下の通り"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3038",
+    "expressions": [
+      "情熱を燃やし続ける",
+      "本来の美しい風土"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3064",
+    "expressions": [
+      "のぞく",
+      "年俸アップ"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3074",
+    "expressions": [
+      "世界遺産",
+      "素晴らしい世界遺産"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3085",
+    "expressions": [
+      "はっきりさせたくて"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3097",
+    "expressions": [
+      "表面法線成分",
+      "面積密度"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3103",
+    "expressions": [
+      "抗議活動",
+      "統一教会"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3112",
+    "expressions": [
+      "主導権を握る",
+      "握ること"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3120",
+    "expressions": [
+      "気に入ってます"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3132",
+    "expressions": [
+      "漢数字からアラビア数字",
+      "漢数字",
+      "改められている",
+      "2号機"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3156",
+    "expressions": [
+      "一目置かれる",
+      "バックを務める"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3194",
+    "expressions": [
+      "着こなしテクニック",
+      "着こなし",
+      "ペンシルパンツを使った"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3208",
+    "expressions": [
+      "超格安"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3223",
+    "expressions": [
+      "50歳台位",
+      "50歳台",
+      "客層"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3226",
+    "expressions": [
+      "手がける",
+      "携わっている",
+      "様々な部分に携わっている",
+      "手がけた"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3228",
+    "expressions": [
+      "以下のとおり",
+      "その文面は以下のとおりです。"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3237",
+    "expressions": [
+      "バリエーションに富んだ",
+      "決め細やか"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3248",
+    "expressions": [
+      "人当たり",
+      "人当たりも優しい",
+      "痛く**ない"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3262",
+    "expressions": [
+      "海底2万里",
+      "控えている",
+      "リメイク作品"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3275",
+    "expressions": [
+      "くせのある役柄",
+      "くせのある",
+      "優柔不断"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3287",
+    "expressions": [
+      "たまりません",
+      "入れてもらう"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3290",
+    "expressions": [
+      "話題を呼んだ",
+      "後述の"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3317",
+    "expressions": [
+      "目にした",
+      "20数年前",
+      "オウムの名"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3331",
+    "expressions": [
+      "代表取締役",
+      "霊感商法"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3336",
+    "expressions": [
+      "死の間際",
+      "死の間際に"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3340",
+    "expressions": [
+      "労働問題",
+      "不採用問題",
+      "JR不採用問題"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3369",
+    "expressions": [
+      "体当たり",
+      "体当たりを喰らい",
+      "壊れた"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3370",
+    "expressions": [
+      "大和言葉",
+      "かはひらこ"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3385",
+    "expressions": [
+      "係船浮標"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3420",
+    "expressions": [
+      "日が経っても",
+      "出来たて"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3433",
+    "expressions": [
+      "合間をぬって",
+      "ぬって通う"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3472",
+    "expressions": [
+      "全面禁煙"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3490",
+    "expressions": [
+      "気分が晴れる"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3528",
+    "expressions": [
+      "顔がほころんだ",
+      "顔が,突然ほころんだ",
+      "ほころんだ"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3537",
+    "expressions": [
+      "掛け声で進む",
+      "掛け声",
+      "チョーサンヤ"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3547",
+    "expressions": [
+      "位置する",
+      "中部に位置する"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3577",
+    "expressions": [
+      "魚料理",
+      "お魚",
+      "日本海"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3619",
+    "expressions": [
+      "目覚めがよく",
+      "朝の目覚め",
+      "一日中"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3630",
+    "expressions": [
+      "崖っぷちからの脱出方法",
+      "崖っぷち"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3638",
+    "expressions": [
+      "ファッションデザイナー"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3643",
+    "expressions": [
+      "気にした方がよい"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3663",
+    "expressions": [
+      "販売台数",
+      "上回る水準",
+      "それを上回る"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3688",
+    "expressions": [
+      "営利目的",
+      "営利目的の団体"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3689",
+    "expressions": [
+      "悪魔にも劣り",
+      "地獄に堕ちる",
+      "集団結婚",
+      "二世"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3699",
+    "expressions": [
+      "画面周り",
+      "ご覧いただけます",
+      "設定方法"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3727",
+    "expressions": [
+      "遠隔操作"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3739",
+    "expressions": [
+      "外人部隊",
+      "光線兵器"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3762",
+    "expressions": [
+      "色気違い"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3775",
+    "expressions": [
+      "心理カウンセリング",
+      "ヒーリングスペース",
+      "とっても良かった"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3813",
+    "expressions": [
+      "移動ミス",
+      "凍結を防げなくなり"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3846",
+    "expressions": [
+      "希望にそった"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3857",
+    "expressions": [
+      "買い物に来る",
+      "真剣"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3858",
+    "expressions": [
+      "人が絶えない"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3861",
+    "expressions": [
+      "希望通り",
+      "就職かないました"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3889",
+    "expressions": [
+      "先制点"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3904",
+    "expressions": [
+      "通るようになった",
+      "北カフカース鉄道"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3914",
+    "expressions": [
+      "養護教諭"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3917",
+    "expressions": [
+      "見えないようにして",
+      "見えないようにしてきました",
+      "首元にシミ",
+      "首元"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3924",
+    "expressions": [
+      "夜明け",
+      "夜明けである",
+      "ブリティッシュ・ロックの夜明け"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3926",
+    "expressions": [
+      "永久追放"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3949",
+    "expressions": [
+      "仮死状態",
+      "亜理沙を仮死状態にした"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4015",
+    "expressions": [
+      "見た目も性質も",
+      "同じくらいの大きさ",
+      "犬猫"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4018",
+    "expressions": [
+      "声を掛ける"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4036",
+    "expressions": [
+      "気持ちの良い",
+      "歯科医さん"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4048",
+    "expressions": [
+      "西北西",
+      "西北西約1.8kmに位置する"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4052",
+    "expressions": [
+      "偏諱を受けて",
+      "教康と名乗った"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4083",
+    "expressions": [
+      "スポットを当てた"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4084",
+    "expressions": [
+      "工夫を凝らし"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4094",
+    "expressions": [
+      "目的としていた",
+      "科学的機器"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4111",
+    "expressions": [
+      "目をつける"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4116",
+    "expressions": [
+      "寝起きが悪い",
+      "寝起き",
+      "起こしに行かない"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4121",
+    "expressions": [
+      "ご来場くださった",
+      "ご来場くださいます"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4127",
+    "expressions": [
+      "有効求職者数",
+      "職探し",
+      "被災3県"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4144",
+    "expressions": [
+      "株式市場",
+      "大きく揺れた",
+      "死去"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4148",
+    "expressions": [
+      "見聞を広める",
+      "見聞を広めた",
+      "広める"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4157",
+    "expressions": [
+      "車内精算"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4167",
+    "expressions": [
+      "イメージぴったり",
+      "ぴったり",
+      "明朗快活"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4189",
+    "expressions": [
+      "ストーリー仕立て"
+    ]
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4191",
+    "expressions": [
+      "びっくりしました",
+      "対応が良い",
+      "その対応が良い"
+    ]
+  }
+]

@@ -49,6 +49,31 @@ Measures, in percent:
 
 Words are compared with the raw sentence, characters for Japanese. `dev` and `holdout` split the sentences by expression: choose prompts on `dev` and confirm them on `holdout`.
 
+## Rewrite with the identified expression
+
+```
+python experiments/rewrite.py --run rewrite_gemma4-12b_guided --model gemma4:12b --prompt rewrite_guided --think off --expressions results/identify_gemma4-31b_team results/identify_gemma4-31b_ranked
+python experiments/score.py results/rewrite_gemma4-12b_guided
+```
+
+The expression is the first answer of the first run given in `--expressions`. Later runs fill the sentences for which earlier ones found nothing.
+
+| Prompt | First request |
+|---|---|
+| `rewrite_guided` | Names the expression to remove |
+| `rewrite_team` | The team's prompt, which does not name it |
+
+With both prompts the output is refused if it is empty, unchanged, on several lines, or still contains the expression. The model is then asked again, at most twice, with the reason and the expression. Words are compared by their first five letters, as in the team's scripts.
+
+## Combine runs in a chain
+
+```
+python experiments/chain.py --runs results/RUN_A results/RUN_B --expressions results/identify_gemma4-31b_team --output results/chain_A_B
+python experiments/score.py results/chain_A_B
+```
+
+For each sentence the first acceptable paraphrase is used, in the order given. If none is acceptable, the first run is kept. Outputs with another file name are read with `DIR::FILE`, where `DIR` contains one folder per language.
+
 ## Score the official baseline
 
 ```

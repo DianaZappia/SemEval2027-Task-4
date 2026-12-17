@@ -1,0 +1,15 @@
+{
+  "task": "identify",
+  "model": "ministral-3:14b",
+  "model_digest": "4760c35aeb9d9e9c6174c2492562c0b999e80a222804fd96b1915ab72bbcdcf7",
+  "ollama_version": "0.40.22",
+  "prompt": "identify_team",
+  "prompt_sha256": "8bb32df0a5d40e835635152b9d543e110479a1a1e79a6cb372816196b6dd412f",
+  "split": "train",
+  "temperature": 0.01,
+  "seed": 42,
+  "retries": 1,
+  "num_ctx": 4096,
+  "num_predict": 256,
+  "think": "default"
+}

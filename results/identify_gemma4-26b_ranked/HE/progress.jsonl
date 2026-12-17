@@ -1,0 +1,141 @@
+{"id": ". . autogen--87", "expressions": ["אנשי הגרעין הצעיר", "העלייה לקרקע"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "אנשי הגרעין הצעיר\nיום שישי\nהעלייה לקרקע"}
+{"id": ". . autogen--2002", "expressions": ["בתפיסה שלי"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "בתפיסה שלי"}
+{"id": ". . autogen--1639", "expressions": ["בקנה מידה מיליונרי"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "בקנה מידה מיליונרי\nהצלחה כלכלית\nחצי מיליון דולר"}
+{"id": ". . autogen--3712", "expressions": ["ראש העיר", "הגרוע מכל", "עוד לפנינו"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "ראש העיר\nהגרוע מכל\nעוד לפנינו"}
+{"id": ". . autogen--2138", "expressions": ["כוחות משטרה", "לזירה"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "כוחות משטרה\nלזירה\nפתחו בחקירה"}
+{"id": ". . autogen--1402", "expressions": ["אמת לא נוחה", "בקנה מידה"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "אמת לא נוחה\nבקנה מידה"}
+{"id": ". . autogen--565", "expressions": ["קורעת לב"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "פעילות מבצעית\nסיירת גולני\nקורעת לב"}
+{"id": ". . autogen--114", "expressions": ["את חייו"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "את חייו"}
+{"id": ". . autogen--3128", "expressions": ["בסך הכול"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "בסך הכול"}
+{"id": ". . autogen--2416", "expressions": ["ראש הממשלה", "צילומי המסך", "מעשרות"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "ראש הממשלה\nצילומי המסך\nמעשרות"}
+{"id": ". . autogen--3369", "expressions": ["שר התרבות והספורט", "הספורטאים והספורטאיות"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "שר התרבות והספורט\nמיגור התופעה\nהספורטאים והספורטאיות"}
+{"id": ". . autogen--812", "expressions": ["מערכת החינוך", "לכאורה", "החברה הישראלית"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "מערכת החינוך\nלכאורה\nהחברה הישראלית"}
+{"id": ". . autogen--3963", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.53, "output": "בית המשפט\nפרשת החשדות\nמתן שוחד"}
+{"id": ". . autogen--1389", "expressions": ["אצטדיון בלומפילד"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "ליגת העל\nאצטדיון בלומפילד\nלא נעשה בהם שימוש"}
+{"id": ". . autogen--4305", "expressions": ["אי אפשר"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "אי אפשר"}
+{"id": ". . autogen--1696", "expressions": ["בתי העלמין הצבאיים", "תקנות החירום"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "בתי העלמין הצבאיים\nתקנות החירום\nמניעת התפשטות הנגיף"}
+{"id": ". . autogen--3403", "expressions": ["מוטיב מרכזי", "ניסיון שיטתי"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "מדיניותו של טראמפ\nמוטיב מרכזי\nניסיון שיטתי"}
+{"id": ". . autogen--3135", "expressions": ["בני משפחה"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "בני משפחה"}
+{"id": ". . autogen--1255", "expressions": ["בשנה שעברה", "הקלטות נדירות", "במלואן"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "בשנה שעברה\nהקלטות נדירות\nבמלואן"}
+{"id": ". . autogen--2874", "expressions": ["בתום המלחמה", "חזרה לעצמה"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "ארץ ישראל\nבתום המלחמה\nחזרה לעצמה"}
+{"id": ". . autogen--602", "expressions": ["עלו לרגל", "אנשי הדת", "חילונים מיעטו"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "עלו לרגל\nאנשי הדת\nחילונים מיעטו"}
+{"id": ". . autogen--3260", "expressions": ["חלק מהמועצה האזורית"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "המועצה האזורית חוף הכרמל\nחלק מהמועצה האזורית\nהמועצה האזורית"}
+{"id": ". . autogen--1082", "expressions": ["ועדת החינוך", "קבינט הקורונה", "לראשונה"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "ועדת החינוך\nקבינט הקורונה\nלראשונה"}
+{"id": ". . autogen--2643", "expressions": ["משרד האוצר", "חברות חשובות"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "משרד האוצר\nחברות חשובות\nמיצו את כל האפשרויות"}
+{"id": ". . autogen--976", "expressions": ["לפי שעה", "התקררות"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "לפי שעה\nהתקררות"}
+{"id": ". . autogen--763", "expressions": ["בימים אלה", "מה שניתן"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "בימים אלה\nמה שניתן"}
+{"id": ". . autogen--860", "expressions": ["חברות תעופה"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "חברות תעופה"}
+{"id": ". . autogen--5000", "expressions": ["חסינות עדר", "ארוך טווח", "לאורך זמן"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "חסינות עדר\nארוך טווח\nלאורך זמן"}
+{"id": ". . autogen--2883", "expressions": ["כלי תקשורת", "מספר גדול", "סוכני נסיעות"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "כלי תקשורת\nמספר גדול\nסוכני נסיעות"}
+{"id": ". . autogen--1005", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.35, "output": "ליגת האלופות"}
+{"id": ". . autogen--361", "expressions": ["תחנת משטרה", "כל היודע דבר"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "תחנת משטרה\nהעיר העתיקה\nכל היודע דבר"}
+{"id": ". . autogen--3604", "expressions": ["שירותי הבריאות", "לנקוט באמצעי"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "שירותי הבריאות\nלנקוט באמצעי\nמדינות אחרות"}
+{"id": ". . autogen--1217", "expressions": ["כוח אדם"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "כוח אדם"}
+{"id": ". . autogen--48", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.65, "output": "חלקם הבלתי מבוטל\nשכבת גיל\nשכבת גיל הסיכון"}
+{"id": ". . autogen--2346", "expressions": ["ראש הממשלה", "הצלחה מדהימה"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "ראש הממשלה\nגל הראשון\nהצלחה מדהימה"}
+{"id": ". . autogen--1705", "expressions": ["משרד החינוך", "איכות ההוראה", "באופן קבוע ורציף"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "משרד החינוך\nאיכות ההוראה\nבאופן קבוע ורציף"}
+{"id": ". . autogen--741", "expressions": ["מוצרי היגיינה אישית", "מוצרים חיוניים"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "מוצרי היגיינה אישית\nרשתות שיווק\nמוצרים חיוניים"}
+{"id": ". . autogen--1187", "expressions": ["פעילי ימין", "קריאה להטריד"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "פעילי ימין\nקריאה להטריד\nיועץ"}
+{"id": ". . autogen--372", "expressions": ["אין תשובות", "בענייני בטיחות", "באופן עצמאי"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "אין תשובות\nבענייני בטיחות\nבאופן עצמאי"}
+{"id": ". . autogen--4295", "expressions": ["בתי הכנסת", "צריך לסגור"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "בתי הכנסת\nיום הכיפורים\nצריך לסגור"}
+{"id": ". . autogen--4486", "expressions": ["מפשילה שרוולים", "סירות בצק"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "מפשילה שרוולים\nמטבח הבוהק\nסירות בצק"}
+{"id": ". . autogen--1692", "expressions": ["בכל גיל"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "בית המלון\nמעמד הצ'ק אין\nבכל גיל"}
+{"id": ". . autogen--2979", "expressions": ["בית אבות"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "בית אבות\nמוקד ההתפרצות\nיום שישי"}
+{"id": ". . autogen--1112", "expressions": ["מחקר רב-תחומי", "העידן הניאו-ליברלי", "חשיבה חברתית"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "מחקר רב-תחומי\nהעידן הניאו-ליברלי\nחשיבה חברתית"}
+{"id": ". . autogen--929", "expressions": ["הגיע להסכם", "התרת חוזהו", "קשיים אישיים"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "הגיע להסכם\nהתרת חוזהו\nקשיים אישיים"}
+{"id": ". . autogen--5032", "expressions": ["בית חולים", "הדסה", "בדיקות ביום"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "בית חולים\nהדסה\nבדיקות ביום"}
+{"id": ". . autogen--2891", "expressions": ["במצב טוב", "לזמן מה"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "מנקודת מבט\nבמצב טוב\nלזמן מה"}
+{"id": ". . autogen--4955", "expressions": ["בעלי הקבוצות", "הבודדות מבין"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "בעלי הקבוצות\nליגת העל\nהבודדות מבין"}
+{"id": ". . autogen--2472", "expressions": ["ראשי ממשלה"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "ראשי ממשלה\nשיקול דעת\nבכל מקום"}
+{"id": ". . autogen--4928", "expressions": ["מנכ\"ל המשרד"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "שר הבריאות\nמנכ\"ל המשרד\nהשר הנכנס"}
+{"id": ". . autogen--3119", "expressions": ["הפכה לוויראלית"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "רשתות החברתיות\nהעולם הערבי\nהפכה לוויראלית"}
+{"id": ". . autogen--903", "expressions": ["הדקה או שתיים", "זה פשוט אסון"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "אחת או שתיים\nהדקה או שתיים\nזה פשוט אסון"}
+{"id": ". . autogen--5197", "expressions": ["לקחת אחריות"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "לקחת אחריות\nהסגר לא קל\nכל הציבור"}
+{"id": ". . autogen--4423", "expressions": ["מתקני הכליאה"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "בתי הכלא\nהחודשים האחרונים\nמתקני הכליאה"}
+{"id": ". . autogen--704", "expressions": ["אירועי התרבות"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "אירועי התרבות"}
+{"id": ". . autogen--3012", "expressions": ["מזג האוויר", "חמישי", "ירידה בלחות"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "מזג האוויר\nחמישי\nירידה בלחות"}
+{"id": ". . autogen--3101", "expressions": ["משבר הקורונה", "בימים האלו", "הבריחה המושלמת"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "משבר הקורונה\nבימים האלו\nהבריחה המושלמת"}
+{"id": ". . autogen--67", "expressions": ["תחבורה ציבורית", "רכבת ישראל", "בעשורים האחרונים"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "תחבורה ציבורית\nרכבת ישראל\nבעשורים האחרונים"}
+{"id": ". . autogen--627", "expressions": ["משרד הבריאות"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "משרד הבריאות"}
+{"id": ". . autogen--500", "expressions": ["אפקט דומינו", "יצאו לחל\"ת", "זה היה"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "אפקט דומינו\nיצאו לחל\"ת\nזה היה"}
+{"id": ". . autogen--28", "expressions": ["נושאת בחובה", "בגדה המערבית"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "נושאת בחובה\nבגדה המערבית\nירושלים המזרחית"}
+{"id": ". . autogen--3979", "expressions": ["פתרון שתי המדינות", "אשליית שתי המדינות", "נתיב אמיתי לשלום"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "פתרון שתי המדינות\nאשליית שתי המדינות\nנתיב אמיתי לשלום"}
+{"id": ". . autogen--1770", "expressions": ["מערכות הבריאות", "על סף התמוטטות", "במדינה"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "מערכות הבריאות\nעל סף התמוטטות\nבמדינה"}
+{"id": ". . autogen--1006", "expressions": ["משרד המשפטים", "מאגר נתוני האשראי"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "משרד המשפטים\nמאגר נתוני האשראי\nהצעת החוק"}
+{"id": ". . autogen--4401", "expressions": ["עונשי המאסר", "בית המשפט"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "עונשי המאסר\nבית המשפט\nסכום כולל"}
+{"id": ". . autogen--3906", "expressions": ["לפני כמה ימים", "עד להודעה חדשה"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "כיתות הכוננות\nלפני כמה ימים\nעד להודעה חדשה"}
+{"id": ". . autogen--166", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.29, "output": "תהליך ההתקנה"}
+{"id": ". . autogen--4093", "expressions": ["מערכת יחסים"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "מערכת יחסים"}
+{"id": ". . autogen--5101", "expressions": ["ירח הדבש"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "ירח הדבש"}
+{"id": ". . autogen--2012", "expressions": ["מחלף לטרון"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "תאונת דרכים\nמחלף לטרון\nבית אל"}
+{"id": ". . autogen--4507", "expressions": ["במשא ומתן"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "במשא ומתן"}
+{"id": ". . autogen--503", "expressions": ["תפיסת הרשות", "ולאור כך", "אנחנו פועלים"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "תפיסת הרשות\nולאור כך\nאנחנו פועלים"}
+{"id": ". . autogen--1307", "expressions": ["השנה האזרחית"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "תאגיד השידור הציבורי\nהשנה האזרחית\nגיל פרישה"}
+{"id": ". . autogen--2590", "expressions": ["הגנים הפרטיים", "החלטת הממשלה"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "הגנים הפרטיים\nיום שני\nהחלטת הממשלה"}
+{"id": ". . autogen--470", "expressions": ["מנהיג הציבור", "מערכת החינוך"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "מנהיג הציבור\nחופשת הפסח\nמערכת החינוך"}
+{"id": ". . autogen--4008", "expressions": ["משרד הבריאות", "מספר המתים"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "משרד הבריאות\nמספר המתים\nמגפה בישראל"}
+{"id": ". . autogen--605", "expressions": ["ביקורת בקונוטציה שלילית"], "status": "ok", "attempts": 2, "seconds": 0.57, "output": "בשפת היומיום\nביקורת בקונוטציה שלילית\nאדם ביקורתי"}
+{"id": ". . autogen--3110", "expressions": ["ויכוח ער", "החברות מי"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "מרכז הנתונים\nויכוח ער\nהחברות מי"}
+{"id": ". . autogen--208", "expressions": ["התחרות היא זו שבוערת בהם"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "התחרות היא זו שבוערת בהם"}
+{"id": ". . autogen--4547", "expressions": ["לפי שעה", "המנצח הנכון"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "לפי שעה\nפקידי הבחירות\nהמנצח הנכון"}
+{"id": ". . autogen--3380", "expressions": ["בית המשפט לתביעות קטנות", "חוק המעצרים"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "בית המשפט לתביעות קטנות\nחולי נפש\nחוק המעצרים"}
+{"id": ". . autogen--3744", "expressions": ["בזמן אמת", "שירותי תקשורת", "פנים-ארגונית"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "בזמן אמת\nשירותי תקשורת\nפנים-ארגונית"}
+{"id": ". . autogen--1049", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.54, "output": "בית משפט\nחבר המשותף\nמזל גדול"}
+{"id": ". . autogen--4620", "expressions": ["מחלה נפשית", "אנשי מקצוע"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "הציבור הרחב\nמחלה נפשית\nאנשי מקצוע"}
+{"id": ". . autogen--2901", "expressions": ["תופעות לוואי"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "תופעות לוואי\nשיטת ה-HOLEP"}
+{"id": ". . autogen--4065", "expressions": ["ועדת החקירה", "אירועי אוקטובר"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "ועדת החקירה\nאירועי אוקטובר\nמשחק ילדים"}
+{"id": ". . autogen--3272", "expressions": ["חוזרות ונשנות", "בשנים האחרונות", "מנהלי מכבי ת\"א"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "חוזרות ונשנות\nבשנים האחרונות\nמנהלי מכבי ת\"א"}
+{"id": ". . autogen--4299", "expressions": ["משרד הבריאות", "חדרי התצוגה", "מתחמי המזון"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "משרד הבריאות\nחדרי התצוגה\nמתחמי המזון"}
+{"id": ". . autogen--1514", "expressions": ["מסלול ההברחות", "פלגה 916", "כלי שיט"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "מסלול ההברחות\nפלגה 916\nכלי שיט"}
+{"id": ". . autogen--38", "expressions": ["תפוחי האדמה"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "תפוחי האדמה"}
+{"id": ". . autogen--4155", "expressions": ["השירות לבריאות הציבור", "בניין היכולת", "כשל מקצועי"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "השירות לבריאות הציבור\nבניין היכולת\nכשל מקצועי"}
+{"id": ". . autogen--3590", "expressions": ["משרד הבריאות", "הרבנות", "חופות"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "משרד הבריאות\nהרבנות\nחופות"}
+{"id": ". . autogen--4102", "expressions": ["הפרנסה של העובדים", "לא משחקים עם"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "בעלי העסקים\nהפרנסה של העובדים\nלא משחקים עם"}
+{"id": ". . autogen--4968", "expressions": ["אחד מילדיה"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "בית ספר לכדורגל\nאחד מילדיה"}
+{"id": ". . autogen--2819", "expressions": ["עצם העובדה", "המחצית השנייה"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "עצם העובדה\nהמחצית השנייה\nגארבג' טיים"}
+{"id": ". . autogen--2807", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.58, "output": "סימן קריאה\nסימן שאלה\nבנוגע ל"}
+{"id": ". . autogen--3194", "expressions": ["נגיף הקורונה", "ביבשת אמריקה", "מכירות הקנאביס"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "נגיף הקורונה\nביבשת אמריקה\nמכירות הקנאביס"}
+{"id": ". . autogen--1001", "expressions": ["1 בספטמבר"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "1 בספטמבר"}
+{"id": ". . autogen--3864", "expressions": ["באופן מוחלט", "איילון דרום"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "קריית הממשלה\nבאופן מוחלט\nאיילון דרום"}
+{"id": ". . autogen--749", "expressions": ["עצירות ביניים", "מטוס מנהלים"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "עצירות ביניים\nמטוס מנהלים\nבירת סודן"}
+{"id": ". . autogen--3867", "expressions": ["הממשלה"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "מצב חירום\nמגפה עולמית\nהממשלה"}
+{"id": ". . autogen--2935", "expressions": ["הניסוי הקליני"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "הניסוי הקליני\nהמכון הביולוגי הישראלי\nנס ציונה"}
+{"id": ". . autogen--1998", "expressions": ["משרד הפנים", "פעיל שמאל", "מאה אלף שקלים"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "משרד הפנים\nפעיל שמאל\nמאה אלף שקלים"}
+{"id": ". . autogen--2413", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.36, "output": "מלחמה של ממש"}
+{"id": ". . autogen--4349", "expressions": ["מזג האוויר"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "מזג האוויר"}
+{"id": ". . autogen--1305", "expressions": ["לעשות את ההבדל", "היחסים הבעייתיים", "מינוי ברק בכר"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "לעשות את ההבדל\nהיחסים הבעייתיים\nמינוי ברק בכר"}
+{"id": ". . autogen--3927", "expressions": ["נקבע מותו"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "בית החולים הדסה עין כרם\nנקבע מותו\nבית החולים"}
+{"id": ". . autogen--2107", "expressions": ["ענף הבנייה"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "החברה לחיזוק מבנים\nענף הבנייה\nחשיבות עליונה"}
+{"id": ". . autogen--691", "expressions": ["הפגיעה באיכות החיים"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "איכות החיים\nתפקוד של האנשים\nהפגיעה באיכות החיים"}
+{"id": ". . autogen--532", "expressions": ["שר התחבורה", "שר הדואר", "שר הקליטה"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "שר התחבורה\nשר הדואר\nשר הקליטה"}
+{"id": ". . autogen--1159", "expressions": ["שעה קלה"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "שעה קלה"}
+{"id": ". . autogen--4914", "expressions": ["ראש הממשלה", "המדינות הדמוקרטיות", "סגר נוסף"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "ראש הממשלה\nהמדינות הדמוקרטיות\nסגר נוסף"}
+{"id": ". . autogen--2269", "expressions": ["משרד הבריאות", "רמת גן"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "משרד הבריאות\nרמת גן\nפברואר"}
+{"id": ". . autogen--2406", "expressions": [], "status": "not_in_sentence", "attempts": 2, "seconds": 0.35, "output": "עולם התיירות"}
+{"id": ". . autogen--1233", "expressions": ["הרשות הלאומית לבטיחות בדרכים", "הסכנה לנהגים"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "הרשות הלאומית לבטיחות בדרכים\nראש העיר\nהסכנה לנהגים"}
+{"id": ". . autogen--3836", "expressions": ["אמות השקעות"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "חברה בת\nשוק הנדל\"ן\nאמות השקעות"}
+{"id": ". . autogen--3573", "expressions": ["איש הצוות"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "מסיבת העיתונאים\nאיש הצוות\nחולה קורונה"}
+{"id": ". . autogen--4829", "expressions": ["משרד הבריאות"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "משרד הבריאות\nצוות השרים\nיום חמישי"}
+{"id": ". . autogen--2126", "expressions": ["ראש הממשלה", "עד מחר"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "ראש הממשלה\nתוכנית פעולה\nעד מחר"}
+{"id": ". . autogen--3511", "expressions": ["תיק ניירות הערך"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "תיק ניירות הערך\nרבעון הראשון\nחוב הפיננסי"}
+{"id": ". . autogen--1769", "expressions": ["משרד החינוך"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "משרד החינוך\nבחינות הבגרות\nמוסדות החינוך"}
+{"id": ". . autogen--3", "expressions": ["רצועת הבטחון", "יהודה ושומרון", "ישראל"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "רצועת הבטחון\nיהודה ושומרון\nישראל"}
+{"id": ". . autogen--4459", "expressions": ["אי אפשר"], "status": "ok", "attempts": 1, "seconds": 0.15, "output": "אי אפשר"}
+{"id": ". . autogen--4713", "expressions": ["חברי משלחת", "דרום קוריאנית", "בסכנה"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "חברי משלחת\nדרום קוריאנית\nבסכנה"}
+{"id": ". . autogen--1868", "expressions": ["ניירות ערך"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "ניירות ערך\nרווח נקי\nרבעון הראשון"}
+{"id": ". . autogen--4132", "expressions": ["משרד הבריאות", "ריחוק חברתי"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "משרד הבריאות\nריחוק חברתי\nאין הדבקות"}
+{"id": ". . autogen--3406", "expressions": ["היועץ לשעבר", "מחיר המובלעות"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "היועץ לשעבר\nשר הביטחון\nמחיר המובלעות"}
+{"id": ". . autogen--4162", "expressions": ["ישיבת הקבינט", "עסקים קטנים"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "ישיבת הקבינט\nגיל הרך\nעסקים קטנים"}
+{"id": ". . autogen--4335", "expressions": ["טיפול בשפכים", "מתצרוכת החשמל"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "בריאות הציבור\nטיפול בשפכים\nמתצרוכת החשמל"}
+{"id": ". . autogen--3342", "expressions": ["אין להם ברירה", "להקשיב לו"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "חדר השינה\nאין להם ברירה\nלהקשיב לו"}
+{"id": ". . autogen--2958", "expressions": ["מזג האוויר", "השפה הבלתי מובנת"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "מזג האוויר\nהשפה הבלתי מובנת\nהחוויה המיסטית"}
+{"id": ". . autogen--1843", "expressions": ["אנשי צבא", "החל מחודש"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "חודש אוגוסט\nאנשי צבא\nהחל מחודש"}
+{"id": ". . autogen--999", "expressions": ["משבר הקורונה", "כתב אישום", "התקהלויות בלתי חוקיות"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "משבר הקורונה\nכתב אישום\nהתקהלויות בלתי חוקיות"}
+{"id": ". . autogen--3130", "expressions": ["לבני המשפחה", "שאלות ענייניות", "האם אתה בטוח"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "לבני המשפחה\nשאלות ענייניות\nהאם אתה בטוח"}
+{"id": ". . autogen--4056", "expressions": ["מבקר המדינה", "איכות הסביבה"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "מבקר המדינה\nאיכות הסביבה\nאיגוד ערים"}
+{"id": ". . autogen--111", "expressions": ["סמסטר קיץ", "שיש לו"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "סמסטר קיץ\nשיש לו\nיכול להיות"}
+{"id": ". . autogen--3301", "expressions": ["חזק ממני"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "חזק ממני"}
+{"id": ". . autogen--1759", "expressions": ["בני משפחת"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "בני משפחת"}
+{"id": ". . autogen--4562", "expressions": ["מזג האוויר", "מעונן חלקית"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "מזג האוויר\nמעונן חלקית"}
+{"id": ". . autogen--2091", "expressions": ["לוחות הזמנים", "המנכ\"ל"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "לוחות הזמנים\nהמנכ\"ל\nמה שנאמר"}
+{"id": ". . autogen--198", "expressions": ["ניתן לראות", "יום החופש", "חודש מאי"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "ניתן לראות\nיום החופש\nחודש מאי"}

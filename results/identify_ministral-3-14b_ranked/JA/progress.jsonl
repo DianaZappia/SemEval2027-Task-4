@@ -1,0 +1,128 @@
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2208", "expressions": ["当初から", "気に入っている", "暴力団の娘"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "当初から\n気に入っている\n暴力団の娘"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2217", "expressions": ["利用日", "1か月前", "発売"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "1. 利用日\n2. 1か月前\n3. 発売"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2224", "expressions": ["ピッタリな", "秋の夜長"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "ピッタリな\n秋の夜長"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2238", "expressions": ["楽しくやる", "おすすめ"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "わいわい楽しむ\n楽しくやる\nおすすめ"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2240", "expressions": ["シリーズ第二作", "サンダーボール作戦", "ロシアより愛をこめて"], "status": "ok", "attempts": 1, "seconds": 0.48, "output": "1. シリーズ第二作\n2. サンダーボール作戦\n3. ロシアより愛をこめて"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2241", "expressions": ["うどん屋さん", "屋号", "メインを張る"], "status": "ok", "attempts": 1, "seconds": 0.41, "output": "1. うどん屋さん\n2. 屋号\n3. メインを張る"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2252", "expressions": ["一点突破", "突破したもの", "一点"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "一点突破\n突破したもの\n一点"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2301", "expressions": ["主に手がける", "シナリオを手がける", "アダルトゲームのシナリオ"], "status": "ok", "attempts": 1, "seconds": 0.43, "output": "主に手がける\nシナリオを手がける\nアダルトゲームのシナリオ"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2303", "expressions": ["物心ついた"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "物心がつく\n心がつく\n物心ついた"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2370", "expressions": ["医学生", "短大生"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "1. 医学生\n2. 短大生"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2392", "expressions": ["parejoと似た形状", "先端と吸い口", "Figuradoの特徴"], "status": "ok", "attempts": 1, "seconds": 0.41, "output": "parejoと似た形状\n先端と吸い口\nFiguradoの特徴"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2417", "expressions": ["この間"], "status": "ok", "attempts": 1, "seconds": 0.22, "output": "この間\n卒業生を輩出する"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2420", "expressions": ["街なかで", "同じだけ", "なお値段"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "街なかで\n同じだけ\nなお値段"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2427", "expressions": ["家族の存在"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "家族の存在\n家族の手\n家族の絆"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2468", "expressions": ["のち師事", "文壇に出", "娘と結婚"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "のち師事\n文壇に出\n娘と結婚"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2483", "expressions": ["同じ文章", "上祐氏", "mixi日記"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "同じ文章\n上祐氏\nmixi日記"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2508", "expressions": ["サラリーマンの友", "池袋にある", "サラリーマンの"], "status": "ok", "attempts": 1, "seconds": 0.38, "output": "サラリーマンの友\n池袋にある\nサラリーマンの"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2511", "expressions": ["公園に面した"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "公園に面した\n居心地がいい"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2514", "expressions": ["翌日", "県連", "陳謝"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "翌日\n県連\n陳謝"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2546", "expressions": ["占い", "気になった", "是非"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "1. 占い\n2. 気になった\n3. 是非"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2547", "expressions": ["それが当たり前", "当たり前", "普通であって"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "それが当たり前\n当たり前\n普通であって"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2580", "expressions": ["サイフォン式レコーダー", "似たようなコンセプト", "ウィリアム・トムソン"], "status": "ok", "attempts": 1, "seconds": 0.6, "output": "1. サイフォン式レコーダー\n2. 似たようなコンセプト\n3. ウィリアム・トムソン"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2609", "expressions": ["出勤途中", "手提げバッグ", "病院の駐車場"], "status": "ok", "attempts": 1, "seconds": 0.51, "output": "1. 出勤途中\n2. 手提げバッグ\n3. 病院の駐車場"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2616", "expressions": ["区内の農作地", "稲作が中心"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "区内の農作地\n稲作が中心"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2645", "expressions": ["よろしいでしょうか", "一方的に"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "1. よろしいでしょうか\n2. 一方的に\n3. 電話を切る"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2647", "expressions": ["宇宙全土", "時間の問題"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "宇宙全土\n影響力を失う\n時間の問題"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2652", "expressions": ["高校野球", "自由ケ丘の選手", "明るさ"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "高校野球\n自由ケ丘の選手\n明るさ"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2684", "expressions": ["大切にした感じ"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "季節を大切にする\n感じが良い\n大切にした感じ"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2686", "expressions": ["放物線を描く", "飛び道具", "相殺"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "放物線を描く\n飛び道具\n相殺"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2712", "expressions": ["自由通路", "通路幅員", "全長"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "自由通路\n通路幅員\n全長"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2724", "expressions": ["パークチョン駅", "位置する", "タイ王国中部"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "パークチョン駅\n位置する\nタイ王国中部"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2745", "expressions": ["憮然とした表情", "署長", "入ってきた"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "1. 憮然とした表情\n2. 署長\n3. 入ってきた"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2768", "expressions": ["今川良真を名乗る", "名乗ったとする説"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "今川良真を名乗る\n名乗ったとする説"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2771", "expressions": ["RPGの要素", "ソウルのコレクション", "キャラクターの成長"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "1. RPGの要素\n2. ソウルのコレクション\n3. キャラクターの成長"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2784", "expressions": ["お店"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "布佐にある\nお店\n重宝する"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2786", "expressions": ["ランチタイム", "金華豚", "手打ちパスタ"], "status": "ok", "attempts": 1, "seconds": 0.43, "output": "1. ランチタイム\n2. 金華豚\n3. 手打ちパスタ"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2800", "expressions": ["紙の製法", "イスラム世界", "タラス河畔の戦い"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "紙の製法\nイスラム世界\nタラス河畔の戦い"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2802", "expressions": ["かなりの確率で", "気に入っちゃいます"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "かなりの確率で\n気に入っちゃいます"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2810", "expressions": ["ただ具", "皆無に等しい"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "ただ具\n皆無に等しい"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2815", "expressions": ["それに気づいて", "テンション上がりまくり"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "それに気づいて\nテンション上がりまくり"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2824", "expressions": ["ムガル帝国領", "諸族間の抗争", "世紀~世紀"], "status": "ok", "attempts": 1, "seconds": 0.36, "output": "ムガル帝国領\n諸族間の抗争\n世紀~世紀"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2842", "expressions": ["発行額", "未定"], "status": "ok", "attempts": 1, "seconds": 0.5, "output": "1. 発行額\n2. 未定\n3. （none applicable in this case, as both are standalone terms）"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2852", "expressions": ["また、あまり**度が過ぎる", "呆れさせてしまう", "のび太だけでなくジャイアンやしずかまでも"], "status": "ok", "attempts": 1, "seconds": 0.66, "output": "また、あまり**度が過ぎる**\n\n**呆れさせてしまう**\n\n**のび太だけでなくジャイアンやしずかまでも**"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2857", "expressions": ["新石器時代", "人の営み", "紀元前"], "status": "ok", "attempts": 1, "seconds": 0.38, "output": "1. 新石器時代\n2. 人の営み\n3. 紀元前"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2874", "expressions": ["装飾的な", "替えの手", "複雑で"], "status": "ok", "attempts": 1, "seconds": 0.48, "output": "1. 装飾的な\n2. 替えの手\n3. 複雑で"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2920", "expressions": ["折込チラシ", "行きました", "チラシを見て"], "status": "ok", "attempts": 1, "seconds": 0.43, "output": "1. 折込チラシ\n2. 行きました\n3. チラシを見て"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2944", "expressions": ["スラブ地方", "売春窟", "絶望の日々"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "1. スラブ地方\n2. 売春窟\n3. 絶望の日々"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2947", "expressions": ["お世話になる", "弁理士", "事務所"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "お世話になる\n弁理士\n事務所"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s2978", "expressions": ["芸能界デビュー", "生徒だった", "ごろ"], "status": "ok", "attempts": 1, "seconds": 0.38, "output": "1. 芸能界デビュー\n2. 生徒だった\n3. ごろ"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3034", "expressions": ["蔵の街循環", "市立小・中学校", "学区"], "status": "ok", "attempts": 1, "seconds": 0.5, "output": "1. 蔵の街循環\n2. 市立小・中学校\n3. 学区"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3038", "expressions": ["情熱を燃やし続ける"], "status": "ok", "attempts": 1, "seconds": 0.53, "output": "長野県の本来の美しい風土\n情熱を燃やす\n情熱を燃やし続ける"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3064", "expressions": ["年俸アップ", "選手構成", "アンバランスな"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "1. 年俸アップ\n2. 選手構成\n3. アンバランスな"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3074", "expressions": ["ソフィア大聖堂", "世界遺産"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "ソフィア大聖堂\n世界遺産"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3085", "expressions": ["目元をさせたくて"], "status": "ok", "attempts": 1, "seconds": 0.61, "output": "1. 目元をはっきりさせる\n2. 目元をさせる\n3. 目元をさせたくて"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3097", "expressions": ["誘電体の表面", "分極電荷の面積密度", "分極Pの表面法線成分"], "status": "ok", "attempts": 1, "seconds": 0.56, "output": "誘電体の表面\n分極電荷の面積密度\n分極Pの表面法線成分"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3103", "expressions": ["統一教会", "抗議活動"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "統一教会\n抗議活動"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3112", "expressions": ["これ以後", "主導権を握る"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "これ以後\n主導権を握る"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3120", "expressions": ["夜まで", "やっていて", "気に入ってます"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "夜まで\nやっていて\n気に入ってます"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3132", "expressions": ["漢数字", "アラビア数字", "名称"], "status": "ok", "attempts": 1, "seconds": 0.38, "output": "1. 漢数字\n2. アラビア数字\n3. 名称"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3156", "expressions": ["一方の父親", "監督を務める", "強豪チーム"], "status": "ok", "attempts": 1, "seconds": 0.44, "output": "1. 一方の父親\n2. 監督を務める\n3. 強豪チーム"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3194", "expressions": ["ペンシルパンツ", "着こなしテクニック", "最新の着こなし"], "status": "ok", "attempts": 1, "seconds": 0.56, "output": "1. ペンシルパンツ\n2. 着こなしテクニック\n3. 最新の着こなし"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3208", "expressions": ["超格安", "格安", "価格超"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "超格安\n格安\n価格超"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3223", "expressions": ["客層", "50歳台", "多いようです"], "status": "ok", "attempts": 1, "seconds": 0.43, "output": "1. 客層\n2. 50歳台\n3. 多いようです"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3226", "expressions": ["総監督", "手がける", "イメージイラスト"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "総監督\n手がける\nイメージイラスト"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3228", "expressions": ["以下のとおり"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "1. 以下のとおり"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3237", "expressions": ["民宿とは思えないほどの決め細やか", "バリエーションに富んだ", "満足できました"], "status": "ok", "attempts": 1, "seconds": 0.5, "output": "民宿とは思えないほどの決め細やか\nバリエーションに富んだ\n満足できました"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3248", "expressions": ["理事長先生", "人当たり", "診察が痛くない"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "1. 理事長先生\n2. 人当たり\n3. 診察が痛くない"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3262", "expressions": ["ミレニアムシリーズ", "続編", "リメイク作品"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "ミレニアムシリーズ\n続編\nリメイク作品"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3275", "expressions": ["青年の役", "くせのある役柄", "CM出演"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "1. 青年の役\n2. くせのある役柄\n3. CM出演"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3287", "expressions": ["テーブルで"], "status": "ok", "attempts": 1, "seconds": 0.38, "output": "コーヒーを入れる\nテーブルで\n香りがたまる"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3290", "expressions": ["後述の車体カラーリング", "車体カラーリング"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "後述の車体カラーリング\n車体カラーリング\n話題を呼ぶ"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3317", "expressions": ["オウムの名", "杉並区内", "目にした"], "status": "ok", "attempts": 1, "seconds": 0.43, "output": "1. オウムの名\n2. 杉並区内\n3. 目にした"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3331", "expressions": ["同議員直系の地元市議", "地元市議", "霊感商法の店舗"], "status": "ok", "attempts": 1, "seconds": 0.47, "output": "同議員直系の地元市議\n地元市議\n霊感商法の店舗"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3336", "expressions": ["信長の六女", "三の丸殿", "側室としている"], "status": "ok", "attempts": 1, "seconds": 0.46, "output": "1. 信長の六女\n2. 三の丸殿\n3. 側室としている"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3340", "expressions": ["JR不採用問題", "労働問題", "解雇の無効"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "JR不採用問題\n労働問題\n解雇の無効"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3369", "expressions": ["メロンパンナ", "壊れた"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "メロンパンナ\n体当たりを喰らう\n壊れた"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3370", "expressions": ["かはひらこ", "ひひる", "ひむし"], "status": "ok", "attempts": 1, "seconds": 0.27, "output": "かはひらこ\nひひる\nひむし"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3385", "expressions": ["係船", "係船浮標"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "係船\n係船浮標"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3420", "expressions": ["出来たて", "日が経っても"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "出来たて\n日が経っても"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3433", "expressions": ["仕事の合間", "通おうと思います", "合間をぬって通う"], "status": "ok", "attempts": 1, "seconds": 0.36, "output": "仕事の合間\n通おうと思います\n合間をぬって通う"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3472", "expressions": ["全面禁煙", "大阪府", "実施"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "1. 全面禁煙\n2. 大阪府\n3. 実施"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3490", "expressions": ["気分が晴れる", "安心できる"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "気分が晴れる\n感じがする\n安心できる"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3528", "expressions": ["署長の顔", "突然"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "1. 署長の顔\n2. 顔がほころぶ\n3. 突然"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3537", "expressions": ["荒神輿", "団車", "掛け声"], "status": "ok", "attempts": 1, "seconds": 0.41, "output": "1. 荒神輿\n2. 団車\n3. 掛け声"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3547", "expressions": ["昭島市", "位置する"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "昭島市\n位置する"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3577", "expressions": ["魚料理", "日本海", "お魚"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "魚料理\n日本海\nお魚"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3619", "expressions": ["朝の目覚め", "一日中", "元気で眠くならない"], "status": "ok", "attempts": 1, "seconds": 0.48, "output": "1. 朝の目覚め\n2. 一日中\n3. 元気で眠くならない"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3630", "expressions": ["情報通", "崖っぷち", "脱出方法"], "status": "ok", "attempts": 1, "seconds": 0.46, "output": "1. 情報通\n2. 崖っぷち\n3. 脱出方法"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3638", "expressions": ["ファッションデザイナー", "倉石一樹", "長男"], "status": "ok", "attempts": 1, "seconds": 0.43, "output": "1. ファッションデザイナー\n2. 倉石一樹\n3. 長男"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3643", "expressions": ["女性が嫌い", "嫌な人"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "女性が嫌い\n嫌な人\n気にする"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3663", "expressions": ["販売台数", "目標", "水準"], "status": "ok", "attempts": 1, "seconds": 0.36, "output": "1. 販売台数\n2. 目標\n3. 水準"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3688", "expressions": ["営利目的", "団体ではありません"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "営利目的\n団体ではありません"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3689", "expressions": ["統一教義", "信者の二世", "集団結婚"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "統一教義\n信者の二世\n集団結婚"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3699", "expressions": ["画面周り", "ジョブの設定", "移行項目"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "画面周り\nジョブの設定\n移行項目"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3727", "expressions": ["遠隔操作", "アリス", "操作できる"], "status": "ok", "attempts": 1, "seconds": 0.23, "output": "遠隔操作\nアリス\n操作できる"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3739", "expressions": ["光線兵器", "外人部隊を率いる"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "光線兵器\nレーザーを使う\n外人部隊を率いる"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3762", "expressions": ["これはもはや**感性ではない", "これはもはや**色気違い**である", "色気違い**である"], "status": "ok", "attempts": 1, "seconds": 0.49, "output": "これはもはや**感性ではない**\nこれはもはや**色気違い**である\n**色気違い**である"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3775", "expressions": ["神戸の心理カウンセリング", "心理カウンセリング", "カウンセリング"], "status": "ok", "attempts": 1, "seconds": 0.52, "output": "神戸の心理カウンセリング\n心理カウンセリング\nカウンセリング"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3813", "expressions": ["初戦は移動ミスでプロフェッサーを倒され", "凍結を防げなくなり", "敗北"], "status": "ok", "attempts": 1, "seconds": 0.51, "output": "初戦は移動ミスでプロフェッサーを倒され\n凍結を防げなくなり\n敗北"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3846", "expressions": ["その彼の希望にそった", "希望にそった", "そっただけ"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "その彼の希望にそった\n希望にそった\nそっただけ"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3857", "expressions": ["買い物に来る", "来る人達", "真剣です"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "買い物に来る\n来る人達\n真剣です"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3858", "expressions": ["人が絶えない", "絶えない人気", "絶えない"], "status": "ok", "attempts": 1, "seconds": 0.3, "output": "人が絶えない\n絶えない人気\n絶えない"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3861", "expressions": ["希望通り"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "資格を取る\n希望通り\n就職が決まる"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3889", "expressions": ["先制点", "相手のミス", "ミスから"], "status": "ok", "attempts": 1, "seconds": 0.24, "output": "先制点\n相手のミス\nミスから"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3904", "expressions": ["北カフカス鉄道", "北カフカスへ向かう", "バタイスクを通る"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "北カフカス鉄道\n北カフカスへ向かう\nバタイスクを通る"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3914", "expressions": ["養護教諭", "保健室"], "status": "ok", "attempts": 1, "seconds": 0.38, "output": "1. 養護教諭\n2. 保健室\n3."}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3917", "expressions": ["首元にシミ"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "首元にシミ\nタートルネックを着る\n見えないようにする"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3924", "expressions": ["これがブリティッシュ・ロックの夜明け", "ブリティッシュ・ロック", "夜明けである"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "これがブリティッシュ・ロックの夜明け\nブリティッシュ・ロック\n夜明けである"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3926", "expressions": ["永久追放", "教団", "2月22日"], "status": "ok", "attempts": 1, "seconds": 0.41, "output": "1. 永久追放\n2. 教団\n3. 2月22日"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s3949", "expressions": ["亜理沙がいなければ", "仮死状態"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "亜理沙がいなければ\n仮死状態"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4015", "expressions": ["大型の闘犬", "見た目も性質も", "猫ではない"], "status": "ok", "attempts": 1, "seconds": 0.5, "output": "1. 大型の闘犬\n2. 見た目も性質も\n3. 猫ではない"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4018", "expressions": ["声を掛ける", "足立教会", "信者だった"], "status": "ok", "attempts": 1, "seconds": 0.28, "output": "声を掛ける\n足立教会\n信者だった"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4036", "expressions": ["受付から治療まで", "気持ちの良い", "いつ通っても"], "status": "ok", "attempts": 1, "seconds": 0.51, "output": "1. 受付から治療まで\n2. 気持ちの良い\n3. いつ通っても"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4048", "expressions": ["冠山の山頂", "西北西", "位置する"], "status": "ok", "attempts": 1, "seconds": 0.29, "output": "冠山の山頂\n西北西\n位置する"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4052", "expressions": ["足利義教"], "status": "ok", "attempts": 1, "seconds": 0.38, "output": "足利義教\n偏諱を受ける\n教康と名乗る"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4083", "expressions": ["主人公三人"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "ミュージックビデオ\nスポットを当てる\n主人公三人"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4084", "expressions": ["アニメーションをマンガのように読める", "コミック体験", "インパクトある"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "アニメーションをマンガのように読める\nコミック体験\nインパクトある"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4094", "expressions": ["この研究所", "科学的機器"], "status": "ok", "attempts": 1, "seconds": 0.25, "output": "この研究所\n主な目的\n科学的機器"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4111", "expressions": ["ヒューストン・アストロズ", "スカウトを勤める", "強肩ぶり"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "ヒューストン・アストロズ\nスカウトを勤める\n強肩ぶり"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4116", "expressions": ["寝起きが悪く", "起こしに行かない", "ずっと寝ている"], "status": "ok", "attempts": 1, "seconds": 0.55, "output": "1. 寝起きが悪く\n2. 起こしに行かない\n3. ずっと寝ている"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4121", "expressions": ["ご来場", "ありがとうございます", "出演者"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "1. ご来場\n2. ありがとうございます\n3. 出演者"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4127", "expressions": ["東日本大震災", "職探し", "有効求職者数"], "status": "ok", "attempts": 1, "seconds": 0.46, "output": "1. 東日本大震災\n2. 職探し\n3. 有効求職者数"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4144", "expressions": ["金正日総書記", "韓国の株式市場", "今後のポイント"], "status": "ok", "attempts": 1, "seconds": 0.33, "output": "金正日総書記\n韓国の株式市場\n今後のポイント"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4148", "expressions": ["海外写真集", "見聞を広める", "違いありません"], "status": "ok", "attempts": 1, "seconds": 0.48, "output": "1. 海外写真集\n2. 見聞を広める\n3. 違いありません"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4157", "expressions": ["不在時", "車内精算"], "status": "ok", "attempts": 1, "seconds": 0.19, "output": "不在時\n車内精算"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4167", "expressions": ["明朗快活", "同伊", "ハン・ヒョジュのイメージ"], "status": "ok", "attempts": 1, "seconds": 0.34, "output": "明朗快活\n同伊\nハン・ヒョジュのイメージ"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4189", "expressions": ["サスペンスドラマのタイアップ", "ストーリー仕立て", "所為"], "status": "ok", "attempts": 1, "seconds": 0.31, "output": "サスペンスドラマのタイアップ\nストーリー仕立て\n所為"}
+{"id": ". JA_GSDLUW_train3.folia.xml train-s4191", "expressions": ["対応が良い", "会社で", "びっくりしました"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "1. 対応が良い\n2. 会社で\n3. びっくりしました"}

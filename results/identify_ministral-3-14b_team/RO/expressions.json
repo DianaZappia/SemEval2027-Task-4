@@ -1,0 +1,774 @@
+[
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9817",
+    "expressions": [
+      "în coama"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-4927",
+    "expressions": [
+      "în vârf"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2728",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2928",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6013",
+    "expressions": [
+      "pe scena politică"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10995",
+    "expressions": [
+      "nu putea să nu resimtă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6459",
+    "expressions": [
+      "torentul de nou-sosiți"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-425",
+    "expressions": [
+      "o povestire tip bandă desenată"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-4051",
+    "expressions": [
+      "în vedere"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3584",
+    "expressions": [
+      "adâncește"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3488",
+    "expressions": [
+      "de seamă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2793",
+    "expressions": [
+      "în măsură"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4188",
+    "expressions": [
+      "fața rațiunii"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4358",
+    "expressions": [
+      "o să fie"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2737",
+    "expressions": [
+      "în exemplul alor mei"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8606",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9790",
+    "expressions": [
+      "în lung convoi"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6137",
+    "expressions": [
+      "vreme de"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8741",
+    "expressions": [
+      "purtătorul de cuvânt"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-893",
+    "expressions": [
+      "frontiera de est"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3368",
+    "expressions": [
+      "pandantul în proză"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3618",
+    "expressions": [
+      "de sine stătătoare"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6124",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2778",
+    "expressions": [
+      "la preț de fier vechi"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.21.folia.xml DCN-corola-3293",
+    "expressions": [
+      "înscrieri"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4683",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2387",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4359",
+    "expressions": [
+      "prim-ministru"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1622",
+    "expressions": [
+      "în Noua Catedrală"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8403",
+    "expressions": [
+      "cetățean de onoare"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3084",
+    "expressions": [
+      "în mediul etnic ucrainean"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6137",
+    "expressions": [
+      "vreme de"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4333",
+    "expressions": [
+      "prezidențiabilul partidului"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-522",
+    "expressions": [
+      "pe scene internaționale"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6206",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8348",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2777",
+    "expressions": [
+      "a fost constituit"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3920",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6853",
+    "expressions": [
+      "au fost prezenți"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5720",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10845",
+    "expressions": [
+      "la nivel declarativ"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6065",
+    "expressions": [
+      "o datorie de onoare"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4570",
+    "expressions": [
+      "pe iarbă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-10235",
+    "expressions": [
+      "nu s-a terminat în 15 minute"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1584",
+    "expressions": [
+      "în comun"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2792",
+    "expressions": [
+      "mai dinamică"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6130",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1697",
+    "expressions": [
+      "așa-zisul"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4707",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5657",
+    "expressions": [
+      "purtătorul de cuvânt"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4609",
+    "expressions": [
+      "nu s-a pus problema"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2593",
+    "expressions": [
+      "încep prin"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3052",
+    "expressions": [
+      "învăluire rusă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml BsE-corola-6762",
+    "expressions": [
+      "a deschis focul"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1802",
+    "expressions": [
+      "tirul cu pistolul-laser"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4361",
+    "expressions": [
+      "cu toată trupa"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-2186",
+    "expressions": [
+      "în sistemul public"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml BsE-corola-6791",
+    "expressions": [
+      "în vocația"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4210",
+    "expressions": [
+      "în mod hotărâtor"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-4674",
+    "expressions": [
+      "în limba maternă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2468",
+    "expressions": [
+      "cu propunere de arestare preventivă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8460",
+    "expressions": [
+      "în sferturi de finală"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.30.folia.xml DCN-corola-9006",
+    "expressions": [
+      "cu aspect de vijelie"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.27.folia.xml DCN-corola-7278",
+    "expressions": [
+      "purtător de cuvânt"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-68",
+    "expressions": [
+      "pe măsură"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3113",
+    "expressions": [
+      "a pus la punct"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3242",
+    "expressions": [
+      "învingători la aceste jocuri olimpice"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4073",
+    "expressions": [
+      "nu există"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-19",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4307",
+    "expressions": [
+      "a plătit chirii"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.28.folia.xml DCN-corola-8051",
+    "expressions": [
+      "în cazul de față"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6056",
+    "expressions": [
+      "pe viață"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1671",
+    "expressions": [
+      "arme de foc"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8654",
+    "expressions": [
+      "în capătul de sud"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2905",
+    "expressions": [
+      "o turnură periculoasă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9975",
+    "expressions": [
+      "cu-a ei tăcere"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3792",
+    "expressions": [
+      "nu deranja pe nimeni"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1793",
+    "expressions": [
+      "în evul mediu"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5511",
+    "expressions": [
+      "în calcul"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4190",
+    "expressions": [
+      "nu doar ... dar și"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3655",
+    "expressions": [
+      "sfârșitul capitalismului"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5321",
+    "expressions": [
+      "Directorul General"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnouvb35.folia.xml DCN-corola-11424",
+    "expressions": [
+      "cod portocaliu"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2886",
+    "expressions": [
+      "cu arme de foc"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4605",
+    "expressions": [
+      "în serviciu"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10292",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6016",
+    "expressions": [
+      "ia calea"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10923",
+    "expressions": [
+      "lipsa aerului condiționat"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-1870",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4106",
+    "expressions": [
+      "de stat"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4108",
+    "expressions": [
+      "Director Executiv"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-3978",
+    "expressions": [
+      "vom vedea"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-10150",
+    "expressions": [
+      "în judecată"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5525",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10368",
+    "expressions": [
+      "o carte de vizită"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-92",
+    "expressions": [
+      "face tot posibilul"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4111",
+    "expressions": [
+      "într-o situație economică-financiară dificilă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5803",
+    "expressions": [
+      "au fost"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4654",
+    "expressions": [
+      "Înaltul Comisar"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2567",
+    "expressions": [
+      "să achite contravaloarea"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-11219",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.31.folia.xml DCN-corola-9523",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10319",
+    "expressions": [
+      "proba la limba și literatura maternă"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8488",
+    "expressions": [
+      "sferturi de finală"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6988",
+    "expressions": [
+      "finalele de ieri"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6286",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-1299",
+    "expressions": [
+      "ploi slabe"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10719",
+    "expressions": [
+      "reprezentanții domnului"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8760",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9876",
+    "expressions": [
+      "cu sufletu-i"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3790",
+    "expressions": [
+      "Președinte și Director General"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.21.folia.xml DCN-corola-3538",
+    "expressions": [
+      "Cod Galben"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3074",
+    "expressions": [
+      "pe „drumul"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3210",
+    "expressions": [
+      "cu hramul"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5683",
+    "expressions": [
+      "au fost aproape eludate"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4636",
+    "expressions": [
+      "în Șerbia de Nord-Est"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4436",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2852",
+    "expressions": [
+      "arme de foc"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-181",
+    "expressions": [
+      "de anvergură internațională"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.30.folia.xml DCN-corola-9056",
+    "expressions": [
+      "nu sunt de"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-5151",
+    "expressions": [
+      "începerea negocierilor de aderare"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5504",
+    "expressions": [
+      "în calcul"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2567",
+    "expressions": [
+      "să achite contravaloarea"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3146",
+    "expressions": [
+      "în anul de învățământ"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-635",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.28.folia.xml DCN-corola-8107",
+    "expressions": [
+      "pe blogul său"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2947",
+    "expressions": [
+      "în camera unde dorm"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-1837",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-1000",
+    "expressions": [
+      "șunt"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5704",
+    "expressions": [
+      "asmut cetățenii"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10588",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10727",
+    "expressions": [
+      "cu ochii"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5546",
+    "expressions": [
+      "efigie a Revoluției"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3616",
+    "expressions": [
+      "Ziua Independenței"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3510",
+    "expressions": []
+  },
+  {
+    "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5341",
+    "expressions": [
+      "din alimentația publică"
+    ]
+  },
+  {
+    "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6947",
+    "expressions": [
+      "cod galben"
+    ]
+  }
+]
