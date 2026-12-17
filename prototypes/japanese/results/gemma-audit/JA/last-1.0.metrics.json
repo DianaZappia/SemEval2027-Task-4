@@ -1,0 +1,12 @@
+{
+  "sentences": 128,
+  "gated_bertscore": "43.79",
+  "removed": 61,
+  "not_removed": 67,
+  "removal_pct": 47.66,
+  "entropy": "5.042",
+  "variety": "165",
+  "balance": "0.988",
+  "diversity_backend": "python",
+  "fingerprint": "6be9fd1e52b9370cbfbccc0726e203484a0f33b9c8fb2e74b18389475fbb9e88"
+}

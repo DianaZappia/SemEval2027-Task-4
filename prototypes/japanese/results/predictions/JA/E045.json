@@ -1,0 +1,514 @@
+[
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2208",
+    "prediction": "当初からバウを気に入っている、極道の娘。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2217",
+    "prediction": "利用日の1か月前から当日まで販売しています。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2224",
+    "prediction": "デザインも良いし、秋の夜が長いためにぴったりなサイトだと思います。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2238",
+    "prediction": "わいわい楽しく過ごすときにぴったりです。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2240",
+    "prediction": "ブロフェルドはシリーズ第二作『ロシアより愛をこめて』で初めて登場し、その後第四作『サンダーボール作戦』に登場している。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2241",
+    "prediction": "うどん屋さんの屋号だが、豚バラ丼がメインになっている。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2252",
+    "prediction": "一点突破の能力があなたにあるか。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2301",
+    "prediction": "主にアダルトゲームやドラマCDのシナリオを担当している。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2303",
+    "prediction": "物心ついた頃から存在しているお店です。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2370",
+    "prediction": "妹は、医学生の彼と付き合いをしている短大生です。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2392",
+    "prediction": "parejoと似た形状であるが、先端と吸い口からFiguradoの特徴が見られる。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2417",
+    "prediction": "この間、552人の卒業生を送り出した。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2420",
+    "prediction": "街なかで同じように食べて飲んだら結構な金額になるはず。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2427",
+    "prediction": "そんな日々を支えるのは、家族がいることである。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2468",
+    "prediction": "のちに横光利一に師事し、1933年に文壇にデビューし、徳田秋声の娘と結婚した。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2483",
+    "prediction": "同じ文章は上祐氏のmixi日記にも掲載されています。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2508",
+    "prediction": "池袋にあるサラリーマンの友人。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2511",
+    "prediction": "公園に面したテラスはとても落ち着いています。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2514",
+    "prediction": "翌日、党本部から事務局の幹部が県連を訪れて謝罪した。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2546",
+    "prediction": "すごくおもしろい占いなので、気になった人はぜひ体験してもらいたいですね。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2547",
+    "prediction": "それが当然のことであり、普通のことなので、驚いたり、嫌がったりしない。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2580",
+    "prediction": "同じようなコンセプトがウィリアム・トムソンのサイフォン式レコーダーにも見られる。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2609",
+    "prediction": "遺体のそばに吉住さんのものとみられる手提げバッグがあり、病院の駐車場に車が残されていて、吉住さんは出勤途中に事件に遭ったとみられています。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2616",
+    "prediction": "区内の農作地の大部分が水田であり、農業は主に稲作に依存している。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2645",
+    "prediction": "飯田氏は、「よろしいでしょうか」と聞いておきながら、こちらの返事を待たずに電話を一方的に切ってしまいました。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2647",
+    "prediction": "宇宙全体で影響力を失い、崩壊は時間の問題となった。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2652",
+    "prediction": "高校野球で「柳川」しか知らなかった末次監督が驚いたのは、自由ケ丘の選手たちの明るさだった。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2684",
+    "prediction": "季節のことをよく考えている感じも良いです。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2686",
+    "prediction": "放物線を描いて飛んでいく「氣雷砲」は、相手の飛び道具に打ち消されたり反撃されたりすることが少ない。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2712",
+    "prediction": "自由通路は全体で37メートルあり、約4.5メートルの幅を持っている。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2724",
+    "prediction": "パークチョン駅は、タイ王国中部サラブリー県のムワックレック郡に位置し、その地域には約5万人が暮らしている。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2745",
+    "prediction": "そこへ、怒ったような顔をした署長が入ってきた。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2768",
+    "prediction": "今川良真だとする説もある。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2771",
+    "prediction": "むしろ、キャラクターの成長やソウルのコレクションなど、RPGの要素を強めたことで、より個性的な戦い方ができるようになります。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2784",
+    "prediction": "布佐にこのお店があって、とても便利です。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2786",
+    "prediction": "ランチタイムも良いですが、夜メニューの手打ちパスタと金華豚のアロストはとても美味しかったですー。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2800",
+    "prediction": "紙の製法が中国からイスラム世界に伝わったきっかけは751年のタラス河畔の戦いで、アッバース朝軍に捕虜になった唐の兵士の中に紙職人がいたことである。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2802",
+    "prediction": "かなりの確率で一度行ってみれば気に入ると思いますよ。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2810",
+    "prediction": "ただ具はほとんどない。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2815",
+    "prediction": "それに気づいてテンションが高まり続けているD子。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2824",
+    "prediction": "ムガル帝国領となった後、18世紀から19世紀にかけて、マラーター諸族の間で争いが起こった場所となった。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2842",
+    "prediction": "発行額はまだ決まっていません。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2852",
+    "prediction": "また、あまりやりすぎると、のび太だけでなくジャイアンやしずかまでも驚かせてしまうことがある。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2857",
+    "prediction": "テッサリアには古くから人が暮らし、紀元前2500年頃の新石器時代の遺跡がある。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2874",
+    "prediction": "譜が複雑で、替えの手が多く、装飾的な傾向が強い。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2920",
+    "prediction": "配達されたチラシを見て行きました。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2944",
+    "prediction": "ロシア・スラブ地方の生まれだったが、奴隷商人にさらわれ、売春窟に売られ、屈辱と絶望の日々を過ごした。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2947",
+    "prediction": "お世話になっている弁理士の事務所です。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2978",
+    "prediction": "1978年ごろには、芸能界にデビューしたばかりのタモリも生徒だった。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3034",
+    "prediction": "蔵の街循環「のらっせ号」市立小・中学校に通う場合、学区は以下の通りとなる。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3038",
+    "prediction": "長野県を本来の美しい風土に戻したいという情熱を常に持ち続けている。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3064",
+    "prediction": "意外な年俸アップの裏には、横浜のアンバランスな選手構成が隠れている。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3074",
+    "prediction": "ソフィア大聖堂はすばらしい文化遺産です。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3085",
+    "prediction": "自分の目元をもっとはっきりさせたいと思い、このサロンに来ました。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3097",
+    "prediction": "誘電体の表面の分極電荷の面積密度は、分極Pの表面に垂直な成分と等しい。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3103",
+    "prediction": "統一教会側は約1時間後に抗議活動を終了した。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3112",
+    "prediction": "これ以後、尹は四川省の主導権を握ることができなかったのである。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3120",
+    "prediction": "夜、10時までやっていて、とても綺麗で気に入ってます!"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3132",
+    "prediction": "また、名称も漢数字からアラビア数字に変更され、「2号機」となっている。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3156",
+    "prediction": "一方の父親バックが監督を務める「グラディエーター」は地区でも評価が高い強豪チームである。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3194",
+    "prediction": "「Ray」10月号では、ペンシルパンツを使った最新の着こなしの方法を多数紹介。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3208",
+    "prediction": "このクォリティーでこの価格は非常に安かったです。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3223",
+    "prediction": "客層はさまざまで、50歳前後の人が多いようです。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3226",
+    "prediction": "総監督は『ゼイラム』や『牙狼-GARO-』などを手がけた雨宮慶太が担当し、ストーリーやイメージイラストなど、本作品のさまざまな部分に関わっている。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3228",
+    "prediction": "その文章は以下の通りです。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3237",
+    "prediction": "とても丁寧で、お料理の種類も豊富だったので、とても満足できましたよ!"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3248",
+    "prediction": "理事長先生の診察は痛みが少なく、人柄も優しくて、ここに通っています。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3262",
+    "prediction": "ミレニアムシリーズの続編や、ディズニーの「海底2万里」のリメイク作品も控えている。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3275",
+    "prediction": "優柔不断な青年やコミカルなキャラクター、ひねくれ者のような個性的な役柄を多く演じており、「キリン生烏龍」などのインパクトのあるCMにも出演している。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3287",
+    "prediction": "コーヒーをテーブルで入れてもらうときの香りがとても好きです。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3290",
+    "prediction": "後述の車体の色のデザインが話題を呼んだ。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3317",
+    "prediction": "記者がオウムの名を初めて目にしたのは20数年前、杉並区内の電柱に貼られていたチラシだった。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3331",
+    "prediction": "同議員の直系である地元市議は、霊感商法の店舗の代表取締役を務 experienceした経歴を持つ。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3336",
+    "prediction": "事実、信長の六女・三の丸殿は秀吉が死ぬ直前に側室としていた。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3340",
+    "prediction": "戦後最大の労働問題とされるJR不採用問題では、組合員側が解雇の無効などを求め、訴訟を続けています。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3369",
+    "prediction": "メロンパンナは飛べなかったが、マリンの体当たりを受け、壊れた。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3370",
+    "prediction": "蝶、蛾もかつては、かはひらこ、ひひる、ひむしなどという大和言葉で呼ばれていた。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3385",
+    "prediction": "これが係船の浮標である。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3420",
+    "prediction": "出たては熱いが、時間がたっても美味い。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3433",
+    "prediction": "これからも、仕事の合間に時間を取って通おうと思います!"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3472",
+    "prediction": "大阪府では08年5月から全面的な禁煙が実施された。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3490",
+    "prediction": "気分が落ち着いて安心できました。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3528",
+    "prediction": "署長の顔が,突然和らぐようになった。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3537",
+    "prediction": "荒神輿は「チョーサンヤ」、団車は「アラヨーイトナ」の声を掛けながら進む。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3547",
+    "prediction": "現在の昭島市の中心部に位置する。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3577",
+    "prediction": "魚料理は日本海でとれた新鮮なお魚を使うと最高です。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3619",
+    "prediction": "朝から元気で,一日中,眠くならずに過ごすことができるのです。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3630",
+    "prediction": "しかし、そんな情報通な彼もダンディ坂野の「崖っぷちからの脱出方法」については答えられなかった。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3638",
+    "prediction": "長男はファッションデザイナーである倉石一樹。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3643",
+    "prediction": "女性は嫌な人もいるので、気をつける方がよいかな!"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3663",
+    "prediction": "昨年の中国での販売台数は9万0500台で、今年の目標はそれを33%増える水準となる。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3688",
+    "prediction": "また、利益を目的としている団体ではありません。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3689",
+    "prediction": "統一教義では,信者の二世が教会の集団結婚に参加できなければ,悪魔に劣るほど罪が深く,地獄に堕ちるとされる。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3699",
+    "prediction": "画面周りからジョブの設定方法、移行項目まで確認いただけます。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3727",
+    "prediction": "離れた場所のものでも操作できる「リモート操作のアリス」を持つ。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3739",
+    "prediction": "レーザー兵器を用いて、外国人部隊を率いる。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3762",
+    "prediction": "これはもはや感性ではなく,見方の違いである。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3775",
+    "prediction": "神戸の心理カウンセリングなら『ヒーリングスペース・リーブル』がとてもおすすめですよー。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3813",
+    "prediction": "初戦で移動ミスをしてプロフェッサーに倒され、凍結を防ぐことができず敗北した。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3846",
+    "prediction": "彼の希望に応えたに過ぎません。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3857",
+    "prediction": "買い物に来る人々はすべて真剣です。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3858",
+    "prediction": "ランチでも常に人がいて、人気のある店です。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3861",
+    "prediction": "資格も取得し、希望通りの就職にも成功しました。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3889",
+    "prediction": "先制点は相手の誤りから生まれた。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3904",
+    "prediction": "1875年には北カフカスへ向かう北カフカース鉄道がバタイスクを経由するようになった。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3914",
+    "prediction": "保健室の先生。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3917",
+    "prediction": "私はむかしから首元におおきなシミがあるので、なるべくタートルネックを着たり、シミが見えないようにしてきました。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3924",
+    "prediction": "これがブリティッシュ・ロックの始まりである。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3926",
+    "prediction": "そして2月22日,教団はきょう子氏の“永遠に門前払い”を発表。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3949",
+    "prediction": "ゼウスは、亜理沙がいなければ野望を達成できないと考え、薬を使って亜理沙を仮死状態にした。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4015",
+    "prediction": "大型の闘犬と同じくらいの大きさで、見た目も性質も猫に似ているが、実際には猫ではない。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4018",
+    "prediction": "声を掛けると,全員が足立教会の信者だった。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4036",
+    "prediction": "受付から治療まで、皆さんとても親切で、いつ訪れても気持ちの良い歯科医さんでした。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4048",
+    "prediction": "冠山の山頂から西北西方向に約1.8km離れた場所にある。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4052",
+    "prediction": "第6代将軍・足利義教から偏諱を受け、教康と名乗った。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4083",
+    "prediction": "主人公三人に注目したミュージッククリップ。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4084",
+    "prediction": "アニメーションをマンガのように読めるように工夫し、斬新でインパクトのあるコミック体験を可能にしております。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4094",
+    "prediction": "この研究所は主に科学的機器を製造することを目的としていた。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4111",
+    "prediction": "このとき、ヒューストン・アストロズのスカウトを勤めていたアンドレス・レイナーがサンタナの強肩に注目した。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4116",
+    "prediction": "また、寝起きが悪く、仁が起こしに行かなければ、ずっと寝ていることもある。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4121",
+    "prediction": "ご来場くださった皆さん、出演者のみなさん、本当にありがとうございました。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4127",
+    "prediction": "東日本大震災後、5月27日までに求職活動を始めた有効求職者数は、被災3県で計3万8942人。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4144",
+    "prediction": "北朝鮮の金正日総書記の死去によって大きく動揺した韓国の株式市場の今後のポイントを探ります。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4148",
+    "prediction": "今回の海外写真集は日本がほとんどですが、これから5年たった時は、欧米など海外に経験を積んだ人がさらに増えるに違いありません。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4157",
+    "prediction": "不在中の場合は車内での精算となります。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4167",
+    "prediction": "明朗快活なヒロイン、同伊はハン・ヒョジュのイメージに合っている。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4189",
+    "prediction": "サスペンスドラマのタイアップの影響で、ストーリー仕立てになっている。"
+  },
+  {
+    "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4191",
+    "prediction": "そんな時にこちらを訪れたのですが、スタッフさんやその対応が良く、驚きましたね。"
+  }
+]

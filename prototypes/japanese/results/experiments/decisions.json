@@ -1,0 +1,314 @@
+{
+  "study": "6cb9673eddb385dd",
+  "signature": {
+    "JA": "f6d6c55b4ac45de63308f0f13491d22f4d4c87107bf3b03f2d059c53bcf1e813",
+    "FR": "fb446bb613acdf95dd739bfc261c6d4828667422990f67f59ce6bc99d07d1248",
+    "tools": "e95bff50f23ebd660a867cec74cbaaa49b7a0d9fa15b912278056e277569da11",
+    "endpoint": "http://localhost:11435",
+    "generation": "ea01f12cb606c7b311f3f38babc37732e885767e11a4116bbb764d3b5734dcd4",
+    "plan": "a598a968f16242f160dbbcf58c3c6f40aa355c9139514bdee0d732d0c05d2a1a",
+    "embedding": [
+      "intfloat/multilingual-e5-small",
+      "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+    ],
+    "models": {
+      "qwen2.5:14b": {
+        "capabilities": [
+          "completion",
+          "tools"
+        ],
+        "parameters": null,
+        "context": 32768,
+        "family": "qwen2",
+        "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6"
+      },
+      "qwen2.5:7b": {
+        "capabilities": [
+          "completion",
+          "tools"
+        ],
+        "parameters": null,
+        "context": 32768,
+        "family": "qwen2",
+        "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+      }
+    },
+    "primary": "qwen2.5:14b",
+    "secondary": "qwen2.5:7b",
+    "revision": 1
+  },
+  "selected": {
+    "Temperature": "T0.7",
+    "Individual": "T0.7",
+    "Universal": "T0.7",
+    "Demonstrations": "T0.7",
+    "Correction": "conservative-1",
+    "Single call": "T0.7",
+    "Quality": "conservative-1"
+  },
+  "decisions": {
+    "Temperature": {
+      "T0": 54.125,
+      "T0.01": 54.225,
+      "T0.1": 55.01,
+      "T0.3": 55.754999999999995,
+      "T0.5": 56.3,
+      "T0.7": 57.760000000000005
+    },
+    "Individual": {
+      "T0.7": 57.760000000000005,
+      "expert": 50.765,
+      "native": 52.555,
+      "lexicographer": 56.31,
+      "mwe-aware": 55.39,
+      "minimal": 50.965,
+      "balanced": 55.480000000000004,
+      "creative": 56.72,
+      "no-new-idioms": 50.82,
+      "preserve-entities": 52.43,
+      "preserve-language": 55.985,
+      "guided": 54.230000000000004,
+      "contextual": 55.394999999999996,
+      "verify": 51.44
+    },
+    "Universal": {
+      "T0.7": 57.760000000000005
+    },
+    "Demonstrations": {
+      "T0.7": 57.760000000000005,
+      "random-1": 49.22,
+      "similarity-1": 41.34,
+      "random-3": 42.435,
+      "similarity-3": 44.69,
+      "random-5": 45.795,
+      "similarity-5": 46.92
+    },
+    "Correction": {
+      "T0.7": 57.760000000000005,
+      "conditional-1": 59.61,
+      "alternative-1": 59.6,
+      "idiom-1": 58.605,
+      "conservative-1": 61.0,
+      "refine-1": 51.114999999999995,
+      "conservative-2": 60.7,
+      "conditional-2": 59.62
+    },
+    "Single call": {
+      "T0": 54.125,
+      "T0.01": 54.225,
+      "T0.1": 55.01,
+      "T0.3": 55.754999999999995,
+      "T0.5": 56.3,
+      "T0.7": 57.760000000000005,
+      "expert": 50.765,
+      "native": 52.555,
+      "lexicographer": 56.31,
+      "mwe-aware": 55.39,
+      "minimal": 50.965,
+      "balanced": 55.480000000000004,
+      "creative": 56.72,
+      "no-new-idioms": 50.82,
+      "preserve-entities": 52.43,
+      "preserve-language": 55.985,
+      "guided": 54.230000000000004,
+      "contextual": 55.394999999999996,
+      "verify": 51.44,
+      "random-1": 49.22,
+      "similarity-1": 41.34,
+      "random-3": 42.435,
+      "similarity-3": 44.69,
+      "random-5": 45.795,
+      "similarity-5": 46.92
+    },
+    "Quality": {
+      "T0": 54.125,
+      "T0.01": 54.225,
+      "T0.1": 55.01,
+      "T0.3": 55.754999999999995,
+      "T0.5": 56.3,
+      "T0.7": 57.760000000000005,
+      "expert": 50.765,
+      "native": 52.555,
+      "lexicographer": 56.31,
+      "mwe-aware": 55.39,
+      "minimal": 50.965,
+      "balanced": 55.480000000000004,
+      "creative": 56.72,
+      "no-new-idioms": 50.82,
+      "preserve-entities": 52.43,
+      "preserve-language": 55.985,
+      "guided": 54.230000000000004,
+      "contextual": 55.394999999999996,
+      "verify": 51.44,
+      "random-1": 49.22,
+      "similarity-1": 41.34,
+      "random-3": 42.435,
+      "similarity-3": 44.69,
+      "random-5": 45.795,
+      "similarity-5": 46.92,
+      "conditional-1": 59.61,
+      "alternative-1": 59.6,
+      "idiom-1": 58.605,
+      "conservative-1": 61.0,
+      "refine-1": 51.114999999999995,
+      "conservative-2": 60.7,
+      "conditional-2": 59.62
+    }
+  },
+  "issues": {
+    "T0.7-seed123": "Skipped for time budget",
+    "T0.7-seed456": "Skipped for time budget",
+    "D": "No coherent combination supported by positive ablations",
+    "random-10": "Skipped for time budget",
+    "similarity-10": "Skipped for time budget",
+    "random-20": "Skipped for time budget",
+    "similarity-20": "Skipped for time budget",
+    "numbered-random-1": "Skipped for time budget",
+    "sample-3": "Skipped for time budget",
+    "H": "No independent consistent gain from both few-shot and retry",
+    "transfer-T0.7": "Skipped for time budget",
+    "transfer-conservative-1": "Skipped for time budget"
+  },
+  "pairs": {
+    "archive": {
+      "JA": "baseline-JA",
+      "FR": "baseline-FR"
+    },
+    "T0": {
+      "JA": "E059",
+      "FR": "E060"
+    },
+    "T0.01": {
+      "JA": "E061",
+      "FR": "E062"
+    },
+    "team-approx": {
+      "JA": "E063",
+      "FR": "E064"
+    },
+    "T0.1": {
+      "JA": "E065",
+      "FR": "E066"
+    },
+    "T0.3": {
+      "JA": "E067",
+      "FR": "E068"
+    },
+    "T0.5": {
+      "JA": "E069",
+      "FR": "E070"
+    },
+    "T0.7": {
+      "JA": "E071",
+      "FR": "E072"
+    },
+    "expert": {
+      "JA": "E073",
+      "FR": "E074"
+    },
+    "native": {
+      "JA": "E075",
+      "FR": "E076"
+    },
+    "lexicographer": {
+      "JA": "E077",
+      "FR": "E078"
+    },
+    "mwe-aware": {
+      "JA": "E079",
+      "FR": "E080"
+    },
+    "minimal": {
+      "JA": "E081",
+      "FR": "E082"
+    },
+    "balanced": {
+      "JA": "E083",
+      "FR": "E084"
+    },
+    "creative": {
+      "JA": "E085",
+      "FR": "E086"
+    },
+    "no-new-idioms": {
+      "JA": "E087",
+      "FR": "E088"
+    },
+    "preserve-entities": {
+      "JA": "E089",
+      "FR": "E090"
+    },
+    "preserve-language": {
+      "JA": "E091",
+      "FR": "E092"
+    },
+    "guided": {
+      "JA": "E093",
+      "FR": "E094"
+    },
+    "contextual": {
+      "JA": "E095",
+      "FR": "E096"
+    },
+    "verify": {
+      "JA": "E097",
+      "FR": "E098"
+    },
+    "random-1": {
+      "JA": "E099",
+      "FR": "E100"
+    },
+    "similarity-1": {
+      "JA": "E101",
+      "FR": "E102"
+    },
+    "random-3": {
+      "JA": "E103",
+      "FR": "E104"
+    },
+    "similarity-3": {
+      "JA": "E105",
+      "FR": "E106"
+    },
+    "random-5": {
+      "JA": "E107",
+      "FR": "E108"
+    },
+    "similarity-5": {
+      "JA": "E109",
+      "FR": "E110"
+    },
+    "conditional-1": {
+      "JA": "E111",
+      "FR": "E112"
+    },
+    "alternative-1": {
+      "JA": "E113",
+      "FR": "E114"
+    },
+    "idiom-1": {
+      "JA": "E115",
+      "FR": "E116"
+    },
+    "conservative-1": {
+      "JA": "E117",
+      "FR": "E118"
+    },
+    "refine-1": {
+      "JA": "E119",
+      "FR": "E120"
+    },
+    "conservative-2": {
+      "JA": "E121",
+      "FR": "E122"
+    },
+    "conditional-2": {
+      "JA": "E123",
+      "FR": "E124"
+    },
+    "transfer-T0": {
+      "JA": "E125",
+      "FR": "E126"
+    }
+  }
+}

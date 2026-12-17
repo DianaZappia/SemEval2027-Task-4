@@ -1,0 +1,121 @@
+{
+  "scope": "Official Japanese baseline on training data",
+  "rows": 128,
+  "missing_training_ids": [],
+  "missing_score_cells": {
+    "auto": 0,
+    "idiom": 0,
+    "sentence": 0,
+    "grammar": 0,
+    "total": 0
+  },
+  "paired_n": 128,
+  "pearson": 0.4155148778337017,
+  "spearman": 0.385906209385397,
+  "statistics": {
+    "overall": {
+      "automatic": {
+        "n": 128,
+        "mean": 56.893359375,
+        "median": 84.80000000000001,
+        "sample_sd": 42.99102085845961,
+        "zero_pct": 35.9375
+      },
+      "manual": {
+        "n": 128,
+        "mean": 50.911458333333336,
+        "median": 58.333333333333336,
+        "sample_sd": 42.042067096308834,
+        "zero_pct": 32.03125
+      }
+    },
+    "AdjID": {
+      "automatic": {
+        "n": 10,
+        "mean": 82.229,
+        "median": 91.325,
+        "sample_sd": 29.34399368790069,
+        "zero_pct": 10.0
+      },
+      "manual": {
+        "n": 10,
+        "mean": 75.0,
+        "median": 100.0,
+        "sample_sd": 41.013397389537225,
+        "zero_pct": 20.0
+      }
+    },
+    "NID": {
+      "automatic": {
+        "n": 63,
+        "mean": 44.70825396825397,
+        "median": 72.41,
+        "sample_sd": 44.55736123751707,
+        "zero_pct": 49.20634920634921
+      },
+      "manual": {
+        "n": 63,
+        "mean": 46.957671957671955,
+        "median": 50.0,
+        "sample_sd": 41.10649217766339,
+        "zero_pct": 31.746031746031747
+      }
+    },
+    "VID": {
+      "automatic": {
+        "n": 55,
+        "mean": 66.24436363636363,
+        "median": 86.24,
+        "sample_sd": 39.27604862280415,
+        "zero_pct": 25.454545454545453
+      },
+      "manual": {
+        "n": 55,
+        "mean": 51.06060606060606,
+        "median": 58.333333333333336,
+        "sample_sd": 42.55396433100358,
+        "zero_pct": 34.54545454545455
+      }
+    }
+  },
+  "automatic_high_manual_low": [
+    {
+      "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2874",
+      "category": "NID",
+      "automatic": 93.57,
+      "manual": 0.0
+    },
+    {
+      "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2238",
+      "category": "VID",
+      "automatic": 92.2,
+      "manual": 0.0
+    },
+    {
+      "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2609",
+      "category": "NID",
+      "automatic": 91.81,
+      "manual": 0.0
+    }
+  ],
+  "manual_high_automatic_low": [
+    {
+      "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2217",
+      "category": "NID",
+      "automatic": 0.0,
+      "manual": 100.0
+    },
+    {
+      "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2786",
+      "category": "NID",
+      "automatic": 0.0,
+      "manual": 100.0
+    },
+    {
+      "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3194",
+      "category": "NID",
+      "automatic": 0.0,
+      "manual": 100.0
+    }
+  ]
+}

@@ -1,0 +1,1627 @@
+{
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_0.conllu 116_1326": [
+    {
+      "role": "generator",
+      "text": "Malone L'année 1996 a été désignée par les Nations Unies comme une année internationale pour supprimer la pauvreté.",
+      "raw": [
+        "Malone L'année 1996 a été désignée par les Nations Unies comme une année internationale pour supprimer la pauvreté."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "année internationale",
+      "raw": [
+        "année internationale"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Malone L'année 1996 a été qualifiée par les Nations Unies d'année dédiée à l'élimination de la pauvreté.",
+      "raw": [
+        "Malone L'année 1996 a été qualifiée par les Nations Unies d'année dédiée à l'élimination de la pauvreté."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_0.conllu 116_1329": [
+    {
+      "role": "generator",
+      "text": "Les gouvernements conservateurs allemand et britannique rejettent avec une grande hostilité le quatrième programme contre la pauvreté.",
+      "raw": [
+        "Les gouvernements conservateurs allemand et britannique rejettent avec une grande hostilité le quatrième programme contre la pauvreté."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "farouchement opposés",
+      "raw": [
+        "farouchement opposés"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_1.conllu 208_506": [
+    {
+      "role": "generator",
+      "text": "Brinkhorst Monsieur le Président, notre commission n'est pas véritablement liée à des catégories de dépenses précises.",
+      "raw": [
+        "Brinkhorst Monsieur le Président, notre commission n'est pas véritablement liée à des catégories de dépenses précises."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "lignes budgétaires spécifiques",
+      "raw": [
+        "lignes budgétaires spécifiques"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_12.conllu 1711_392": [
+    {
+      "role": "generator",
+      "text": "J'ai remarqué que lorsqu'il décrivait la position de l'Europe dans le monde, M. Prodi a mentionné l'élargissement et a affirmé que l'élargissement déplacerait l'équilibre de l'Union européenne vers l'est.",
+      "raw": [
+        "J'ai remarqué que lorsqu'il décrivait la position de l'Europe dans le monde, M. Prodi a mentionné l'élargissement et a affirmé que l'élargissement déplacerait l'équilibre de l'Union européenne vers l'est."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "centre de gravité",
+      "raw": [
+        "centre de gravité"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_2.conllu 312_2839": [
+    {
+      "role": "generator",
+      "text": "Des tests pratiqués sur des êtres vivants ont prouvé que certains phtalates sont toxiques et provoquent des cancers.",
+      "raw": [
+        "Des tests pratiqués sur des êtres vivants ont prouvé que certains phtalates sont toxiques et provoquent des cancers."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "caractère cancérigène",
+      "raw": [
+        "caractère cancérigène"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_2.conllu 394_4330": [
+    {
+      "role": "generator",
+      "text": "L'harmonisation progressive des taxes d'infrastructure routière est le progrès majeur à accomplir sur ce chemin.",
+      "raw": [
+        "L'harmonisation progressive des taxes d'infrastructure routière est le progrès majeur à accomplir sur ce chemin."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "à franchir",
+      "raw": [
+        "à franchir"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_4.conllu 686_2739": [
+    {
+      "role": "generator",
+      "text": "Je pense également, Monsieur le Président, qu'il est nécessaire d'avoir de l'espoir.",
+      "raw": [
+        "Je pense également, Monsieur le Président, qu'il est nécessaire d'avoir de l'espoir."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Monsieur le Président",
+      "raw": [
+        "Monsieur le Président"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Je crois aussi qu'il faut être optimiste.",
+      "raw": [
+        "Je crois aussi qu'il faut être optimiste."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_9.conllu 1354_922": [
+    {
+      "role": "generator",
+      "text": "Le 16 mars, la Conférence des présidents a remarqué que beaucoup d'opposants au régime, dont des personnalités politiques, des journalistes et des membres d'ONG, avaient été arrêtés au Belarus.",
+      "raw": [
+        "Le 16 mars, la Conférence des présidents a remarqué que beaucoup d'opposants au régime, dont des personnalités politiques, des journalistes et des membres d'ONG, avaient été arrêtés au Belarus."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "un grand nombre",
+      "raw": [
+        "un grand nombre"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00001_8.conllu 520_53": [
+    {
+      "role": "generator",
+      "text": "Conformément à la Loi 4, les éléments essentiels requis pour chaque joueur incluent un maillot et un short.",
+      "raw": [
+        "Conformément à la Loi 4, les éléments essentiels requis pour chaque joueur incluent un maillot et un short."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "équipement de base",
+      "raw": [
+        "équipement de base"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00003_7.conllu 65331_128": [
+    {
+      "role": "generator",
+      "text": "Événements culturels et célébrations",
+      "raw": [
+        "Événements culturels et célébrations"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Manifestations culturelles",
+      "raw": [
+        "Manifestations culturelles"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00005_8.conllu 91_34": [
+    {
+      "role": "generator",
+      "text": "Maelius mais l'autre partie des tribuns, dont Quintus Caecilius, Quintus Iunius et Sextus Titinius refusent toute action en justice.",
+      "raw": [
+        "Maelius mais l'autre partie des tribuns, dont Quintus Caecilius, Quintus Iunius et Sextus Titinius refusent toute action en justice."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "s'opposent à",
+      "raw": [
+        "s'opposent à"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_13.conllu 38384_2": [
+    {
+      "role": "generator",
+      "text": "Organisation des protéines du virus",
+      "raw": [
+        "Organisation des protéines du virus"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Structure protéique",
+      "raw": [
+        "Structure protéique"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_15.conllu 41798_7": [
+    {
+      "role": "generator",
+      "text": "Popstars et enfin pour être intégrée au spectacle du Fifi.",
+      "raw": [
+        "Popstars et enfin pour être intégrée au spectacle du Fifi."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "pour faire partie de",
+      "raw": [
+        "pour faire partie de"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_22.conllu 61690_7": [
+    {
+      "role": "generator",
+      "text": "Il reçoit une fonction de gestionnaire à Aurich en 1803.",
+      "raw": [
+        "Il reçoit une fonction de gestionnaire à Aurich en 1803."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "poste d'administrateur",
+      "raw": [
+        "poste d'administrateur"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_25.conllu 72099_18": [
+    {
+      "role": "generator",
+      "text": "Convergences, et autorité maximale du chef de l'Église catholique",
+      "raw": [
+        "Convergences, et autorité maximale du chef de l'Église catholique"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "pouvoir suprême",
+      "raw": [
+        "pouvoir suprême"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_31.conllu 86546_160": [
+    {
+      "role": "generator",
+      "text": "Il fut admis à l'université de droit de Recife, qui venait d'être déplacé de la ville d'Olinda vers Recife.",
+      "raw": [
+        "Il fut admis à l'université de droit de Recife, qui venait d'être déplacé de la ville d'Olinda vers Recife."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "venait d’être transféré",
+      "raw": [
+        "venait d’être transféré"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_6.conllu 17105_14": [
+    {
+      "role": "generator",
+      "text": "Sa carrière a commencé avec succès.",
+      "raw": [
+        "Sa carrière a commencé avec succès."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "est lancée",
+      "raw": [
+        "est lancée"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_9.conllu 27263_12": [
+    {
+      "role": "generator",
+      "text": "En 2015 une version sans coupures et beaucoup plus entière que celle trouvée en 1991 et possédée par la Filmarchiv Austria (datant des années 1930 et d'origine néerlandaise) a été trouvée en France.",
+      "raw": [
+        "En 2015 une version sans coupures et beaucoup plus entière que celle trouvée en 1991 et possédée par la Filmarchiv Austria (datant des années 1930 et d'origine néerlandaise) a été trouvée en France."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "datant des années",
+      "raw": [
+        "datant des années"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "En 2015 une version non expurgée et beaucoup plus complète que celle retrouvée en 1991 et détenue par la Filmarchiv Austria (des années 1930 et d'origine néerlandaise) a été découverte en France.",
+      "raw": [
+        "En 2015 une version non expurgée et beaucoup plus complète que celle retrouvée en 1991 et détenue par la Filmarchiv Austria (des années 1930 et d'origine néerlandaise) a été découverte en France."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_13.conllu 37985_5": [
+    {
+      "role": "generator",
+      "text": "La page web de l'équipe.",
+      "raw": [
+        "La page web de l'équipe."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "site internet",
+      "raw": [
+        "site internet"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_16": [
+    {
+      "role": "generator",
+      "text": "Les représentations de Lewis dans la société commune",
+      "raw": [
+        "Les représentations de Lewis dans la société commune"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "la culture populaire",
+      "raw": [
+        "la culture populaire"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_17": [
+    {
+      "role": "generator",
+      "text": "Le style particulier de la cache de Lewis a donné l'idée à la série d'animation en anglais Noggin the Nog.",
+      "raw": [
+        "Le style particulier de la cache de Lewis a donné l'idée à la série d'animation en anglais Noggin the Nog."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "la cache de Lewis",
+      "raw": [
+        "la cache de Lewis"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Le style unique de Lewis a inspiré la série d'animation en anglais Noggin the Nog.",
+      "raw": [
+        "Le style unique de Lewis a inspiré la série d'animation en anglais Noggin the Nog."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_18": [
+    {
+      "role": "generator",
+      "text": "En 2001, le film Harry Potter à l'école des sorciers montre une partie d'échecs de magicien pratiquée par Harry et Ron, montrant une reine rouge de l'ensemble de Lewis.",
+      "raw": [
+        "En 2001, le film Harry Potter à l'école des sorciers montre une partie d'échecs de magicien pratiquée par Harry et Ron, montrant une reine rouge de l'ensemble de Lewis."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "jeu d'échecs",
+      "raw": [
+        "jeu d'échecs"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_20": [
+    {
+      "role": "generator",
+      "text": "L'un des personnages du roman fabrique des copies, destinées à être utilisées pour une animation touristique.",
+      "raw": [
+        "L'un des personnages du roman fabrique des copies, destinées à être utilisées pour une animation touristique."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "en sculpte des reproductions",
+      "raw": [
+        "en sculpte des reproductions"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_26.conllu 73068_7": [
+    {
+      "role": "generator",
+      "text": "Il produit des publications sous forme de documents imprimables (ODT), de pages internet, de modules SCORM, et de diaporamas (DHTML).",
+      "raw": [
+        "Il produit des publications sous forme de documents imprimables (ODT), de pages internet, de modules SCORM, et de diaporamas (DHTML)."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "de type",
+      "raw": [
+        "de type"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_28.conllu 78296_3": [
+    {
+      "role": "generator",
+      "text": "Artiom Rebrov a été formé par le centre de formation du Dynamo Moscou.",
+      "raw": [
+        "Artiom Rebrov a été formé par le centre de formation du Dynamo Moscou."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "issu du",
+      "raw": [
+        "issu du"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_28.conllu 78296_4": [
+    {
+      "role": "generator",
+      "text": "Entre 2005 et 2007, il évolue au sein du groupe de jeunes du Saturn Ramenskoïe en troisième division.",
+      "raw": [
+        "Entre 2005 et 2007, il évolue au sein du groupe de jeunes du Saturn Ramenskoïe en troisième division."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "l'équipe réserve",
+      "raw": [
+        "l'équipe réserve"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_7.conllu 21353_81": [
+    {
+      "role": "generator",
+      "text": "En se développant, elle embauche beaucoup de personnes issues des milieux modestes.",
+      "raw": [
+        "En se développant, elle embauche beaucoup de personnes issues des milieux modestes."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "les classes populaires",
+      "raw": [
+        "les classes populaires"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_9.conllu 24458_98": [
+    {
+      "role": "generator",
+      "text": "Le Bourget contenait également des tavernes sur la route des Flandres dès le XIᵉ siècle, et un lieu de repos pour les chevaux créé au XVᵉ siècle.",
+      "raw": [
+        "Le Bourget contenait également des tavernes sur la route des Flandres dès le XIᵉ siècle, et un lieu de repos pour les chevaux créé au XVᵉ siècle."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "relais de poste",
+      "raw": [
+        "relais de poste"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_10.conllu 28464_7": [
+    {
+      "role": "generator",
+      "text": "Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait très communicative et sans gêne et elle l'a incitée à débuter un métier d'actrice, c’est elle qui l'a dirigée.",
+      "raw": [
+        "Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait très communicative et sans gêne et elle l'a incitée à débuter un métier d'actrice, c’est elle qui l'a dirigée."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "à l’aise",
+      "raw": [
+        "à l’aise"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_73": [
+    {
+      "role": "generator",
+      "text": "Il a fallu installer un support sur la tranchée de deuxième ligne pour l'y attacher.",
+      "raw": [
+        "Il a fallu installer un support sur la tranchée de deuxième ligne pour l'y attacher."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "planter un poteau",
+      "raw": [
+        "planter un poteau"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_74": [
+    {
+      "role": "generator",
+      "text": "Cela a pris trente minutes.",
+      "raw": [
+        "Cela a pris trente minutes."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "une demie-heure",
+      "raw": [
+        "une demie-heure"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_2.conllu 6379_75": [
+    {
+      "role": "generator",
+      "text": "Les systèmes de gouvernement des divers pays de l'archipel sont relativement variés.",
+      "raw": [
+        "Les systèmes de gouvernement des divers pays de l'archipel sont relativement variés."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "régimes politiques",
+      "raw": [
+        "régimes politiques"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_2.conllu 6379_77": [
+    {
+      "role": "generator",
+      "text": "La République dominicaine et Haïti possèdent des systèmes de gouvernement républicains.",
+      "raw": [
+        "La République dominicaine et Haïti possèdent des systèmes de gouvernement républicains."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "dotés de",
+      "raw": [
+        "dotés de"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_20.conllu 56607_5": [
+    {
+      "role": "generator",
+      "text": "Dans son autobiographie, Budd Boetticher indique qu'en 1955 il avait décidé de réaliser un film sur des corridas réelles, avec comme protagoniste le matador le plus compétent de la planète.",
+      "raw": [
+        "Dans son autobiographie, Budd Boetticher indique qu'en 1955 il avait décidé de réaliser un film sur des corridas réelles, avec comme protagoniste le matador le plus compétent de la planète."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "avec comme",
+      "raw": [
+        "avec comme"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Dans son autobiographie, Budd Boetticher indique qu'en 1955 il avait décidé de diriger un film sur de vraies corridas, mettant en scène le meilleur matador au monde comme personnage principal.",
+      "raw": [
+        "Dans son autobiographie, Budd Boetticher indique qu'en 1955 il avait décidé de diriger un film sur de vraies corridas, mettant en scène le meilleur matador au monde comme personnage principal."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_21.conllu 58255_7": [
+    {
+      "role": "generator",
+      "text": "Il obtient le titre de responsable de l'abbaye Saint-Pierre d'Auxerre en 1646 et de l'abbaye de Perseigne.",
+      "raw": [
+        "Il obtient le titre de responsable de l'abbaye Saint-Pierre d'Auxerre en 1646 et de l'abbaye de Perseigne."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "abbé commendataire",
+      "raw": [
+        "abbé commendataire"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 74568_7": [
+    {
+      "role": "generator",
+      "text": "Il ne joue son premier match avec les mauves que le 19 février 1994.",
+      "raw": [
+        "Il ne joue son premier match avec les mauves que le 19 février 1994."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "avec les mauves",
+      "raw": [
+        "avec les mauves"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Il ne dispute son premier match avec l'équipe que le 19 février 1994.",
+      "raw": [
+        "Il ne dispute son premier match avec l'équipe que le 19 février 1994."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 75516_2": [
+    {
+      "role": "generator",
+      "text": "L'Arabie saoudite est un pays qui applique la sentence capitale.",
+      "raw": [
+        "L'Arabie saoudite est un pays qui applique la sentence capitale."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "la peine de mort",
+      "raw": [
+        "la peine de mort"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 88816_4": [
+    {
+      "role": "generator",
+      "text": "Cingonius, nom de personne issu de la Gaule.",
+      "raw": [
+        "Cingonius, nom de personne issu de la Gaule."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "nom de personne",
+      "raw": [
+        "nom de personne"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Cingonius, prénom d’origine gauloise.",
+      "raw": [
+        "Cingonius, prénom d’origine gauloise."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 88816_6": [
+    {
+      "role": "generator",
+      "text": "Sancoins est le centre administratif de son district de 1790 à 1795, réunissant les cantons de Dun-le-Roi, La Guerche-sur-l’Aubois, Nérondes, Ourouer-les-Bourdelins et Sancoins.",
+      "raw": [
+        "Sancoins est le centre administratif de son district de 1790 à 1795, réunissant les cantons de Dun-le-Roi, La Guerche-sur-l’Aubois, Nérondes, Ourouer-les-Bourdelins et Sancoins."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "chef-lieu de",
+      "raw": [
+        "chef-lieu de"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 89247_80": [
+    {
+      "role": "generator",
+      "text": "Le Forbin a été doté d'un dispositif de transmission de données, le Combat Management System (CMS), accessible à partir d'un poste de contrôle situé à l'arrière de la passerelle.",
+      "raw": [
+        "Le Forbin a été doté d'un dispositif de transmission de données, le Combat Management System (CMS), accessible à partir d'un poste de contrôle situé à l'arrière de la passerelle."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "système d'information",
+      "raw": [
+        "système d'information"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_3": [
+    {
+      "role": "generator",
+      "text": "Erik Bye est né à Brooklyn, New York, il est l'enfant de Rønnaug (no) (née Dahl) et du chanteur d'opéra Erik Ole Bye (en).",
+      "raw": [
+        "Erik Bye est né à Brooklyn, New York, il est l'enfant de Rønnaug (no) (née Dahl) et du chanteur d'opéra Erik Ole Bye (en)."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "est né",
+      "raw": [
+        "est né"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Erik Bye, originaire de Brooklyn, New York, est le fils de Rønnaug (no) (née Dahl) et du chanteur d'opéra Erik Ole Bye (en).",
+      "raw": [
+        "Erik Bye, originaire de Brooklyn, New York, est le fils de Rønnaug (no) (née Dahl) et du chanteur d'opéra Erik Ole Bye (en)."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_5": [
+    {
+      "role": "generator",
+      "text": "Après quelques années passées à Ringerike, ils s'installent dans le quartier Nordstrand d'Oslo, où ils gèrent à nouveau une chambre d'hôtes.",
+      "raw": [
+        "Après quelques années passées à Ringerike, ils s'installent dans le quartier Nordstrand d'Oslo, où ils gèrent à nouveau une chambre d'hôtes."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "bed and breakfast",
+      "raw": [
+        "bed and breakfast"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_34.conllu 94917_4": [
+    {
+      "role": "generator",
+      "text": "Le groupe du millionnaire tunisien Larbi Nasra démarre Hannibal TV le 12 février 2005 à 19 h 00 (heure tunisienne) mais son début formel se produit seulement le 13 février (jour de la première année après la remise de la permission de transmission à la chaîne).",
+      "raw": [
+        "Le groupe du millionnaire tunisien Larbi Nasra démarre Hannibal TV le 12 février 2005 à 19 h 00 (heure tunisienne) mais son début formel se produit seulement le 13 février (jour de la première année après la remise de la permission de transmission à la chaîne)."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "n'a lieu que",
+      "raw": [
+        "n'a lieu que"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_0.conllu 1754_6": [
+    {
+      "role": "generator",
+      "text": "Initialement, l'Ensemble Elyma a acquis une notoriété grâce à ses interprétations du répertoire de la flûte douce.",
+      "raw": [
+        "Initialement, l'Ensemble Elyma a acquis une notoriété grâce à ses interprétations du répertoire de la flûte douce."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "s'est fait connaître",
+      "raw": [
+        "s'est fait connaître"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_12.conllu 34792_6": [
+    {
+      "role": "generator",
+      "text": "Nelson Downs n'a jamais suivi de leçons de magie, il a appris par lui-même et très jeune il développa une remarquable capacité pour manipuler des cartes et des pièces.",
+      "raw": [
+        "Nelson Downs n'a jamais suivi de leçons de magie, il a appris par lui-même et très jeune il développa une remarquable capacité pour manipuler des cartes et des pièces."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "pris de cours",
+      "raw": [
+        "pris de cours"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_13.conllu 37288_29": [
+    {
+      "role": "generator",
+      "text": "Les planteurs créèrent un ensemble de routes important et organisèrent le contrôle de l'eau dans cet environnement difficile.",
+      "raw": [
+        "Les planteurs créèrent un ensemble de routes important et organisèrent le contrôle de l'eau dans cet environnement difficile."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "réseau routier",
+      "raw": [
+        "réseau routier"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_16.conllu 45141_2": [
+    {
+      "role": "generator",
+      "text": "Une invention de reliques, en latin inventio reliquarum, est un récit traitant de la trouvaille ou de la redécouverte souvent « miraculeuse » d'ossements d'un saint, martyr ou non (singulièrement, en Palestine, un prophète), ou d'un objet qui a été en contact avec ce saint, notamment le brandeum, le tissu entourant le saint ou le linge placé volontairement contre la relique.",
+      "raw": [
+        "Une invention de reliques, en latin inventio reliquarum, est un récit traitant de la trouvaille ou de la redécouverte souvent « miraculeuse » d'ossements d'un saint, martyr ou non (singulièrement, en Palestine, un prophète), ou d'un objet qui a été en contact avec ce saint, notamment le brandeum, le tissu entourant le saint ou le linge placé volontairement contre la relique."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "portant sur",
+      "raw": [
+        "portant sur"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_16.conllu 45141_3": [
+    {
+      "role": "generator",
+      "text": "Le mot « invention », du latin inventio, est ici à comprendre comme une « découverte », comme pour les révélations de vestiges divers, le verbe latin invenire signifiant trouver en français.",
+      "raw": [
+        "Le mot « invention », du latin inventio, est ici à comprendre comme une « découverte », comme pour les révélations de vestiges divers, le verbe latin invenire signifiant trouver en français."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "à prendre dans le sens de",
+      "raw": [
+        "à prendre dans le sens de"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_22.conllu 63213_118": [
+    {
+      "role": "generator",
+      "text": "Entre novembre 1775 et février 1776, le colonel Henry Knox et un groupe d'ingénieurs employèrent des traîneaux pour obtenir 60 tonnes de canons massifs qui avaient été pris au Fort Ticonderoga.",
+      "raw": [
+        "Entre novembre 1775 et février 1776, le colonel Henry Knox et un groupe d'ingénieurs employèrent des traîneaux pour obtenir 60 tonnes de canons massifs qui avaient été pris au Fort Ticonderoga."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "artillerie lourde",
+      "raw": [
+        "artillerie lourde"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_26.conllu 73145_4": [
+    {
+      "role": "generator",
+      "text": "Conséquences néfastes du fait de ne pas communiquer l'information",
+      "raw": [
+        "Conséquences néfastes du fait de ne pas communiquer l'information"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "rétention d'information",
+      "raw": [
+        "rétention d'information"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_27.conllu 75087_112": [
+    {
+      "role": "generator",
+      "text": "L'énergie électrique nécessaire est produite par un générateur de type dynamo ou d'alternateur, actionné par le moteur, qui alimente une batterie permettant de donner sans interruption une tension de 12 volts.",
+      "raw": [
+        "L'énergie électrique nécessaire est produite par un générateur de type dynamo ou d'alternateur, actionné par le moteur, qui alimente une batterie permettant de donner sans interruption une tension de 12 volts."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "sous la forme de",
+      "raw": [
+        "sous la forme de"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_9.conllu 25256_4": [
+    {
+      "role": "generator",
+      "text": "Le tronçon entre Bouzonville et Dillingen a commencé à fonctionner le 1ᵉʳ juillet 1901.",
+      "raw": [
+        "Le tronçon entre Bouzonville et Dillingen a commencé à fonctionner le 1ᵉʳ juillet 1901."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "mis en service",
+      "raw": [
+        "mis en service"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_11.conllu 31629_17": [
+    {
+      "role": "generator",
+      "text": "La musique religieuse",
+      "raw": [
+        "La musique religieuse"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "La musique sacrée",
+      "raw": [
+        "La musique sacrée"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_1": [
+    {
+      "role": "generator",
+      "text": "Association regroupant les étudiants de l'université qui étudient les sciences",
+      "raw": [
+        "Association regroupant les étudiants de l'université qui étudient les sciences"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Association fédérative nationale des étudiants universitaires scientifiques",
+      "raw": [
+        "Association fédérative nationale des étudiants universitaires scientifiques"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_2": [
+    {
+      "role": "generator",
+      "text": "Élaborer une pensée scientifique",
+      "raw": [
+        "Élaborer une pensée scientifique"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Développer une réflexion scientifique",
+      "raw": [
+        "Développer une réflexion scientifique"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_20.conllu 57392_61": [
+    {
+      "role": "generator",
+      "text": "Tout comme son père, Shinjiro Koizumi se rend au Yasukuni-jinja chaque 15 août, date marquant la reddition du Japon qui a arrêté la 2nd Guerre Mondiale.",
+      "raw": [
+        "Tout comme son père, Shinjiro Koizumi se rend au Yasukuni-jinja chaque 15 août, date marquant la reddition du Japon qui a arrêté la 2nd Guerre Mondiale."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "mis fin à",
+      "raw": [
+        "mis fin à"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_20.conllu 57392_64": [
+    {
+      "role": "generator",
+      "text": "Toru Hashimoto au sujet des femmes qui apportent du réconfort.",
+      "raw": [
+        "Toru Hashimoto au sujet des femmes qui apportent du réconfort."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "femmes de réconfort",
+      "raw": [
+        "femmes de réconfort"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_22.conllu 60958_6": [
+    {
+      "role": "generator",
+      "text": "Le navigateur allemand Otto von Kotzebue, voyageant pour le compte de la Russie, est arrivé sur la côte de l'île Mejit le 1ᵉʳ janvier 1817 et l'a appelée l'île du Nouvel An.",
+      "raw": [
+        "Le navigateur allemand Otto von Kotzebue, voyageant pour le compte de la Russie, est arrivé sur la côte de l'île Mejit le 1ᵉʳ janvier 1817 et l'a appelée l'île du Nouvel An."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "touché terre",
+      "raw": [
+        "touché terre"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 66468_70": [
+    {
+      "role": "generator",
+      "text": "Stahl écrivit dans le Kreuzzeitung un article de programme : « Le symbole des conservateurs » un résumé de son livre de 1845 : Le principe monarchique.",
+      "raw": [
+        "Stahl écrivit dans le Kreuzzeitung un article de programme : « Le symbole des conservateurs » un résumé de son livre de 1845 : Le principe monarchique."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "la bannière des conservateurs",
+      "raw": [
+        "la bannière des conservateurs"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_2": [
+    {
+      "role": "generator",
+      "text": "Le Syndicat Français des Ostéopathes (SFDO) est une organisation de professionnels dont le but est de protéger et de faire connaître l'ostéopathie en France.",
+      "raw": [
+        "Le Syndicat Français des Ostéopathes (SFDO) est une organisation de professionnels dont le but est de protéger et de faire connaître l'ostéopathie en France."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Syndicat Français des Ostéopathes",
+      "raw": [
+        "Syndicat Français des Ostéopathes"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Cette organisation professionnelle a pour objectif la défense et la promotion de l'ostéopathie en France.",
+      "raw": [
+        "Cette organisation professionnelle a pour objectif la défense et la promotion de l'ostéopathie en France."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_6": [
+    {
+      "role": "generator",
+      "text": "Son bureau principal se trouve dans le 15ᵉ arrondissement de Paris.",
+      "raw": [
+        "Son bureau principal se trouve dans le 15ᵉ arrondissement de Paris."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "siège social",
+      "raw": [
+        "siège social"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_28.conllu 77922_106": [
+    {
+      "role": "generator",
+      "text": "Très actif au sein du mouvement antinucléaire, Günther Schwab écrit en 1968, Morgen holt dich der Teufel (littéralement « Le Diable t'emportera demain »).",
+      "raw": [
+        "Très actif au sein du mouvement antinucléaire, Günther Schwab écrit en 1968, Morgen holt dich der Teufel (littéralement « Le Diable t'emportera demain »)."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Le Diable t'emportera demain",
+      "raw": [
+        "Le Diable t'emportera demain"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Très engagé dans le mouvement antinucléaire, Günther Schwab écrit en 1968, Morgen holt dich der Teufel (littéralement « Le Diable te prendra demain »).",
+      "raw": [
+        "Très engagé dans le mouvement antinucléaire, Günther Schwab écrit en 1968, Morgen holt dich der Teufel (littéralement « Le Diable te prendra demain »)."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_29.conllu 80401_124": [
+    {
+      "role": "generator",
+      "text": "La version anglaise de Mr vampire est de basse qualité, répétant les personnages avec des accents américains.",
+      "raw": [
+        "La version anglaise de Mr vampire est de basse qualité, répétant les personnages avec des accents américains."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "de faible qualité",
+      "raw": [
+        "de faible qualité"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_32.conllu 89044_64": [
+    {
+      "role": "generator",
+      "text": "Avec l'émission de télévision Chorus (1979) d'Antoine de Caunes, puis Les Enfants du rock (1981) auxquels contribua Bruno Blum, le rock atteignait maintenant les nombreux spectateurs français.",
+      "raw": [
+        "Avec l'émission de télévision Chorus (1979) d'Antoine de Caunes, puis Les Enfants du rock (1981) auxquels contribua Bruno Blum, le rock atteignait maintenant les nombreux spectateurs français."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "le grand public",
+      "raw": [
+        "le grand public"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_9.conllu 27555_204": [
+    {
+      "role": "generator",
+      "text": "Ce match se déroule dans une situation difficile après le massacre de Boipatong.",
+      "raw": [
+        "Ce match se déroule dans une situation difficile après le massacre de Boipatong."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "a lieu",
+      "raw": [
+        "a lieu"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_11.conllu 33369_5": [
+    {
+      "role": "generator",
+      "text": "Il existera 4 ligues différentes : la Super ligue (en 2009 à Leiria), la 1ʳᵉ ligue (First League), la 2ᵉ ligue (Second League) et la 3ᵉ ligue (Third League).",
+      "raw": [
+        "Il existera 4 ligues différentes : la Super ligue (en 2009 à Leiria), la 1ʳᵉ ligue (First League), la 2ᵉ ligue (Second League) et la 3ᵉ ligue (Third League)."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Il y aura",
+      "raw": [
+        "Il y aura"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_15.conllu 42853_200": [
+    {
+      "role": "generator",
+      "text": "Troisième recrue du mercato estival, le latéral gauche estime que cette arrivée au SOR est « une ultime épreuve » pour lui.",
+      "raw": [
+        "Troisième recrue du mercato estival, le latéral gauche estime que cette arrivée au SOR est « une ultime épreuve » pour lui."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "un dernier défi",
+      "raw": [
+        "un dernier défi"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_15.conllu 43649_12": [
+    {
+      "role": "generator",
+      "text": "Récemment, des personnes qui cherchent la paix au Moyen-Orient ont choisi d'utiliser la khamsa comme signe d'une communauté de racines et de coutumes entre islam et judaïsme.",
+      "raw": [
+        "Récemment, des personnes qui cherchent la paix au Moyen-Orient ont choisi d'utiliser la khamsa comme signe d'une communauté de racines et de coutumes entre islam et judaïsme."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "porter la khamsa",
+      "raw": [
+        "porter la khamsa"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_20.conllu 57615_4": [
+    {
+      "role": "generator",
+      "text": "Il est l'enfant de John Heyman, qui réalise des œuvres comme Le Messager et Jésus, et de Norma Heyman, qui réalise les Liaisons dangereuses et de Madame Henderson présente.",
+      "raw": [
+        "Il est l'enfant de John Heyman, qui réalise des œuvres comme Le Messager et Jésus, et de Norma Heyman, qui réalise les Liaisons dangereuses et de Madame Henderson présente."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Liaisons dangereuses",
+      "raw": [
+        "Liaisons dangereuses"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Il est le fils de John Heyman, producteur de films tels que Le Messager et Jésus, et de Norma Heyman, productrice de Madame Henderson présente.",
+      "raw": [
+        "Il est le fils de John Heyman, producteur de films tels que Le Messager et Jésus, et de Norma Heyman, productrice de Madame Henderson présente."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_23.conllu 65122_2": [
+    {
+      "role": "generator",
+      "text": "Un soldat professionnel d'avant le conflit",
+      "raw": [
+        "Un soldat professionnel d'avant le conflit"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "de carrière",
+      "raw": [
+        "de carrière"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_28.conllu 79749_29": [
+    {
+      "role": "generator",
+      "text": "En courant continu, on peut voir des blessures aux endroits d'entrée et de sortie.",
+      "raw": [
+        "En courant continu, on peut voir des blessures aux endroits d'entrée et de sortie."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "en courant continu",
+      "raw": [
+        "en courant continu"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "On peut observer des lésions aux points d'entrée et de sortie du courant continu.",
+      "raw": [
+        "On peut observer des lésions aux points d'entrée et de sortie du courant continu."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 80790_53": [
+    {
+      "role": "generator",
+      "text": "Un détour sur une route à grande vitesse a été ouvert en 1993.",
+      "raw": [
+        "Un détour sur une route à grande vitesse a été ouvert en 1993."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "en voie rapide",
+      "raw": [
+        "en voie rapide"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 81481_16": [
+    {
+      "role": "generator",
+      "text": "Il comprenait six lignes activées entre 1900 et 1916.",
+      "raw": [
+        "Il comprenait six lignes activées entre 1900 et 1916."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "mises en service",
+      "raw": [
+        "mises en service"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 81481_18": [
+    {
+      "role": "generator",
+      "text": "La voie était formée par des rails avec un profil en gorge type Broca.",
+      "raw": [
+        "La voie était formée par des rails avec un profil en gorge type Broca."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "à gorge",
+      "raw": [
+        "à gorge"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 82994_12": [
+    {
+      "role": "generator",
+      "text": "Cinéma non commercial et parties de rôles (années 2000)",
+      "raw": [
+        "Cinéma non commercial et parties de rôles (années 2000)"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "rôles secondaires",
+      "raw": [
+        "rôles secondaires"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_30.conllu 83360_3": [
+    {
+      "role": "generator",
+      "text": "On entre à l'ESAJ avec un baccalauréat et après un entretien évaluant la culture générale et la motivation du candidat.",
+      "raw": [
+        "On entre à l'ESAJ avec un baccalauréat et après un entretien évaluant la culture générale et la motivation du candidat."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "culture générale",
+      "raw": [
+        "culture générale"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "On accède à l'ESAJ avec un baccalauréat et après un entretien évaluant les connaissances et la motivation du candidat.",
+      "raw": [
+        "On accède à l'ESAJ avec un baccalauréat et après un entretien évaluant les connaissances et la motivation du candidat."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 92692_92": [
+    {
+      "role": "generator",
+      "text": "Chez ces hyménoptères, il existe une difficulté de choix entre la quantité d’œufs et la vie de ceux-ci.",
+      "raw": [
+        "Chez ces hyménoptères, il existe une difficulté de choix entre la quantité d’œufs et la vie de ceux-ci."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "il y a",
+      "raw": [
+        "il y a"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 93555_5": [
+    {
+      "role": "generator",
+      "text": "Dans une voiture de luxe, arrive une Juive fréquentant les cercles riches de Vienne.",
+      "raw": [
+        "Dans une voiture de luxe, arrive une Juive fréquentant les cercles riches de Vienne."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "les milieux aisés",
+      "raw": [
+        "les milieux aisés"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_5.conllu 14908_35": [
+    {
+      "role": "generator",
+      "text": "On retrouve la représentation de l'individu naturel et bienveillant dans le récit par Jacques Cartier de ses rencontres avec les habitants d'Hochelaga.",
+      "raw": [
+        "On retrouve la représentation de l'individu naturel et bienveillant dans le récit par Jacques Cartier de ses rencontres avec les habitants d'Hochelaga."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "le bon sauvage",
+      "raw": [
+        "le bon sauvage"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 22258_34": [
+    {
+      "role": "generator",
+      "text": "L'opinion du réalisateur",
+      "raw": [
+        "L'opinion du réalisateur"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "point de vue",
+      "raw": [
+        "point de vue"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 24669_142": [
+    {
+      "role": "generator",
+      "text": "Déjà fatigué par une année de direction difficile, Raglan fut profondément touché par la sensation d'avoir envoyé ses hommes à une mort certaine.",
+      "raw": [
+        "Déjà fatigué par une année de direction difficile, Raglan fut profondément touché par la sensation d'avoir envoyé ses hommes à une mort certaine."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "envoyé ses hommes à l'abattoir",
+      "raw": [
+        "envoyé ses hommes à l'abattoir"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 24811_5": [
+    {
+      "role": "generator",
+      "text": "En 1924, il quitte son village pour venir essayer de réussir à Montréal.",
+      "raw": [
+        "En 1924, il quitte son village pour venir essayer de réussir à Montréal."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "tenter sa chance",
+      "raw": [
+        "tenter sa chance"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_12.conllu 34913_19": [
+    {
+      "role": "generator",
+      "text": "il gagne la compétition en 3 h 39 min 54 s (sa performance individuelle la plus rapide et le temps le plus court de la compétition).",
+      "raw": [
+        "il gagne la compétition en 3 h 39 min 54 s (sa performance individuelle la plus rapide et le temps le plus court de la compétition)."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "record personnel",
+      "raw": [
+        "record personnel"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_13.conllu 36633_3": [
+    {
+      "role": "generator",
+      "text": "Lois relatives aux langues en Tchécoslovaquie durant la Première République",
+      "raw": [
+        "Lois relatives aux langues en Tchécoslovaquie durant la Première République"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Première République",
+      "raw": [
+        "Première République"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Législation linguistique en Tchécoslovaquie durant la période initiale de l'État",
+      "raw": [
+        "Législation linguistique en Tchécoslovaquie durant la période initiale de l'État"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_16.conllu 45605_10": [
+    {
+      "role": "generator",
+      "text": "Après deux semaines de répétition au cours desquelles Gil Norton passe plusieurs jours avec Dave Grohl dans sa chambre d'hôtel pour se concentrer uniquement sur les éléments fondamentaux des chansons, l'enregistrement commence le 18 novembre 1996 aux Bear Creek Studios de Woodinville dans l'État de Washington.",
+      "raw": [
+        "Après deux semaines de répétition au cours desquelles Gil Norton passe plusieurs jours avec Dave Grohl dans sa chambre d'hôtel pour se concentrer uniquement sur les éléments fondamentaux des chansons, l'enregistrement commence le 18 novembre 1996 aux Bear Creek Studios de Woodinville dans l'État de Washington."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "ne garder que les simples bases",
+      "raw": [
+        "ne garder que les simples bases"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_3": [
+    {
+      "role": "generator",
+      "text": "Petit-fils de personnes venant de République tchèque et de Slovaquie, vivant dans la région de Chicago (Illinois) avant la Première Guerre mondiale, Eugene Cernan naît dans cette ville et se développe dans sa banlieue, à Maywood.",
+      "raw": [
+        "Petit-fils de personnes venant de République tchèque et de Slovaquie, vivant dans la région de Chicago (Illinois) avant la Première Guerre mondiale, Eugene Cernan naît dans cette ville et se développe dans sa banlieue, à Maywood."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Première Guerre mondiale",
+      "raw": [
+        "Première Guerre mondiale"
+      ]
+    },
+    {
+      "role": "retry",
+      "text": "Petit-fils d'émigrants tchèque et slovaque, établis dans la région de Chicago (Illinois) avant 1914, Eugene Cernan naît dans cette ville et grandit dans sa banlieue, à Maywood.",
+      "raw": [
+        "Petit-fils d'émigrants tchèque et slovaque, établis dans la région de Chicago (Illinois) avant 1914, Eugene Cernan naît dans cette ville et grandit dans sa banlieue, à Maywood."
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_4": [
+    {
+      "role": "generator",
+      "text": "Conducteur de tests",
+      "raw": [
+        "Conducteur de tests"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "Pilote d'essai",
+      "raw": [
+        "Pilote d'essai"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_7": [
+    {
+      "role": "generator",
+      "text": "Il commence ses études supérieures à l'université de Purdue (Indiana).",
+      "raw": [
+        "Il commence ses études supérieures à l'université de Purdue (Indiana)."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "un cycle universitaire",
+      "raw": [
+        "un cycle universitaire"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_22.conllu 61869_6": [
+    {
+      "role": "generator",
+      "text": "Puis il monte dans la hiérarchie en étant successivement champion de Nationale 3, Nationale 2 puis de Nationale 1 et entre donc pour la saison 2009-2010 en Pro B, le niveau juste avant le plus haut.",
+      "raw": [
+        "Puis il monte dans la hiérarchie en étant successivement champion de Nationale 3, Nationale 2 puis de Nationale 1 et entre donc pour la saison 2009-2010 en Pro B, le niveau juste avant le plus haut."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "gravit les échelons",
+      "raw": [
+        "gravit les échelons"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_26.conllu 74803_182": [
+    {
+      "role": "generator",
+      "text": "Memramcook est maintenant inclus dans le comté de Westmorland.",
+      "raw": [
+        "Memramcook est maintenant inclus dans le comté de Westmorland."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "fait partie de",
+      "raw": [
+        "fait partie de"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_300": [
+    {
+      "role": "generator",
+      "text": "Très vite, les violences recommencent, des combats mineurs surviennent, les deux camps se reprochent mutuellement la faute, le 18 mai Cormatin reçoit une lettre des Chouans de Fougères se plaignant de l’assassinat de 17 hommes et 3 femmes par des gardes territoriaux républicains.",
+      "raw": [
+        "Très vite, les violences recommencent, des combats mineurs surviennent, les deux camps se reprochent mutuellement la faute, le 18 mai Cormatin reçoit une lettre des Chouans de Fougères se plaignant de l’assassinat de 17 hommes et 3 femmes par des gardes territoriaux républicains."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "s’en rejettent la responsabilité",
+      "raw": [
+        "s’en rejettent la responsabilité"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_302": [
+    {
+      "role": "generator",
+      "text": "Cormatin tente de se justifier en déclarant n'avoir voulu que retarder les choses.",
+      "raw": [
+        "Cormatin tente de se justifier en déclarant n'avoir voulu que retarder les choses."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "gagner du temps",
+      "raw": [
+        "gagner du temps"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_3.conllu 11051_4": [
+    {
+      "role": "generator",
+      "text": "En 1898, sa famille change de domicile à Cheyenne (Wyoming), où il commence ses études à l'Académie militaire de Kearney.",
+      "raw": [
+        "En 1898, sa famille change de domicile à Cheyenne (Wyoming), où il commence ses études à l'Académie militaire de Kearney."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "entre à",
+      "raw": [
+        "entre à"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_6.conllu 18721_7": [
+    {
+      "role": "generator",
+      "text": "En 1997, il participe à l'événement Global Hardcore",
+      "raw": [
+        "En 1997, il participe à l'événement Global Hardcore"
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "prend part à",
+      "raw": [
+        "prend part à"
+      ]
+    }
+  ],
+  "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_9.conllu 27251_6": [
+    {
+      "role": "generator",
+      "text": "Les commandants des compagnies étaient généralement nés dans les familles nobles de la ville.",
+      "raw": [
+        "Les commandants des compagnies étaient généralement nés dans les familles nobles de la ville."
+      ]
+    },
+    {
+      "role": "identify",
+      "text": "issus des",
+      "raw": [
+        "issus des"
+      ]
+    }
+  ]
+}

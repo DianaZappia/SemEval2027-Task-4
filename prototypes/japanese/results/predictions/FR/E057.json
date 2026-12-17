@@ -1,0 +1,382 @@
+[
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_0.conllu 116_1326",
+    "prediction": "L’année 1996 a été désignée par les Nations Unies comme l’année internationale visant à éliminer la pauvreté."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_0.conllu 116_1329",
+    "prediction": "Les gouvernements conservateurs allemand et britannique s'opposent avec une grande fermeté au quatrième programme contre la pauvreté."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_1.conllu 208_506",
+    "prediction": "Brinkhorst, Monsieur le Président, notre commission n'est vraiment liée à aucune ligne budgétaire spécifique."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_12.conllu 1711_392",
+    "prediction": "J'ai observé que lorsqu'il abordait la position de l'Europe dans le monde, M. Prodi a mentionné l'élargissement et a indiqué que cela ferait évoluer le cœur géopolitique de l'Union européenne vers l'est."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_2.conllu 312_2839",
+    "prediction": "Des expériences sur les animaux ont montré que certains phtalates sont toxiques et cancérogènes."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_2.conllu 394_4330",
+    "prediction": "La mise en place progressive d'un système commun de taxation pour les infrastructures routières représente la principale étape sur ce chemin."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_4.conllu 686_2739",
+    "prediction": "Je pense également, Monsieur le Président, qu'il faut être optimiste."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_9.conllu 1354_922",
+    "prediction": "Le 16 mars, la Conférence des présidents a observé que de nombreux opposants au régime, incluant des personnalités politiques, des journalistes et des membres d’ONG, avaient été emprisonnés au Belarus."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00001_8.conllu 520_53",
+    "prediction": "Selon la Loi 4, le matériel de base requis pour chaque joueur inclut un maillot et un short."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00003_7.conllu 65331_128",
+    "prediction": "Activités culturelles et célébrations"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00005_8.conllu 91_34",
+    "prediction": "Maielius, mais l'autre partie des tribuns, composée de Quintus Caecilius, Quintus Iunius et Sextus Titinius, s'oppose toutefois à toute poursuite judiciaire."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_13.conllu 38384_2",
+    "prediction": "Structure蛋白质的病毒结构\n\nIt seems there was a misunderstanding; the original phrase \"Structure protéique du virus\" does not contain an idiom and is already quite straightforward, meaning \"Protein structure of the virus.\" Since no idiomatic expression was provided to rephrase, I'll assume you might be looking for a slight variation in wording while keeping the scientific context intact:\n\nStructure de protéines du virus"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_15.conllu 41798_7",
+    "prediction": "Pop stars, et finalement pour intégrer le show de Fifi."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_22.conllu 61690_7",
+    "prediction": "En 1803, il obtient un poste d'administrateur à Aurich."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_25.conllu 72099_18",
+    "prediction": "Convergence et autorité maximale du pape"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_31.conllu 86546_160",
+    "prediction": "Il a été inscrit à la faculté de droit de Recife, qui avait récemment été déplacée de la ville d'Olinda vers Recife."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_6.conllu 17105_14",
+    "prediction": "Sa carrière a débuté avec succès."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_9.conllu 27263_12",
+    "prediction": "En 2015, une version non expurgée et bien plus complète a été trouvée en France ; elle diffère de celle retrouvée en 1991 et détenue par la Filmarchiv Austria, qui date des années 1930 et est d'origine néerlandaise."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_13.conllu 37985_5",
+    "prediction": "Le site web de l'équipe."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_16",
+    "prediction": "Les petites figurines de Lewis sont populaires dans la culture actuelle"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_17",
+    "prediction": "Le style distinctif de la cache de Lewis a influencé la création de la série d'animation en anglais Noggin the Nog."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_18",
+    "prediction": "En 2001, le film Harry Potter à l'école des sorciers montre un jeu d'échecs magique où Harry et Ron participent, incluant une reine rouge inspirée par Lewis."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_20",
+    "prediction": "L'un des personnages du roman crée des copies de ses sculptures, destinées à être utilisées dans le cadre d'une animation touristique."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_26.conllu 73068_7",
+    "prediction": "Il crée des documents divers tels que des publications imprimées, des sites web, des modules SCORM et des présentations en DHTML."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_28.conllu 78296_3",
+    "prediction": "Artiom Rebrov a été formé au centre de formation du Dynamo Moscou."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_28.conllu 78296_4",
+    "prediction": "Entre 2005 et 2007, il a joué pour l'équipe de deuxième échelon du Saturn Ramenskoïe en troisième division."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_7.conllu 21353_81",
+    "prediction": "En se développant, elle embauche beaucoup de personnes issues des classes populaires."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_9.conllu 24458_98",
+    "prediction": "Le Bourget accueillait aussi des tavernes sur la route menant aux Flandres depuis le XIᵉ siècle, et un relais de poste a été établi au XVᵉ siècle."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_10.conllu 28464_7",
+    "prediction": "Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait particulièrement expressive et à l’aise, et l’a encouragée à commencer une carrière de comédienne ; elle l’a aussi guidée dans cette voie."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_73",
+    "prediction": "Il a fallu le maintenir fermement sur place, comme s'il était attaché au sol près de la tranchée de deuxième ligne."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_74",
+    "prediction": "Cela a lasted trente minutes. \n\n(Note: There seems to be a misunderstanding as the original sentence \"Cela a duré une demie-heure\" does not contain an idiom; it literally means \"It lasted half an hour.\" The phrase \"une demie-heure\" is a common way of saying \"half an hour,\" but it's not an idiomatic expression. Therefore, I've simply translated it to its equivalent in English back into French: \"trente minutes\".) \n\nFor clarity and correctness:\nCela a duré trente minutes."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_2.conllu 6379_75",
+    "prediction": "Les régimes politiques des différents pays de l'archipel diffèrent considérablement les uns des autres."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_2.conllu 6379_77",
+    "prediction": "La République dominicaine et Haïti ont des régimes républicains."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_20.conllu 56607_5",
+    "prediction": "Dans son autobiographie, Budd Boetticher mentionne qu’en 1955 il a choisi de réaliser un film se déroulant dans des arènes espagnoles réelles, mettant en vedette le plus杰出的助手会提供一个不包含原文成语但保留句子其余部分含义、语法自然且符合语体的法国句子。根据上下文，原句中并没有明确指出法语成语，而是提到了Budd Boetticher在其自传中的描述。因此，按照要求重新表述：\n\nDans son autobiographie, Budd Boetticher mentionne qu'en 1955 il a décidé de réaliser un film sur des corridas réelles, avec le meilleur matador du monde comme personnage principal."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_21.conllu 58255_7",
+    "prediction": "En 1646, il devient administrateur de l'abbaye Saint-Pierre d'Auxerre et de l'abbaye de Perseigne."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 74568_7",
+    "prediction": "Il ne joue son premier match avec l'équipe aux maillots violets qu'le 19 février 1994."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 75516_2",
+    "prediction": "L'Arabie saoudite applique la peine de mort."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 88816_4",
+    "prediction": "Cingonius, un nom de personne d'origine galoise."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 88816_6",
+    "prediction": "Sancoins était le chef-lieu de son district de 1790 à 1795, comprenant les cantons de Dun-le-Roi, La Guerche-sur-l’Aubois, Nérondes, Ourouer-les-Bourdelins et Sancoins."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 89247_80",
+    "prediction": "Le Forbin a été équipé d'un système d'information, le Combat Management System (CMS), qui peut être utilisé depuis une station opérations située derrière la passerelle."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_3",
+    "prediction": "Erik Bye est né à Brooklyn, New York, il est le fils de Rønnaug (née Dahl) et du chanteur d'opéra Erik Ole Bye."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_5",
+    "prediction": "Après avoir vécu quelques années à Ringerike, ils s'installent dans le quartier Nordstrand d'Oslo, où ils ouvrent un bed and breakfast."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_34.conllu 94917_4",
+    "prediction": "Le groupe du millionnaire tunisien Larbi Nasra lance Hannibal TV le 12 février 2005 à 19 h 00 (heure tunisienne), mais la cérémonie officielle ne se déroule que le 13 février (date correspondant au premier anniversaire de l'autorisation de diffusion accordée à la chaîne)."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_0.conllu 1754_6",
+    "prediction": "Au début, l'Ensemble Elyma a gagné en notoriété grâce à ses interprétations du répertoire de la flûte douce."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_12.conllu 34792_6",
+    "prediction": "Nelson Downs n'a jamais suivi des cours de magie ; il était autodidacte et, dès son jeune âge, il avait développé un talent remarquable pour manipuler les cartes et les pièces."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_13.conllu 37288_29",
+    "prediction": "Les planteurs construisirent une importante infrastructure routière et mirent en place un système de gestion de l'eau dans cette situation difficile."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_16.conllu 45141_2",
+    "prediction": "Une invention de reliques, en latin inventio reliquarum, est un récit concernant la découverte ou la redécouverte souvent considérée comme divine d'ossements d'un saint, martyr ou non (singulièrement, en Palestine, d'un prophète), ou d'un objet ayant été en contact avec ce saint, notamment le brandeum, linceul entourant le saint ou linge mis volontairement au contact de la relique."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_16.conllu 45141_3",
+    "prediction": "Le mot « invention », qui vient du latin inventio, doit être compris ici comme « découverte », tout comme lors de la révélation d'objets anciens ; le verbe latin invenire se traduit par « trouver » en français."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_22.conllu 63213_118",
+    "prediction": "Entre novembre 1775 et février 1776, le colonel Henry Knox et une équipe d'ingénieurs utilisèrent des traîneaux pour transporter 60 tonnes d'artillerie lourde qui avaient été capturées au Fort Ticonderoga."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_26.conllu 73145_4",
+    "prediction": "Conséquences néfastes de la conservation excessive des informations"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_27.conllu 75087_112",
+    "prediction": "L’énergie électrique nécessaire est produite par un générateur, qui peut être soit une dynamo, soit un alternateur, actionné par le moteur. Ce générateur alimente une batterie qui maintient une tension constante de 12 volts."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_9.conllu 25256_4",
+    "prediction": "Le segment reliant Bouzonville à Dillingen a été ouvert au trafic le 1er juillet 1901."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_11.conllu 31629_17",
+    "prediction": "La musique religieuse"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_1",
+    "prediction": "Association nationale des étudiants universitaires en sciences"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_2",
+    "prediction": "Favoriser un思维方式似乎偏离了指令，实际上原始句子“Développer une réflexion scientifique”并没有包含任何成语。这句话的意思是“发展科学思考”，可以改写为：\n\n\"Encourager la pensée scientifique\"\n\n这样既保留了原句的意义，又没有使用成语，并且保持了语法和自然度。"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_20.conllu 57392_61",
+    "prediction": "Tout comme son père, Shinjiro Koizumi se rend au Yasukuni-jinja chaque 15 août, date marquant l'anniversaire de la capitulation du Japon à la fin de la Seconde Guerre mondiale."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_20.conllu 57392_64",
+    "prediction": "Toru Hashimoto à propos des femmes servant dans les maisons de repos."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_22.conllu 60958_6",
+    "prediction": "Le navigateur allemand Otto von Kotzebue, qui servait dans la marine russe, est arrivé à terre sur l'île Mejit le 1er janvier 1817 et l'a baptisée l'île du Nouvel An."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 66468_70",
+    "prediction": "Stahl écrivit dans le Kreuzzeitung un article programmatique intitulé « Das Banner der Conservativen » (la bannière des conservateurs), qui était un résumé de son livre de 1845 : Das monarchische Princip (le principe monarchique)."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_2",
+    "prediction": "Le Syndicat Français des Ostéopathes (SFDO) est une organisation professionnelle qui vise à protéger et promouvoir l'ostéopathie en France."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_6",
+    "prediction": "Son siège social se trouve dans le 15ᵉ arrondissement de Paris."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_28.conllu 77922_106",
+    "prediction": "Très engagé dans le mouvement antinucléaire, Günther Schwab écrit en 1968 : \"Demain sera notre perte\"."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_29.conllu 80401_124",
+    "prediction": "La version anglaise de Mr Vampire est de mauvaise qualité, répétant la mise en scène avec des personnages ayant des accents américains."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_32.conllu 89044_64",
+    "prediction": "Avec l’émission de télévision Chorus (1979) d’Antoine de Caunes, puis Les Enfants du rock (1981) où Bruno Blum a participé, le rock était maintenant accessible au public français général."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_9.conllu 27555_204",
+    "prediction": "Ce match se déroule dans un contexte tendu suite au tragique événement de Boipatong."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_11.conllu 33369_5",
+    "prediction": "Il y aura quatre ligues différentes : la Super ligue (créée en 2009 à Leiria), la Première ligue, la Deuxième ligue et la Troisième ligue."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_15.conllu 42853_200",
+    "prediction": "Troisième recrue du mercato estival, le latéral gauche considère que cette arrivée au SOR représente « une dernière occasion » pour lui."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_15.conllu 43649_12",
+    "prediction": "Récemment, des promoteurs de la paix au Moyen-Orient ont opté pour utiliser la khamsa en tant que symbole d’une communauté partageant une origine et une tradition à la fois islamique et juive."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_20.conllu 57615_4",
+    "prediction": "Il est le fils de John Heyman, producteur de films comme Le Messager et Jésus, et de Norma Heyman, qui a produit des films tels que Les Liaisons dangereuses et Madame Henderson présente."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_23.conllu 65122_2",
+    "prediction": "Un soldat expérimenté d'avant la guerre"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_28.conllu 79749_29",
+    "prediction": "En fonctionnement constant, on peut observer des lésions au point d’entrée et de sortie."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 80790_53",
+    "prediction": "En 1993, une nouvelle section routière a été mise en service sur la voie rapide."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 81481_16",
+    "prediction": "Il comprend six lignes qui ont été mises en service entre 1900 et 1916."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 81481_18",
+    "prediction": "La voie était formée par des rails de type Broca avec une gorge."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 82994_12",
+    "prediction": "Cinéma indépendant et petits rôles (années 2000)"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_30.conllu 83360_3",
+    "prediction": "On obtient l'accès à l'ESAJ avec un baccalauréat, suivit d'un entretien évaluant la culture générale et la motivation du candidat."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 92692_92",
+    "prediction": "Chez ces hyménoptères, il existe une difficulté concernant le rapport entre le nombre d'oeufs et la survie de ceux-ci."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 93555_5",
+    "prediction": "Une femme juive qui fréquente les cercles aisés de Vienne arrive en voiture."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_5.conllu 14908_35",
+    "prediction": "On trouve une représentation du natif innocent et noble dans le récit de Jacques Cartier concernant ses rencontres avec les autochtones d’Hochelaga."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 22258_34",
+    "prediction": "La perspective du réalisateur"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 24669_142",
+    "prediction": "Déjà épuisé par une année d’un commandement éprouvant, Raglan fut profondément affecté par le sentiment d’avoir exposé ses hommes à un danger mortel."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 24811_5",
+    "prediction": "En 1924, il quitte son village pour venir essayer sa fortune à Montréal."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_12.conllu 34913_19",
+    "prediction": "Il termine la course en 3 h 39 min 54 s, améliorant ainsi son record personnel et le record de la course."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_13.conllu 36633_3",
+    "prediction": "La législation concernant les langues en Tchécoslovaquie pendant la Première République"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_16.conllu 45605_10",
+    "prediction": "Après deux semaines de répétition au cours desquelles Gil Norton passe plusieurs jours avec Dave Grohl dans sa chambre d'hôtel à « simplifier les chansons à leur essence la plus pure », l'enregistrement commence le 18 novembre 1996 aux Bear Creek Studios de Woodinville dans l'État de Washington."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_3",
+    "prediction": "Petit-fils d’émigrants tchèques et slovaques qui s’étaient installés dans la région de Chicago (Illinois) avant la Première Guerre mondiale, Eugene Cernan est né dans cette ville et a grandi dans sa banlieue, à Maywood."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_4",
+    "prediction": "Essayeur de飞机模型，看起来提供的句子\" Pilote d'essai\" 并没有包含任何法语成语。这句话直译为“试飞员”，如果要重新表述以保持其意思不变的话，可以改为：\n\nConducteur d'essais en avion"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_7",
+    "prediction": "Il commence ses études universitaires à l'université de Purdue (Indiana)."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_22.conllu 61869_6",
+    "prediction": "Puis il progresse au fil du temps en devenant successivement champion de Nationale 3, Nationale 2 puis de Nationale 1 et accède donc pour la saison 2009-2010 en Pro B, qui est le niveau immédiatement inférieur à l'élite."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_26.conllu 74803_182",
+    "prediction": "Memramcook est maintenant inclus dans le comté de Westmorland."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_300",
+    "prediction": "Très rapidement, les violences reprennent, des escarmouches éclatent, chacun des deux camps accuse l'autre de la responsabilité, le 18 mai Cormatin reçoit une lettre des Chouans de Fougères se plaignant de l’assassinat de 17 hommes et 3 femmes par des gardes territoriaux républicains."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_302",
+    "prediction": "Cormatin essaie de s'expliquer en affirmant avoir simplement voulu gagner du temps."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_3.conllu 11051_4",
+    "prediction": "En 1898, sa famille se transpose à Cheyenne (Wyoming), où il intègre l'Académie militaire de Kearney."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_6.conllu 18721_7",
+    "prediction": "En 1997, il participe à l'événement Global Hardcore"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_9.conllu 27251_6",
+    "prediction": "Les commandants des compagnies étaient généralement originaires de familles nobles de la ville."
+  }
+]

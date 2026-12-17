@@ -1,0 +1,78 @@
+[
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_4.conllu 686_2739",
+    "prediction": "Je crois aussi, Monsieur le Président, qu'il faut garder espoir."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_15.conllu 41798_7",
+    "prediction": "Popstars et enfin pour participer au Fifi show."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_6.conllu 17105_14",
+    "prediction": "Sa carrière a pris son envol."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_13.conllu 37985_5",
+    "prediction": "Le site internet de l'équipe."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_16",
+    "prediction": "Les figurines de Lewis sont omniprésentes dans la culture populaire."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_17",
+    "prediction": "Le style unique de la cache de Lewis a servi d'inspiration à la série d'animation en anglais Noggin the Nog."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_10.conllu 28464_7",
+    "prediction": "Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait particulièrement expressive et à l’aise et l’a encouragée à commencer une carrière de comédienne, elle l’a guidée."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_74",
+    "prediction": "Cela a duré trente minutes."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_5",
+    "prediction": "Après quelques années passées à Ringerike, ils s'installent dans le quartier Nordstrand d'Oslo, où ils prennent en charge un bed and breakfast."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_26.conllu 73145_4",
+    "prediction": "Effets négatifs liés à la conservation de l'information"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_1",
+    "prediction": "Association fédérative nationale des étudiants universitaires scientifiques"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_2",
+    "prediction": "Le Syndicat Français des Ostéopathes (SFDO) est un syndicat professionnel dont l’objectif est de défendre et de promouvoir l'ostéopathie en France."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_6",
+    "prediction": "Son siège social se trouve dans le 15ᵉ arrondissement de Paris."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_28.conllu 77922_106",
+    "prediction": "Très engagé dans le mouvement antinucléaire, Günther Schwab écrit en 1968, Morgen holt dich der Teufel (littéralement « Le Diable t'emportera demain »)."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_29.conllu 80401_124",
+    "prediction": "La version anglaise de Mr vampire est de faible qualité, répétant les personnages avec des accents américains."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_32.conllu 89044_64",
+    "prediction": "Avec l'émission de télévision Chorus (1979) d'Antoine de Caunes, puis Les Enfants du rock (1981) auxquels contribua Bruno Blum, le rock devenait désormais accessible au grand public français."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 82994_12",
+    "prediction": "Cinéma indépendant et rôles mineurs (années 2000)"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 92692_92",
+    "prediction": "Chez ces hyménoptères, il y a un choix difficile entre pondre beaucoup d'œufs et assurer leur survie."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_3.conllu 11051_4",
+    "prediction": "En 1898, sa famille s'installe à Cheyenne (Wyoming), où il entre à l'Académie militaire de Kearney."
+  }
+]

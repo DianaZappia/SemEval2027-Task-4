@@ -1,0 +1,78 @@
+[
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_4.conllu 686_2739",
+    "prediction": "Je crois également, Monsieur le Président, qu'il faut être optimiste."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_15.conllu 41798_7",
+    "prediction": "Popstars, et ensuite pour intégrer le Fifi show."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_6.conllu 17105_14",
+    "prediction": "Sa carrière a débuté avec succès."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_13.conllu 37985_5",
+    "prediction": "Le site web de l'équipe."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_16",
+    "prediction": "Les figurines populaires associées à Lewis dans la culture populaire"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_17",
+    "prediction": "Le style distinctif de la cache de Lewis a inspiré la série d'animation en anglais Noggin the Nog."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_10.conllu 28464_7",
+    "prediction": "Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait particulièrement expressive et à l’aise, et l’a encouragée à commencer une carrière de comédienne, guidant ainsi Mirianne."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_74",
+    "prediction": "Cela a lasted trente minutes. \n\n(Note: There seems to be a misunderstanding as the original sentence \"Cela a duré une demie-heure\" does not contain an idiom. \"Une demie-heure\" simply means \"half an hour.\" Therefore, the sentence is already quite straightforward and doesn't require a paraphrase to remove an idiom. However, I've provided a literal translation to match the structure of the original sentence without the specific term \"demie-heure\". The correct and natural way to express the same idea would simply be: \"Cela a duré trente minutes.\" if we are to avoid the term \"demie-heure\".)"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_5",
+    "prediction": "Après avoir vécu quelques années à Ringerike, ils s'installent dans le quartier Nordstrand d'Oslo, où ils ouvrent un bed and breakfast."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_26.conllu 73145_4",
+    "prediction": "Conséquences néfastes de la conservation d'information"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_1",
+    "prediction": "Association nationale des étudiants universitaires en sciences"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_2",
+    "prediction": "Le Syndicat Français des Ostéopathes (SFDO) est une organisation professionnelle qui vise à protéger et promouvoir l'ostéopathie en France."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_6",
+    "prediction": "Son siège social se trouve dans le 15ᵉ arrondissement de Paris."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_28.conllu 77922_106",
+    "prediction": "Très engagé dans le mouvement antinucléaire, Günther Schwab écrit en 1968 : \"Demain sera notre perte\"."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_29.conllu 80401_124",
+    "prediction": "La version anglaise de Mr Vampire est de mauvaise qualité, répétant la mise en scène avec des personnages ayant des accents américains."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_32.conllu 89044_64",
+    "prediction": "Avec l'émission de télévision Chorus (1979) d'Antoine de Caunes, puis Les Enfants du rock (1981) auxquels Bruno Blum a contribué, le rock était maintenant accessible au public français général."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 82994_12",
+    "prediction": "Cinéma indépendant et petits rôles (années 2000)"
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 92692_92",
+    "prediction": "Chez ces hyménoptères, il y a un choix difficile entre le nombre d’œufs et la survie de ceux-ci."
+  },
+  {
+    "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_3.conllu 11051_4",
+    "prediction": "En 1898, sa famille se transpose à Cheyenne (Wyoming), où il intègre l'Académie militaire de Kearney."
+  }
+]

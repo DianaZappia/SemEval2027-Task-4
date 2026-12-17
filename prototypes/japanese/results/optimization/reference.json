@@ -1,0 +1,69 @@
+{
+  "study": "5404b97da0e0a3dc",
+  "plan": {
+    "primary": "gemma4:12b",
+    "alternatives": [
+      "qwen3.5:9b",
+      "gemma3:12b"
+    ],
+    "code": "d83fdb217096849a067584e9d4dc458e2f6a8293ad1c6198c693decd80138cb6",
+    "signature": {
+      "data": {
+        "JA": "9eae5a0164cdf17740f983ab7cae7a021cd0515d195f284df34b6827d391cecb",
+        "FR": "cfe280a6c212f4bbf0efa55d18f61f3510cfe8e0f3a6fd866d63484e48ab7981"
+      },
+      "endpoint": "http://localhost:11435",
+      "version": "0.40.22",
+      "servers": {
+        "gemma4:12b": {
+          "capabilities": [
+            "completion",
+            "vision",
+            "audio",
+            "tools",
+            "thinking"
+          ],
+          "parameters": "top_p                          0.95\ndraft_num_predict              3\ntemperature                    1\ntop_k                          64",
+          "context": 262144,
+          "family": "gemma4",
+          "digest": "6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b"
+        },
+        "qwen3.5:9b": {
+          "capabilities": [
+            "completion",
+            "vision",
+            "tools",
+            "thinking"
+          ],
+          "parameters": "presence_penalty               1.5\ntemperature                    1\ntop_k                          20\ntop_p                          0.95",
+          "context": 262144,
+          "family": "qwen35",
+          "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90"
+        },
+        "gemma3:12b": {
+          "capabilities": [
+            "completion",
+            "vision"
+          ],
+          "parameters": "top_p                          0.95\nstop                           \"<end_of_turn>\"\ntemperature                    1\ntop_k                          64",
+          "context": 131072,
+          "family": "gemma3",
+          "digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3"
+        }
+      },
+      "revision": "44159f7ccc61c228ec824a5bae8ade9c8256f4472a71226c8124fe40f6bda4ea"
+    }
+  },
+  "incumbents": {
+    "quality": "reference",
+    "efficiency": "reference"
+  },
+  "phases": [
+    "reference"
+  ],
+  "status": "Requested phases completed",
+  "rows": {
+    "JA": "E147",
+    "FR": "E148"
+  }
+}
