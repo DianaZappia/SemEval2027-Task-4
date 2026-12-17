@@ -1,39 +1,42 @@
-"""Read the Japanese Par-PARSEME training and blind JSON arrays."""
+"""Dataset paths, blind inputs and the training-only example export."""
 
+import hashlib
 import json
 import re
-from dataclasses import dataclass
 from pathlib import Path
 
 DEFAULT_DATA = Path(__file__).resolve().parents[4] / "parseme-data" / "par-parseme"
 RESULTS = Path(__file__).resolve().parents[1] / "results"
+CACHE = Path(".cache/japanese")
+LANGUAGES = {
+    "JA": "Japanese", "EL": "Greek", "FA": "Persian", "FR": "French", "HE": "Hebrew",
+    "KA": "Georgian", "LV": "Latvian", "PL": "Polish", "PT": "Portuguese", "RO": "Romanian",
+    "SL": "Slovenian", "SV": "Swedish", "UK": "Ukrainian",
+}
 SPAN = re.compile(r"\[\[([^\[\]]+)\]\]")
 
 
-class DatasetError(ValueError):
-    """A dataset could not be decoded or violates the expected contract."""
+def digest(value) -> str:
+    return hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
 
 
-@dataclass(frozen=True)
-class BlindSample:
-    """Fields present in the official blind file."""
-
-    source_sent_id: str
-    raw_text: str
+def manifest_path(language):
+    return RESULTS / "splits" / f"{language}.json"
 
 
-@dataclass(frozen=True)
-class AnnotatedSample:
-    """Training or evaluation record with an explicit blind projection."""
+def fold_path(language, split):
+    return RESULTS / "splits" / f"{language}-folds-{digest(split)[:16]}.json"
 
-    input: BlindSample
-    id: int
-    current_id: str
-    text: str
-    category: str
-    segments: tuple[str, ...]
-    references: tuple[tuple[str, str], ...]
-    comments: tuple[str, ...]
+
+def fold_splits(split):
+    """Expose just one fold and its complementary training pool at a time."""
+    for held_out in split["folds"]:
+        yield dict(train=sorted(set(split["validation"]) - set(held_out)),
+                   validation=held_out, manifest=digest(split))
+
+
+def examples_path(language, split):
+    return CACHE / language / f"training-{digest(split)[:16]}.json"
 
 
 def read_json(path: Path) -> object:
@@ -41,7 +44,7 @@ def read_json(path: Path) -> object:
     try:
         return json.loads(path.read_text(encoding="utf-8"))
     except (OSError, UnicodeError, ValueError) as error:
-        raise DatasetError(f"{path}: {error}") from error
+        raise ValueError(f"{path}: {error}") from error
 
 
 def write_json(path: Path, data: object) -> None:
@@ -51,79 +54,59 @@ def write_json(path: Path, data: object) -> None:
                     encoding="utf-8")
 
 
-def _records(path: Path) -> list[dict]:
-    records = read_json(path)
-    if not isinstance(records, list) or not records:
-        raise DatasetError(f"{path}: expected a nonempty JSON array")
-    seen = set()
-    for index, row in enumerate(records):
-        if not isinstance(row, dict):
-            raise DatasetError(f"{path}[{index}]: expected an object")
-        for key in ("source_sent_id", "raw_text"):
-            if not isinstance(row.get(key), str) or not row[key].strip():
-                raise DatasetError(f"{path}[{index}]: invalid {key}")
-        source_id = row["source_sent_id"]
-        if source_id in seen:
-            raise DatasetError(f"{path}[{index}]: duplicate source_sent_id {source_id!r}")
-        seen.add(source_id)
-    return records
+def load_blind(path: Path) -> dict[str, str]:
+    """Only unannotated source sentences can cross the generation boundary."""
+    blind = {}
+    for row in read_json(path):
+        if not isinstance(row, dict) or row.keys() != {"source_sent_id", "raw_text"}:
+            raise ValueError(f"{path}: expected blind fields only")
+        key, text = row["source_sent_id"], row["raw_text"]
+        if not isinstance(key, str) or not isinstance(text, str):
+            raise ValueError(f"{path}: expected string ID and text for {key}")
+        if key in blind or not key.strip() or not text.strip():
+            raise ValueError(f"Duplicate or empty input: {key}")
+        blind[key] = text
+    return blind
 
 
-def load_blind(path: Path) -> list[BlindSample]:
-    """Load inference inputs and reject unexpected fields."""
-    result = []
-    for row in _records(path):
-        if row.keys() != {"source_sent_id", "raw_text"}:
-            raise DatasetError(f"{path}: expected only blind fields for {row['source_sent_id']!r}")
-        result.append(BlindSample(row["source_sent_id"], row["raw_text"]))
-    return result
+def source_hash(path: Path, expected=None) -> str:
+    """Recognize the same Git blob with LF or CRLF without rewriting its manifest."""
+    data = path.read_bytes()
+    actual = hashlib.sha256(data).hexdigest()
+    if expected and actual != expected:
+        lf = data.replace(b"\r\n", b"\n")
+        for variant in (lf, lf.replace(b"\n", b"\r\n")):
+            if hashlib.sha256(variant).hexdigest() == expected:
+                return expected
+    return actual
 
 
-def annotated_records(path: Path) -> list[tuple[AnnotatedSample, dict]]:
-    """Validate training records and retain original JSON for evaluator exports."""
-    result = []
-    ids: set[int] = set()
-    current_ids: set[str] = set()
-    for row in _records(path):
-        source_id = row["source_sent_id"]
-        location = f"{path} ({source_id})"
-        for key in ("text", "MWE_type", "current_id"):
-            if not isinstance(row.get(key), str) or not row[key].strip():
-                raise DatasetError(f"{location}: invalid {key}")
-        if type(row.get("id")) is not int or row["id"] in ids:
-            raise DatasetError(f"{location}: invalid or duplicate id")
-        if row["current_id"] in current_ids:
-            raise DatasetError(f"{location}: duplicate current_id")
-        ids.add(row["id"])
-        current_ids.add(row["current_id"])
-        marked = row["text"]
-        segments = tuple(SPAN.findall(marked))
-        unmarked = SPAN.sub("", marked)
-        if (not segments or any(not part.strip() for part in segments)
-                or "[[" in unmarked or "]]" in unmarked):
-            raise DatasetError(f"{location}: invalid MWE markup")
-        comments = row.get("Comments", row.get("comments", []))
-        if not isinstance(comments, list) or any(not isinstance(c, str) for c in comments):
-            raise DatasetError(f"{location}: invalid comments")
-        labels = row.get("label")
-        if not isinstance(labels, list) or not labels:
-            raise DatasetError(f"{location}: missing labels")
-        references: dict[str, str] = {}
-        for label in labels:
-            if not isinstance(label, str):
-                raise DatasetError(f"{location}: invalid label type")
-            kind, _, paraphrase = label.partition(":")
-            if (kind not in {"Creative", "Minimal"} or kind in references
-                    or not paraphrase.strip() or "[**TODO**]" in label):
-                raise DatasetError(f"{location}: malformed or duplicate reference {label!r}")
-            references[kind] = paraphrase.strip()
-        sample = AnnotatedSample(BlindSample(source_id, row["raw_text"]), row["id"],
-                                 row["current_id"], marked, row["MWE_type"],
-                                 segments, tuple(references.items()), tuple(comments))
-        result.append((sample, row))
-    return result
+def verified_source(data, language, split):
+    path = data / language / "train.json"
+    expected = split["train_file_sha256"]
+    if source_hash(path, expected) != expected:
+        raise ValueError("Annotated source checksum differs from the split manifest")
+    return path
 
 
-def load_annotated(path: Path) -> list[AnnotatedSample]:
-    """Load annotated samples for training, auditing or evaluation."""
-    return [sample for sample, _ in annotated_records(path)]
+def training_targets(language, split):
+    export = examples_path(language, split)
+    if not export.exists():
+        raise ValueError("Run --experiment split first to prepare training examples")
+    targets = read_json(export)
+    if not targets.keys() <= set(split["train"]):
+        raise ValueError("Example IDs outside training split")
+    return targets
+
+
+def segments(row):
+    parts = SPAN.findall(row["text"])
+    if not parts or row["text"].count("[[") != len(parts) or row["text"].count("]]") != len(parts):
+        raise ValueError(f"Invalid idiom spans: {row['source_sent_id']}")
+    return parts
+
+
+def gold_rows(data, language, split):
+    """For split preparation, evaluation and diagnostics only."""
+    path = verified_source(data, language, split)
+    return {row["source_sent_id"]: row for row in read_json(path)}

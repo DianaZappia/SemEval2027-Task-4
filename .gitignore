@@ -1,24 +1,34 @@
 # Virtual environment
 .venv/
+venv/
 
 # PyCharm
 .idea/
+.vscode/
 
 # Python cache
 __pycache__/
 *.pyc
+.pytest_cache/
+.ruff_cache/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
 
 # Environment variables and secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
 
 # Model checkpoints
 checkpoints/
 *.safetensors
 *.pt
 *.pth
+*.gguf
+*.onnx
 
 # Logs
 *.log
@@ -28,3 +38,12 @@ checkpoints/
 
 # Local archive
 /_archive/
+
+# Keep local runs and recovery files separate from the published snapshots.
+/prototypes/japanese/results/experiments.csv
+/prototypes/japanese/results/overnight/
+/prototypes/japanese/results/optimization/*/
+*.partial.json
+*.partial.tmp
+*.writing
+*.tmp
