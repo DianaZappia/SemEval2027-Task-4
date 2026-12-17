@@ -1,0 +1,14 @@
+{
+  "model": "gemma4:26b",
+  "model_digest": "001e5dafc3c77684c2307ebc6ab8e336e10c9b18eca52acf547d72fc83c3ca8c",
+  "ollama_version": "0.40.22",
+  "prompt": "zero_shot",
+  "prompt_sha256": "df5618a25d914363466a136359b624634da136fd6b30a23802ee53f150732e66",
+  "split": "train",
+  "temperature": 0.01,
+  "seed": 42,
+  "retries": 2,
+  "num_ctx": 4096,
+  "num_predict": 2048,
+  "think": "off"
+}
