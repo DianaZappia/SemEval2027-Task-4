@@ -1,0 +1,1695 @@
+[
+    {
+        "id": 3023,
+        "text": " » Če me [[nima na grbi]] .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj797.3967.14086",
+        "current_id": 1,
+        "raw_text": "»Če me nima na grbi.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: »Če ni tako, da mora biti moj oskrbnik.",
+            "Minimal: »Če mu ni treba skrbeti zame."
+        ]
+    },
+    {
+        "id": 3024,
+        "text": " Seveda [[je]] vse [[v božjih rokah]] .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj801.3977.14115",
+        "current_id": 2,
+        "raw_text": "Seveda je vse v božjih rokah.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Minimal: Seveda je vse še neodločeno.",
+            "Creative: Seveda pa o vsem odloča usoda."
+        ]
+    },
+    {
+        "id": 3025,
+        "text": " Ostala je brez očeta , brat ji je umrl [[v najlepših letih]] , zdaj pa je izgubila še svojo drago mamo .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj801.3980.14122",
+        "current_id": 3,
+        "raw_text": "Ostala je brez očeta, brat ji je umrl v najlepših letih, zdaj pa je izgubila še svojo drago mamo.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: Ostala je brez očeta, brat ji je umrl v cvetu življenja, zdaj pa je izgubila še svojo drago mamo.",
+            "Minimal: Ostala je brez očeta, brat ji je umrl še mlad, zdaj pa je izgubila še svojo drago mamo."
+        ]
+    },
+    {
+        "id": 3026,
+        "text": " Druga je zaradi njega z njim [[zlezla v posteljo]] .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj804.3995.14171",
+        "current_id": 4,
+        "raw_text": "Druga je zaradi njega z njim zlezla v posteljo.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Druga je zaradi njega z njim zlezla med rjuhe.",
+            "Minimal: Druga je zaradi njega z njim spala."
+        ]
+    },
+    {
+        "id": 3027,
+        "text": " Tihotapci so bili morda prvi , ki so črnogorski osamosvojitvi [[obrnili hrbet]] , četudi so nove oblasti v Beogradu napovedale vojno vsem oblikam kriminala .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj808.4013.14215",
+        "current_id": 5,
+        "raw_text": "Tihotapci so bili morda prvi, ki so črnogorski osamosvojitvi obrnili hrbet, četudi so nove oblasti v Beogradu napovedale vojno vsem oblikam kriminala.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Tihotapci so bili morda prvi, ki niso podprli črnogorske osamosvojitve, četudi so nove oblasti v Beogradu napovedale vojno vsem oblikam kriminala.",
+            "Creative: Tihotapci so bili morda prvi, ki so črnogorski osamosvojitvi pokazali hrbet, četudi so nove oblasti v Beogradu napovedale vojno vsem oblikam kriminala."
+        ]
+    },
+    {
+        "id": 3028,
+        "text": " Danilu Polajžerju , ustanovitelju kluba , so [[na pomoč priskočili]] člani njegovega matičnega kluba in tako bo ptujski šahovski klub prevzel tehnično organizacijo , Millenium pa sponzorsko plat .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj808.4019.14232",
+        "current_id": 6,
+        "raw_text": "Danilu Polajžerju, ustanovitelju kluba, so na pomoč priskočili člani njegovega matičnega kluba in tako bo ptujski šahovski klub prevzel tehnično organizacijo, Millenium pa sponzorsko plat.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Danilu Polajžerju, ustanovitelju kluba, so pomagali člani njegovega matičnega kluba in tako bo ptujski šahovski klub prevzel tehnično organizacijo, Millenium pa sponzorsko plat.",
+            "Creative: Danilu Polajžerju, ustanovitelju kluba, so na pomoč prišli člani njegovega matičnega kluba in tako bo ptujski šahovski klub prevzel tehnično organizacijo, Millenium pa sponzorsko plat."
+        ]
+    },
+    {
+        "id": 3029,
+        "text": " Pri nepravilni prehrani , ki je [[zli duh]] večine vsaj srednje bogatih nacij , tudi primarij Tomislav Majić opozarja na življenjsko pomembno razmerje med nasičenimi in nenasičenimi maščobnimi kislinami .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj809.4020.14233",
+        "current_id": 7,
+        "raw_text": "Pri nepravilni prehrani, ki je zli duh večine vsaj srednje bogatih nacij, tudi primarij Tomislav Majić opozarja na življenjsko pomembno razmerje med nasičenimi in nenasičenimi maščobnimi kislinami.",
+        "MWE_type": "NID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Pri nepravilni prehrani, ki je velik problem večine vsaj srednje bogatih nacij, tudi primarij Tomislav Majić opozarja na življenjsko pomembno razmerje med nasičenimi in nenasičenimi maščobnimi kislinami.",
+            "Creative: Pri nepravilni prehrani, ki povzroča preglavice večini vsaj srednje bogatih nacij, tudi primarij Tomislav Majić opozarja na življenjsko pomembno razmerje med nasičenimi in nenasičenimi maščobnimi kislinami."
+        ]
+    },
+    {
+        "id": 3030,
+        "text": " Južno od Perzeja [[oko sreča]] majhno , a vpadljivo zvezdno skupino Plejade .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj811.4023.14239",
+        "current_id": 8,
+        "raw_text": "Južno od Perzeja oko sreča majhno, a vpadljivo zvezdno skupino Plejade.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Južno od Perzeja pogled obstane na majhni, a vpadljivi zvezdni skupini Plejade.",
+            "Minimal: Južno od Perzeja lahko opazimo majhno, a vpadljivo zvezdno skupino Plejade."
+        ]
+    },
+    {
+        "id": 3031,
+        "text": " Antarktični otoki [[so svet zase]] , že zato , ker jih naseljujejo tudi ljudje .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj811.4026.14248",
+        "current_id": 9,
+        "raw_text": "Antarktični otoki so svet zase, že zato, ker jih naseljujejo tudi ljudje.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Antarktični otoki so prava eksotika, že zato, ker jih naseljujejo tudi ljudje.",
+            "Minimal: Antarktični otoki so posebni, že zato, ker jih naseljujejo tudi ljudje."
+        ]
+    },
+    {
+        "id": 3032,
+        "text": " V celjskem Gradisu so [[se]] delavci [[postavili po robu]] predsednici uprave Lidiji Žagar",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj816.4038.14287",
+        "current_id": 10,
+        "raw_text": "V celjskem Gradisu so se delavci postavili po robu predsednici uprave Lidiji Žagar",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: V celjskem Gradisu so delavci pokazali zobe predsednici uprave Lidiji Žagar.",
+            "Minimal: V celjskem Gradisu so delavci kljubovali predsednici uprave Lidiji Žagar"
+        ]
+    },
+    {
+        "id": 3033,
+        "text": " Ne [[uklanjajte]] naših [[hrbtov]] , da bi na njih sekali drva za bolje obložene ražnje .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj817.4045.14304",
+        "current_id": 11,
+        "raw_text": "Ne uklanjajte naših hrbtov, da bi na njih sekali drva za bolje obložene ražnje.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Ne spravljajte nas na kolena, da bi na naših hrbtih sekali drva za bolje obložene ražnje."
+        ]
+    },
+    {
+        "id": 3034,
+        "text": " Pa še [[smolo ima]] , da ga podpirata desnica in tudi opozicija .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj819.4051.14323",
+        "current_id": 12,
+        "raw_text": "Pa še smolo ima, da ga podpirata desnica in tudi opozicija.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Žal pa ga še podpirata desnica in tudi opozicija.",
+            "Creative: Na njegovo nesrečo pa ga še podpirata tako desnica kot opozicija."
+        ]
+    },
+    {
+        "id": 3035,
+        "text": " Čeprav trdijo , da [[je previdnost mati modrosti]] .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj824.4073.14398",
+        "current_id": 13,
+        "raw_text": "Čeprav trdijo, da je previdnost mati modrosti.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Čeprav trdijo, da je previdnost vedno na mestu.",
+            "Minimal: Čeprav trdijo, da je modro biti previden."
+        ]
+    },
+    {
+        "id": 3036,
+        "text": " Deset pred deveto [[se]] je v Londonu pred dobrim tednom dni [[ustavil čas]] .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj824.4079.14411",
+        "current_id": 14,
+        "raw_text": "Deset pred deveto se je v Londonu pred dobrim tednom dni ustavil čas.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Deset pred deveto je v Londonu pred dobrim tednom dni obstal svet.",
+            "Minimal: Deset pred deveto je v Londonu pred dobrim tednom dni vse obstalo."
+        ]
+    },
+    {
+        "id": 3037,
+        "text": " Energijo , ki jo potrebujemo , dobimo samo od [[toka]] , [[proti]] kateremu [[plavamo]] .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj827.4090.14442",
+        "current_id": 15,
+        "raw_text": "Energijo, ki jo potrebujemo, dobimo samo od toka, proti kateremu plavamo.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Energijo, ki jo potrebujemo, dobimo samo, če se pomikamo v nasprotno smer od toka.",
+            "Creative: Energijo, ki jo potrebujemo, dobimo samo od vetra, proti kateremu jadramo."
+        ]
+    },
+    {
+        "id": 3038,
+        "text": " O tem , da so bile v Iskri potrebne spremembe , so [[čivkali že vrabci na veji]] , pravi .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj831.4106.14498",
+        "current_id": 16,
+        "raw_text": "O tem, da so bile v Iskri potrebne spremembe, so čivkali že vrabci na veji, pravi.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: O tem, da so bile v Iskri potrebne spremembe, so govorili že vsi, pravi.",
+            "Creative: O tem, da so bile v Iskri potrebne spremembe, so čivkali že ptički, pravi."
+        ]
+    },
+    {
+        "id": 3039,
+        "text": " Ta izkušnja je [[pustila močan pečat]] na njegovih poznejših delih .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.38.sl.130852",
+        "current_id": 17,
+        "raw_text": "Ta izkušnja je pustila močan pečat na njegovih poznejših delih.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Ta izkušnja se je odražala tudi v njegovih poznejših delih.",
+            "Minimal: Ta izkušnja je močno vplivala na njegova poznejša dela."
+        ]
+    },
+    {
+        "id": 3040,
+        "text": " Hipokrat je zapisal , da » zajetnost ni le bolezen [[sama po sebi]] , temveč tudi glasnica drugih bolezni « .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.806.sl.131624",
+        "current_id": 18,
+        "raw_text": "Hipokrat je zapisal, da »zajetnost ni le bolezen sama po sebi, temveč tudi glasnica drugih bolezni«.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: Hipokrat je zapisal, da »je zajetnost že tako ali tako bolezen, povrhu vsega pa je še glasnica drugih bolezni«.",
+            "Minimal: Hipokrat je zapisal, da »zajetnost ni že sama bolezen, temveč je tudi glasnica drugih bolezni«."
+        ]
+    },
+    {
+        "id": 3041,
+        "text": " Sedeči način življenja [[igra pomembno vlogo]] pri debelosti .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.820.sl.131638",
+        "current_id": 19,
+        "raw_text": "Sedeči način življenja igra pomembno vlogo pri debelosti.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Sedeči način življenja pomembno vpliva na debelost.",
+            "Creative: Sedeči način življenja je ključen dejavnik debelosti."
+        ]
+    },
+    {
+        "id": 3042,
+        "text": " Gasimov je začel peti [[pri rosnih letih]] in nastopil je na več koncertih v različnih mestih v Azerbajdžanu in Rusiji .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.931.sl.131750",
+        "current_id": 20,
+        "raw_text": "Gasimov je začel peti pri rosnih letih in nastopil je na več koncertih v različnih mestih v Azerbajdžanu in Rusiji.",
+        "MWE_type": "AdjID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Gasimov je začel peti v zgodnji mladosti in nastopil je na več koncertih v različnih mestih v Azerbajdžanu in Rusiji.",
+            "Creative: Gasimov je začel peti v mladih letih in nastopil je na več koncertih v različnih mestih v Azerbajdžanu in Rusiji ."
+        ]
+    },
+    {
+        "id": 3043,
+        "text": " Lee je [[imel v mislih]] večje načrte .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1353.sl.132175",
+        "current_id": 21,
+        "raw_text": "Lee je imel v mislih večje načrte.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Lee je razmišljal o večjih načrtih.",
+            "Creative: Leeju so rojili po glavi večji načrti."
+        ]
+    },
+    {
+        "id": 3044,
+        "text": " Do zgodnjih jutranjih ur je [[bila]] vsa Grčija [[v rokah]] polkovnikov .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1733.sl.132559",
+        "current_id": 22,
+        "raw_text": "Do zgodnjih jutranjih ur je bila vsa Grčija v rokah polkovnikov.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Do zgodnjih jutranjih ur je bila Grčija popolnoma v oblasti polkovnikov.",
+            "Minimal: Do zgodnjih jutranjih ur so vso Grčijo nadzorovali polkovniki."
+        ]
+    },
+    {
+        "id": 3045,
+        "text": " Zelo [[rad ima]] svojega sina .",
+        "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1742.sl.132568",
+        "current_id": 23,
+        "raw_text": "Zelo rad ima svojega sina.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Zelo ljubi svojega sina.",
+            "Creative: Sin mu je zelo pri srcu."
+        ]
+    },
+    {
+        "id": 3046,
+        "text": "Tako smo predstavili najljubše sopotnike podserije 5, 7 in 9, kot zadnjega pa predstavljamo še [[paradnega konja]] med GO-ji, torej GO 930.",
+        "source_sent_id": "_ _ GF0036038.10490.2",
+        "current_id": 24,
+        "raw_text": "Tako smo predstavili najljubše sopotnike podserije 5, 7 in 9, kot zadnjega pa predstavljamo še paradnega konja med GO-ji, torej GO 930.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Tako smo predstavili najljubše sopotnike podserije 5, 7 in 9, kot zadnjega pa predstavljamo še glavnega predstavnika GO-jev, torej GO 930.",
+            "Minimal: Tako smo predstavili najljubše sopotnike podserije 5, 7 in 9, kot zadnjega pa predstavljamo še vodilnega med GO-ji, torej GO 930."
+        ]
+    },
+    {
+        "id": 3047,
+        "text": "Cilji so bili izpolnjeni, vedenje športnikov primerno, žal pa ostaja zgolj [[črna pika]] nad dopinškim primerom Žige Jegliča.",
+        "source_sent_id": "_ _ GF0020215.248.2",
+        "current_id": 25,
+        "raw_text": "Cilji so bili izpolnjeni, vedenje športnikov primerno, žal pa ostaja zgolj črna pika nad dopinškim primerom Žige Jegliča.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Cilji so bili izpolnjeni, vedenje športnikov primerno, žal pa je  dogajanje grdo zaznamoval dopinški primer Žige Jegliča.",
+            "Minimal: Cilji so bili izpolnjeni, vedenje športnikov primerno, žal pa ostaja madež nad dopinškim primerom Žige Jegliča."
+        ]
+    },
+    {
+        "id": 3048,
+        "text": "Edini resnično [[črni oblak na obzorju]] so morebitni novi zakonodajni eksperimenti v imenu evropskosti.",
+        "source_sent_id": "_ _ GF5267126.144.9",
+        "current_id": 26,
+        "raw_text": "Edini resnično črni oblak na obzorju so morebitni novi zakonodajni eksperimenti v imenu evropskosti.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Edina resnično nevarna čer na naši poti so morebitni novi zakonodajni eksperimenti v imenu evropskosti.",
+            "Minimal: Edina prava nevarnost so morebitni novi zakonodajni eksperimenti v imenu evropskosti."
+        ]
+    },
+    {
+        "id": 3049,
+        "text": "Varčevanje je [[slepa ulica]] in ga je treba končati, menijo v Etucu in poudarjajo, da krize ne moremo več reševati z žrtvovanjem plač in socialne zaščite.",
+        "source_sent_id": "_ _ GF0220655.1444.1",
+        "current_id": 27,
+        "raw_text": "Varčevanje je slepa ulica in ga je treba končati, menijo v Etucu in poudarjajo, da krize ne moremo več reševati z žrtvovanjem plač in socialne zaščite.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Varčevanje ne vodi nikamor in ga je treba končati, menijo v Etucu in poudarjajo, da krize ne moremo več reševati z žrtvovanjem plač in socialne zaščite.",
+            "Minimal: Varčevanje je napačna pot in ga je treba končati, menijo v Etucu in poudarjajo, da krize ne moremo več reševati z žrtvovanjem plač in socialne zaščite."
+        ]
+    },
+    {
+        "id": 3050,
+        "text": "Ko je nekdanja Janševa vlada z ruskim plinskim monopolistom Gazpromom podpisala sporazum o Južnem toku, je obveljala za [[trojanskega konja]] ruskih interesov v Evropski uniji.",
+        "source_sent_id": "_ _ GF0136811.176.7",
+        "current_id": 28,
+        "raw_text": "Ko je nekdanja Janševa vlada z ruskim plinskim monopolistom Gazpromom podpisala sporazum o Južnem toku, je obveljala za trojanskega konja ruskih interesov v Evropski uniji.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Ko je nekdanja Janševa vlada z ruskim plinskim monopolistom Gazpromom podpisala sporazum o Južnem toku, so jo označili, da prikrito pomaga uveljavljati ruske interese v Evropski uniji.",
+            "Minimal: Ko je nekdanja Janševa vlada z ruskim plinskim monopolistom Gazpromom podpisala sporazum o Južnem toku, je obveljala za infiltratorja ruskih interesov v Evropski uniji."
+        ]
+    },
+    {
+        "id": 3051,
+        "text": "Verjetno ni treba posebej poudarjati, kaj status evroligaša pomeni [[vlečnemu konju]] slovenske košarke.",
+        "source_sent_id": "_ _ GF0356698.28921.4",
+        "current_id": 29,
+        "raw_text": "Verjetno ni treba posebej poudarjati, kaj status evroligaša pomeni vlečnemu konju slovenske košarke.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Verjetno ni treba posebej poudarjati, kaj status evroligaša pomeni gonilni sili slovenske košarke.",
+            "Minimal: Verjetno ni treba posebej poudarjati, kaj status evroligaša pomeni gonilu slovenske košarke."
+        ]
+    },
+    {
+        "id": 3052,
+        "text": "Poznavalci trga pravijo, da je slovenski Telekom pravzaprav [[gnilo jajce]] med evropskimi telekomi, da je hudo precenjen in da zato zanj ni prevelikega zanimanja med uglednimi evropskimi telekomi.",
+        "source_sent_id": "_ _ GF2853730.764.9",
+        "current_id": 30,
+        "raw_text": "Poznavalci trga pravijo, da je slovenski Telekom pravzaprav gnilo jajce med evropskimi telekomi, da je hudo precenjen in da zato zanj ni prevelikega zanimanja med uglednimi evropskimi telekomi.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Poznavalci trga pravijo, da slovenski Telekom med evropskimi telekomi ni tako blesteč, kot se izdaja, da je hudo precenjen in da zato zanj ni prevelikega zanimanja med uglednimi evropskimi telekomi.",
+            "Minimal: Poznavalci trga pravijo, da je slovenski Telekom pravzaprav le površinsko uspešen med evropskimi telekomi, da je hudo precenjen in da zato zanj ni prevelikega zanimanja med uglednimi evropskimi telekomi."
+        ]
+    },
+    {
+        "id": 3053,
+        "text": "Denar: ste opazili, da ste blizu [[rdečih številk]]?",
+        "source_sent_id": "_ _ GF0026458.517.3",
+        "current_id": 31,
+        "raw_text": "Denar: ste opazili, da ste blizu rdečih številk?",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Denar: ste opazili, da vam grozi minus?",
+            "Minimal: Denar: ste opazili, da ste blizu izgube?"
+        ]
+    },
+    {
+        "id": 3054,
+        "text": "Malo čudno je zgledalo, ko sem imel že na štartu na stopalih neopren, vendar so kmalu vsi [[nejeverni Tomaži]] prikimavali moji odločitvi.",
+        "source_sent_id": "_ _ GF0588511.21436.18",
+        "current_id": 32,
+        "raw_text": "Malo čudno je zgledalo, ko sem imel že na štartu na stopalih neopren, vendar so kmalu vsi nejeverni Tomaži prikimavali moji odločitvi.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Malo čudno je zgledalo, ko sem imel že na štartu na stopalih neopren, vendar so kmalu vsi, ki so imeli pomisleke glede tega, prikimavali moji odločitvi.",
+            "Minimal: Malo čudno je zgledalo, ko sem imel že na štartu na stopalih neopren, vendar so kmalu vsi dvomljivci prikimavali moji odločitvi."
+        ]
+    },
+    {
+        "id": 3055,
+        "text": "(mm) Vipavčan Žiga Herberstein je bil [[fant od fare]].",
+        "source_sent_id": "_ _ GF4477857.113.1",
+        "current_id": 33,
+        "raw_text": "(mm) Vipavčan Žiga Herberstein je bil fant od fare.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: (mm) Vipavčan Žiga Herberstein je bil živa legenda.",
+            "Minimal: (mm) Vipavčan Žiga Herberstein je bil sposoben dečko."
+        ]
+    },
+    {
+        "id": 3056,
+        "text": "Toda Hazard ni navdušil samo s svojo predstavo, temveč je po koncu srečanja pokazal še, da je [[človek na mestu]].",
+        "source_sent_id": "_ _ GF2502931.341.1",
+        "current_id": 34,
+        "raw_text": "Toda Hazard ni navdušil samo s svojo predstavo, temveč je po koncu srečanja pokazal še, da je človek na mestu.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Toda Hazard ni navdušil samo s svojo predstavo, temveč je po koncu srečanja pokazal še, da je fant od fare.",
+            "Minimal: Toda Hazard ni navdušil samo s svojo predstavo, temveč je po koncu srečanja pokazal še, da je dober človek."
+        ]
+    },
+    {
+        "id": 3057,
+        "text": "Tako kot ti sem tudi jaz zelo dosledna in predvsem [[mož beseda]], saj nikoli še nisem nikogar izdala.",
+        "source_sent_id": "_ _ GF0790202.968.2",
+        "current_id": 35,
+        "raw_text": "Tako kot ti sem tudi jaz zelo dosledna in predvsem mož beseda, saj nikoli še nisem nikogar izdala.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Tako kot ti sem tudi jaz zelo dosledna, predvsem pa znam stati za svojimi besedami, saj nikoli še nisem nikogar izdala.",
+            "Minimal: Tako kot ti sem tudi jaz zelo dosledna in predvsem sposobna izpolniti obljube, saj nikoli še nisem nikogar izdala."
+        ]
+    },
+    {
+        "id": 3058,
+        "text": "Cruise in Kidmanova sta svoj desetletni zakon končala leta 2001, še malo pred tem pa sta posnela izredno globok, razkrivajoč in seksi film Oči široko zaprte, ki je bil obenem [[labodji spev]] legendarnega Stanleyja Kubricka.",
+        "source_sent_id": "_ _ GF0162051.31239.8",
+        "current_id": 36,
+        "raw_text": "Cruise in Kidmanova sta svoj desetletni zakon končala leta 2001, še malo pred tem pa sta posnela izredno globok, razkrivajoč in seksi film Oči široko zaprte, ki je bil obenem labodji spev legendarnega Stanleyja Kubricka.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Cruise in Kidmanova sta svoj desetletni zakon končala leta 2001, še malo pred tem pa sta posnela izredno globok, razkrivajoč in seksi film Oči široko zaprte, ki je bil obenem zadnje remek delo, ki ga je pred smrtjo posnel legendarni Stanley Kubrick.",
+            "Minimal: Cruise in Kidmanova sta svoj desetletni zakon končala leta 2001, še malo pred tem pa sta posnela izredno globok, razkrivajoč in seksi film Oči široko zaprte, ki je bil obenem zadnja stvaritev legendarnega Stanleyja Kubricka."
+        ]
+    },
+    {
+        "id": 3059,
+        "text": "Afera Panamski dokumenti, ki je izbruhnila aprila, je razkrila številna znana imena imetnikov tajnih računov in [[slamnatih podjetij]] v Panami.",
+        "source_sent_id": "_ _ GF0085915.570.24",
+        "current_id": 37,
+        "raw_text": "Afera Panamski dokumenti, ki je izbruhnila aprila, je razkrila številna znana imena imetnikov tajnih računov in slamnatih podjetij v Panami.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Afera Panamski dokumenti, ki je izbruhnila aprila, je razkrila številna znana imena imetnikov tajnih računov in slamnatih družb v Panami.",
+            "Minimal: Afera Panamski dokumenti, ki je izbruhnila aprila, je razkrila številna znana imena imetnikov tajnih računov in fiktivnih podjetij v Panami."
+        ]
+    },
+    {
+        "id": 3060,
+        "text": "[[Živa duša]] ne sme slišati o njih.",
+        "source_sent_id": "_ _ GF0433410.194.4",
+        "current_id": 38,
+        "raw_text": "Živa duša ne sme slišati o njih.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Prav nobeden ne sme izvedeti zanje.",
+            "Minimal: Nihče ne sme slišati o njih."
+        ]
+    },
+    {
+        "id": 3061,
+        "text": "Vsakodnevno razvažanje je v mnogih primerih za otroke prav [[medvedja usluga]].",
+        "source_sent_id": "_ _ GF0014184.373.6",
+        "current_id": 39,
+        "raw_text": "Vsakodnevno razvažanje je v mnogih primerih za otroke prav medvedja usluga.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Vsakodnevno razvažanje v mnogih primerih otrokom bolj škodi kot koristi.",
+            "Minimal:  Vsakodnevno razvažanje je v mnogih primerih za otroke prav slaba usluga."
+        ]
+    },
+    {
+        "id": 3062,
+        "text": "[[Zastor]] nad dogajanjem v ženskem rokometu v letošnji sezoni bo [[padel]] v zadnjih dneh maja.",
+        "source_sent_id": "_ _ GF1792064.49496.1",
+        "current_id": 40,
+        "raw_text": "Zastor nad dogajanjem v ženskem rokometu v letošnji sezoni bo padel v zadnjih dneh maja.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Dogajanje v ženskem rokometu v letošnji sezoni bo sklepni del doživelo v zadnjih dneh maja.",
+            "Minimal: Dogajanje v ženskem rokometu v letošnji sezoni se bo končalo v zadnjih dneh maja."
+        ]
+    },
+    {
+        "id": 3063,
+        "text": "Ko je na mizi zagledala hrano, [[se]] ji je [[obrnil želodec]].",
+        "source_sent_id": "_ _ GF2442805.3555.2",
+        "current_id": 41,
+        "raw_text": "Ko je na mizi zagledala hrano, se ji je obrnil želodec.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Ko je na mizi zagledala hrano, ji je postalo slabo.",
+            "Minimal:  Ko je na mizi zagledala hrano, je skoraj bruhala."
+        ]
+    },
+    {
+        "id": 3064,
+        "text": "[[Dobila]] sem [[debelo kožo]], vendar je zelo lepo, ko dobiš prijaznega sogovornika.",
+        "source_sent_id": "_ _ GF1638971.449.6",
+        "current_id": 42,
+        "raw_text": "Dobila sem debelo kožo, vendar je zelo lepo, ko dobiš prijaznega sogovornika.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Dobila sem trdo kožo, vendar je zelo lepo, ko dobiš prijaznega sogovornika.",
+            "Minimal: Postala sem neobčutljiva, vendar je zelo lepo, ko dobiš prijaznega sogovornika."
+        ]
+    },
+    {
+        "id": 3065,
+        "text": "Vedno [[dobim ošpice]], ko razni \"ekonomisti\" razglabljajo o javnem sektorju.",
+        "source_sent_id": "_ _ GF1292920.1629.2",
+        "current_id": 43,
+        "raw_text": "Vedno dobim ošpice, ko razni \"ekonomisti\" razglabljajo o javnem sektorju.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Vedno izgubim živce, ko razni \"ekonomisti\" razglabljajo o javnem sektorju.",
+            "Minimal: Vedno vzkipim, ko razni \"ekonomisti\" razglabljajo o javnem sektorju."
+        ]
+    },
+    {
+        "id": 3066,
+        "text": "V vodstvu države imamo ljudi, ki so ponarejali, lagali in varali ali pri tem \"[[držali vrečo]]\" drugim.",
+        "source_sent_id": "_ _ GF0192564.1816.8",
+        "current_id": 44,
+        "raw_text": "V vodstvu države imamo ljudi, ki so ponarejali, lagali in varali ali pri tem \"držali vrečo\" drugim.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: V vodstvu države imamo ljudi, ki so ponarejali, lagali in varali ali pri tem \"držali štango\" drugim.",
+            "Minimal: V vodstvu države imamo ljudi, ki so ponarejali, lagali in varali ali pri tem pomagali drugim."
+        ]
+    },
+    {
+        "id": 3067,
+        "text": "Kdor [[ima]] tako [[močan želodec]], da brca nemočno institucijo, ima ta čas sijajno priložnost.",
+        "source_sent_id": "_ _ GF0816564.1927.1",
+        "current_id": 45,
+        "raw_text": "Kdor ima tako močan želodec, da brca nemočno institucijo, ima ta čas sijajno priložnost.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Komur se ne upira brcati nemočno institucijo, ima ta čas sijajno priložnost.",
+            "Minimal: Kdor dobro prenaša brcanje nemočne institucije, ima ta čas sijajno priložnost."
+        ]
+    },
+    {
+        "id": 3068,
+        "text": "Hiša, ki jo je videla pred seboj, pa ji je [[jemala dih]].",
+        "source_sent_id": "_ _ GF0101381.426.1",
+        "current_id": 46,
+        "raw_text": "Hiša, ki jo je videla pred seboj, pa ji je jemala dih.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Hiša, ki jo je videla pred seboj, pa jo je prevzemala.",
+            "Creative: Hiša, ki jo je videla pred seboj, pa ji je jemala sapo."
+        ]
+    },
+    {
+        "id": 3069,
+        "text": "Policijska vztrajnost pa je po petih dneh le [[rodila sadove]].",
+        "source_sent_id": "_ _ GF9697538.1663.3",
+        "current_id": 47,
+        "raw_text": "Policijska vztrajnost pa je po petih dneh le rodila sadove.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Policijska vztrajnost pa se je po petih dneh le obrestovala.",
+            "Minimal: Policijska vztrajnost pa po petih dneh le ni bila zaman."
+        ]
+    },
+    {
+        "id": 3070,
+        "text": "Za njegove predmete [[bi si]] marsikateri muzej na svetu [[obliznil vse prste]].",
+        "source_sent_id": "_ _ GF3037023.554.6",
+        "current_id": 48,
+        "raw_text": "Za njegove predmete bi si marsikateri muzej na svetu obliznil vse prste.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Z njegovimi predmeti v rokah bi marsikateri muzej na svetu skakal do stropa.",
+            "Minimal: Njegovih predmetov bi bil zelo vesel marsikateri muzej na svetu."
+        ]
+    },
+    {
+        "id": 3071,
+        "text": "Toda Laura [[ne more iz svoje kože]] in tako prevara svoje partnerje ter z izkupičkom pobegne v Pariz.",
+        "source_sent_id": "_ _ GF9553014.45667.2",
+        "current_id": 49,
+        "raw_text": "Toda Laura ne more iz svoje kože in tako prevara svoje partnerje ter z izkupičkom pobegne v Pariz.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Toda Laura se ne more vzdržati in tako prevara svoje partnerje ter z izkupičkom pobegne v Pariz.",
+            "Minimal: Toda Laura ravna kot običajno in tako prevara svoje partnerje ter z izkupičkom pobegne v Pariz."
+        ]
+    },
+    {
+        "id": 3072,
+        "text": "Danielu in Gillesu sem samo hotel pokazati, da [[nisem po juhi priplaval]].",
+        "source_sent_id": "_ _ GF8519603.69.2",
+        "current_id": 50,
+        "raw_text": "Danielu in Gillesu sem samo hotel pokazati, da nisem po juhi priplaval.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Danielu in Gillesu sem samo hotel pokazati, da nisem od včeraj.",
+            "Minimal: Danielu in Gillesu sem samo hotel pokazati, da nisem neizkušen."
+        ]
+    },
+    {
+        "id": 3073,
+        "text": "Televizija je v Bosni, zlasti med vojno, [[sedla]] ljudem [[v dušo]].",
+        "source_sent_id": "_ _ GF1668785.1069.1",
+        "current_id": 51,
+        "raw_text": "Televizija je v Bosni, zlasti med vojno, sedla ljudem v dušo.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Televizija je v Bosni, zlasti med vojno, prirasla ljudem k srcu.",
+            "Minimal: Televizijo so v Bosni, zlasti med vojno, ljudje vzljubili."
+        ]
+    },
+    {
+        "id": 3074,
+        "text": "Vsekakor bomo za ugoden razplet morali zabiti gol, kar je nazorno pokazala zadnja tekma z Nizozemsko, toda ne smemo [[riniti z glavo skozi zid]].",
+        "source_sent_id": "_ _ GF0185002.9700.6",
+        "current_id": 52,
+        "raw_text": "Vsekakor bomo za ugoden razplet morali zabiti gol, kar je nazorno pokazala zadnja tekma z Nizozemsko, toda ne smemo riniti z glavo skozi zid.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Vsekakor bomo za ugoden razplet morali zabiti gol, kar je nazorno pokazala zadnja tekma z Nizozemsko, toda ne smemo si to prizadevati doseči na vsak način.",
+            "Minimal: Vsekakor bomo za ugoden razplet morali zabiti gol, kar je nazorno pokazala zadnja tekma z Nizozemsko, toda ne smemo skušati doseči nemogoče."
+        ]
+    },
+    {
+        "id": 3075,
+        "text": "Monaška princesa Stephanie je prava mala [[črna ovca]] na dvoru.",
+        "source_sent_id": "_ _ GF0162051.54396.1",
+        "current_id": 53,
+        "raw_text": "Monaška princesa Stephanie je prava mala črna ovca na dvoru.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Monaška princesa Stephanie prav bode v oči na dvoru.",
+            "Minimal: Monaška princesa Stephanie je prava mala izjema na dvoru."
+        ]
+    },
+    {
+        "id": 3076,
+        "text": "[[Dragulj v kroni]] pa predstavlja natisnjen Nuvolarijev znak v obliki želve in z njegovima začetnicama.",
+        "source_sent_id": "_ _ GF2420445.21063.8",
+        "current_id": 54,
+        "raw_text": "Dragulj v kroni pa predstavlja natisnjen Nuvolarijev znak v obliki želve in z njegovima začetnicama.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Piko na i pa predstavlja natisnjen Nuvolarijev znak v obliki želve in z njegovima začetnicama.",
+            "Minimal: Vrhunec pa predstavlja natisnjen Nuvolarijev znak v obliki želve in z njegovima začetnicama."
+        ]
+    },
+    {
+        "id": 3077,
+        "text": "Zgodovinska ironija je, da je bila, ko so leta 1949 objavili njegovo [[remek delo]] 1984, Burma na začetku demokratične poti vzpostavljanja samostojne republike.",
+        "source_sent_id": "_ _ GF0539938.55830.1",
+        "current_id": 55,
+        "raw_text": "Zgodovinska ironija je, da je bila, ko so leta 1949 objavili njegovo remek delo 1984, Burma na začetku demokratične poti vzpostavljanja samostojne republike.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Zgodovinska ironija je, da je bila, ko so leta 1949 izdali njegovo pisateljsko veleumetnino 1984, Burma na začetku demokratične poti vzpostavljanja samostojne republike.",
+            "Minimal: Zgodovinska ironija je, da je bila, ko so leta 1949 objavili njegovo mojstrovino 1984, Burma na začetku demokratične poti vzpostavljanja samostojne republike."
+        ]
+    },
+    {
+        "id": 3078,
+        "text": "Sanja o svojem [[princu na belem konju]], ki ga uteleša prijatelj Arthur.",
+        "source_sent_id": "_ _ GF0220655.728.3",
+        "current_id": 56,
+        "raw_text": "Sanja o svojem princu na belem konju, ki ga uteleša prijatelj Arthur.",
+        "MWE_type": "NID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Sanja o idealnem partnerju, ki ga uteleša prijatelj Arthur.",
+            "Creative: Sanja o princu svojih sanj, ki ga uteleša prijatelj Arthur."
+        ]
+    },
+    {
+        "id": 3079,
+        "text": "Bolj [[židane volje]] je Katančev džoker z južnoameriške turneje Rajko Rotman.",
+        "source_sent_id": "_ _ GF0600768.1727.1",
+        "current_id": 57,
+        "raw_text": "Bolj židane volje je Katančev džoker z južnoameriške turneje Rajko Rotman.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: Bolj prešernega razpoloženja je Katančev džoker z južnoameriške turneje Rajko Rotman.",
+            "Minimal: Bolj vesel je Katančev džoker z južnoameriške turneje Rajko Rotman."
+        ]
+    },
+    {
+        "id": 3080,
+        "text": "Marjan Jager - manj znani brat uspešnega mariborskega pekarnarja je v službi v bolnišnici sicer [[blažen med ženami]], a še vedno čaka na pravo.",
+        "source_sent_id": "_ _ GF0154193.191.1",
+        "current_id": 58,
+        "raw_text": "Marjan Jager - manj znani brat uspešnega mariborskega pekarnarja je v službi v bolnišnici sicer blažen med ženami, a še vedno čaka na pravo.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: Marjan Jager - manj znani brat uspešnega mariborskega pekarnarja je v službi v bolnišnici sicer v devetih nebesih zaradi ženske družbe, a še vedno čaka na pravo.",
+            "Minimal: Marjan Jager - manj znani brat uspešnega mariborskega pekarnarja je v službi v bolnišnici sicer vesel ženske družbe, a še vedno čaka na pravo."
+        ]
+    },
+    {
+        "id": 3081,
+        "text": "Sicer pa je mučno gledati vso to množico najrazličnejših oseb, ko moraš [[nič kriv nič dolžan]] odgovarjati na njihova vprašanja.",
+        "source_sent_id": "_ _ GF5008130.3364.2",
+        "current_id": 59,
+        "raw_text": "Sicer pa je mučno gledati vso to množico najrazličnejših oseb, ko moraš nič kriv nič dolžan odgovarjati na njihova vprašanja.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: Sicer pa je mučno gledati vso to množico najrazličnejših oseb, ko moraš odgovarjati na njihova vprašanja, čeprav v zadevo sploh nisi bil vpleten.",
+            "Minimal: Sicer pa je mučno gledati vso to množico najrazličnejših oseb, ko moraš nedolžen odgovarjati na njihova vprašanja."
+        ]
+    },
+    {
+        "id": 3082,
+        "text": "Kot ste rekli, to so javni podatki, vzame ti pet minut, da jih odkriješ, a nekateri novinarji nimajo niti pet minut in potem [[streljajo kozle]].",
+        "source_sent_id": "_ _ GF3783977.1000.2",
+        "current_id": 60,
+        "raw_text": "Kot ste rekli, to so javni podatki, vzame ti pet minut, da jih odkriješ, a nekateri novinarji nimajo niti pet minut in potem streljajo kozle.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Kot ste rekli, to so javni podatki, vzame ti pet minut, da jih odkriješ, a nekateri novinarji nimajo niti pet minut in potem brcajo v temo.",
+            "Minimal: Kot ste rekli, to so javni podatki, vzame ti pet minut, da jih odkriješ, a nekateri novinarji nimajo niti pet minut in potem grešijo."
+        ]
+    },
+    {
+        "id": 3083,
+        "text": "Poleg otroka smo seveda pomembni tudi mi sami; če ne bomo zadovoljni s seboj, bomo slabo voljo prenašali na otroka, če ne znamo poskrbeti zase, tudi za otroka ne bomo znali – in [[začaran krog]] je tu.",
+        "source_sent_id": "_ _ GF0131136.12200.2",
+        "current_id": 61,
+        "raw_text": "Poleg otroka smo seveda pomembni tudi mi sami; če ne bomo zadovoljni s seboj, bomo slabo voljo prenašali na otroka, če ne znamo poskrbeti zase, tudi za otroka ne bomo znali – in začaran krog je tu.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Poleg otroka smo seveda pomembni tudi mi sami; če ne bomo zadovoljni s seboj, bomo slabo voljo prenašali na otroka, če ne znamo poskrbeti zase, tudi za otroka ne bomo znali – in tako se znajdemo v slepi ulici.",
+            "Minimal: Poleg otroka smo seveda pomembni tudi mi sami; če ne bomo zadovoljni s seboj, bomo slabo voljo prenašali na otroka, če ne znamo poskrbeti zase, tudi za otroka ne bomo znali – in brezizhoden položaj je tu."
+        ]
+    },
+    {
+        "id": 3084,
+        "text": "Madonni [[tesno za petami sledita]] še dve igralski kolegici, Whoopi Goldberg z otroškim bontonom - slikanico Big Book of Manners in – pravzaprav že veteranka s šestimi knjigami in štirimi milijoni prodanih izvodov – JAMIE LEE CURTIS, ki je napisala priročnik o odraščanju z naslovom Is There Really a Human Race?",
+        "source_sent_id": "_ _ GF9614081.6922.4",
+        "current_id": 62,
+        "raw_text": "Madonni tesno za petami sledita še dve igralski kolegici, Whoopi Goldberg z otroškim bontonom - slikanico Big Book of Manners in – pravzaprav že veteranka s šestimi knjigami in štirimi milijoni prodanih izvodov – JAMIE LEE CURTIS, ki je napisala priročnik o odraščanju z naslovom Is There Really a Human Race?",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Madonni dihata za ovratnik še dve igralski kolegici, Whoopi Goldberg z otroškim bontonom - slikanico Big Book of Manners in – pravzaprav že veteranka s šestimi knjigami in štirimi milijoni prodanih izvodov – JAMIE LEE CURTIS, ki je napisala priročnik o odraščanju z naslovom Is There Really a Human Race?",
+            "Minimal: Tesno za Madonno sta še dve igralski kolegici, Whoopi Goldberg z otroškim bontonom - slikanico Big Book of Manners in – pravzaprav že veteranka s šestimi knjigami in štirimi milijoni prodanih izvodov – JAMIE LEE CURTIS, ki je napisala priročnik o odraščanju z naslovom Is There Really a Human Race?"
+        ]
+    },
+    {
+        "id": 3085,
+        "text": "Kleč: ta hči [[ne spravi skupaj ničesar]].",
+        "source_sent_id": "_ _ GF9354022.45909.6",
+        "current_id": 63,
+        "raw_text": "Kleč: ta hči ne spravi skupaj ničesar.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Kleč: ta hči ni za nobeno rabo.",
+            "Minimal: Kleč: ta hči ne opravi ničesar."
+        ]
+    },
+    {
+        "id": 3086,
+        "text": "Lisjaki so tokrat v napadu [[stisnili rep med noge]] in zmago ter nove točke prepustili gostom iz Madžarske, ki so zmagali z 8:3.",
+        "source_sent_id": "_ _ GF1792064.54840.2",
+        "current_id": 64,
+        "raw_text": "Lisjaki so tokrat v napadu stisnili rep med noge in zmago ter nove točke prepustili gostom iz Madžarske, ki so zmagali z 8:3.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Lisjaki so se tokrat v napadu vdali in zmago ter nove točke prepustili gostom iz Madžarske, ki so zmagali z 8:3.",
+            "Minimal: Lisjaki so tokrat v napadu klonili in zmago ter nove točke prepustili gostom iz Madžarske, ki so zmagali z 8:3."
+        ]
+    },
+    {
+        "id": 3087,
+        "text": "Opozoril bi, da [[ustavimo konje]], saj to obtoževanje dejansko ustvarja histerijo in slabo politično klimo.",
+        "source_sent_id": "_ _ GF2811772.333.2",
+        "current_id": 65,
+        "raw_text": "Opozoril bi, da ustavimo konje, saj to obtoževanje dejansko ustvarja histerijo in slabo politično klimo.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Opozoril bi, da se unesemo, saj to obtoževanje dejansko ustvarja histerijo in slabo politično klimo.",
+            "Minimal: Opozoril bi, da se umirimo, saj to obtoževanje dejansko ustvarja histerijo in slabo politično klimo."
+        ]
+    },
+    {
+        "id": 3088,
+        "text": "[[Kot na dlani]] je torej, da domačine čaka zahtevna preizkušnja.",
+        "source_sent_id": "_ _ GF0185002.993.3",
+        "current_id": 66,
+        "raw_text": "Kot na dlani je torej, da domačine čaka zahtevna preizkušnja.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: Samo po sebi umevno je torej, da domačine čaka zahtevna preizkušnja.",
+            "Minimal: Jasno je torej, da domačine čaka zahtevna preizkušnja."
+        ]
+    },
+    {
+        "id": 3089,
+        "text": "Acerjev in Medionov model, ki imata običajen zaslon (razmerje 4:3), sta [[za rep ujela]] oceno dobro za računalniško zmogljivost.",
+        "source_sent_id": "_ _ GF9025058.1763.7",
+        "current_id": 67,
+        "raw_text": "Acerjev in Medionov model, ki imata običajen zaslon (razmerje 4:3), sta za rep ujela oceno dobro za računalniško zmogljivost.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Acerjev in Medionov model, ki imata običajen zaslon (razmerje 4:3), sta komaj ujela oceno dobro za računalniško zmogljivost.",
+            "Creative: Acerjev in Medionov model, ki imata običajen zaslon (razmerje 4:3), sta za las ujela oceno dobro za računalniško zmogljivost."
+        ]
+    },
+    {
+        "id": 3090,
+        "text": "Bila je razumevajoča, pripravljena kadarkoli pomagati, globoko čuteča, prav ganljivo zaljubljena v otroke, bila je polna neverjetne moči, pa [[veselega srca]], družabna, duhovita in predvsem tudi polna neuničljivega optimizma, ki ji je pomagal tudi v zadnjih letih hude bolezni.",
+        "source_sent_id": "_ _ GF1723141.317.14",
+        "current_id": 68,
+        "raw_text": "Bila je razumevajoča, pripravljena kadarkoli pomagati, globoko čuteča, prav ganljivo zaljubljena v otroke, bila je polna neverjetne moči, pa veselega srca, družabna, duhovita in predvsem tudi polna neuničljivega optimizma, ki ji je pomagal tudi v zadnjih letih hude bolezni.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: Bila je razumevajoča, pripravljena kadarkoli pomagati, globoko čuteča, prav ganljivo zaljubljena v otroke, bila je polna neverjetne moči, pa vedrega srca, družabna, duhovita in predvsem tudi polna neuničljivega optimizma, ki ji je pomagal tudi v zadnjih letih hude bolezni.",
+            "Minimal: Bila je razumevajoča, pripravljena kadarkoli pomagati, globoko čuteča, prav ganljivo zaljubljena v otroke, bila je polna neverjetne moči, pa vesela, družabna, duhovita in predvsem tudi polna neuničljivega optimizma, ki ji je pomagal tudi v zadnjih letih hude bolezni."
+        ]
+    },
+    {
+        "id": 3091,
+        "text": "[[V]] to [[kislo jabolko]] bodo Goričani morali [[ugrizniti]]: igrati tako, da bo vsako tekmo spremljalo vsaj 1500 gledalcev.",
+        "source_sent_id": "_ _ GF0156544.971.10",
+        "current_id": 69,
+        "raw_text": "V to kislo jabolko bodo Goričani morali ugrizniti: igrati tako, da bo vsako tekmo spremljalo vsaj 1500 gledalcev.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Tega trdega oreha se bodo Goričani morali lotiti: igrati tako, da bo vsako tekmo spremljalo vsaj 1500 gledalcev.",
+            "Minimal: To težavo bodo Goričani morali začeti reševati: igrati tako, da bo vsako tekmo spremljalo vsaj 1500 gledalcev."
+        ]
+    },
+    {
+        "id": 3092,
+        "text": "[[S tujim perjem]] pa [[se kiti]] slavni supermodel Cindy Crawford.",
+        "source_sent_id": "_ _ GF9042342.452.2",
+        "current_id": 70,
+        "raw_text": "S tujim perjem pa se kiti slavni supermodel Cindy Crawford.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Slavna manekenka Cindy Crawford zase pravi, da je zaslužna za nekaj dobrega, kar so storili drugi.",
+            "Minimal: Tuje zasluge pa si pripisuje slavni supermodel Cindy Crawford."
+        ]
+    },
+    {
+        "id": 3093,
+        "text": "(og) LJUBLJANA Neznani moški, ki je v četrtek vstopil v knjigarno na Miklošičevi cesti, je najverjetneje [[knjižni molj]] s finančnimi težavami.",
+        "source_sent_id": "_ _ GF0475431.465.1",
+        "current_id": 71,
+        "raw_text": "(og) LJUBLJANA Neznani moški, ki je v četrtek vstopil v knjigarno na Miklošičevi cesti, je najverjetneje knjižni molj s finančnimi težavami.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: (og) LJUBLJANA Neznani moški, ki je v četrtek vstopil v knjigarno na Miklošičevi cesti, je najverjetneje knjigožer v denarnih škripcih.",
+            "Minimal: (og) LJUBLJANA Neznani moški, ki je v četrtek vstopil v knjigarno na Miklošičevi cesti, je najverjetneje strasten bralec s finančnimi težavami."
+        ]
+    },
+    {
+        "id": 3094,
+        "text": "- [[Kocka]] je torej [[padla]]: Drnovškov poskus je spodletel, zaupnice ni dobil, predčasnih volitev tudi ni.",
+        "source_sent_id": "_ _ GF0951771.169.1",
+        "current_id": 72,
+        "raw_text": "- Kocka je torej padla: Drnovškov poskus je spodletel, zaupnice ni dobil, predčasnih volitev tudi ni.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Zadeve so se torej iztekle, kot so se: Drnovškov poskus je spodletel, zaupnice ni dobil, predčasnih volitev tudi ni.",
+            "Minimal: Odločeno je torej: Drnovškov poskus je spodletel, zaupnice ni dobil, predčasnih volitev tudi ni."
+        ]
+    },
+    {
+        "id": 3095,
+        "text": "Drug vtis je, da [[lahko preštejem na prste ene roke]] tiste, ki jim je bil všeč.",
+        "source_sent_id": "_ _ GF3167579.19202.2",
+        "current_id": 73,
+        "raw_text": "Drug vtis je, da lahko preštejem na prste ene roke tiste, ki jim je bil všeč.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Drug vtis je, da je zelo malo tistih, ki jim je bil všeč.",
+            "Creative: Drug vtis je, da je le za vzorec tistih, ki jim je bil všeč."
+        ]
+    },
+    {
+        "id": 3096,
+        "text": "Aryo je [[oblila kurja polt]].",
+        "source_sent_id": "_ _ GF2337049.4102.2",
+        "current_id": 74,
+        "raw_text": "Aryo je oblila kurja polt.",
+        "MWE_type": "VID",
+        "Comments": [
+            "Rephrasing 1 is closer to a creative one."
+        ],
+        "label": [
+            "Minimal: Arya se je vznemirila.",
+            "Creative: Aryi se je naježila koža."
+        ]
+    },
+    {
+        "id": 3097,
+        "text": "No, seveda bi bilo lepo, če bi mi [[veliki met]] uspel prav na tekmi sezone.",
+        "source_sent_id": "_ _ GF0366551.883.4",
+        "current_id": 75,
+        "raw_text": "No, seveda bi bilo lepo, če bi mi veliki met uspel prav na tekmi sezone.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: No, seveda bi bilo lepo, če bi se velikega uspeha lahko razveselil prav na tekmi sezone.",
+            "Minimal: No, seveda bi bilo lepo, če bi mi tako velik dosežek uspel prav na tekmi sezone."
+        ]
+    },
+    {
+        "id": 3098,
+        "text": "Rešitev je kot vedno preprosta, nekakšno [[Kolumbovo jajce]].",
+        "source_sent_id": "_ _ GF1624885.854.6",
+        "current_id": 76,
+        "raw_text": "Rešitev je kot vedno preprosta, nekakšno Kolumbovo jajce.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Rešitev je kot vedno preprosta, nekakšen razpleten gordijski vozel.",
+            "Minimal: Rešitev je kot vedno preprosta, nekakšna le na videz zapletena naloga."
+        ]
+    },
+    {
+        "id": 3099,
+        "text": "Humor, če naj bo učinkovit, mora biti izjemno koncizen, konciznost je pa prevajalcu [[nebeška mana]].",
+        "source_sent_id": "_ _ GF8190029.616.3",
+        "current_id": 77,
+        "raw_text": "Humor, če naj bo učinkovit, mora biti izjemno koncizen, konciznost je pa prevajalcu nebeška mana.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Humor, če naj bo učinkovit, mora biti izjemno koncizen, konciznost je pa prevajalcu kot dar z neba.",
+            "Minimal: Humor, če naj bo učinkovit, mora biti izjemno koncizen, konciznost pa prevajalca osreči."
+        ]
+    },
+    {
+        "id": 3100,
+        "text": "Tudi Štefanu Tratnjeku, nekdanjemu direktorju lendavskega Gidosa, [[ne cvetijo rožice]].",
+        "source_sent_id": "_ _ GF1928008.576.1",
+        "current_id": 78,
+        "raw_text": "Tudi Štefanu Tratnjeku, nekdanjemu direktorju lendavskega Gidosa, ne cvetijo rožice.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Tudi Štefanu Tratnjeku, nekdanjemu direktorju lendavskega Gidosa, se ne godi najbolje.",
+            "Minimal: Tudi Štefanu Tratnjeku, nekdanjemu direktorju lendavskega Gidosa, ni ravno lepo."
+        ]
+    },
+    {
+        "id": 3101,
+        "text": "Ministrov izbranec je šel gladko skozi vladno proceduro, čeprav so skeptiki ves čas napovedovali, da ne bo [[šlo kot po maslu]].",
+        "source_sent_id": "_ _ GF0127599.73.2",
+        "current_id": 79,
+        "raw_text": "Ministrov izbranec je šel gladko skozi vladno proceduro, čeprav so skeptiki ves čas napovedovali, da ne bo šlo kot po maslu.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Ministrov izbranec je šel gladko skozi vladno proceduro, čeprav so skeptiki ves čas napovedovali, da vse ne bo potekalo kot namazano.",
+            "Minimal: Ministrov izbranec je šel gladko skozi vladno proceduro, čeprav so skeptiki ves čas napovedovali, da ne bo šlo brez zapletov."
+        ]
+    },
+    {
+        "id": 3102,
+        "text": "Slaba stran letošnjega prizorišča pa je bojda veter, ki pogosto [[kroji usodo]] tekmovanja.",
+        "source_sent_id": "_ _ GF0036638.115.5",
+        "current_id": 80,
+        "raw_text": "Slaba stran letošnjega prizorišča pa je bojda veter, ki pogosto kroji usodo tekmovanja.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Slaba stran letošnjega prizorišča pa je bojda veter, ki pogosto odloča, kako se bo odvilo tekmovanje.",
+            "Minimal: Slaba stran letošnjega prizorišča pa je bojda veter, ki pogosto vpliva na izid tekmovanja."
+        ]
+    },
+    {
+        "id": 3103,
+        "text": "Če bomo v teh dveh elementih igre zatajili, nam bo [[trda predla]].",
+        "source_sent_id": "_ _ GF0185002.96400.7",
+        "current_id": 81,
+        "raw_text": "Če bomo v teh dveh elementih igre zatajili, nam bo trda predla.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Če bomo v teh dveh elementih igre zatajili, bomo v hudih škripcih.",
+            "Minimal: Če bomo v teh dveh elementih igre zatajili, bomo zašli v zelo težek položaj."
+        ]
+    },
+    {
+        "id": 3104,
+        "text": "Vaše Popevke sploh ni bilo, Split me ni zanimal, zagrebški festival životari, Šibenik ima sicer večere dalmatinskih šansonov, a sem sam bolj [[volk samotar]].",
+        "source_sent_id": "_ _ GF2948478.40233.2",
+        "current_id": 82,
+        "raw_text": "Vaše Popevke sploh ni bilo, Split me ni zanimal, zagrebški festival životari, Šibenik ima sicer večere dalmatinskih šansonov, a sem sam bolj volk samotar.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Vaše Popevke sploh ni bilo, Split me ni zanimal, zagrebški festival životari, Šibenik ima sicer večere dalmatinskih šansonov, a sam živim bolj samotarsko življenje.",
+            "Minimal: Vaše Popevke sploh ni bilo, Split me ni zanimal, zagrebški festival životari, Šibenik ima sicer večere dalmatinskih šansonov, a sem sam bolj samotar."
+        ]
+    },
+    {
+        "id": 3105,
+        "text": "Ampak [[med vrsticami beremo]], da ni daleč od serijske izdelave.",
+        "source_sent_id": "_ _ GF7145816.54.9",
+        "current_id": 83,
+        "raw_text": "Ampak med vrsticami beremo, da ni daleč od serijske izdelave.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Ampak iz teh besed lahko sklepamo, da ni daleč od serijske izdelave.",
+            "Minimal: Ampak razberemo lahko, da ni daleč od serijske izdelave."
+        ]
+    },
+    {
+        "id": 3106,
+        "text": "Dečko je postaven in [[jezik]] mu [[dobro teče]], a je brez pravih idej.",
+        "source_sent_id": "_ _ GF7602418.979.2",
+        "current_id": 84,
+        "raw_text": "Dečko je postaven in jezik mu dobro teče, a je brez pravih idej.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Dečko je postaven in jezik mu teče kot namazan, a je brez pravih idej.",
+            "Minimal: Dečko je postaven in se spretno izraža, a je brez pravih idej."
+        ]
+    },
+    {
+        "id": 3107,
+        "text": "Mis Universe in bivši punci pevca Marka (Game Over) [[se]] očitno [[cedita med in mleko]].",
+        "source_sent_id": "_ _ GF9616998.20915.1",
+        "current_id": 85,
+        "raw_text": "Mis Universe in bivši punci pevca Marka (Game Over) se očitno cedita med in mleko.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Mis Universe in bivši punci pevca Marka (Game Over) se očitno godi kot črvu v loju.",
+            "Minimal: Mis Universe in bivši punci pevca Marka (Game Over) je očitno zelo lepo."
+        ]
+    },
+    {
+        "id": 3108,
+        "text": "Tudi o mojih novih spoznanjih [[se]] mu [[ne sanja]].",
+        "source_sent_id": "_ _ GF9535991.5213.3",
+        "current_id": 86,
+        "raw_text": "Tudi o mojih novih spoznanjih se mu ne sanja.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Tudi o mojih novih spoznanjih nima pojma.",
+            "Minimal: Tudi o mojih novih spoznanjih ne ve ničesar."
+        ]
+    },
+    {
+        "id": 3109,
+        "text": "Praznujejo pač tedaj, ko jim [[veli srce]], in ne tedaj, ko jim zaukaže koledar.",
+        "source_sent_id": "_ _ GF4153659.48.4",
+        "current_id": 87,
+        "raw_text": "Praznujejo pač tedaj, ko jim veli srce, in ne tedaj, ko jim zaukaže koledar.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Praznujejo pač tedaj, ko se jim zahoče, in ne tedaj, ko jim zaukaže koledar.",
+            "Minimal: Praznujejo pač tedaj, ko zahrepenijo, in ne tedaj, ko jim zaukaže koledar."
+        ]
+    },
+    {
+        "id": 3110,
+        "text": "[[V glavi]] ji je [[vrelo]], ko je odklepala vrata.",
+        "source_sent_id": "_ _ GF9594476.751.3",
+        "current_id": 88,
+        "raw_text": "V glavi ji je vrelo, ko je odklepala vrata.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: V glavi ji je bučalo, ko je odklepala vrata.",
+            "Minimal: Vznemirjena je bila, ko je odklepala vrata."
+        ]
+    },
+    {
+        "id": 3111,
+        "text": "[[Brcni]] me [[v rit]], da grem na vajo!",
+        "source_sent_id": "_ _ GF2044250.5609.6",
+        "current_id": 89,
+        "raw_text": "Brcni me v rit, da grem na vajo!",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Postavi me pred vrata, da grem na vajo!",
+            "Minimal: Naženi me, da grem na vajo!"
+        ]
+    },
+    {
+        "id": 3112,
+        "text": "Ob imenih, ki jih je bral, je Sansi [[zastal dah]].",
+        "source_sent_id": "_ _ GF4774340.5240.1",
+        "current_id": 90,
+        "raw_text": "Ob imenih, ki jih je bral, je Sansi zastal dah.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Ob imenih, ki jih je bral, je Sansi vzelo sapo.",
+            "Minimal: Ob imenih, ki jih je bral, je Sansa osupnila."
+        ]
+    },
+    {
+        "id": 3113,
+        "text": "Naslednjič so desnici [[zrasla krila]], ko so haaški preiskovalci začeli prekopavati grobnice na območju Gospića.",
+        "source_sent_id": "_ _ GF1370217.92205.3",
+        "current_id": 91,
+        "raw_text": "Naslednjič so desnici zrasla krila, ko so haaški preiskovalci začeli prekopavati grobnice na območju Gospića.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Naslednjič je desnica dobila polet, ko so haaški preiskovalci začeli prekopavati grobnice na območju Gospića.",
+            "Minimal: Naslednjič je desnica postala pogumnejša, ko so haaški preiskovalci začeli prekopavati grobnice na območju Gospića."
+        ]
+    },
+    {
+        "id": 3115,
+        "text": "- V koprski občini so lani za šolske prevoze odšteli okroglih 272 milijonov tolarjev, kar lep [[del]] proračunske [[pogače]].",
+        "source_sent_id": "_ _ GF6574965.74.1",
+        "current_id": 93,
+        "raw_text": "- V koprski občini so lani za šolske prevoze odšteli okroglih 272 milijonov tolarjev, kar lep del proračunske pogače.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: V koprski občini so lani za šolske prevoze odšteli okroglih 272 milijonov tolarjev, kar lep delež proračunske malhe.",
+            "Minimal: V koprski občini so lani za šolske prevoze odšteli okroglih 272 milijonov tolarjev, kar lep del proračunskih sredstev."
+        ]
+    },
+    {
+        "id": 3116,
+        "text": "Erazem se je zavedal, da je za dosego idealov potreben boj [[na vsej črti]].",
+        "source_sent_id": "_ _ GF0706476.1849.1",
+        "current_id": 94,
+        "raw_text": "Erazem se je zavedal, da je za dosego idealov potreben boj na vsej črti.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: Erazem se je zavedal, da je za dosego idealov potreben boj na celi fronti.",
+            "Minimal: Erazem se je zavedal, da je za dosego idealov potreben boj vsepovsod."
+        ]
+    },
+    {
+        "id": 3117,
+        "text": "Po zadnji, najbolj prepričljivi uradni izjavi na temo Ronaldinho je sicer kazalo, da je [[bela zastava]] pripravljena.",
+        "source_sent_id": "_ _ GF0185002.80627.4",
+        "current_id": 95,
+        "raw_text": "Po zadnji, najbolj prepričljivi uradni izjavi na temo Ronaldinho je sicer kazalo, da je bela zastava pripravljena.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Po zadnji, najbolj prepričljivi uradni izjavi na temo Ronaldinho je sicer kazalo, da je kapitulacija pripravljena na podpis.",
+            "Minimal: Po zadnji, najbolj prepričljivi uradni izjavi na temo Ronaldinho je sicer kazalo, da so pripravljeni na vdajo."
+        ]
+    },
+    {
+        "id": 3118,
+        "text": "V Doboju sta na avto odpadu prodala avtomobil, trgovcu z mobilnimi napravami pa Tržačanov mobitel, takoj zatem sta odpotovala v Črno goro, saj sta izvedela, da jima [[gori za petami]].",
+        "source_sent_id": "_ _ GF1897055.109.5",
+        "current_id": 96,
+        "raw_text": "V Doboju sta na avto odpadu prodala avtomobil, trgovcu z mobilnimi napravami pa Tržačanov mobitel, takoj zatem sta odpotovala v Črno goro, saj sta izvedela, da jima gori za petami.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: V Doboju sta na avto odpadu prodala avtomobil, trgovcu z mobilnimi napravami pa Tržačanov mobitel, takoj zatem sta odpotovala v Črno goro, saj sta izvedela, da ju že preganjajo.",
+            "Minimal: V Doboju sta na avto odpadu prodala avtomobil, trgovcu z mobilnimi napravami pa Tržačanov mobitel, takoj zatem sta odpotovala v Črno goro, saj sta izvedela, da jima sledijo."
+        ]
+    },
+    {
+        "id": 3119,
+        "text": "Rojaki Angleži so ga [[kovali v zvezde]] in ga zasuli z nagradami.",
+        "source_sent_id": "_ _ GF9377021.276.2",
+        "current_id": 97,
+        "raw_text": "Rojaki Angleži so ga kovali v zvezde in ga zasuli z nagradami.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Rojaki Angleži so mu peli hvalospeve in ga zasuli z nagradami.",
+            "Minimal: Rojaki Angleži so ga zelo hvalili in ga zasuli z nagradami."
+        ]
+    },
+    {
+        "id": 3120,
+        "text": "Jaz že ne bom tisti, ki bo rekel, da mu ne bo uspelo!« je bil skromen drugače [[poln samega sebe]] Allen Iverson.",
+        "source_sent_id": "_ _ GF2535005.522.11",
+        "current_id": 98,
+        "raw_text": "Jaz že ne bom tisti, ki bo rekel, da mu ne bo uspelo!« je bil skromen drugače poln samega sebe Allen Iverson.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: »Jaz že ne bom tisti, ki bo rekel, da mu ne bo uspelo!« je bil skromen drugače vase zagledani Allen Iverson.",
+            "Minimal: »Jaz že ne bom tisti, ki bo rekel, da mu ne bo uspelo!« je bil skromen drugače domišljavi Allen Iverson."
+        ]
+    },
+    {
+        "id": 3121,
+        "text": "In še eno [[vroče železo]] bomo [[imeli]] Slovenci v nedeljo popoldan (14.45) [[v ognju]] - Heleno Javornik, ki je v zadnjih štirih nastopih dosegla tri državne rekorde.",
+        "source_sent_id": "_ _ GF5748176.863.1",
+        "current_id": 99,
+        "raw_text": "In še eno vroče železo bomo imeli Slovenci v nedeljo popoldan (14.45) v ognju - Heleno Javornik, ki je v zadnjih štirih nastopih dosegla tri državne rekorde.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Slovence bomo imeli v nedeljo popoldan (14.45) še eno dobro priložnost za uspeh - Heleno Javornik, ki je v zadnjih štirih nastopih dosegla tri državne rekorde.",
+            "Minimal: In še eno priložnost za zmago bomo imeli Slovenci v nedeljo popoldan (14.45) - Heleno Javornik, ki je v zadnjih štirih nastopih dosegla tri državne rekorde."
+        ]
+    },
+    {
+        "id": 3122,
+        "text": "[[Koža se]] mi [[ježi]], ko vidim, kako zlahka je osvajalska oblast razdirala pred tem skrbno čuvano avstralsko vesoljstvo.",
+        "source_sent_id": "_ _ GF2762099.2601.4",
+        "current_id": 100,
+        "raw_text": "Koža se mi ježi, ko vidim, kako zlahka je osvajalska oblast razdirala pred tem skrbno čuvano avstralsko vesoljstvo.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Kurja polt me obliva, ko vidim, kako zlahka je osvajalska oblast razdirala pred tem skrbno čuvano avstralsko vesoljstvo.",
+            "Minimal: Vznemirja me, ko vidim, kako zlahka je osvajalska oblast razdirala pred tem skrbno čuvano avstralsko vesoljstvo."
+        ]
+    },
+    {
+        "id": 3123,
+        "text": "Razvaja jih z okusno kuho, hišo [[kot iz škatlice]] in odličnimi piškoti.",
+        "source_sent_id": "_ _ GF0199653.13294.3",
+        "current_id": 101,
+        "raw_text": "Razvaja jih z okusno kuho, hišo kot iz škatlice in odličnimi piškoti.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: Razvaja jih z okusno kuho, hišo, v kateri bi lahko jedel s tal, in odličnimi piškoti.",
+            "Minimal: Razvaja jih z okusno kuho, zelo urejeno hišo in odličnimi piškoti."
+        ]
+    },
+    {
+        "id": 3124,
+        "text": "Zato sama nudi vsebinske rešitve in ne le [[kozmetične popravke]].",
+        "source_sent_id": "_ _ GF0898898.631.3",
+        "current_id": 102,
+        "raw_text": "Zato sama nudi vsebinske rešitve in ne le kozmetične popravke.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Zato sama nudi vsebinske rešitve in ne le mašenja lukenj.",
+            "Minimal: Zato sama nudi vsebinske rešitve in ne le zasilne izboljšave."
+        ]
+    },
+    {
+        "id": 3125,
+        "text": "Na AVK priznavajo, da so [[brezzobi tiger]], saj pravijo, da državni organi mnenja AVK niso dolžni upoštevati, za nadaljnje ukrepanje pa nimajo zakonske podlage.",
+        "source_sent_id": "_ _ GF0962525.1488.2",
+        "current_id": 103,
+        "raw_text": "Na AVK priznavajo, da so brezzobi tiger, saj pravijo, da državni organi mnenja AVK niso dolžni upoštevati, za nadaljnje ukrepanje pa nimajo zakonske podlage.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Na AVK priznavajo, da kljub svojemu ugledu v resnici ne morejo nič, saj pravijo, da državni organi mnenja AVK niso dolžni upoštevati, za nadaljnje ukrepanje pa nimajo zakonske podlage.",
+            "Minimal: Na AVK priznavajo, da so pravzaprav nemočni, saj pravijo, da državni organi mnenja AVK niso dolžni upoštevati, za nadaljnje ukrepanje pa nimajo zakonske podlage."
+        ]
+    },
+    {
+        "id": 3126,
+        "text": "Koncentracija ptic [[z vseh vetrov]] lahko pomeni prenašanje kužnih bolezni.",
+        "source_sent_id": "_ _ GF0199653.4799.2",
+        "current_id": 104,
+        "raw_text": "Koncentracija ptic z vseh vetrov lahko pomeni prenašanje kužnih bolezni.",
+        "MWE_type": "AdjID",
+        "Comments": [],
+        "label": [
+            "Creative: Koncentracija ptic, ki jih prinese z vseh koncev in krajev, lahko pomeni prenašanje kužnih bolezni.",
+            "Minimal: Koncentracija ptic od vsepovsod lahko pomeni prenašanje kužnih bolezni."
+        ]
+    },
+    {
+        "id": 3127,
+        "text": "Gostje jim bodo skušali [[prekrižati načrte]] brez poškodovanih Davida Razgorja in Žige Mlakarja.",
+        "source_sent_id": "_ _ GF0110147.1207.2",
+        "current_id": 105,
+        "raw_text": "Gostje jim bodo skušali prekrižati načrte brez poškodovanih Davida Razgorja in Žige Mlakarja.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Gostje jim bodo skušali pomešati štrene brez poškodovanih Davida Razgorja in Žige Mlakarja.",
+            "Minimal: Gostje jim bodo skušali preprečiti namere brez poškodovanih Davida Razgorja in Žige Mlakarja."
+        ]
+    },
+    {
+        "id": 3128,
+        "text": "[[Ne]] bo vam [[padla krona z glave]], če priznate napako.",
+        "source_sent_id": "_ _ GF9614081.6942.4",
+        "current_id": 106,
+        "raw_text": "Ne bo vam padla krona z glave, če priznate napako.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Vaše dobro ime ne bo na udaru, če priznate napako.",
+            "Minimal: Vaš ugled se ne bo zmanjšal, če priznate napako."
+        ]
+    },
+    {
+        "id": 3129,
+        "text": "Tiho zre skozi okno in [[kuha mulo]].",
+        "source_sent_id": "_ _ GF5767956.931.3",
+        "current_id": 107,
+        "raw_text": "Tiho zre skozi okno in kuha mulo.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Tiho zre skozi okno in se kuja.",
+            "Minimal:  Tiho zre skozi okno in jezno molči."
+        ]
+    },
+    {
+        "id": 3130,
+        "text": "Bil je [[brihtna buča]], veliko je vedel in veliko je znal.",
+        "source_sent_id": "_ _ GF3990305.128.2",
+        "current_id": 108,
+        "raw_text": "Bil je brihtna buča, veliko je vedel in veliko je znal.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Bil je bistra glavica, veliko je vedel in veliko je znal.",
+            "Minimal: Bil je bistroumen, veliko je vedel in veliko je znal."
+        ]
+    },
+    {
+        "id": 3131,
+        "text": "Če to drži, so kupcem stanovanj v Ulici Slavka Gruma [[prodali mačka v žaklju]].",
+        "source_sent_id": "_ _ GF4748138.16.8",
+        "current_id": 109,
+        "raw_text": "Če to drži, so kupcem stanovanj v Ulici Slavka Gruma prodali mačka v žaklju.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Če to drži, so kupce stanovanj v Ulici Slavka Gruma prevarali z lažnim oglaševanjem.",
+            "Minimal: Če to drži, so kupcem stanovanj v Ulici Slavka Gruma prodali slabo robo."
+        ]
+    },
+    {
+        "id": 3132,
+        "text": "Če bo bodoče kliente branil tako kot nakup falcona, bo še kakšen [[kurji tat]] obsojen na dvajset let zapora.",
+        "source_sent_id": "_ _ GF0495621.242.3",
+        "current_id": 110,
+        "raw_text": "Če bo bodoče kliente branil tako kot nakup falcona, bo še kakšen kurji tat obsojen na dvajset let zapora.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Če bo bodoče kliente branil tako kot nakup falcona, bo še kakšen drobni tat obsojen na dvajset let zapora.",
+            "Minimal: Če bo bodoče kliente branil tako kot nakup falcona, bo še kakšen nepomemben tat obsojen na dvajset let zapora."
+        ]
+    },
+    {
+        "id": 3133,
+        "text": "Zelenim iz okoljevarstvenega ministrstva [[gredo]] ob tem [[lasje pokonci]], saj premog še veliko bolj onesnažuje okolje.",
+        "source_sent_id": "_ _ GF1937648.205.3",
+        "current_id": 111,
+        "raw_text": "Zelenim iz okoljevarstvenega ministrstva gredo ob tem lasje pokonci, saj premog še veliko bolj onesnažuje okolje.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Zeleni iz okoljevarstvenega ministrstva se ob tem zgražajo, saj premog še veliko bolj onesnažuje okolje.",
+            "Minimal: Zeleni iz okoljevarstvenega ministrstva so ob tem ogorčeni, saj premog še veliko bolj onesnažuje okolje."
+        ]
+    },
+    {
+        "id": 3134,
+        "text": "Kdo [[brije norce iz]] Korošcev?",
+        "source_sent_id": "_ _ GF9555457.1028.8",
+        "current_id": 112,
+        "raw_text": "Kdo brije norce iz Korošcev?",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Kdo se dela norca iz Korošcev?",
+            "Minimal: Kdo zafrkava Korošce?"
+        ]
+    },
+    {
+        "id": 3135,
+        "text": "Tako [[si lomiš jezik]] že ob omenjanju krajev, v katere si namenjen.",
+        "source_sent_id": "_ _ GF6610667.897.3",
+        "current_id": 113,
+        "raw_text": "Tako si lomiš jezik že ob omenjanju krajev, v katere si namenjen.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Na ta način imaš težave že pri izgovorjavi krajev, v katere si namenjen.",
+            "Minimal: Tako težko izgovarjaš imena že ob omenjanju krajev, v katere si namenjen."
+        ]
+    },
+    {
+        "id": 3136,
+        "text": "Vzgojiti lepo, zdravo orhidejo, ki bo pogosto cvetela, ni [[mačji kašelj]].",
+        "source_sent_id": "_ _ GF7599791.1146.1",
+        "current_id": 114,
+        "raw_text": "Vzgojiti lepo, zdravo orhidejo, ki bo pogosto cvetela, ni mačji kašelj.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Vzgojiti lepo, zdravo orhidejo, ki bo pogosto cvetela, ni od muh.",
+            "Minimal: Vzgojiti lepo, zdravo orhidejo, ki bo pogosto cvetela, ni malenkost."
+        ]
+    },
+    {
+        "id": 3137,
+        "text": "Ljubljana – Bo novinec na nemški trenerski sceni Bojan Prašnikar zasenčil [[starega lisjaka]] Huuba Stevensa?",
+        "source_sent_id": "_ _ GF0539938.28846.1",
+        "current_id": 115,
+        "raw_text": "Ljubljana – Bo novinec na nemški trenerski sceni Bojan Prašnikar zasenčil starega lisjaka Huuba Stevensa?",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: [Ljubljana – Bo novinec na nemški trenerski sceni Bojan Prašnikar zasenčil starega mačka Huuba Stevensa?",
+            "Minimal: Ljubljana – Bo novinec na nemški trenerski sceni Bojan Prašnikar zasenčil prebrisanca Huuba Stevensa?"
+        ]
+    },
+    {
+        "id": 3138,
+        "text": "V moški kategoriji je drugo mesto pripadlo jadralcu, [[morskemu volku]] iz Izole Vasiliju Žbogarju, ki je poleti v Braziliji osvojil že svojo tretjo olimpijsko kolajno.",
+        "source_sent_id": "_ _ GF0074483.2321.1",
+        "current_id": 116,
+        "raw_text": "V moški kategoriji je drugo mesto pripadlo jadralcu, morskemu volku iz Izole Vasiliju Žbogarju, ki je poleti v Braziliji osvojil že svojo tretjo olimpijsko kolajno.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: V moški kategoriji je drugo mesto pripadlo jadralcu, staremu morskemu mačku iz Izole Vasiliju Žbogarju, ki je poleti v Braziliji osvojil že svojo tretjo olimpijsko kolajno.",
+            "Minimal: V moški kategoriji je drugo mesto pripadlo jadralcu, izkušenemu pomorščaku iz Izole Vasiliju Žbogarju, ki je poleti v Braziliji osvojil že svojo tretjo olimpijsko kolajno."
+        ]
+    },
+    {
+        "id": 3139,
+        "text": "Sedaj se bo v ta obmorski biser valila [[jara kača]] vozil in najbrž bo pol urice skoraj zadostovalo za krog po mestu, ki je doslej stal sto tolarjev.",
+        "source_sent_id": "_ _ GF0021844.1367.2",
+        "current_id": 117,
+        "raw_text": "Sedaj se bo v ta obmorski biser valila jara kača vozil in najbrž bo pol urice skoraj zadostovalo za krog po mestu, ki je doslej stal sto tolarjev.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Sedaj se bo v ta obmorski biser brez konca in kraja valila nepregledna kolona vozil in najbrž bo pol urice skoraj zadostovalo za krog po mestu, ki je doslej stal sto tolarjev.",
+            "Minimal: Sedaj se bo v ta obmorski biser valila dolga kolona vozil in najbrž bo pol urice skoraj zadostovalo za krog po mestu, ki je doslej stal sto tolarjev."
+        ]
+    },
+    {
+        "id": 3140,
+        "text": "Na treningih in na dirki za VN Italije so bili rdeči šele [[druga violina]].",
+        "source_sent_id": "_ _ GF1647716.8399.2",
+        "current_id": 118,
+        "raw_text": "Na treningih in na dirki za VN Italije so bili rdeči šele druga violina.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Na treningih in na dirki za VN Italije so imeli rdeči šele drugorazredno vlogo.",
+            "Minimal: Na treningih in na dirki za VN Italije so bili rdeči šele drugi."
+        ]
+    },
+    {
+        "id": 3141,
+        "text": "Ali pa če ni župana na vsako [[pasjo procesijo]], ga že razglasijo za sovražnika asociacije, ki je pripravila fešto.",
+        "source_sent_id": "_ _ GF0467248.2681.3",
+        "current_id": 119,
+        "raw_text": "Ali pa če ni župana na vsako pasjo procesijo, ga že razglasijo za sovražnika asociacije, ki je pripravila fešto.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Ali pa če ni župana na vsak nedogodek, ga že razglasijo za sovražnika asociacije, ki je pripravila fešto.",
+            "Minimal: Ali pa če ni župana na vsako nepomembno javno prireditev, ga že razglasijo za sovražnika asociacije, ki je pripravila fešto."
+        ]
+    },
+    {
+        "id": 3142,
+        "text": "Grabus je pot od takrat do danes opisal kot [[križev pot]], ki ga muslimani v Sloveniji niso pričakovali.",
+        "source_sent_id": "_ _ GF0181331.428.7",
+        "current_id": 120,
+        "raw_text": "Grabus je pot od takrat do danes opisal kot križev pot, ki ga muslimani v Sloveniji niso pričakovali.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Grabus je pot od takrat do danes opisal kot trnovo pot, ki je muslimani v Sloveniji niso pričakovali.",
+            "Minimal: Grabus je pot od takrat do danes opisal kot zahtevno obdobje, ki ga muslimani v Sloveniji niso pričakovali."
+        ]
+    },
+    {
+        "id": 3143,
+        "text": "Očitno mlademu zvezdniku [[glavo mešajo]] predvsem Angležinje.",
+        "source_sent_id": "_ _ GF1382383.495.3",
+        "current_id": 121,
+        "raw_text": "Očitno mlademu zvezdniku glavo mešajo predvsem Angležinje.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Očitno se mladi zvezdnik lepi predvsem na Angležinje.",
+            "Minimal: Očitno mladega zvezdnika norijo predvsem Angležinje."
+        ]
+    },
+    {
+        "id": 3144,
+        "text": "No, primer sprevrženosti pa so tudi [[krokodilje solze]] ob izbiranju urednika Maga.",
+        "source_sent_id": "_ _ GF6225923.12516.1",
+        "current_id": 122,
+        "raw_text": "No, primer sprevrženosti pa so tudi krokodilje solze ob izbiranju urednika Maga.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: No, primer sprevrženosti pa je tudi zaigrana užaloščenost ob izbiranju urednika Maga.",
+            "Minimal: No, primer sprevrženosti pa je tudi lažna žalost ob izbiranju urednika Maga."
+        ]
+    },
+    {
+        "id": 3145,
+        "text": "Oba so naju [[potegnili za nos]].",
+        "source_sent_id": "_ _ GF0386916.4498.6",
+        "current_id": 123,
+        "raw_text": "Oba so naju potegnili za nos.",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Oba so naju speljali na led.",
+            "Minimal: Oba so naju ukanili."
+        ]
+    },
+    {
+        "id": 3147,
+        "text": "Sporen zakon o financiranju občin [[ima]] že [[dolgo brado]]",
+        "source_sent_id": "_ _ GF0028884.512.1",
+        "current_id": 125,
+        "raw_text": "Sporen zakon o financiranju občin ima že dolgo brado",
+        "MWE_type": "VID",
+        "Comments": [],
+        "label": [
+            "Creative: Sporen zakon o financiranju občin ima že tradicijo.",
+            "Minimal: Sporen zakon o financiranju občin je že star."
+        ]
+    },
+    {
+        "id": 3148,
+        "text": "[[Jabolko spora]] je vračilo vlaganj v telekomunikacijsko omrežje, kar izhaja še iz mandata prejšnjega župana Mojmirja Pustoslemška.",
+        "source_sent_id": "_ _ GF0005126.1433.2",
+        "current_id": 126,
+        "raw_text": "Jabolko spora je vračilo vlaganj v telekomunikacijsko omrežje, kar izhaja še iz mandata prejšnjega župana Mojmirja Pustoslemška.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Sporna zadeva je vračilo vlaganj v telekomunikacijsko omrežje, kar izhaja še iz mandata prejšnjega župana Mojmirja Pustoslemška.",
+            "Minimal: Vzrok nesoglasja je vračilo vlaganj v telekomunikacijsko omrežje, kar izhaja še iz mandata prejšnjega župana Mojmirja Pustoslemška."
+        ]
+    },
+    {
+        "id": 3149,
+        "text": "Zelo zoprno je, če iz ne prav pametnega programa nekdo samo višino posojil proglasi za [[sveto kravo]], ki je vredna vsega spoštovanja.",
+        "source_sent_id": "_ _ GF0259861.10.9",
+        "current_id": 127,
+        "raw_text": "Zelo zoprno je, če iz ne prav pametnega programa nekdo samo višino posojil proglasi za sveto kravo, ki je vredna vsega spoštovanja.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Zelo zoprno je, če iz ne prav pametnega programa nekdo samo višino posojil proglasi za nekaj nedotakljivega in vrednega vsega spoštovanja.",
+            "Minimal: Zelo zoprno je, če iz ne prav pametnega programa nekdo samo višino posojil proglasi za nedotakljivo stvar, ki je vredna vsega spoštovanja."
+        ]
+    },
+    {
+        "id": 3150,
+        "text": "Februarja je slovensko nogometno reprezentanco v Genku pričakalo [[pasje vreme]].",
+        "source_sent_id": "_ _ GF5773000.117265.1",
+        "current_id": 128,
+        "raw_text": "Februarja je slovensko nogometno reprezentanco v Genku pričakalo pasje vreme.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Februarja je slovensko nogometno reprezentanco v Genku pozdravilo grdo vreme.",
+            "Minimal: Februarja je slovensko nogometno reprezentanco v Genku pričakalo slabo vreme."
+        ]
+    },
+    {
+        "id": 3151,
+        "text": "Žal je namreč tako, da so glasbene zvrsti preveč ločene in tako je za klasičnega glasbenika jazz ponavadi [[španska vas]].",
+        "source_sent_id": "_ _ GF0171827.16.7",
+        "current_id": 129,
+        "raw_text": "Žal je namreč tako, da so glasbene zvrsti preveč ločene in tako je za klasičnega glasbenika jazz ponavadi španska vas.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Žal je namreč tako, da so glasbene zvrsti preveč ločene in tako je za klasičnega glasbenika jazz ponavadi velika uganka.",
+            "Minimal: Žal je namreč tako, da so glasbene zvrsti preveč ločene in tako je za klasičnega glasbenika jazz ponavadi popolna neznanka."
+        ]
+    },
+    {
+        "id": 3152,
+        "text": "Prevozil sem že ogromno kilometrov, nisem [[nedeljski voznik]], nikoli nisem imel nesreče ali prekrškov.",
+        "source_sent_id": "_ _ GF3298766.168.9",
+        "current_id": 130,
+        "raw_text": "Prevozil sem že ogromno kilometrov, nisem nedeljski voznik, nikoli nisem imel nesreče ali prekrškov.",
+        "MWE_type": "NID",
+        "Comments": [],
+        "label": [
+            "Creative: Prevozil sem že ogromno kilometrov, na cesti nisem samo kdaj pa kdaj, nikoli nisem imel nesreče ali prekrškov.",
+            "Minimal: Prevozil sem že ogromno kilometrov, nisem neizkušen voznik, nikoli nisem imel nesreče ali prekrškov."
+        ]
+    }
+]

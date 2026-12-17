@@ -1,0 +1,32 @@
+[
+    {
+        "id":1427,
+        "text":" They believed that genuine democracy [[was]] now [[on]] its [[way]] .",
+        "source_sent_id":". . 1000",
+        "current_id":"5",
+        "raw_text":"They believed that genuine democracy was now on its way.",
+        "label":["Creative: A genuine democracy is believed to be en route.",
+                 "Minimal: They believed that genuine democracy is starting."],
+        "Comments":[]
+    },
+    {
+        "id":1430,
+        "text":" In the meantime [[make sure]] she had plenty of water available to her .",
+        "source_sent_id":". . answers-20111108105029AARU1Lf_ans-0021",
+        "current_id":"8",
+        "raw_text":"In the meantime make sure she had plenty of water available to her.",
+        "label":["Creative: You should verify that she had plenty of water available to her in the meantime.",
+                 "Minimal: In the meantime check she had plenty of water available to her."],
+        "Comments":[]
+    },
+    {
+        "id":1440,
+        "text":" They hit the branches , they thresh the leaves with their sticks , and the fruit [[rains down]] .",
+        "source_sent_id":". . 3081",
+        "current_id":"18",
+        "raw_text":"They hit the branches, they thresh the leaves with their sticks, and the fruit rains down.",
+        "label":["Creative: They hit the branches, they thresh the leaves with their sticks, and the fruit moved from the branch toward the ground.",
+                 "Minimal: They hit the branches, they thresh the leaves with their sticks, and the fruit fell."],
+        "Comments":["To ignore"]
+    }
+]

@@ -1,0 +1,1809 @@
+[
+    {
+        "id": 2873,
+        "text": " În cea [[din urmă]] opintire Și- a nfipt în coama mana -i grea .",
+        "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9817",
+        "current_id": "1",
+        "raw_text": "În cea din urmă opintire Și-a nfipt în coama mana-i grea.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Cu ultima suflare, și-a-nfipt în coamă mâna-i grea.",
+            "Minimal: În ultima opintire, și-a-nfipt în coamă mâna-i grea."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2874,
+        "text": " Și , în acel moment [[de vârf]] , un declic - un verdict de colaborare cu fosta securitate a îndepărtat -o de viața politică , intrând într- un anonimat pe care chiar distinsa doamnă l- a cultivat .",
+        "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-4927",
+        "current_id": "2",
+        "raw_text": "Și, în acel moment de vârf, un declic - un verdict de colaborare cu fosta securitate a îndepărtat-o de viața politică, intrând într-un anonimat pe care chiar distinsa doamnă l-a cultivat.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Și, în acel moment în care toate crizele s-au întâlnit, un declic - un verdict de colaborare cu fosta securitate a îndepărtat-o de viața politică, intrând într-un anonimat pe care chiar distinsa doamnă l-a cultivat.",
+            "Minimal: Și, în acel moment culminant, un declic - un verdict de colaborare cu fosta securitate a îndepărtat-o de viața politică, intrând într-un anonimat pe care chiar distinsa doamnă l-a cultivat."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2875,
+        "text": " Vă prezentăm [[comunicatul de presă]] :",
+        "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2728",
+        "current_id": "3",
+        "raw_text": "Vă prezentăm comunicatul de presă:",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Vă prezentăm informația oficială, difuzată prin presă:",
+            "Minimal: Vă prezentăm anunțul:"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2877,
+        "text": " Managementul și analiza datelor ( Data&Analytics ) reprezintă o capacitate [[de bază]] pentru Industria 4.0 .",
+        "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2928",
+        "current_id": "5",
+        "raw_text": "Managementul și analiza datelor (Data&Analytics) reprezintă o capacitate de bază pentru Industria 4.0.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Managementul și analiza datelor (Data&Analytics) reprezintă o capacitate care este esențială pentru Industria 4.0.",
+            "Minimal: Managementul și analiza datelor (Data&Analytics) reprezintă o capacitate fundamentală pentru Industria 4.0."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2878,
+        "text": " După Armistițiu , când Constituția din 1923 este [[repusă în drepturi]] , PNL revine pe scena politică .",
+        "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6013",
+        "current_id": "6",
+        "raw_text": "După Armistițiu, când Constituția din 1923 este repusă în drepturi, PNL revine pe scena politică.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: După Armistițiu, când Constituția din 1923 este iar în vigoare, PNL revine pe scena politică.",
+            "Minimal: După Armistițiu, când Constituția din 1923 este iar adoptată, PNL revine pe scena politică."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2879,
+        "text": " România , din acest [[punct de vedere]] nu putea să nu resimtă această încetinere înregistrată de cele mai importate economii europene .",
+        "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10995",
+        "current_id": "7",
+        "raw_text": "România, din acest punct de vedere nu putea să nu resimtă această încetinere înregistrată de cele mai importate economii europene.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: România, din această perspectivă nu putea să nu resimtă această încetinere înregistrată de cele mai importate economii europene.",
+            "Creative: Pornind de la aceste aspecte, era imposibil ca România să nu resimtă această încetinere înregistrată de cele mai importate economii europene."
+        ],
+        "Comments": [
+            "The original example contains two mistakes: is „încetinire”, not ”încetinere”; and „importante”, not ”importate”"
+        ]
+    },
+    {
+        "id": 2880,
+        "text": " Aproape toate țările europene sunt alarmate de torentul de nou-sosiți pe continent , care ar putea deteriora statutul social și [[nivelul]] lor [[de trai]] .",
+        "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6459",
+        "current_id": "8",
+        "raw_text": "Aproape toate țările europene sunt alarmate de torentul de nou-sosiți pe continent, care ar putea deteriora statutul social și nivelul lor de trai.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Aproape toate țările europene sunt alarmate de torentul de nou-sosiți pe continent, care ar putea deteriora statutul social și condițiile în care își desfășoară existența.",
+            "Minimal: Aproape toate țările europene sunt alarmate de torentul de nou-sosiți pe continent, care ar putea deteriora statutul social și condițiile lor de viață."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2881,
+        "text": " A publicat două cărți : una - o povestire tip [[bandă desenată]] , publicată de Editura Pantheon , în 2001 ; cealaltă - o antologie de bloguri ( \" Ultimate Blogs \" ) , publicată de Vintage , în 2008 .",
+        "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-425",
+        "current_id": "9",
+        "raw_text": "A publicat două cărți: una - o povestire tip bandă desenată, publicată de Editura Pantheon, în 2001; cealaltă - o antologie de bloguri (\"Ultimate Blogs\"), publicată de Vintage, în 2008.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: A publicat două cărți: una - o povestire tip desene animate, publicată de Editura Pantheon, în 2001; cealaltă - o antologie de bloguri (\"Ultimate Blogs\"), publicată de Vintage, în 2008.",
+            "Minimal: A publicat două cărți: una - o povestire sub forma unei serii de imagini, publicată de Editura Pantheon, în 2001; cealaltă - o antologie de bloguri (\"Ultimate Blogs\"), publicată de Vintage, în 2008."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2882,
+        "text": " Ștefan Vlaston a precizat că se [[au în vedere]] consultări inclusiv cu președintele Traian Băsescu înaintea Colegiului Director din data de 19 august .",
+        "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-4051",
+        "current_id": "10",
+        "raw_text": "Ștefan Vlaston a precizat că se au în vedere consultări inclusiv cu președintele Traian Băsescu înaintea Colegiului Director din data de 19 august.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Ștefan Vlaston a precizat că sunt luate în considerare consultări inclusiv cu președintele Traian Băsescu înaintea Colegiului Director din data de 19 august.",
+            "Minimal: Ștefan Vlaston a precizat că se urmăresc consultări inclusiv cu președintele Traian Băsescu înaintea Colegiului Director din data de 19 august."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2883,
+        "text": " Celebrarea pe 9 mai a Zilei Europei arată că în conștiința europeană generală , coeziunea se adâncește , Uniunea Europeană [[de azi]] fiind un spațiu tot mai coerent și mai solidar , format din națiuni distincte , dar unite prin multe interese și idealuri comune .",
+        "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3584",
+        "current_id": "11",
+        "raw_text": "Celebrarea pe 9 mai a Zilei Europei arată că în conștiința europeană generală, coeziunea se adâncește, Uniunea Europeană de azi fiind un spațiu tot mai coerent și mai solidar, format din națiuni distincte, dar unite prin multe interese și idealuri comune.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Celebrarea pe 9 mai a Zilei Europei arată că în conștiința europeană generală, coeziunea se adâncește, Uniunea Europeană din zilele noastre fiind un spațiu tot mai coerent și mai solidar, format din națiuni distincte, dar unite prin multe interese și idealuri comune.",
+            "Minimal: Celebrarea pe 9 mai a Zilei Europei arată că în conștiința europeană generală, coeziunea se adâncește, Uniunea Europeană contemporană fiind un spațiu tot mai coerent și mai solidar, format din națiuni distincte, dar unite prin multe interese și idealuri comune."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2885,
+        "text": " Între personalitățile [[de seamă]] de dicolo de ocean , cca .",
+        "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3488",
+        "current_id": "13",
+        "raw_text": "Între personalitățile de seamă de dicolo de ocean, cca.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Între cele mai importante personalități de dicolo de ocean, cca.",
+            "Minimal: Între personalitățile marcante de dicolo de ocean, cca."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2886,
+        "text": " În acest moment , sunt [[în măsură]] să vă prezint o scurtă informare pe care v- o datorez .",
+        "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2793",
+        "current_id": "14",
+        "raw_text": "În acest moment, sunt în măsură să vă prezint o scurtă informare pe care v-o datorez.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: În acest moment, sunt în stare să vă prezint o scurtă informare pe care v-o datorez.",
+            "Minimal: În acest moment, sunt apt să vă prezint o scurtă informare pe care v-o datorez."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2887,
+        "text": " Nu pot admite ca minți modeste , compensate de slugărnicie , să ia fața rațiunii și [[bunului simț]] .",
+        "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4188",
+        "current_id": "15",
+        "raw_text": "Nu pot admite ca minți modeste, compensate de slugărnicie, să ia fața rațiunii și bunului simț.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Nu pot admite ca minți modeste, compensate de slugărnicie, să ia fața rațiunii și celor șapte ani de acasă.",
+            "Minimal: Nu pot admite ca minți modeste, compensate de slugărnicie, să ia fața rațiunii și decenței."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2888,
+        "text": " Acum doar el crede că o să fie [[prim-ministru]] .",
+        "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4358",
+        "current_id": "16",
+        "raw_text": "Acum doar el crede că o să fie prim-ministru.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Acum doar el crede că o să fie șeful guvernului.",
+            "Minimal: Acum doar el crede că o să fie premier."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2889,
+        "text": " A exprimat atunci „ devotamentul [[fără margini]] către noua mea patrie și acel neînvins respect către lege , pe care l- am cules în exemplul alor mei .",
+        "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2737",
+        "current_id": "17",
+        "raw_text": "A exprimat atunci „devotamentul fără margini către noua mea patrie și acel neînvins respect către lege, pe care l-am cules în exemplul alor mei.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: A exprimat atunci „devotamentul care nu cunoaște limite către noua mea patrie și acel neînvins respect către lege, pe care l-am cules în exemplul alor mei.",
+            "Minimal: A exprimat atunci „devotamentul nemărginit către noua mea patrie și acel neînvins respect către lege, pe care l-am cules în exemplul alor mei."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2890,
+        "text": " După data de 11 august vor fi precipitatii , [[descărcări electrice]] si intensificări ale vântului .",
+        "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8606",
+        "current_id": "18",
+        "raw_text": "După data de 11 august vor fi precipitatii, descărcări electrice si intensificări ale vântului.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: După data de 11 august vor fi precipitatii, fenomene atmosferice electrice si intensificări ale vântului.",
+            "Minimal: După data de 11 august vor fi precipitatii, tunete si intensificări ale vântului."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2891,
+        "text": " Cu daruri scumpe încărcate , Pe urmă lui , pășind greoi , Vin pe poteci , în stânci tăiate , Cămilele în lung convoi ; Cum [[pasul]] liniștit și- l [[țin]] , Le sună clopoțeii lin .",
+        "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9790",
+        "current_id": "19",
+        "raw_text": "Cu daruri scumpe încărcate, Pe urmă lui, pășind greoi , Vin pe poteci, în stânci tăiate, Cămilele în lung convoi ; Cum pasul liniștit și-l țin, Le sună clopoțeii lin.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Cu daruri scumpe încărcate, Pe urmă lui, pășind greoi , Vin pe poteci, în stânci tăiate, Cămilele în lung convoi ; Cum liniștit își urmează mersul, Le sună clopoțeii lin.",
+            "Minimal: Cu daruri scumpe încărcate, Pe urmă lui, pășind greoi , Vin pe poteci, în stânci tăiate, Cămilele în lung convoi ; Cum mersul liniștit le este, Le sună clopoțeii lin."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2892,
+        "text": " Vor [[avea loc]] negocieri crâncene , vreme de 2 ani , între hâtrul și rutinatul Albion și Uniunea Europeană , încă crudă și nesedimentată .",
+        "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6137",
+        "current_id": "20",
+        "raw_text": "Vor avea loc negocieri crâncene, vreme de 2 ani, între hâtrul și rutinatul Albion și Uniunea Europeană, încă crudă și nesedimentată.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Negocieri crâncene vor fi făcute, vreme de 2 ani, între hâtrul și rutinatul Albion și Uniunea Europeană, încă crudă și nesedimentată.",
+            "Minimal: Se vor petrece negocieri crâncene, vreme de 2 ani, între hâtrul și rutinatul Albion și Uniunea Europeană, încă crudă și nesedimentată."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2893,
+        "text": " Premierul Victor Ponta a refuzat să comenteze conflictul dintre [[purtătorul de cuvânt]] al Guvernului și o parte a presei .",
+        "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8741",
+        "current_id": "21",
+        "raw_text": "Premierul Victor Ponta a refuzat să comenteze conflictul dintre purtătorul de cuvânt al Guvernului și o parte a presei.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Premierul Victor Ponta a refuzat să comenteze conflictul dintre cel care prezintă opiniei publice deciziile Guvernului și o parte a presei.",
+            "Minimal: Premierul Victor Ponta a refuzat să comenteze conflictul dintre delegatul pe comunicare al Guvernului și o parte a presei."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2894,
+        "text": " 'Interesul nostru legitim este ca la frontiera [[de est]] a Românei să avem un spațiu de stabilitate nefederalizat .",
+        "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-893",
+        "current_id": "22",
+        "raw_text": "'Interesul nostru legitim este ca la frontiera de est a Românei să avem un spațiu de stabilitate nefederalizat.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: 'Interesul nostru legitim este ca la frontiera de la răsărit a Românei să avem un spațiu de stabilitate nefederalizat.",
+            "Minimal: 'Interesul nostru legitim este ca la frontiera estică a Românei să avem un spațiu de stabilitate nefederalizat."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2895,
+        "text": " Sadoveanu este pandantul în proză al celuilalt limpezitor al [[conștiinței de sine]] a românilor , în poezie , un alt Mihai , Eminescu .",
+        "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3368",
+        "current_id": "23",
+        "raw_text": "Sadoveanu este pandantul în proză al celuilalt limpezitor al conștiinței de sine a românilor, în poezie, un alt Mihai, Eminescu.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Sadoveanu este pandantul în proză al celuilalt limpezitor al capacității românilor de autocunoaștere, în poezie, un alt Mihai, Eminescu.",
+            "Minimal: Sadoveanu este pandantul în proză al celuilalt limpezitor al autocunoașterii românilor, în poezie, un alt Mihai, Eminescu."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2896,
+        "text": " Suntem independenți , suntem națiune [[de sine stătătoare]] ” .",
+        "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3618",
+        "current_id": "24",
+        "raw_text": "Suntem independenți, suntem națiune de sine stătătoare”.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Suntem independenți, suntem națiune pe cont propriu”.",
+            "Minimal: Suntem independenți, suntem națiune autonomă”."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2897,
+        "text": " Mai grav , ea afectează și gradul de popularitate al UE în [[opinia publică]] internă , mult mai scăzut azi decât acum 10 ani .",
+        "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6124",
+        "current_id": "25",
+        "raw_text": "Mai grav, ea afectează și gradul de popularitate al UE în opinia publică internă, mult mai scăzut azi decât acum 10 ani.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Mai grav, ea afectează și gradul de popularitate al UE printre cetățenii din interiorul țării, mult mai scăzut azi decât acum 10 ani.",
+            "Minimal: Mai grav, ea afectează și gradul de popularitate al UE în publicul intern, mult mai scăzut azi decât acum 10 ani."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2898,
+        "text": " Aceștia ar fi inițiat vânzarea la bursa de mărfuri a celor 2.450 de vagoane la preț de [[fier vechi]] , prin subevaluarea lor și obținerea unui preț mai mic decât valoarea reală .",
+        "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2778",
+        "current_id": "26",
+        "raw_text": "Aceștia ar fi inițiat vânzarea la bursa de mărfuri a celor 2.450 de vagoane la preț de fier vechi, prin subevaluarea lor și obținerea unui preț mai mic decât valoarea reală.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Aceștia ar fi inițiat vânzarea la bursa de mărfuri a celor 2.450 de vagoane la preț de obiecte de fier reciclabile, prin subevaluarea lor și obținerea unui preț mai mic decât valoarea reală.",
+            "Minimal: Aceștia ar fi inițiat vânzarea la bursa de mărfuri a celor 2.450 de vagoane la preț de fier reciclabil, prin subevaluarea lor și obținerea unui preț mai mic decât valoarea reală."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2899,
+        "text": " Sesiunea IULIE 2016 Înscrieri 13 - 20 Iulie Examene 21 - 26 Iulie [[Data limită]] de afișare a rezultatelor 29 Iulie .",
+        "source_sent_id": ". RO-testnou.21.folia.xml DCN-corola-3293",
+        "current_id": "27",
+        "raw_text": "Sesiunea IULIE 2016 Înscrieri 13 - 20 Iulie Examene 21 - 26 Iulie Data limită de afișare a rezultatelor 29 Iulie.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Sesiunea IULIE 2016 Înscrieri 13 - 20 Iulie Examene 21 - 26 Iulie Data până la care pot fi afișate rezultatele 29 Iulie.",
+            "Minimal: Sesiunea IULIE 2016 Înscrieri 13 - 20 Iulie Examene 21 - 26 Iulie Termenul de afișare a rezultatelor 29 Iulie."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2900,
+        "text": " Mirel Palada continuă prin a sublinia echipa nouă fabuloasă a lui Klaus Iohannis : \" toți oameni noi , din viitor , politicieni proaspeți , [[numai buni]] de schimbat fața României \" .",
+        "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4683",
+        "current_id": "28",
+        "raw_text": "Mirel Palada continuă prin a sublinia echipa nouă fabuloasă a lui Klaus Iohannis: \"toți oameni noi, din viitor, politicieni proaspeți, numai buni de schimbat fața României\".",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Mirel Palada continuă prin a sublinia echipa nouă fabuloasă a lui Klaus Iohannis: \"toți oameni noi, din viitor, politicieni proaspeți, gata să schimbe fața României\".",
+            "Minimal: Mirel Palada continuă prin a sublinia echipa nouă fabuloasă a lui Klaus Iohannis: \"toți oameni noi, din viitor, politicieni proaspeți, potriviți pentru schimbat fața României\"."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2901,
+        "text": " Cred că este evident pentru toată lumea că [[astfel de]] inițaitive sunt total contrare principiului 'supremației legii' și 'separației puterilor în stat' .",
+        "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2387",
+        "current_id": "29",
+        "raw_text": "Cred că este evident pentru toată lumea că astfel de inițaitive sunt total contrare principiului 'supremației legii' și 'separației puterilor în stat'.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Cred că este evident pentru toată lumea că acest tip de inițaitive sunt total contrare principiului 'supremației legii' și 'separației puterilor în stat'.",
+            "Minimal: Cred că este evident pentru toată lumea că asemenea inițaitive sunt total contrare principiului 'supremației legii' și 'separației puterilor în stat'."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2903,
+        "text": " Probabil că o să fie domnul Băsescu [[prim-ministru]] \" , a comentat actualul șef al Guvernului .",
+        "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4359",
+        "current_id": "31",
+        "raw_text": "Probabil că o să fie domnul Băsescu prim-ministru\", a comentat actualul șef al Guvernului.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Probabil că o să fie domnul Băsescu șeful executivului\", a comentat actualul șef al Guvernului.",
+            "Minimal: Probabil că o să fie domnul Băsescu premier\", a comentat actualul șef al Guvernului."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2904,
+        "text": " La ora 15,30 , sicriul va fi dus în Noua Catedrală și va [[avea loc]] ceremonia religioasă a îngropării , care va avea caracter strict privat .",
+        "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1622",
+        "current_id": "32",
+        "raw_text": "La ora 15,30, sicriul va fi dus în Noua Catedrală și va avea loc ceremonia religioasă a îngropării, care va avea caracter strict privat.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: La ora 15,30, sicriul va fi dus în Noua Catedrală și va fi oficiată ceremonia religioasă a îngropării, care va avea caracter strict privat.",
+            "Minimal: La ora 15,30, sicriul va fi dus în Noua Catedrală și se va ține ceremonia religioasă a îngropării, care va avea caracter strict privat."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2906,
+        "text": " Publicația local „ Berliner Morgenpost \" a relatat că Senatul Berlinului ( adică parlamentul regional al acestui land federal ) a refuzat să -i acorde Hertei Müller , titlul de „ cetățean [[de onoare]] \" .",
+        "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8403",
+        "current_id": "34",
+        "raw_text": "Publicația local „Berliner Morgenpost\" a relatat că Senatul Berlinului (adică parlamentul regional al acestui land federal) a refuzat să-i acorde Hertei Müller, titlul de „cetățean de onoare\".",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Publicația local „Berliner Morgenpost\" a relatat că Senatul Berlinului (adică parlamentul regional al acestui land federal) a refuzat să-i acorde Hertei Müller, titlul de „cetățean de cinste\".",
+            "Minimal: Publicația local „Berliner Morgenpost\" a relatat că Senatul Berlinului (adică parlamentul regional al acestui land federal) a refuzat să-i acorde Hertei Müller, titlul de „cetățean onorific\"."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2907,
+        "text": " Totodată , a fost una dintre entitățile care au susținut derularea Proiectului strategic „ Perfecționarea cadrelor didactice din învățământul preuniversitar , care predau limba română [[minorităților naționale]] ” ( POSDRU/87/1.3/S/63909 ) , 2011-2012 , în mediul etnic ucrainean din Maramureș , sprijinind cadrele didactice de etnie ucraineană în activitatea lor educațională .",
+        "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3084",
+        "current_id": "35",
+        "raw_text": "Totodată, a fost una dintre entitățile care au susținut derularea Proiectului strategic „Perfecționarea cadrelor didactice din învățământul preuniversitar, care predau limba română minorităților naționale” (POSDRU/87/1.3/S/63909), 2011-2012, în mediul etnic ucrainean din Maramureș, sprijinind cadrele didactice de etnie ucraineană în activitatea lor educațională.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Totodată, a fost una dintre entitățile care au susținut derularea Proiectului strategic „Perfecționarea cadrelor didactice din învățământul preuniversitar, care predau limba română comunităților minoritare din țară” (POSDRU/87/1.3/S/63909), 2011-2012, în mediul etnic ucrainean din Maramureș, sprijinind cadrele didactice de etnie ucraineană în activitatea lor educațională.",
+            "Minimal: Totodată, a fost una dintre entitățile care au susținut derularea Proiectului strategic „Perfecționarea cadrelor didactice din învățământul preuniversitar, care predau limba română minorităților din țară” (POSDRU/87/1.3/S/63909), 2011-2012, în mediul etnic ucrainean din Maramureș, sprijinind cadrele didactice de etnie ucraineană în activitatea lor educațională."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2909,
+        "text": " Vor [[avea loc]] negocieri crâncene , vreme de 2 ani , între hâtrul și rutinatul Albion și Uniunea Europeană , încă crudă și nesedimentată .",
+        "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6137",
+        "current_id": "37",
+        "raw_text": "Vor avea loc negocieri crâncene, vreme de 2 ani, între hâtrul și rutinatul Albion și Uniunea Europeană, încă crudă și nesedimentată.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Hâtrul și rutinatul Albion și Uniunea Europeană, încă crudă și nesedimentată, vor negocia crâncen, vreme de 2 ani.",
+            "Minimal: Se vor face negocieri crâncene, vreme de 2 ani, între hâtrul și rutinatul Albion și Uniunea Europeană, încă crudă și nesedimentată."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2910,
+        "text": " La 7 iunie , la finele Congresului PMP , Elena Udrea a anunțat că prezidențiabilul partidului înființat de Traian Băsescu este Cristian Diaconescu , fost [[ministru de Externe]] și consilier prezidențial .",
+        "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4333",
+        "current_id": "38",
+        "raw_text": "La 7 iunie, la finele Congresului PMP, Elena Udrea a anunțat că prezidențiabilul partidului înființat de Traian Băsescu este Cristian Diaconescu, fost ministru de Externe și consilier prezidențial.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: La 7 iunie, la finele Congresului PMP, Elena Udrea a anunțat că prezidențiabilul partidului înființat de Traian Băsescu este Cristian Diaconescu, fost titular al portofoliului externelor și consilier prezidențial.",
+            "Minimal: La 7 iunie, la finele Congresului PMP, Elena Udrea a anunțat că prezidențiabilul partidului înființat de Traian Băsescu este Cristian Diaconescu, fost ministru și consilier prezidențial."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2911,
+        "text": " Este un teatru de repertoriu ( 110 de spectacole diferite ) și are o numeroasă trupă de actori permanenți , conduce o școală [[de excelență]] în artele dramatice și producțiile lui sunt des reprezentate pe scene internaționale .",
+        "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-522",
+        "current_id": "39",
+        "raw_text": "Este un teatru de repertoriu (110 de spectacole diferite) și are o numeroasă trupă de actori permanenți, conduce o școală de excelență în artele dramatice și producțiile lui sunt des reprezentate pe scene internaționale.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Este un teatru de repertoriu (110 de spectacole diferite) și are o numeroasă trupă de actori permanenți, conduce o școală foarte recunoscută în artele dramatice și producțiile lui sunt des reprezentate pe scene internaționale.",
+            "Minimal: Este un teatru de repertoriu (110 de spectacole diferite) și are o numeroasă trupă de actori permanenți, conduce o școală excelentă în artele dramatice și producțiile lui sunt des reprezentate pe scene internaționale."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2912,
+        "text": " „ Rusia utilizează toate mijloacele pentru a influența [[opinia publică]] .",
+        "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6206",
+        "current_id": "40",
+        "raw_text": "„Rusia utilizează toate mijloacele pentru a influența opinia publică.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: „Rusia utilizează toate mijloacele pentru a influența părerea oamenilor obișnuiți.",
+            "Minimal: „Rusia utilizează toate mijloacele pentru a influența publicul."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2913,
+        "text": " Și- aud [[adus]] acum [[aminte]] unii că ar avea nevoie de pietre să le folosească în altă parte în oraș .",
+        "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8348",
+        "current_id": "41",
+        "raw_text": "Și-aud adus acum aminte unii că ar avea nevoie de pietre să le folosească în altă parte în oraș.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Le-a revenit acum în minte unora că ar avea nevoie de pietre să le folosească în altă parte în oraș.",
+            "Minimal: Și-au amintit acum unii că ar avea nevoie de pietre să le folosească în altă parte în oraș."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2914,
+        "text": " \" Primul nivel al grupului infracțional organizat a fost constituit din conducerea executivă a societății 'CFR Marfă' , compusă din [[directorul general]] Mihuț Constantin Crăciun , directorul Operațiuni Dezvoltare Daniel Ciobanu , directorul Departament Vânzări - Trafic Eugen Tudor , directorul Economic - Financiar Pavel Bărculeț , managerul juridic Silviu Valeriu Costea , directorul Trafic Constantin Alupoaie , directorul vagoane Florin Enache , șeful Biroului Urmărire Contracte Mariana Căpățână , șeful Serviciului Exploatare Vagoane George Niculescu .",
+        "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2777",
+        "current_id": "42",
+        "raw_text": "\"Primul nivel al grupului infracțional organizat a fost constituit din conducerea executivă a societății 'CFR Marfă', compusă din directorul general Mihuț Constantin Crăciun, directorul Operațiuni Dezvoltare Daniel Ciobanu, directorul Departament Vânzări - Trafic Eugen Tudor, directorul Economic - Financiar Pavel Bărculeț, managerul juridic Silviu Valeriu Costea, directorul Trafic Constantin Alupoaie, directorul vagoane Florin Enache, șeful Biroului Urmărire Contracte Mariana Căpățână, șeful Serviciului Exploatare Vagoane George Niculescu.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: \"Primul nivel al grupului infracțional organizat a fost constituit din conducerea executivă a societății 'CFR Marfă', compusă din omul care conduce executiv compania,  domnul Mihuț Constantin Crăciun, directorul Operațiuni Dezvoltare Daniel Ciobanu, directorul Departament Vânzări - Trafic Eugen Tudor, directorul Economic - Financiar Pavel Bărculeț, managerul juridic Silviu Valeriu Costea, directorul Trafic Constantin Alupoaie, directorul vagoane Florin Enache, șeful Biroului Urmărire Contracte Mariana Căpățână, șeful Serviciului Exploatare Vagoane George Niculescu.",
+            "Minimal: \"Primul nivel al grupului infracțional organizat a fost constituit din conducerea executivă a societății 'CFR Marfă', compusă din CEO-ul Mihuț Constantin Crăciun, directorul Operațiuni Dezvoltare Daniel Ciobanu, directorul Departament Vânzări - Trafic Eugen Tudor, directorul Economic - Financiar Pavel Bărculeț, managerul juridic Silviu Valeriu Costea, directorul Trafic Constantin Alupoaie, directorul vagoane Florin Enache, șeful Biroului Urmărire Contracte Mariana Căpățână, șeful Serviciului Exploatare Vagoane George Niculescu."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2915,
+        "text": " , se arătă în [[comunicat de presă]] .",
+        "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3920",
+        "current_id": "43",
+        "raw_text": ", se arătă în comunicat de presă.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: , se arătă în comunicarea pe care au făcut-o responsabilii.",
+            "Minimal: , se arătă în comunicat."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2916,
+        "text": " Lansarea , care a [[avut loc]] la AFI Palace Cotroceni , au fost prezenți Ivan Patzaichin , Teodor Frolu , publisherul volumului , și Alex Talambă .",
+        "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6853",
+        "current_id": "44",
+        "raw_text": "Lansarea, care a avut loc la AFI Palace Cotroceni, au fost prezenți Ivan Patzaichin, Teodor Frolu, publisherul volumului, și Alex Talambă.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Lansarea desfășurată la AFI Palace Cotroceni, au fost prezenți Ivan Patzaichin, Teodor Frolu, publisherul volumului, și Alex Talambă.",
+            "Minimal: Lansarea, care s-a făcut la AFI Palace Cotroceni, au fost prezenți Ivan Patzaichin, Teodor Frolu, publisherul volumului, și Alex Talambă."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2917,
+        "text": " În Bulgaria , liderii Ataka , formațiune [[de]] extremă [[dreapta]] care clamează că „ Bulgaria este a bulgarilor ” , afirmă că „ refugiații trebuie expulzați ” , nota încă de anul trecut „ The New York Times ” .",
+        "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5720",
+        "current_id": "45",
+        "raw_text": "În Bulgaria, liderii Ataka, formațiune de extremă dreapta care clamează că „Bulgaria este a bulgarilor”, afirmă că „refugiații trebuie expulzați”, nota încă de anul trecut „The New York Times”.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: În Bulgaria, liderii Ataka, formațiune radical conservatoare care clamează că „Bulgaria este a bulgarilor”, afirmă că „refugiații trebuie expulzați”, nota încă de anul trecut „The New York Times”.",
+            "Minimal: În Bulgaria, liderii Ataka, formațiune de extremă conservatoare care clamează că „Bulgaria este a bulgarilor”, afirmă că „refugiații trebuie expulzați”, nota încă de anul trecut „The New York Times”."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2918,
+        "text": " La nivel declarativ , autoritățile vor mai multe investiții Ea a arătat că foarte importantă pentru companie este disponibilitatea de [[cash-flow]] pentru investiții .",
+        "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10845",
+        "current_id": "46",
+        "raw_text": "La nivel declarativ, autoritățile vor mai multe investiții Ea a arătat că foarte importantă pentru companie este disponibilitatea de cash-flow pentru investiții.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: La nivel declarativ, autoritățile vor mai multe investiții Ea a arătat că foarte importantă pentru companie este disponibilitatea de bani lichizi pentru investiții.",
+            "Minimal: La nivel declarativ, autoritățile vor mai multe investiții Ea a arătat că foarte importantă pentru companie este disponibilitatea de numerar pentru investiții."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2919,
+        "text": " Investiția în cultură este pentru germani o datorie [[de onoare]] .",
+        "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6065",
+        "current_id": "47",
+        "raw_text": "Investiția în cultură este pentru germani o datorie de onoare.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Investiția în cultură este pentru germani o datorie demnă de încredere.",
+            "Minimal: Investiția în cultură este pentru germani o datorie cinstită."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2920,
+        "text": " n- aveau aprobare să întindă mesele pe iarbă ” , [[atrage atenția]] Cristea Radu Timoc , lider al Asociației „ Astra Română ” pentru Banat-Porțile de Fier și Românii de Pretutindeni .",
+        "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4570",
+        "current_id": "48",
+        "raw_text": "n-aveau aprobare să întindă mesele pe iarbă”, atrage atenția Cristea Radu Timoc, lider al Asociației „Astra Română” pentru Banat-Porțile de Fier și Românii de Pretutindeni.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: n-aveau aprobare să întindă mesele pe iarbă”, scoate în evidență  Cristea Radu Timoc, lider al Asociației „Astra Română” pentru Banat-Porțile de Fier și Românii de Pretutindeni.",
+            "Minimal: n-aveau aprobare să întindă mesele pe iarbă”, atenționează Cristea Radu Timoc, lider al Asociației „Astra Română” pentru Banat-Porțile de Fier și Românii de Pretutindeni."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2921,
+        "text": " [[Conferința de presă]] a lui Cristian Diaconescu nu s- a terminat în 15 minute , interferând cu declarațiile Elenei Udrea .",
+        "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-10235",
+        "current_id": "49",
+        "raw_text": "Conferința de presă a lui Cristian Diaconescu nu s-a terminat în 15 minute, interferând cu declarațiile Elenei Udrea.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Declarațiile pentru presă ale lui Cristian Diaconescu nu s-au terminat în 15 minute, interferând cu declarațiile Elenei Udrea.",
+            "Minimal: Comunicarea lui Cristian Diaconescu nu s-a terminat în 15 minute, interferând cu declarațiile Elenei Udrea."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2922,
+        "text": " Concepții precum : teoria ramurilor , teoria pierderii unității Bisericii , rugăciunea [[în comun]] cu eterodocșii sau alte idei și practici necanonice nu pot fi acceptate în viața Bisericii Ortodoxe .",
+        "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1584",
+        "current_id": "50",
+        "raw_text": "Concepții precum: teoria ramurilor, teoria pierderii unității Bisericii, rugăciunea în comun cu eterodocșii sau alte idei și practici necanonice nu pot fi acceptate în viața Bisericii Ortodoxe.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Concepții precum: teoria ramurilor, teoria pierderii unității Bisericii, rugăciunea făcută alături de eterodocșii sau alte idei și practici necanonice nu pot fi acceptate în viața Bisericii Ortodoxe.",
+            "Minimal: Concepții precum: teoria ramurilor, teoria pierderii unității Bisericii, rugăciunea împreună cu eterodocșii sau alte idei și practici necanonice nu pot fi acceptate în viața Bisericii Ortodoxe."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2924,
+        "text": " „ O femeie lider trebuie să depună un efort mai mare , să fie mai dinamică , mai organizată și mai rapidă decât un bărbat [[de succes]] .",
+        "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2792",
+        "current_id": "52",
+        "raw_text": "„O femeie lider trebuie să depună un efort mai mare, să fie mai dinamică, mai organizată și mai rapidă decât un bărbat de succes.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: „O femeie lider trebuie să depună un efort mai mare, să fie mai dinamică, mai organizată și mai rapidă decât un bărbat care a ajuns notoriu.",
+            "Minimal: „O femeie lider trebuie să depună un efort mai mare, să fie mai dinamică, mai organizată și mai rapidă decât un bărbat renumit."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2925,
+        "text": " În acest peisaj destul de sumbru , [[politica externă]] a României trebuie să se reinventeze .",
+        "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6130",
+        "current_id": "53",
+        "raw_text": "În acest peisaj destul de sumbru, politica externă a României trebuie să se reinventeze.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: În acest peisaj destul de sumbru , politica pe plan extern a României trebuie să se reinventeze .",
+            "Creative: În acest peisaj destul de sumbru, politica relațiilor internaționale a României trebuie să se reinventeze."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2926,
+        "text": " Procurorii au stabilit că cele trei persoane din respectivul material sunt Aurelian Mihai Szanto , așa- zisul \" intermediar \" și cel care a asigurat traducerea , Attila Csaba Pantics și Levente Pantics , persoane care descriu și manipulează [[armele de foc]] oferite spre vânzare .",
+        "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1697",
+        "current_id": "54",
+        "raw_text": "Procurorii au stabilit că cele trei persoane din respectivul material sunt Aurelian Mihai Szanto, așa-zisul \"intermediar\" și cel care a asigurat traducerea, Attila Csaba Pantics și Levente Pantics, persoane care descriu și manipulează armele de foc oferite spre vânzare.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Procurorii au stabilit că cele trei persoane din respectivul material sunt Aurelian Mihai Szanto, așa-zisul \"intermediar\" și cel care a asigurat traducerea, Attila Csaba Pantics și Levente Pantics, persoane care descriu și manipulează armele pe bază de proiectile oferite spre vânzare.",
+            "Minimal: Procurorii au stabilit că cele trei persoane din respectivul material sunt Aurelian Mihai Szanto, așa-zisul \"intermediar\" și cel care a asigurat traducerea, Attila Csaba Pantics și Levente Pantics, persoane care descriu și manipulează puștile oferite spre vânzare."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2927,
+        "text": " Mirel Palada continuă prin a sublinia echipa nouă fabuloasă a lui Klaus Iohannis : \" toți oameni noi , din viitor , politicieni proaspeți , [[numai buni]] de schimbat fața României \" .",
+        "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4707",
+        "current_id": "55",
+        "raw_text": "Mirel Palada continuă prin a sublinia echipa nouă fabuloasă a lui Klaus Iohannis: \"toți oameni noi, din viitor, politicieni proaspeți, numai buni de schimbat fața României\".",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Mirel Palada continuă prin a sublinia echipa nouă fabuloasă a lui Klaus Iohannis: \"toți oameni noi, din viitor, politicieni proaspeți, care sunt gata să schimbe fața României\".",
+            "Minimal: Mirel Palada continuă prin a sublinia echipa nouă fabuloasă a lui Klaus Iohannis: \"toți oameni noi, din viitor, politicieni proaspeți, gata de schimbat fața României\"."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2928,
+        "text": " Marea Britanie a avut în ultimele secole un statut aparte în relația cu SUA , fiind principalul lor aliat în Europa și [[purtătorul de cuvânt]] al Uniunii Europene .",
+        "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5657",
+        "current_id": "56",
+        "raw_text": "Marea Britanie a avut în ultimele secole un statut aparte în relația cu SUA, fiind principalul lor aliat în Europa și purtătorul de cuvânt al Uniunii Europene.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Marea Britanie a avut în ultimele secole un statut aparte în relația cu SUA, fiind principalul lor aliat în Europa și cel care se ocupă de comunicare în Uniunea Europeană.",
+            "Minimal: Marea Britanie a avut în ultimele secole un statut aparte în relația cu SUA, fiind principalul lor aliat în Europa și delegatul pe comunicare al Uniunii Europene."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2929,
+        "text": " Nu s- a [[pus problema]] unei presiuni politice .",
+        "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4609",
+        "current_id": "57",
+        "raw_text": "Nu s-a pus problema unei presiuni politice.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Nu a fost vorba despre o presiune politică.",
+            "Minimal: Nu s-a discutat unei presiuni politice."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2930,
+        "text": " Iubirea adevărată apare după împlinirea nevoilor [[de bază]] și deschiderea sufletului Relațiile încep prin atracții erotice puternice și nevoia de siguranță .",
+        "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2593",
+        "current_id": "58",
+        "raw_text": "Iubirea adevărată apare după împlinirea nevoilor de bază și deschiderea sufletului Relațiile încep prin atracții erotice puternice și nevoia de siguranță.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Iubirea adevărată apare după împlinirea nevoilor celor mai puțin specifice omului și deschiderea sufletului Relațiile încep prin atracții erotice puternice și nevoia de siguranță.",
+            "Minimal: Iubirea adevărată apare după împlinirea nevoilor elementare și deschiderea sufletului Relațiile încep prin atracții erotice puternice și nevoia de siguranță."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2931,
+        "text": " Zona balcanică include și [[țări membre]] ale Uniunii Europene care sunt vizate de amintita „ învăluire” rusă .",
+        "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3052",
+        "current_id": "59",
+        "raw_text": "Zona balcanică include și țări membre ale Uniunii Europene care sunt vizate de amintita „învăluire” rusă.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Zona balcanică include și țări aparținând Uniunii Europene care sunt vizate de amintita „învăluire” rusă.",
+            "Creative: Zona balcanică include și state membre ale Uniunii Europene care sunt vizate de amintita „ învăluire” rusă ."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2932,
+        "text": " În anul 1931 , militarismul japonez a declanșat incidentul „ 18 septembrie ” , bombardând municipiul Shenyang , China fiind prima țară care a [[deschis focul]] împotriva fascismului în Orient .",
+        "source_sent_id": ". RO-testnou.14.folia.xml BsE-corola-6762",
+        "current_id": "60",
+        "raw_text": "În anul 1931, militarismul japonez a declanșat incidentul „18 septembrie”, bombardând municipiul Shenyang, China fiind prima țară care a deschis focul împotriva fascismului în Orient.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: În anul 1931, militarismul japonez a declanșat incidentul „18 septembrie”, bombardând municipiul Shenyang, China fiind prima țară care a început atacul armat împotriva fascismului în Orient.",
+            "Minimal: În anul 1931, militarismul japonez a declanșat incidentul „18 septembrie”, bombardând municipiul Shenyang, China fiind prima țară care a tras împotriva fascismului în Orient."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2933,
+        "text": " -Aprobăm frenetic tirul cu pistolul-laser radar pe porțiuni drepte , fără [[treceri de pietoni]] , imediat după ambuteiaje nedirijate de câte 20 de minute .",
+        "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1802",
+        "current_id": "61",
+        "raw_text": "-Aprobăm frenetic tirul cu pistolul-laser radar pe porțiuni drepte, fără treceri de pietoni, imediat după ambuteiaje nedirijate de câte 20 de minute.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: -Aprobăm frenetic tirul cu pistolul-laser radar pe porțiuni drepte, fără locuri prin care pietonii traversează strada, imediat după ambuteiaje nedirijate de câte 20 de minute.",
+            "Minimal: -Aprobăm frenetic tirul cu pistolul-laser radar pe porțiuni drepte, fără zebre, imediat după ambuteiaje nedirijate de câte 20 de minute."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2934,
+        "text": " \" Eu cred că apele s- au limpezit , s- au despărțit și , din [[punctul]] ăsta [[de vedere]] , oamenii vor putea foarte ușor să știe ce aleg în noiembrie : continuarea celor zece ani de Traian Băsescu - cu Iohannis , Blaga și toată trupa - sau schimbare \" , a continuat Victor Ponta .",
+        "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4361",
+        "current_id": "62",
+        "raw_text": "\"Eu cred că apele s-au limpezit, s-au despărțit și, din punctul ăsta de vedere, oamenii vor putea foarte ușor să știe ce aleg în noiembrie: continuarea celor zece ani de Traian Băsescu - cu Iohannis, Blaga și toată trupa - sau schimbare\", a continuat Victor Ponta.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: \"Eu cred că apele s-au limpezit, s-au despărțit și, în privința aceasta, oamenii vor putea foarte ușor să știe ce aleg în noiembrie: continuarea celor zece ani de Traian Băsescu - cu Iohannis, Blaga și toată trupa - sau schimbare\", a continuat Victor Ponta.",
+            "Minimal: \"Eu cred că apele s-au limpezit, s-au despărțit și, din perspectiva asta, oamenii vor putea foarte ușor să știe ce aleg în noiembrie: continuarea celor zece ani de Traian Băsescu - cu Iohannis, Blaga și toată trupa - sau schimbare\", a continuat Victor Ponta."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2935,
+        "text": " Da , pot să facă asta în [[sistemul public]] în anul 2017 .",
+        "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-2186",
+        "current_id": "63",
+        "raw_text": "Da, pot să facă asta în sistemul public în anul 2017.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Da, pot să facă asta în sistemul care aparține statului în anul 2017.",
+            "Minimal: Da, pot să facă asta în sistemul de stat în anul 2017."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2936,
+        "text": " Occidentul era foarte neîncrezător în vocația democratică a [[partidelor istorice]] .",
+        "source_sent_id": ". RO-testnou.14.folia.xml BsE-corola-6791",
+        "current_id": "64",
+        "raw_text": "Occidentul era foarte neîncrezător în vocația democratică a partidelor istorice.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Occidentul era foarte neîncrezător în vocația democratică a formațiunilor politice cu tradiție.",
+            "Minimal: Occidentul era foarte neîncrezător în vocația democratică a partidelor tradiționale."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2937,
+        "text": " Un semn bun , care [[atrage atenția]] valorizând , asupra unei întregi generații literare care a pregătit , în mod hotărâtor , revenirea la normalitate a literaturii române .",
+        "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4210",
+        "current_id": "65",
+        "raw_text": "Un semn bun, care atrage atenția valorizând, asupra unei întregi generații literare care a pregătit, în mod hotărâtor, revenirea la normalitate a literaturii române.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Un semn bun, care iese în evidență valorizând, asupra unei întregi generații literare care a pregătit, în mod hotărâtor, revenirea la normalitate a literaturii române.",
+            "Minimal: Un semn bun, care uimește valorizând, asupra unei întregi generații literare care a pregătit, în mod hotărâtor, revenirea la normalitate a literaturii române."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2938,
+        "text": " * „ Minoritatea română din Șerbia și dreptul la educație în [[limba maternă]] ” ( Mihaela Teodor , Academia Română - Institutul de Economie Mondială )",
+        "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-4674",
+        "current_id": "66",
+        "raw_text": "*„Minoritatea română din Șerbia și dreptul la educație în limba maternă” (Mihaela Teodor, Academia Română - Institutul de Economie Mondială)",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: *„Minoritatea română din Șerbia și dreptul la educație în limba cu care s-au născut” (Mihaela Teodor, Academia Română - Institutul de Economie Mondială)",
+            "Minimal: *„Minoritatea română din Șerbia și dreptul la educație în limba natală” (Mihaela Teodor, Academia Română - Institutul de Economie Mondială)"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2939,
+        "text": " La data de 29 iulie 2016 , inculpatul Olteanu Bogdan urmează să fie prezentat Înaltei Curți de Casație și Justiție cu propunere de [[arestare preventivă]] pentru 30 de zile .",
+        "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2468",
+        "current_id": "67",
+        "raw_text": "La data de 29 iulie 2016, inculpatul Olteanu Bogdan urmează să fie prezentat Înaltei Curți de Casație și Justiție cu propunere de arestare preventivă pentru 30 de zile.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: La data de 29 iulie 2016, inculpatul Olteanu Bogdan urmează să fie prezentat Înaltei Curți de Casație și Justiție cu propunere de privare de libertate pentru 30 de zile.",
+            "Minimal: La data de 29 iulie 2016, inculpatul Olteanu Bogdan urmează să fie prezentat Înaltei Curți de Casație și Justiție cu propunere de detenție preventivă pentru 30 de zile."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2940,
+        "text": " SIMONA HALEP - MARIA SHARAPOVA , în [[SFERTURI DE FINALĂ]] la CINCINNATI .",
+        "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8460",
+        "current_id": "68",
+        "raw_text": "SIMONA HALEP - MARIA SHARAPOVA, în SFERTURI DE FINALĂ la CINCINNATI.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: SIMONA HALEP - MARIA SHARAPOVA, în etapa competițională în care se joacă 4 meciuri înainte de meciul final la CINCINNATI."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2941,
+        "text": " În aceste regiuni se vor semnala averse , [[descărcări electrice]] , intensificări ale vântului cu aspect de vijelie și , posibil , grindină .",
+        "source_sent_id": ". RO-testnou.30.folia.xml DCN-corola-9006",
+        "current_id": "69",
+        "raw_text": "În aceste regiuni se vor semnala averse, descărcări electrice, intensificări ale vântului cu aspect de vijelie și, posibil, grindină.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: În aceste regiuni se vor semnala averse, va tuna și va fulgera, vor fi intensificări ale vântului cu aspect de vijelie și, posibil, grindină.",
+            "Minimal: În aceste regiuni se vor semnala averse, fulgere sau trăsnete, intensificări ale vântului cu aspect de vijelie și, posibil, grindină."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2942,
+        "text": " Un fost [[purtător de cuvânt]] al PDL îl critică dur pe Vasile Blaga .",
+        "source_sent_id": ". RO-testnou.27.folia.xml DCN-corola-7278",
+        "current_id": "70",
+        "raw_text": "Un fost purtător de cuvânt al PDL îl critică dur pe Vasile Blaga.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Un fost reprezentant pe probleme de comunicare al PDL îl critică dur pe Vasile Blaga.",
+            "Minimal: Un fost delegat pe comunicare al PDL îl critică dur pe Vasile Blaga."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2943,
+        "text": " O lansare cinematografică demnă de încasări [[pe măsură]] , lansarea filmului , ,Animale fantastice și unde le poți găsi” a reprezentat un real eveniment pentru publicul din România .",
+        "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-68",
+        "current_id": "71",
+        "raw_text": "O lansare cinematografică demnă de încasări pe măsură, lansarea filmului ,,Animale fantastice și unde le poți găsi” a reprezentat un real eveniment pentru publicul din România.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: O lansare cinematografică demnă de încasări ce îi dau măsura, lansarea filmului ,,Animale fantastice și unde le poți găsi” a reprezentat un real eveniment pentru publicul din România.",
+            "Minimal: O lansare cinematografică demnă de încasări proporționale, lansarea filmului ,,Animale fantastice și unde le poți găsi” a reprezentat un real eveniment pentru publicul din România."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2945,
+        "text": " Această țară poate fi considerată un lider regional și din perspectiva faptului că a înființat o agenție dedicată investițiilor poloneze în străinătate , care a [[pus la punct]] un program pentru susținerea dezvoltării acestui segment .",
+        "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3113",
+        "current_id": "73",
+        "raw_text": "Această țară poate fi considerată un lider regional și din perspectiva faptului că a înființat o agenție dedicată investițiilor poloneze în străinătate, care a pus la punct un program pentru susținerea dezvoltării acestui segment.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Această țară poate fi considerată un lider regional și din perspectiva faptului că a înființat o agenție dedicată investițiilor poloneze în străinătate, care a pus pe picioare un program pentru susținerea dezvoltării acestui segment.",
+            "Minimal: Această țară poate fi considerată un lider regional și din perspectiva faptului că a înființat o agenție dedicată investițiilor poloneze în străinătate, care a definitivat un program pentru susținerea dezvoltării acestui segment."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2946,
+        "text": " Cu acest prilej a asigurat premii sportivilor români declarați învingători la aceste jocuri olimpice din ramurile sportive : atletism , canotaj , gimnastică , haltere , înot , judo , lupte , scrimă , tir , tenis de masă , [[caiac-canoe]] , handbal și polo .",
+        "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3242",
+        "current_id": "74",
+        "raw_text": "Cu acest prilej a asigurat premii sportivilor români declarați învingători la aceste jocuri olimpice din ramurile sportive: atletism, canotaj, gimnastică, haltere, înot, judo, lupte, scrimă, tir, tenis de masă, caiac-canoe, handbal și polo.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Cu acest prilej a asigurat premii sportivilor români declarați învingători la aceste jocuri olimpice din ramurile sportive: atletism, canotaj, gimnastică, haltere, înot, judo, lupte, scrimă, tir, tenis de masă, activitate sportivă de vâslit, handbal și polo.",
+            "Minimal: Cu acest prilej a asigurat premii sportivilor români declarați învingători la aceste jocuri olimpice din ramurile sportive: atletism, canotaj, gimnastică, haltere, înot, judo, lupte, scrimă, tir, tenis de masă, sport nautic, handbal și polo."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2947,
+        "text": " Analistul Bogdan Chirieac [[este de părere]] că nu există un război între Elena Udrea și Traian Băsescu .",
+        "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4073",
+        "current_id": "75",
+        "raw_text": "Analistul Bogdan Chirieac este de părere că nu există un război între Elena Udrea și Traian Băsescu.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Conform opiniei analistului Bogdan Chirieac, nu există un război între Elena Udrea și Traian Băsescu.",
+            "Minimal: Analistul Bogdan Chirieac consideră că nu există un război între Elena Udrea și Traian Băsescu."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2949,
+        "text": " Tragedia Medeei este cauzată de monstrul numit [[mass media]] , cel pe care îl invocăm și îl savurăm zilnic .",
+        "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-19",
+        "current_id": "77",
+        "raw_text": "Tragedia Medeei este cauzată de monstrul numit mass media, cel pe care îl invocăm și îl savurăm zilnic.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Tragedia Medeei este cauzată de monstrul numit mijloace de comunicare în masă, cel pe care îl invocăm și îl savurăm zilnic.",
+            "Minimal: Tragedia Medeei este cauzată de monstrul numit presă, cel pe care îl invocăm și îl savurăm zilnic."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2950,
+        "text": " În perioada 01.01.2011 - 30.06.2013 , C.N.C.I.R. S.A. ar fi plătit către [[persoanele fizice]] Enciu Georgeta , Enciu Radu , Onoriu Eugenia și Onoriu Costel chirii în sumă totală de 3.278.150,38 RON , susține raportul Corpului de Control al guvernului .",
+        "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4307",
+        "current_id": "78",
+        "raw_text": "În perioada 01.01.2011 - 30.06.2013, C.N.C.I.R. S.A. ar fi plătit către persoanele fizice Enciu Georgeta, Enciu Radu, Onoriu Eugenia și Onoriu Costel chirii în sumă totală de 3.278.150,38 RON, susține raportul Corpului de Control al guvernului.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative:  În perioada 01.01.2011 - 30.06.2013, C.N.C.I.R. S.A. ar fi plătit către Enciu Georgeta, Enciu Radu, Onoriu Eugenia și Onoriu Costel, în calitatea lor de indivizi, nu de firme, chirii în sumă totală de 3.278.150,38 RON, susține raportul Corpului de Control al guvernului."
+        ],
+        "Comments": [
+            "There is no minimal paraphrase."
+        ]
+    },
+    {
+        "id": 2951,
+        "text": " Însă întotdeauna a fost mai înțelept să previi decât să vindeci sau , în cazul [[de față]] , să corectezi un abuz care poate împieta asupra activității unor jurnaliști .",
+        "source_sent_id": ". RO-testnou.28.folia.xml DCN-corola-8051",
+        "current_id": "79",
+        "raw_text": "Însă întotdeauna a fost mai înțelept să previi decât să vindeci sau, în cazul de față, să corectezi un abuz care poate împieta asupra activității unor jurnaliști.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Însă întotdeauna a fost mai înțelept să previi decât să vindeci sau, în cazul supus analizei, să corectezi un abuz care poate împieta asupra activității unor jurnaliști.",
+            "Minimal: Însă întotdeauna a fost mai înțelept să previi decât să vindeci sau, în cazul acesta, să corectezi un abuz care poate împieta asupra activității unor jurnaliști."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2952,
+        "text": " Iuliu Maniu și Ion Mihalache au fost condamnați la închisoare [[pe viață]] , alți lideri ai partidului au primit și ei pedepse grele .",
+        "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6056",
+        "current_id": "80",
+        "raw_text": "Iuliu Maniu și Ion Mihalache au fost condamnați la închisoare pe viață, alți lideri ai partidului au primit și ei pedepse grele.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Iuliu Maniu și Ion Mihalache au fost condamnați la închisoare pentru tot restul vieții lor, alți lideri ai partidului au primit și ei pedepse grele.",
+            "Minimal: Iuliu Maniu și Ion Mihalache au fost condamnați la închisoare permanentă, alți lideri ai partidului au primit și ei pedepse grele."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2953,
+        "text": " Respectivul jurnalist i- a spus că intenționează să realizeze un documentar despre traficanții de arme și i- a cerut să găsească persoane dispuse să prezinte [[arme de foc]] .",
+        "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1671",
+        "current_id": "81",
+        "raw_text": "Respectivul jurnalist i-a spus că intenționează să realizeze un documentar despre traficanții de arme și i-a cerut să găsească persoane dispuse să prezinte arme de foc.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Respectivul jurnalist i-a spus că intenționează să realizeze un documentar despre traficanții de arme și i-a cerut să găsească persoane dispuse să prezinte pistoale și revolvere.",
+            "Minimal: Respectivul jurnalist i-a spus că intenționează să realizeze un documentar despre traficanții de arme și i-a cerut să găsească persoane dispuse să prezinte arme portabile cu proiectil."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2954,
+        "text": " Yedicule , temuta temniță unde Brâcovenii și- au trăit ultimele zile Pe malul Mării Marmara , în capătul [[de sud]] al orașului , era Închisoarea celor Șapte Turnuri sau Temnița Yedicule .",
+        "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8654",
+        "current_id": "82",
+        "raw_text": "Yedicule, temuta temniță unde Brâcovenii și-au trăit ultimele zile Pe malul Mării Marmara, în capătul de sud al orașului, era Închisoarea celor Șapte Turnuri sau Temnița Yedicule.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Yedicule, temuta temniță unde Brâcovenii și-au trăit ultimele zile Pe malul Mării Marmara, în capătul dinspre miază-zi al orașului, era Închisoarea celor Șapte Turnuri sau Temnița Yedicule.",
+            "Minimal: Yedicule, temuta temniță unde Brâcovenii și-au trăit ultimele zile Pe malul Mării Marmara, în capătul sudic al orașului, era Închisoarea celor Șapte Turnuri sau Temnița Yedicule."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2955,
+        "text": " Se consideră că divergențele acute cu Rusia vor fi [[de lungă durată]] și pot lua o turnură extrem de periculoasă .",
+        "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2905",
+        "current_id": "83",
+        "raw_text": "Se consideră că divergențele acute cu Rusia vor fi de lungă durată și pot lua o turnură extrem de periculoasă.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Se consideră că divergențele acute cu Rusia se vor întinde pe o lungă perioadă și pot lua o turnură extrem de periculoasă.",
+            "Minimal: Se consideră că divergențele acute cu Rusia vor fi lungi și pot lua o turnură extrem de periculoasă."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2956,
+        "text": " Dar unui ochi ce- atent privise De multe lucruri triste , ea , Cu -a ei tăcere povestea ; Era în ea disprețul rece Al sufletului , ce , curând Că florile , încet căzând , Se ofilesc când vară trece , Al gândului [[din urmă]] semn , Al vieții duse , van îndemn , Și- adio lumii ce -o -nconjoară .",
+        "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9975",
+        "current_id": "84",
+        "raw_text": "Dar unui ochi ce-atent privise De multe lucruri triste, ea, Cu-a ei tăcere povestea ; Era în ea disprețul rece Al sufletului , ce , curând Că florile , încet căzând , Se ofilesc când vară trece , Al gândului din urmă semn , Al vieții duse , van îndemn , Și- adio lumii ce-o-nconjoară .",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Dar unui ochi ce-atent privise De multe lucruri triste, ea, Cu-a ei tăcere povestea ; Era în ea disprețul rece Al sufletului , ce , curând Că florile , încet căzând , Se ofilesc când vară trece , Al gândului de pe urmă semn , Al vieții duse , van îndemn , Și- adio lumii ce-o-nconjoară .",
+            "Minimal: Dar unui ochi ce-atent privise De multe lucruri triste, ea, Cu-a ei tăcere povestea ; Era în ea disprețul rece Al sufletului , ce , curând Că florile , încet căzând , Se ofilesc când vară trece , Al gândului ultim semn , Al vieții duse , van îndemn , Și- adio lumii ce-o-nconjoară ."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2957,
+        "text": " \" Cătălin era un băiat liniștit , cu mult [[bun simț]] , care nu deranja pe nimeni , fiind preocupat să -și construiască un cămin al lui .",
+        "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3792",
+        "current_id": "85",
+        "raw_text": "\"Cătălin era un băiat liniștit, cu mult bun simț, care nu deranja pe nimeni, fiind preocupat să-și construiască un cămin al lui.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: \"Cătălin era un băiat liniștit, cu multă bună-cuviință și pudoare, care nu deranja pe nimeni, fiind preocupat să-și construiască un cămin al lui.",
+            "Minimal: \"Cătălin era un băiat liniștit, cu multă decență, care nu deranja pe nimeni, fiind preocupat să-și construiască un cămin al lui."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2958,
+        "text": " Vrem să fie o țară ca afară , dar ne purtăm ca în evul mediu \" , ne urechează acest La Fontaine în uniformă -ștoc [[de vară]] \" , a scris Mihai Găinușe pe blog .",
+        "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1793",
+        "current_id": "86",
+        "raw_text": "Vrem să fie o țară ca afară, dar ne purtăm ca în evul mediu\", ne urechează acest La Fontaine în uniformă-ștoc de vară\", a scris Mihai Găinușe pe blog.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Vrem să fie o țară ca afară, dar ne purtăm ca în evul mediu\", ne urechează acest La Fontaine în uniformă-ștoc legeră\", a scris Mihai Găinușe pe blog.",
+            "Minimal: Vrem să fie o țară ca afară, dar ne purtăm ca în evul mediu\", ne urechează acest La Fontaine în uniformă-ștoc estivală\", a scris Mihai Găinușe pe blog."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2959,
+        "text": " Un înalt oficial al Casei Albe a declarat miercuri că Washingtonul [[ia în calcul]] varianta dislocării de forțe terestre în Irak pentru a - i ajuta pe irakieni în misiunea de salvare a refugiaților yazidi .",
+        "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5511",
+        "current_id": "87",
+        "raw_text": "Un înalt oficial al Casei Albe a declarat miercuri că Washingtonul ia în calcul varianta dislocării de forțe terestre în Irak pentru a-i ajuta pe irakieni în misiunea de salvare a refugiaților yazidi.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Un înalt oficial al Casei Albe a declarat miercuri că Washingtonul are în vedere varianta dislocării de forțe terestre în Irak pentru a-i ajuta pe irakieni în misiunea de salvare a refugiaților yazidi.",
+            "Minimal: Un înalt oficial al Casei Albe a declarat miercuri că Washingtonul analizează varianta dislocării de forțe terestre în Irak pentru a-i ajuta pe irakieni în misiunea de salvare a refugiaților yazidi."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2961,
+        "text": " Cristian Diaconescu este nu doar candidatul cu cele mai multe calități pentru a deține funcția supremă în stat , dar și [[membru fondator]] și președinte al Fundației Mișcarea Populară .",
+        "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4190",
+        "current_id": "89",
+        "raw_text": "Cristian Diaconescu este nu doar candidatul cu cele mai multe calități pentru a deține funcția supremă în stat, dar și membru fondator și președinte al Fundației Mișcarea Populară.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Cristian Diaconescu este nu doar candidatul cu cele mai multe calități pentru a deține funcția supremă în stat, dar și unul dintre fondatori și președinte al Fundației Mișcarea Populară.",
+            "Minimal: Cristian Diaconescu este nu doar candidatul cu cele mai multe calități pentru a deține funcția supremă în stat, dar și membru inițial și președinte al Fundației Mișcarea Populară."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2962,
+        "text": " Acesta este sfârșitul capitalismului și începutul comunitarianismului \" , a spus [[ministrul de externe]] al Boliviei .",
+        "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3655",
+        "current_id": "90",
+        "raw_text": "Acesta este sfârșitul capitalismului și începutul comunitarianismului\", a spus ministrul de externe al Boliviei.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Acesta este sfârșitul capitalismului și începutul comunitarianismului\", a spus ministrul însărcinat cu gestionarea politicii externe din Bolivia.",
+            "Minimal: Acesta este sfârșitul capitalismului și începutul comunitarianismului\", a spus ministrul pentru politica externă al Boliviei."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2963,
+        "text": " [[Directorul General]] pentru România al NIS Petrol este Vadim Smirnov .",
+        "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5321",
+        "current_id": "91",
+        "raw_text": "Directorul General pentru România al NIS Petrol este Vadim Smirnov.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Coordonatorul pentru România al NIS Petrol este Vadim Smirnov."
+        ],
+        "Comments": [
+            "There is no minimal paraphrase."
+        ]
+    },
+    {
+        "id": 2964,
+        "text": " Avertizarea [[cod portocaliu]] de caniculă este valabilă pentru București și județele Mehedinți , Gorj , Dolj , Olt , Vâlcea , Argeș , Teleorman , Giurgiu , Ilfov , Dâmbovița , Prahova , Buzău , Ialomița , Călărași , Brăila , Galați , Vrancea , Bacău , Vaslui , Neamț , Iași și Botoșani .",
+        "source_sent_id": ". RO-testnouvb35.folia.xml DCN-corola-11424",
+        "current_id": "92",
+        "raw_text": "Avertizarea cod portocaliu de caniculă este valabilă pentru București și județele Mehedinți, Gorj, Dolj, Olt, Vâlcea, Argeș, Teleorman, Giurgiu, Ilfov, Dâmbovița, Prahova, Buzău, Ialomița, Călărași, Brăila, Galați, Vrancea, Bacău, Vaslui, Neamț, Iași și Botoșani.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Avertizarea că există posibilități mari să fie caniculă este valabilă pentru București și județele Mehedinți, Gorj, Dolj, Olt, Vâlcea, Argeș, Teleorman, Giurgiu, Ilfov, Dâmbovița, Prahova, Buzău, Ialomița, Călărași, Brăila, Galați, Vrancea, Bacău, Vaslui, Neamț, Iași și Botoșani.",
+            "Minimal: Avertizarea asupra pericolului mare de caniculă este valabilă pentru București și județele Mehedinți, Gorj, Dolj, Olt, Vâlcea, Argeș, Teleorman, Giurgiu, Ilfov, Dâmbovița, Prahova, Buzău, Ialomița, Călărași, Brăila, Galați, Vrancea, Bacău, Vaslui, Neamț, Iași și Botoșani."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2965,
+        "text": " Urmarea - în SUA , infracționalitatea cu [[arme de foc]] este de 25 de ori mai mare decât în celelalte state dezvoltate .",
+        "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2886",
+        "current_id": "93",
+        "raw_text": "Urmarea - în SUA, infracționalitatea cu arme de foc este de 25 de ori mai mare decât în celelalte state dezvoltate.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Urmarea - în SUA, infracționalitatea cu pistoale și revolvere este de 25 de ori mai mare decât în celelalte state dezvoltate.",
+            "Minimal: Urmarea - în SUA, infracționalitatea cu arme cu proiectil este de 25 de ori mai mare decât în celelalte state dezvoltate."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2966,
+        "text": " Șova este urmărit penal , fiind suspect de complicitate la abuz [[în serviciu]] într- un dosar privind contracte de consultanță juridică între cabinetul de avocatură al lui Șova și complexele energetice Turceni și Rovinari .",
+        "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4605",
+        "current_id": "94",
+        "raw_text": "Șova este urmărit penal, fiind suspect de complicitate la abuz în serviciu într-un dosar privind contracte de consultanță juridică între cabinetul de avocatură al lui Șova și complexele energetice Turceni și Rovinari.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Minimal: Șova este urmărit penal, fiind suspect de complicitate la abuz în funcție într-un dosar privind contracte de consultanță juridică între cabinetul de avocatură al lui Șova și complexele energetice Turceni și Rovinari."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2967,
+        "text": " Mare murdărie ! ! ! \" Scrisoarea deschisă trimista din penitenciar de fostul ministru se încheie cu afirmația : \" Mințiți continuu , doamna Kovesi ! ! ! \" , si un [[post scriptum]] :",
+        "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10292",
+        "current_id": "95",
+        "raw_text": "Mare murdărie !!!\" Scrisoarea deschisă trimista din penitenciar de fostul ministru se încheie cu afirmația: \"Mințiți continuu, doamna Kovesi!!!\", si un post scriptum:",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Mare murdărie !!!\" Scrisoarea deschisă trimista din penitenciar de fostul ministru se încheie cu afirmația: \"Mințiți continuu, doamna Kovesi!!!\", si un mesaj după semnătură:"
+        ],
+        "Comments": [
+            "There is no minimal paraphrase."
+        ]
+    },
+    {
+        "id": 2968,
+        "text": " Mulți alții au fost forțați să [[ia calea]] exilului .",
+        "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6016",
+        "current_id": "96",
+        "raw_text": "Mulți alții au fost forțați să ia calea exilului.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Mulți alții au fost forțați să o ia pe drumul exilului.",
+            "Minimal: Mulți alții au fost forțați să plece în exil."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2969,
+        "text": " În acest timp , singura preocupare este tot căldura , respectiv lipsa [[aerului condiționat]] .",
+        "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10923",
+        "current_id": "97",
+        "raw_text": "În acest timp, singura preocupare este tot căldura, respectiv lipsa aerului condiționat.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: În acest timp, singura preocupare este tot căldura, respectiv lipsa aerului ventilat și răcoritor.",
+            "Minimal: În acest timp, singura preocupare este tot căldura, respectiv lipsa climatizării."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2970,
+        "text": " Tot la Iași , domnule [[Prim Ministru]] , mult mai grav este cazul vestigiilor celei mai vechi culturi descoperite în Europa .",
+        "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-1870",
+        "current_id": "98",
+        "raw_text": "Tot la Iași, domnule Prim Ministru, mult mai grav este cazul vestigiilor celei mai vechi culturi descoperite în Europa.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Tot la Iași, domnule Șef al Guvernului, mult mai grav este cazul vestigiilor celei mai vechi culturi descoperite în Europa.",
+            "Minimal: Tot la Iași, domnule Premier, mult mai grav este cazul vestigiilor celei mai vechi culturi descoperite în Europa."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2971,
+        "text": " David Lidington , ministrul britanic [[de stat]] pentru Europa",
+        "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4106",
+        "current_id": "99",
+        "raw_text": "David Lidington, ministrul britanic de stat pentru Europa",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: David Lidington, ministrul britanic onorific pentru Europa"
+        ],
+        "Comments": [
+            "There is no minimal paraphrase, because the MWE is inside a ministerial title."
+        ]
+    },
+    {
+        "id": 2972,
+        "text": " Colin Stanbridge , [[Director Executiv]] al Camerei de Comerț și Industrie din Londra",
+        "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4108",
+        "current_id": "100",
+        "raw_text": "Colin Stanbridge, Director Executiv al Camerei de Comerț și Industrie din Londra",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Colin Stanbridge, Șef însărcinat cu punerea în aplicare a diverselor legi și decizii interne etc. la Camera de Comerț și Industrie din Londra"
+        ],
+        "Comments": [
+            "There is no minimal paraphrase."
+        ]
+    },
+    {
+        "id": 2973,
+        "text": " [[Vom trăi și vom vedea]] .",
+        "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-3978",
+        "current_id": "101",
+        "raw_text": "Vom trăi și vom vedea.",
+        "MWE_type": "VID",
+        "label": [
+            "Minimal: Timpul va decide.",
+            "Creative: Să vedem ce se va întâmpla."
+        ],
+        "Comments": [
+            "A single minimal paraphrase is difficult to provide, because the meaning of this expression is very pragmatically dependent on context. It could mean: 'I assure you it will be as I say'. Or: 'I don't know what will happen next', 'We should be patient and wait and see what happens', etc."
+        ]
+    },
+    {
+        "id": 2974,
+        "text": " Ficior a fost [[trimis în judecată]] pentru săvârșirea de infracțiuni contra umanității , în dosarul având ca obiect sesizarea formulată de Institutul de Investigare a Crimelor Comunismului și Memoria Exilului Românesc ( IICCMER ) .",
+        "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-10150",
+        "current_id": "102",
+        "raw_text": "Ficior a fost trimis în judecată pentru săvârșirea de infracțiuni contra umanității, în dosarul având ca obiect sesizarea formulată de Institutul de Investigare a Crimelor Comunismului și Memoria Exilului Românesc (IICCMER).",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Ficior a fost adus pentru a fi judecat pentru săvârșirea de infracțiuni contra umanității, în dosarul având ca obiect sesizarea formulată de Institutul de Investigare a Crimelor Comunismului și Memoria Exilului Românesc (IICCMER).",
+            "Minimal: Ficior a fost adus pentru judecare pentru săvârșirea de infracțiuni contra umanității, în dosarul având ca obiect sesizarea formulată de Institutul de Investigare a Crimelor Comunismului și Memoria Exilului Românesc (IICCMER)."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2975,
+        "text": " Mărturie stă înregistrarea unui număr , [[fără precedent]] atunci , de oameni care au părăsit sala și au cerut înapoi banii pe bilet .",
+        "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5525",
+        "current_id": "103",
+        "raw_text": "Mărturie stă înregistrarea unui număr, fără precedent atunci, de oameni care au părăsit sala și au cerut înapoi banii pe bilet.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Mărturie stă înregistrarea unui număr, care nu mai fusese întâlnit până atunci, de oameni care au părăsit sala și au cerut înapoi banii pe bilet.",
+            "Minimal: Mărturie stă înregistrarea unui număr, nemaiîntâlnit până atunci, de oameni care au părăsit sala și au cerut înapoi banii pe bilet."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2976,
+        "text": " \" Ce am făcut eu în Sibiu arată ce gândire am , este o [[carte de vizită]] bună .",
+        "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10368",
+        "current_id": "104",
+        "raw_text": "\"Ce am făcut eu în Sibiu arată ce gândire am, este o carte de vizită bună.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: \"Ce am făcut eu în Sibiu arată ce gândire am, îmi face o imagine bună.",
+            "Minimal: \"Ce am făcut eu în Sibiu arată ce gândire am, este o recomandare bună."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2977,
+        "text": " Partenerul și managerul ei Clair Bayfield ( Hugh Grant ) , un actor diplomat englez , este singurul care [[face tot posibilul]] pentru a o proteja de crudul adevăr și de ridicol .",
+        "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-92",
+        "current_id": "105",
+        "raw_text": "Partenerul și managerul ei Clair Bayfield (Hugh Grant), un actor diplomat englez, este singurul care face tot posibilul pentru a o proteja de crudul adevăr și de ridicol.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Partenerul și managerul ei Clair Bayfield (Hugh Grant), un actor diplomat englez, este singurul care încearcă din răsputeri să o protejeze de crudul adevăr și de ridicol.",
+            "Minimal: Partenerul și managerul ei Clair Bayfield (Hugh Grant), un actor diplomat englez, este singurul care se străduiește să o protejeze de crudul adevăr și de ridicol."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2979,
+        "text": " Criza economică a adus și statul britanic într- o situație economică -financiară dificilă , cu efecte asupra [[pieței muncii]] .",
+        "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4111",
+        "current_id": "107",
+        "raw_text": "Criza economică a adus și statul britanic într-o situație economică-financiară dificilă, cu efecte asupra pieței muncii.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Criza economică a adus și statul britanic într-o situație economică-financiară dificilă, cu efecte asupra angajaților și angajatorilor.",
+            "Minimal: Criza economică a adus și statul britanic într-o situație economică-financiară dificilă, cu efecte asupra cererii și ofertei de muncă."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2980,
+        "text": " Întemeietorii acestor așezaminte culturale [[de excepție]] au fost Vasile Pârvan și Nicolae Iorga .",
+        "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5803",
+        "current_id": "108",
+        "raw_text": "Întemeietorii acestor așezaminte culturale de excepție au fost Vasile Pârvan și Nicolae Iorga.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Întemeietorii acestor așezaminte culturale de nemaivăzut au fost Vasile Pârvan și Nicolae Iorga.",
+            "Minimal: Întemeietorii acestor așezaminte culturale excepționale au fost Vasile Pârvan și Nicolae Iorga."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2981,
+        "text": " Comisia Europeană și Înaltul Comisar OSCE pentru [[Minorități Naționale]] .",
+        "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4654",
+        "current_id": "109",
+        "raw_text": "Comisia Europeană și Înaltul Comisar OSCE pentru Minorități Naționale.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Comisia Europeană și Înaltul Comisar OSCE pentru etnicii minoritari.",
+            "Creative: Comisia Europeană și Înaltul Comisar OSCE pentru persoanele din grupurile etnice minoritare."
+        ],
+        "Comments": [
+            "[Minorități Naționale] => NID, dificult to replace"
+        ]
+    },
+    {
+        "id": 2982,
+        "text": " Cei trei furnizori de comunicații electronice sancționați vor trebui să achite contravaloarea amenzilor contravenționale către bugetul [[de stat]] și să își îndeplinească obligațiile de acoperire prevăzute în licențele de utilizare a spectrului de frecvențe radio .",
+        "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2567",
+        "current_id": "110",
+        "raw_text": "Cei trei furnizori de comunicații electronice sancționați vor trebui să achite contravaloarea amenzilor contravenționale către bugetul de stat și să își îndeplinească obligațiile de acoperire prevăzute în licențele de utilizare a spectrului de frecvențe radio.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Cei trei furnizori de comunicații electronice sancționați vor trebui să achite contravaloarea amenzilor contravenționale către bugetul statului Român și să își îndeplinească obligațiile de acoperire prevăzute în licențele de utilizare a spectrului de frecvențe radio.",
+            "Minimal: Cei trei furnizori de comunicații electronice sancționați vor trebui să achite contravaloarea amenzilor contravenționale către bugetul național și să își îndeplinească obligațiile de acoperire prevăzute în licențele de utilizare a spectrului de frecvențe radio."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2984,
+        "text": " Cuplul Răzvan și Aură Maria Mustea , nașii de cununie ai Elenei Băsescu și Răzvan Ionescu , au decis să [[pună capăt]] căsătoriei .",
+        "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-11219",
+        "current_id": "112",
+        "raw_text": "Cuplul Răzvan și Aură Maria Mustea, nașii de cununie ai Elenei Băsescu și Răzvan Ionescu, au decis să pună capăt căsătoriei.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Cuplul Răzvan și Aură Maria Mustea, nașii de cununie ai Elenei Băsescu și Răzvan Ionescu, au decis să se despartă.",
+            "Minimal: Cuplul Răzvan și Aură Maria Mustea, nașii de cununie ai Elenei Băsescu și Răzvan Ionescu, au decis să încheie căsătoria."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2985,
+        "text": " Ideea este să obținem un rezultat cât mai bun la alegeri fiindcă nu ne putem permite să lăsăm țara unui președinte [[de stânga]] , respectiv lui Victor Ponta .",
+        "source_sent_id": ". RO-testnou.31.folia.xml DCN-corola-9523",
+        "current_id": "113",
+        "raw_text": "Ideea este să obținem un rezultat cât mai bun la alegeri fiindcă nu ne putem permite să lăsăm țara unui președinte de stânga, respectiv lui Victor Ponta.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Ideea este să obținem un rezultat cât mai bun la alegeri fiindcă nu ne putem permite să lăsăm țara unui președinte socialist radical, respectiv lui Victor Ponta.",
+            "Minimal: Ideea este să obținem un rezultat cât mai bun la alegeri fiindcă nu ne putem permite să lăsăm țara unui președinte socialist, respectiv lui Victor Ponta."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2986,
+        "text": " Pe 26 august este programată proba la [[limba]] și literatura [[maternă]] .",
+        "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10319",
+        "current_id": "114",
+        "raw_text": "Pe 26 august este programată proba la limba și literatura maternă.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Pe 26 august este programată proba la limba și literatura natală.",
+            "Creative: Pe 26 august este programată proba la limba și literatura nativă."
+        ],
+        "Comments": [
+            "There is no minimal paraphrase."
+        ]
+    },
+    {
+        "id": 2987,
+        "text": " SIMONA HALEP - MARIA SHARAPOVA , [[SFERTURI DE FINALĂ]] CINCINNATI .",
+        "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8488",
+        "current_id": "115",
+        "raw_text": "SIMONA HALEP - MARIA SHARAPOVA, SFERTURI DE FINALĂ CINCINNATI.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: SIMONA HALEP - MARIA SHARAPOVA, în etapa de dinainte de semifinală la CINCINNATI."
+        ],
+        "Comments": [
+            "[[SFERTURI DE FINALĂ]]  NID => no synonym available"
+        ]
+    },
+    {
+        "id": 2988,
+        "text": " La nivel urban , 585.000 de telespectatori trăiau împreună , la TVR 1 , emoțiile gimnastelor din finalele de ieri ( 5,6% rating mediu și 21,2% [[cotă de piață]] medie ) .",
+        "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6988",
+        "current_id": "116",
+        "raw_text": "La nivel urban, 585.000 de telespectatori trăiau împreună, la TVR 1, emoțiile gimnastelor din finalele de ieri (5,6% rating mediu și 21,2% cotă de piață medie).",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: La nivel urban, 585.000 de telespectatori trăiau împreună, la TVR 1, emoțiile gimnastelor din finalele de ieri (5,6% rating mediu și 21,2% proporția medie a celor care au urmărit un program de televiziune)."
+        ],
+        "Comments": [
+            "There is no minimal paraphrase"
+        ]
+    },
+    {
+        "id": 2989,
+        "text": " Vom putea noi , europenii , să [[facem față]] unei noi recesiuni economice ?",
+        "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6286",
+        "current_id": "117",
+        "raw_text": "Vom putea noi, europenii, să facem față unei noi recesiuni economice?",
+        "MWE_type": "VID",
+        "label": [
+            "Minimal: Vom putea noi, europenii, să rezistăm unei noi recesiuni economice?",
+            "Creative: Vom putea noi, europenii, să ieșim învingători în fața unei noi recesiuni economice?"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2990,
+        "text": " În intervalele 15 - 19 august și 22 - 25 august , local vor fi averse și [[descărcări electrice]] , iar în celelalte zile ale celor două săptămâni de prognoză doar izolat sunt posibile ploi slabe .",
+        "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-1299",
+        "current_id": "118",
+        "raw_text": "În intervalele 15 - 19 august și 22 - 25 august, local vor fi averse și descărcări electrice, iar în celelalte zile ale celor două săptămâni de prognoză doar izolat sunt posibile ploi slabe.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: În intervalele 15 - 19 august și 22 - 25 august, local vor fi averse, fulgere și tunete, iar în celelalte zile ale celor două săptămâni de prognoză doar izolat sunt posibile ploi slabe.",
+            "Creative: În intervalele 15 - 19 august și 22 - 25 august, local vor fi averse, va tuna și va fulgera, iar în celelalte zile ale celor două săptămâni de prognoză doar izolat sunt posibile ploi slabe."
+        ],
+        "Comments": [
+            "[[descărcări electrice]] NID difficult to find a synonym"
+        ]
+    },
+    {
+        "id": 2991,
+        "text": " Eu sunt reprezentant al [[centru-stânga]] , iar ceilalți sunt reprezentanții domnului Băsescu .",
+        "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10719",
+        "current_id": "119",
+        "raw_text": "Eu sunt reprezentant al centru-stânga, iar ceilalți sunt reprezentanții domnului Băsescu.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Eu sunt reprezentant al socialiștilor moderați, iar ceilalți sunt reprezentanții domnului Băsescu.",
+            "Creative: Eu sunt reprezentant al partidelor socialiste moderate, iar ceilalți sunt reprezentanții domnului Băsescu."
+        ],
+        "Comments": [
+            "[centru-stânga]] is an NID => no synonym"
+        ]
+    },
+    {
+        "id": 2992,
+        "text": " Sâmbătă dimineață , [[purtătorul de cuvânt]] al Guvernului a publicat mesaje de amenințare pe care le- ar fi primit vineri seară .",
+        "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8760",
+        "current_id": "120",
+        "raw_text": "Sâmbătă dimineață, purtătorul de cuvânt al Guvernului a publicat mesaje de amenințare pe care le-ar fi primit vineri seară.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Sâmbătă dimineață, cel care reprezintă Guvernul în relația cu presa a publicat mesaje de amenințare pe care le-ar fi primit vineri seară.",
+            "Minimal: Sâmbătă dimineață, delegatul pe comunicare al Guvernului a publicat mesaje de amenințare pe care le-ar fi primit vineri seară."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2993,
+        "text": " A așteptării clocotire , Si spaimă cea [[de neștiut]] , Așa , ca - n prima întâlnire Cu sufletu -i s- au cunoscut .",
+        "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9876",
+        "current_id": "121",
+        "raw_text": "A așteptării clocotire, Si spaimă cea de neștiut, Așa, ca-n prima întâlnire Cu sufletu-i s-au cunoscut.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: A așteptării clocotire, Si spaimă cea nemaiîntânită, Așa, ca-n prima întâlnire Cu sufletu-i s-au cunoscut.",
+            "Minimal: A așteptării clocotire, Si spaimă cea necunoscută, Așa, ca-n prima întâlnire Cu sufletu-i s-au cunoscut."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2994,
+        "text": " „ Președinte și [[Director General]] \" ! .",
+        "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3790",
+        "current_id": "122",
+        "raw_text": "„Președinte și Director General\"!.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: „Președinte și șef suprem\"!.",
+            "Creative: „Președinte și coordonator general\"!."
+        ],
+        "Comments": [
+            "[[Director General]]  is NID, no synonym"
+        ]
+    },
+    {
+        "id": 2995,
+        "text": " Alerta meteo de [[Cod Galben]] de caniculă este valabilă pentru miercuri și joi .",
+        "source_sent_id": ". RO-testnou.21.folia.xml DCN-corola-3538",
+        "current_id": "123",
+        "raw_text": "Alerta meteo de Cod Galben de caniculă este valabilă pentru miercuri și joi.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Alerta de caniculă este valabilă pentru miercuri și joi.",
+            "Minimal: Alerta meteo moderată de caniculă este valabilă pentru miercuri și joi."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2996,
+        "text": " Acest fapt duce și alte țări pe „ drumul ” respectării drepturilor [[minorităților naționale]] .",
+        "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3074",
+        "current_id": "124",
+        "raw_text": "Acest fapt duce și alte țări pe „drumul” respectării drepturilor minorităților naționale.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Acest fapt duce și alte țări pe „drumul” respectării drepturilor persoanelor aparținând grupurilor  etnice minoritare.",
+            "Minimal: Acest fapt duce și alte țări pe „drumul” respectării drepturilor etniilor minoritare."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2997,
+        "text": " Ctitorită prin efortul protopopului Vasile Covalciuc și prin dărnicia unor oameni generoși , Mănăstirea Leorda , cu cele trei locașuri [[de închinare]] - cu hramul „ Sfintele Femei Mironosițe ” , „ Sfântul Mucenic Pantelimon ” , „ Sfinții Arhangheli Mihail și Gavriil ” - este o oază de ortodoxie , unde credința își are rădăcina în arborele neamului românesc .",
+        "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3210",
+        "current_id": "125",
+        "raw_text": "Ctitorită prin efortul protopopului Vasile Covalciuc și prin dărnicia unor oameni generoși, Mănăstirea Leorda, cu cele trei locașuri de închinare - cu hramul „Sfintele Femei Mironosițe”, „Sfântul Mucenic Pantelimon”, „Sfinții Arhangheli Mihail și Gavriil” - este o oază de ortodoxie, unde credința își are rădăcina în arborele neamului românesc.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Minimal: Ctitorită prin efortul protopopului Vasile Covalciuc și prin dărnicia unor oameni generoși, Mănăstirea Leorda, cu cele trei locașuri de rugăciune - cu hramul „Sfintele Femei Mironosițe”, „Sfântul Mucenic Pantelimon”, „Sfinții Arhangheli Mihail și Gavriil” - este o oază de ortodoxie, unde credința își are rădăcina în arborele neamului românesc.",
+            "Creative: Ctitorită prin efortul protopopului Vasile Covalciuc și prin dărnicia unor oameni generoși, Mănăstirea Leorda, cu cele trei locașuri unde te poți ruga - cu hramul „Sfintele Femei Mironosițe”, „Sfântul Mucenic Pantelimon”, „Sfinții Arhangheli Mihail și Gavriil” - este o oază de ortodoxie, unde credința își are rădăcina în arborele neamului românesc."
+        ],
+        "Comments": [
+            "In this context, the MWE 'de închinare' (en. of worship) can be entirely omitted, as its head noun, 'locaș,' is understood to denote a place for praying."
+        ]
+    },
+    {
+        "id": 2998,
+        "text": " Adevăratele interese ale societății britanice și europene , starea durabilă de pace , constanta dezvoltare economică a întregului continent , dar și adevăratele teme ce ar fi trebuit să fie dezbătute și să primească răspunsuri și soluții , securitatea și noile provocări ale mileniului ( încălzirea globală , terorismul , corupția ) au fost aproape eludate de sloganurile împotriva imperfecțiunilor proiectului european , cu accent pe [[libera circulație]] a oamenilor .",
+        "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5683",
+        "current_id": "126",
+        "raw_text": "Adevăratele interese ale societății britanice și europene, starea durabilă de pace, constanta dezvoltare economică a întregului continent, dar și adevăratele teme ce ar fi trebuit să fie dezbătute și să primească răspunsuri și soluții, securitatea și noile provocări ale mileniului (încălzirea globală, terorismul, corupția) au fost aproape eludate de sloganurile împotriva imperfecțiunilor proiectului european, cu accent pe libera circulație a oamenilor.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Adevăratele interese ale societății britanice și europene, starea durabilă de pace, constanta dezvoltare economică a întregului continent, dar și adevăratele teme ce ar fi trebuit să fie dezbătute și să primească răspunsuri și soluții, securitatea și noile provocări ale mileniului (încălzirea globală, terorismul, corupția) au fost aproape eludate de sloganurile împotriva imperfecțiunilor proiectului european, cu accent pe deplasarea liberă a oamenilor.",
+            "Creative: Adevăratele interese ale societății britanice și europene, starea durabilă de pace, constanta dezvoltare economică a întregului continent, dar și adevăratele teme ce ar fi trebuit să fie dezbătute și să primească răspunsuri și soluții, securitatea și noile provocări ale mileniului (încălzirea globală, terorismul, corupția) au fost aproape eludate de sloganurile împotriva imperfecțiunilor proiectului european, cu accent pe dreptul la libertatea de a circula, a locui și a munci al oamenilor."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2999,
+        "text": " Determinarea practicilor educaționale privind introducerea cursurilor de [[limbă maternă]] în Șerbia de Nord-Est ( Timoc ) are mai multe etape și mai mulți actori implicați .",
+        "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4636",
+        "current_id": "127",
+        "raw_text": "Determinarea practicilor educaționale privind introducerea cursurilor de limbă maternă în Șerbia de Nord-Est (Timoc) are mai multe etape și mai mulți actori implicați.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Determinarea practicilor educaționale privind introducerea cursurilor de limbă mamă în Șerbia de Nord-Est (Timoc) are mai multe etape și mai mulți actori implicați.",
+            "Minimal: Determinarea practicilor educaționale privind introducerea cursurilor de limbă nativă în Șerbia de Nord-Est (Timoc) are mai multe etape și mai mulți actori implicați."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3000,
+        "text": " - [[Certificatul de naștere]] ;",
+        "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4436",
+        "current_id": "128",
+        "raw_text": "- Certificatul de naștere;",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: - Documentul care atestă data nașterii;",
+            "Minimal:  - Actul de naștere;"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3001,
+        "text": " În aceste condiții , la sfârșitul anului 2012 , autoritățile germane arătau că 1,4 milioane de germani dețineau 5,5 milioane de [[arme de foc]] .",
+        "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2852",
+        "current_id": "129",
+        "raw_text": "În aceste condiții, la sfârșitul anului 2012, autoritățile germane arătau că 1,4 milioane de germani dețineau 5,5 milioane de arme de foc.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: În aceste condiții, la sfârșitul anului 2012, autoritățile germane arătau că 1,4 milioane de germani dețineau 5,5 milioane de arme de tip pistol sau revolver.",
+            "Minimal: În aceste condiții, la sfârșitul anului 2012, autoritățile germane arătau că 1,4 milioane de germani dețineau 5,5 milioane de arme cu proiectil."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3002,
+        "text": " Pentru mine acest festival [[de anvergură]] internațională a fost deosebit de important .",
+        "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-181",
+        "current_id": "130",
+        "raw_text": "Pentru mine acest festival de anvergură internațională a fost deosebit de important.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Pentru mine acest festival de calibru internațional a fost deosebit de important.",
+            "Minimal: Pentru mine acest festival de importanță internațională a fost deosebit de important."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3003,
+        "text": " -Nu [[sunt de]] această [[părere]] .",
+        "source_sent_id": ". RO-testnou.30.folia.xml DCN-corola-9056",
+        "current_id": "131",
+        "raw_text": "-Nu sunt de această părere.",
+        "MWE_type": "VID",
+        "label": [
+            "Minimal:  -Nu cred asta.",
+            "Creative: - Nu am aceeași opinie."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3004,
+        "text": " În martie 2015 , comisarul european pentru Extindere Johannes Hahn notifica Tirana asupra faptului că începerea negocierilor de aderare nu poate debuta fără îndeplinirea a două condiții : redeschiderea dialogului politic cu opoziția și reforme vizibile în cinci domenii cu probleme - [[administrație publică]] , domnia legii , corupție , crimă organizată și drepturi fundamentale .",
+        "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-5151",
+        "current_id": "132",
+        "raw_text": "În martie 2015, comisarul european pentru Extindere Johannes Hahn notifica Tirana asupra faptului că începerea negocierilor de aderare nu poate debuta fără îndeplinirea a două condiții: redeschiderea dialogului politic cu opoziția și reforme vizibile în cinci domenii cu probleme - administrație publică, domnia legii, corupție, crimă organizată și drepturi fundamentale.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: În martie 2015, comisarul european pentru Extindere Johannes Hahn notifica Tirana asupra faptului că începerea negocierilor de aderare nu poate debuta fără îndeplinirea a două condiții: redeschiderea dialogului politic cu opoziția și reforme vizibile în cinci domenii cu probleme - administrația de stat, domnia legii, corupție, crimă organizată și drepturi fundamentale.",
+            "Creative:  În martie 2015, comisarul european pentru Extindere Johannes Hahn notifica Tirana asupra faptului că începerea negocierilor de aderare nu poate debuta fără îndeplinirea a două condiții: redeschiderea dialogului politic cu opoziția și reforme vizibile în cinci domenii cu probleme - domeniul administrativ public, domnia legii, corupție, crimă organizată și drepturi fundamentale."
+        ],
+        "Comments": [
+            "[[administrație publică]] NID, no synonym"
+        ]
+    },
+    {
+        "id": 3005,
+        "text": " Un înalt oficial al Casei Albe a declarat miercuri că Washingtonul [[ia în calcul]] varianta dislocării de forțe terestre în Irak pentru a - i ajuta pe irakieni în misiunea de salvare a refugiaților yazidi .",
+        "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5504",
+        "current_id": "133",
+        "raw_text": "Un înalt oficial al Casei Albe a declarat miercuri că Washingtonul ia în calcul varianta dislocării de forțe terestre în Irak pentru a-i ajuta pe irakieni în misiunea de salvare a refugiaților yazidi.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Un înalt oficial al Casei Albe a declarat miercuri că Washingtonul face planuri să disloce forțe terestre în Irak pentru a-i ajuta pe irakieni în misiunea de salvare a refugiaților yazidi.",
+            "Minimal: Un înalt oficial al Casei Albe a declarat miercuri că Washingtonul evaluează varianta dislocării de forțe terestre în Irak pentru a-i ajuta pe irakieni în misiunea de salvare a refugiaților yazidi."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3006,
+        "text": " Cei trei furnizori de comunicații electronice sancționați vor trebui să achite contravaloarea amenzilor contravenționale către bugetul [[de stat]] și să își îndeplinească obligațiile de acoperire prevăzute în licențele de utilizare a spectrului de frecvențe radio .",
+        "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2567",
+        "current_id": "134",
+        "raw_text": "Cei trei furnizori de comunicații electronice sancționați vor trebui să achite contravaloarea amenzilor contravenționale către bugetul de stat și să își îndeplinească obligațiile de acoperire prevăzute în licențele de utilizare a spectrului de frecvențe radio.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Cei trei furnizori de comunicații electronice sancționați vor trebui să achite contravaloarea amenzilor contravenționale către bugetul consolidat al statului și să își îndeplinească obligațiile de acoperire prevăzute în licențele de utilizare a spectrului de frecvențe radio.",
+            "Minimal: Cei trei furnizori de comunicații electronice sancționați vor trebui să achite contravaloarea amenzilor contravenționale către bugetul statului și să își îndeplinească obligațiile de acoperire prevăzute în licențele de utilizare a spectrului de frecvențe radio."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3007,
+        "text": " Din datele Departamentului Învățământ și Știință al Administrației Regionale [[de Stat]] din Ucraina reiese că în anul de învățământ 2014-2015 , în regiunea Cernăuți erau 66 de școli cu Limba română de predare , și 17 școli mixte .",
+        "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3146",
+        "current_id": "135",
+        "raw_text": "Din datele Departamentului Învățământ și Știință al Administrației Regionale de Stat din Ucraina reiese că în anul de învățământ 2014-2015, în regiunea Cernăuți erau 66 de școli cu Limba română de predare, și 17 școli mixte.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Din datele Departamentului Învățământ și Știință al Administrației Regionale a Statului  din Ucraina reiese că în anul de învățământ 2014-2015, în regiunea Cernăuți erau 66 de școli cu Limba română de predare, și 17 școli mixte."
+        ],
+        "Comments": [
+            "There is no minimal paraphrase, because the MWE is inside a name of an institution."
+        ]
+    },
+    {
+        "id": 3008,
+        "text": " Un secol de istorie a marilor familii , a destinelor europene , iar pentru Europa [[de Est]] , o memorie regăsită .",
+        "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-635",
+        "current_id": "136",
+        "raw_text": "Un secol de istorie a marilor familii, a destinelor europene, iar pentru Europa de Est, o memorie regăsită.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Minimal: Un secol de istorie a marilor familii, a destinelor europene, iar pentru Europa de Răsărit, o memorie regăsită.",
+            "Creative: Un secol de istorie a marilor familii, a destinelor europene, iar pentru statele europene estice, o memorie regăsită."
+        ],
+        "Comments": [
+            "Europa [[de Est]]=> named entity"
+        ]
+    },
+    {
+        "id": 3009,
+        "text": " [[Omul de afaceri]] a fost contactat joi dimineață de jurnalistului Cătălin Tolontan , care a redat scurtă conversație pe blogul său .",
+        "source_sent_id": ". RO-testnou.28.folia.xml DCN-corola-8107",
+        "current_id": "137",
+        "raw_text": "Omul de afaceri a fost contactat joi dimineață de jurnalistului Cătălin Tolontan, care a redat scurtă conversație pe blogul său.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Persoana implicată în afaceri a fost contactată joi dimineață de jurnalistului Cătălin Tolontan, care a redat scurtă conversație pe blogul său.",
+            "Minimal: Antreprenorul a fost contactat joi dimineață de jurnalistului Cătălin Tolontan, care a redat scurtă conversație pe blogul său."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3010,
+        "text": " - Plase contra țânțarilor sau [[aer condiționat]] în camera unde dorm .",
+        "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2947",
+        "current_id": "138",
+        "raw_text": "- Plase contra țânțarilor sau aer condiționat în camera unde dorm.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: - Plase contra țânțarilor sau instalație automată de climatizare în camera unde dorm.",
+            "Minimal: - Plase contra țânțarilor sau climatizare în camera unde dorm."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3011,
+        "text": " D- ăia pe care trebuie să -i încătușezi și care nu [[pun mâinile]] la spate ca în filme .",
+        "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-1837",
+        "current_id": "139",
+        "raw_text": "D-ăia pe care trebuie să-i încătușezi și care nu pun mâinile la spate ca în filme.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: D-ăia pe care trebuie să-i încătușezi și care nu stau cu mâinile legate la spate ca în filme.",
+            "Minimal: D-ăia pe care trebuie să-i încătușezi și care nu țin mâinile la spate ca în filme."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3012,
+        "text": " [[Membrii fondatori]] ai asociației șunt Cristian Lascu , geolog , speolog și fost redactor șef al revistei Național Geographic , Helmut Ignat , fotograf de natură și manager al Companiei Konica Minolta , Florin Stoican , Președintele Asociației Kogayon și Dan Bărbulescu , specialist în politici de protecția mediului .",
+        "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-1000",
+        "current_id": "140",
+        "raw_text": "Membrii fondatori ai asociației șunt Cristian Lascu, geolog, speolog și fost redactor șef al revistei Național Geographic, Helmut Ignat, fotograf de natură și manager al Companiei Konica Minolta, Florin Stoican, Președintele Asociației Kogayon și Dan Bărbulescu, specialist în politici de protecția mediului.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Membrii care au fondat asociația șunt Cristian Lascu, geolog, speolog și fost redactor șef al revistei Național Geographic, Helmut Ignat, fotograf de natură și manager al Companiei Konica Minolta, Florin Stoican, Președintele Asociației Kogayon și Dan Bărbulescu, specialist în politici de protecția mediului.",
+            "Minimal:  Fondatori ai asociației șunt Cristian Lascu, geolog, speolog și fost redactor șef al revistei Național Geographic, Helmut Ignat, fotograf de natură și manager al Companiei Konica Minolta, Florin Stoican, Președintele Asociației Kogayon și Dan Bărbulescu, specialist în politici de protecția mediului."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3013,
+        "text": " Și , ca întotdeauna , este exploatată de radicali , care , însoțiți de corul unor [[mari părți]] din mass-media , asmut cetățenii împotriva străinilor .",
+        "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5704",
+        "current_id": "141",
+        "raw_text": "Și, ca întotdeauna, este exploatată de radicali, care, însoțiți de corul unor mari părți din mass-media, asmut cetățenii împotriva străinilor.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Și, ca întotdeauna, este exploatată de radicali, care, însoțiți de corul unei porțiuni importante din mass-media, asmut cetățenii împotriva străinilor.",
+            "Minimal: Și, ca întotdeauna, este exploatată de radicali, care, însoțiți de corul majorității mass-media, asmut cetățenii împotriva străinilor."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3015,
+        "text": " \" S- au spus și lucruri neadevărate și am cerut Partidului Mișcarea Populară să sancționeze sau să limiteze o [[astfel de]] exprimare .",
+        "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10588",
+        "current_id": "143",
+        "raw_text": "\"S-au spus și lucruri neadevărate și am cerut Partidului Mișcarea Populară să sancționeze sau să limiteze o astfel de exprimare.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: S-au spus și lucruri neadevărate și am cerut Partidului Mișcarea Populară să sancționeze sau să limiteze o exprimare de acest fel.",
+            "Minimal: S-au spus și lucruri neadevărate și am cerut Partidului Mișcarea Populară să sancționeze sau să limiteze o asemenea exprimare."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3016,
+        "text": " [[Și- a văzut visul cu ochii]] \" , a afirmat Vasile Blaga , după întâlnirea conducerii Alianței Creștin Liberale cu electoratul bucureștean , citat de Agerpres .",
+        "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10727",
+        "current_id": "144",
+        "raw_text": "Și-a văzut visul cu ochii\", a afirmat Vasile Blaga, după întâlnirea conducerii Alianței Creștin Liberale cu electoratul bucureștean, citat de Agerpres.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: A obtinut ce si-a dorit\", a afirmat Vasile Blaga, după întâlnirea conducerii Alianței Creștin Liberale cu electoratul bucureștean, citat de Agerpres.",
+            "Minimal: Și-a îndeplinit visul\", a afirmat Vasile Blaga, după întâlnirea conducerii Alianței Creștin Liberale cu electoratul bucureștean, citat de Agerpres."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3018,
+        "text": " După instaurarea democrației în România , László Tőkés a continuat cu tenacitate să -și construiască o imagine de efigie a Revoluției și a [[luat calea]] politicii , aparent pentru a servi valorile libertății în țara natală .",
+        "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5546",
+        "current_id": "146",
+        "raw_text": "După instaurarea democrației în România, László Tőkés a continuat cu tenacitate să-și construiască o imagine de efigie a Revoluției și a luat calea politicii, aparent pentru a servi valorile libertății în țara natală.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: După instaurarea democrației în România, László Tőkés a continuat cu tenacitate să-și construiască o imagine de efigie a Revoluției și a ales să înceapă o carieră în politică, aparent pentru a servi valorile libertății în țara natală.",
+            "Minimal: După instaurarea democrației în România, László Tőkés a continuat cu tenacitate să-și construiască o imagine de efigie a Revoluției și a intrat în politică, aparent pentru a servi valorile libertății în țara natală."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3019,
+        "text": " Ne reamintim cu recunoștință că la data de 9 Mai sărbătorim Ziua Independenței [[de stat]] a României .",
+        "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3616",
+        "current_id": "147",
+        "raw_text": "Ne reamintim cu recunoștință că la data de 9 Mai sărbătorim Ziua Independenței de stat a României.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Ne reamintim cu recunoștință că la data de 9 Mai sărbătorim Ziua Independenței, ziua de naștere a statului român.",
+            "Minimal: Ne reamintim cu recunoștință că la data de 9 Mai sărbătorim Ziua Independenței statului român."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3020,
+        "text": " „ Iarăși vin micii [[omuleți verzi]] !” .",
+        "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3510",
+        "current_id": "148",
+        "raw_text": "„Iarăși vin micii omuleți verzi!”.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: „Iarăși vin micii omuleți de pe alte planete!”.",
+            "Minimal: „Iarăși vin micii extratereștri!”."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3021,
+        "text": " Principalii vizați de schimbarea sistemului de taxare sunt lucrătorii sezonieri din agricultură sau din [[alimentația publică]] .",
+        "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5341",
+        "current_id": "149",
+        "raw_text": "Principalii vizați de schimbarea sistemului de taxare sunt lucrătorii sezonieri din agricultură sau din alimentația publică.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Principalii vizați de schimbarea sistemului de taxare sunt lucrătorii sezonieri din agricultură sau din sfera artei culinare.",
+            "Minimal: Principalii vizați de schimbarea sistemului de taxare sunt lucrătorii sezonieri din agricultură sau din domeniul restaurantelor."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3022,
+        "text": " Pentru intervalul 14 august , ora 19:00 - 15 august , ora 09:00 , meteorologii au emis avertizare [[cod galben]] de instabilitate atmosferică .",
+        "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6947",
+        "current_id": "150",
+        "raw_text": "Pentru intervalul 14 august, ora 19:00 - 15 august, ora 09:00, meteorologii au emis avertizare cod galben de instabilitate atmosferică.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Pentru intervalul 14 august, ora 19:00 - 15 august, ora 09:00, meteorologii au emis avertizare de instabilitate atmosferică obișnuită, dar care poate deveni periculoasă temporar.",
+            "Minimal: Pentru intervalul 14 august, ora 19:00 - 15 august, ora 09:00, meteorologii au emis avertizare moderată de instabilitate atmosferică."
+        ],
+        "Comments": []
+    }
+]

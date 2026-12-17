@@ -1,0 +1,105 @@
+source_sent_id,text,MWE_type,score_auto_baseline-gpt-oss-120b,I_score_baseline-gpt-oss-120b,S_score_baseline-gpt-oss-120b,G_score_baseline-gpt-oss-120b,Total_baseline-gpt-oss-120b
+. formal-Persian-train.folia.xml train-s2, واشنگتن - [[خبرگزاری]] جمهوری اسلامی,NID,91.31,0.0,2.0,2.5,4.5
+. formal-Persian-train.folia.xml train-s3, [[ستاره‌شناسان]] می‌گویند که ممکن است اولین سیاره خارج از منظومه شمسی را دیده باشند .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s17, استفاده از بالش‌های پر برای بیماران مبتلا به آسم ، مناسبتر از بالش‌های [[ساخته‌شده]] از الیاف‌ مصنوعی است .,AdjID,96.14,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s28, پدر ش کارگر [[راه‌آهن]] بود و تأمین معاش زندگی برای ش سخت .,NID,87.35,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s30, در ۱۹۴۹ به تحصیل در رشته [[هنرهای زیبا]] در دانشگاه چارلز پراگ مشغول شد .,NID,90.79,1.0,1.0,2.0,5.0
+. formal-Persian-train.folia.xml train-s51, قدرت [[خیره‌کننده]] طراحی و مهارت فنی او ، حتی در کارهای بسیار ساده‌ اش بخوبی ملموس است .,AdjID,89.72,0.0,2.5,3.0,5.5
+. formal-Persian-train.folia.xml train-s57, [[فیلمنامه]] کوتاه وسوسه نسرین صالحی,NID,87.08,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s61, مادر ! [[پا شو]] !,VID,82.95,1.0,1.0,3.0,6.0
+. formal-Persian-train.folia.xml train-s63, مادر : احمد [[پا شو]] ، مدرسه ات دیر شد .,VID,77.18,1.0,0.0,2.0,4.0
+. formal-Persian-train.folia.xml train-s87, احمد : دل م داره [[یه جوری]] می‌شه .,AdjID,81.45,0.0,0.0,3.0,3.0
+. formal-Persian-train.folia.xml train-s99, مریم نخودی می‌خندد و دندانهای [[کرم‌خورده]] - اما ناز ش - نمایان می‌شود .,AdjID,79.45,2.5,1.0,1.0,7.0
+. formal-Persian-train.folia.xml train-s123, یک مغازه او را [[متوقف می‌کند]] .,VID,84.62,2.0,1.0,2.0,7.0
+. formal-Persian-train.folia.xml train-s141, [ ردیف میانی [[نیمکت‌ها]] ] اولی : منم هستم ا … ببین .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s171, سکوت بر کلاس [[حاکم می‌شود]] .,VID,80.93,2.0,2.0,2.0,8.0
+. formal-Persian-train.folia.xml train-s175, معلم بچه‌ها را [[از زیر نگاه می‌گذراند]] .,VID,90.48,2.0,2.0,3.0,9.0
+. formal-Persian-train.folia.xml train-s195, گزها را در [[نیمکت]] جای می‌دهد ؛ به بچه‌ها می‌نگرد .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s209, دهان ش [[آب افتاده]] است .,VID,76.1,1.0,1.0,2.0,5.0
+. formal-Persian-train.folia.xml train-s210, با دو دست ، با سری خمیده ، گوشه [[زرورق]] را پاره می‌کند .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s211, صدای [[زرورق]] او را نگران می‌کند .,NID,87.6,0.0,0.0,3.0,3.0
+. formal-Persian-train.folia.xml train-s256, به نرده‌های پارک رسیده‌اند و حال راه شان از هم [[جدا می‌شود]] .,VID,86.57,2.0,1.0,2.5,7.5
+. formal-Persian-train.folia.xml train-s270, [[دختربچه]] دور می‌شود .,NID,85.4,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s285, احمد چشم می‌بندد که « بهتر ببیند » [ دقیقا حضور را در ذهن [[مجسم می‌کند]] ] .,VID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s296, مادر سفره را میان تخت [[پهن کرده]] است .,VID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s313, مادر : آهان ، [[آبلیمو]] .,NID,91.71,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s328, مادر [[آبلیمو]] به یک دست و رادیو در دست دیگر می‌آید .,NID,94.47,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s329, رادیو را کنار تخت ، و شیشه [[آبلیمو]] را در سفره می‌نهد .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s340, پدر [[متوجه]] نگاه مادر [[می‌شود]] و به احمد می‌نگرد .,VID,95.74,1.0,2.0,3.0,7.0
+. formal-Persian-train.folia.xml train-s350, احمد با شانه دست را [[پس می‌زند]] .,VID,81.08,0.0,0.0,1.0,1.0
+. formal-Persian-train.folia.xml train-s362, لب به خنده می‌گشاید و دندانهای [[کرم‌خورده]] - اما ناز ش - نمایان می‌شود .,AdjID,76.48,2.0,1.0,1.0,6.0
+. formal-Persian-train.folia.xml train-s363, پدر لحظه‌ای مریم را می‌نگرد و بار دیگر صدای مادر ، او را [[متوجه]] احمد [[می‌کند]] .,VID,92.81,2.0,1.5,1.0,6.5
+. formal-Persian-train.folia.xml train-s375, ] مکث [ [[دلمو خون نکن]] دم غروبی .,VID,80.95,0.0,0.0,2.0,2.0
+. formal-Persian-train.folia.xml train-s385, لحظه‌ای همگی [[متوجه]] مریم [[می‌شوند]] .,VID,90.03,2.0,2.5,3.0,9.5
+. formal-Persian-train.folia.xml train-s399, احمد دست پدر را می‌گیرد و [[بر پا می‌شود]] .,VID,92.48,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s437, واقعا جاهایی بزرگترین آدمها هم [[دست]] به بزرگترین جرائم [[می‌زنند]] .,VID,78.23,3.0,2.0,2.0,10.0
+. formal-Persian-train.folia.xml train-s445, مشاجره و دعوا ، بچه تا این‌ها را می‌بیند [[می‌زند بیرون]] …,VID,82.1,0.0,0.0,1.0,1.0
+. formal-Persian-train.folia.xml train-s454, یعنی منابع تحقیقات دانشگاهی یا آکادمیک هم داشتید یا نظریات [[جامعه‌شناسی]] ؟,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s469, چون این سؤالی است که خودم نشستم ببینم که [[راهکاری]] در برنامه می‌بینیم یا نه .,NID,90.45,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s481, ما آمدیم گفتیم آقا [[دل]] م [[می‌خواست]] …,VID,82.43,3.0,2.5,2.5,11.0
+. formal-Persian-train.folia.xml train-s498, اما دیشب برنامه شما را دیدم و [[منصرف شدم]] .,VID,90.98,1.0,1.0,3.0,6.0
+. formal-Persian-train.folia.xml train-s499, گفتم همین یکی هم اگر باشد خوب است ؛ اما من سؤال شما را درست [[متوجه نشدم]] .,VID,95.84,3.0,2.0,2.0,10.0
+. formal-Persian-train.folia.xml train-s531, مثلا یکی از نمونه‌ها در تیتراژ پایانی برنامه دو تا نوازنده [[نوجوان]] هستند و یکی از آن‌ها در یکی از چشمهای ش یک غده دارد .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s552, آیا ممکن بود این‌ها مثلا [[ورزشکار]] باشند ؟,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s604, این مورد را که شما گفتید من دو بخش می‌کنم : [[تصویربرداری]] و مونتاژ .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s608, به جرات می‌توانم بگویم که شکلی که از این برنامه در ابتدای کار داشتیم با شکلی که الان [[به دست آوردیم]] ، کاملا متفاوت است .,VID,79.44,2.0,3.0,3.0,10.0
+. formal-Persian-train.folia.xml train-s621, خیلی از [[صاحب‌نظران]] معتقد ند که شرط تحقیق اجتماعی موفق این است که محقق بی‌طرف باشد .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s644, [[خط قرمز]] چیزی که در تلویزیون مشخص نیست و لازمه‌ اش این است که بنشینند و قانونمند ش کنند .,NID,85.48,1.5,1.5,2.0,6.5
+. formal-Persian-train.folia.xml train-s650, خانم یوسفی [[در جریان هستند]] .,VID,87.87,3.0,2.5,3.0,11.5
+. formal-Persian-train.folia.xml train-s708, این بخش از تحقیقات [[معطوف]] به تجربه پخش مذهبی از شبکه‌های جدید تلویزیون [[است]] .,VID,89.48,2.0,2.0,3.0,9.0
+. formal-Persian-train.folia.xml train-s759, تفاوت در نوع [[درگیریهای]] بچه‌های جدید با بچه‌های قدیم است .,NID,92.0,0.0,0.0,3.0,3.0
+. formal-Persian-train.folia.xml train-s764, در برنامه‌های تلویزیونی که بچه‌های ما می‌گیرند ، خیلی [[درگیر]] آن آدمها نمی‌شوند .,AdjID,85.73,0.0,0.0,3.0,3.0
+. formal-Persian-train.folia.xml train-s766, چرا [[درگیری]] کمتر شد ؟,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s775, دوره [[قهرمان‌بازی]] و این حرفها گذشته .,NID,77.42,1.0,2.0,3.0,7.0
+. formal-Persian-train.folia.xml train-s783, این خیلی خاص است و در پنجاه سال در هر مملکت یک مورد [[این جوری]] می‌شود .,AdjID,88.17,2.0,2.5,1.5,8.0
+. formal-Persian-train.folia.xml train-s831, چون الان ادبیات جوانهای ما [[این جوری]] است .,AdjID,88.45,3.0,3.0,2.5,11.5
+. formal-Persian-train.folia.xml train-s849, سریال [[این جوری]] خیلی داشتیم .,AdjID,90.28,3.0,3.0,2.5,11.5
+. formal-Persian-train.folia.xml train-s911, برای خیلی‌ها تصور این حالت خیلی مشکل است که رایس این جمع فرهنگی [[این جوری]] باشد .,AdjID,85.57,3.0,2.0,2.5,10.5
+. formal-Persian-train.folia.xml train-s921, بعد دیدیم که نه ، اتفاقا [[برعکس شد]] .,VID,83.52,1.0,1.0,1.0,4.0
+. formal-Persian-train.folia.xml train-s957, هیچ قانون [[نوشته‌شده‌ای]] در سازمان صداوسیما نداریم که بگوید آقا سراغ این موضوع نباید بروید .,AdjID,94.89,0.0,2.0,1.0,3.0
+. formal-Persian-train.folia.xml train-s964, اولا شما وقتی سراغ موضوعی مثل فقر می‌روید ، حتما باید جایی بروید که محله‌ای [[فقیرنشین]] باشد و دیگر شما نمی‌توانید در یک آپارتمان بنشینید و در سه روز پنجاه دقیقه پر کنید و پول حسابی بگیرید .,AdjID,87.1,3.0,3.0,2.0,11.0
+. formal-Persian-train.folia.xml train-s978, قسمت چهارم [[برعکس شد]] .,VID,82.76,1.0,1.0,3.0,6.0
+. formal-Persian-train.folia.xml train-s981, یک نفر می‌رود خواستگاری و [[هفت‌تیر]] می‌کشد و یکی را می‌کشد .,NID,84.98,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s989, آن فضای گزندگی قابل [[پیش‌بینی]] می‌شود .,NID,83.54,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1023, اتفاقا تماشاگر راضی‌تر بود و همیشه دیده بود که [[به هم می‌رسند]] .,VID,89.54,1.0,0.0,3.0,5.0
+. formal-Persian-train.folia.xml train-s1029, حالا سریال‌های دیگر چرا [[این جوری]] است .,AdjID,91.24,3.0,3.0,2.5,11.5
+. formal-Persian-train.folia.xml train-s1038, ببینید ما در سری قبل قسمتی داشتیم که [[خوش‌فرجام]] بود .,AdjID,90.56,2.0,1.5,3.0,8.5
+. formal-Persian-train.folia.xml train-s1043, در آن مورد لازم بود که قصه [[خوش‌فرجام]] باشد .,AdjID,92.04,2.0,3.0,2.0,9.0
+. formal-Persian-train.folia.xml train-s1051, اتفاقا این خوب است ؛ هم سؤال است هم [[پیشنهاد]] .,NID,84.22,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1057, در قسمت دوازدهم سریال زن و شوهری هستند که در دادگاه خیلی راحت از هم [[جدا می‌شوند]] .,VID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1069, [[متوجه هستید]] ؟,VID,90.57,2.0,2.0,2.0,8.0
+. formal-Persian-train.folia.xml train-s1091, حالا چیزی اصلا [[مد نظر]] تان نبوده ؟,AdjID,81.5,2.0,2.5,3.0,9.5
+. formal-Persian-train.folia.xml train-s1100, با این شرایط ، باید استحاله‌ای در دل ش [[پیش بیاید]] .,VID,83.29,1.0,1.0,1.0,4.0
+. formal-Persian-train.folia.xml train-s1114, نفرتی بین خود ش و بچه‌های دیگر [[پیدا شد]] .,VID,82.63,1.5,1.5,3.0,7.5
+. formal-Persian-train.folia.xml train-s1128, چیز دیگری در کار این‌ها هست که در سریال‌های دیگر چیزی به اسم [[روزمرگی]] نمی‌بینی .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1129, یعنی در سریال‌ها [[دستشویی]] رفتن آدمها و غذا خوردن شان را نمی‌بینیم .,NID,84.4,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s1133, در کارهای من خیلی از آدمها [[دستشویی]] می‌روند .,NID,100.0,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s1138, مثلا در سری قبل « داستان یک شهر » ، موبایل یکی از بچه‌ها می‌افتد در [[دستشویی]] .,NID,93.97,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1164, در « داستان یک شهر » [[چه طور]] است ؟,AdjID,94.99,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s1246, آقای خاتمی از جریان اصلاحات [[عقب مانده]] است !,VID,88.86,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s1257, ماجرا [[از این قرار بود]] .,VID,80.84,2.0,2.0,2.0,8.0
+. formal-Persian-train.folia.xml train-s1303, نسل دوم انقلاب از این [[خوش‌خاطرگی]] محروم است .,NID,88.23,0.0,0.0,3.0,3.0
+. formal-Persian-train.folia.xml train-s1316, [[جنابعالی]] یکی از چهره‌های شاخص فرهنگی کشور نیز می‌باشید .,NID,83.67,2.0,3.0,2.0,9.0
+. formal-Persian-train.folia.xml train-s1358, حالا ما همین [[پس‌پریروز]] ۱۶ ساله شده‌ایم .,NID,84.87,1.0,1.0,3.0,6.0
+. formal-Persian-train.folia.xml train-s1367, هشتاد روز کم بود ، چند ماه دیگر می‌خواهد آدم را [[بگذارد سر کار]] .,VID,90.22,0.0,0.0,2.0,2.0
+. formal-Persian-train.folia.xml train-s1371, ما دیگر [[حوصله‌]] مان [[سر رفت]] .,VID,84.1,2.0,2.0,2.0,8.0
+. formal-Persian-train.folia.xml train-s1432, معاویه در هر قبیله‌ای نماینده‌ای را [[منصوب کرده]] بود .,VID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1461, مزرعه‌ای که در عقیق بود و [[درآمد]] آن سالی هشت هزار دینار بود .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1470, به عبدالله‌بن‌زبیر گفت : سه [[پیشنهاد]] دارم .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1543, تیم ملی داخل سالن ایران در رقابتهای دور مقدماتی [[جام جهانی]] با تیم‌های ژاپن ، ماکااو ، قرقیزستان و ازبکستان هم‌گروه بود .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1544, تیم فوتسال ایران هر چهار دیدار مرحله مقدماتی را با پیروزی قاطع [[پشت سر گذاشت]] .,VID,92.93,2.0,2.0,1.0,7.0
+. formal-Persian-train.folia.xml train-s1554, در رقابتهای دونفره مردان تیم تایوان و در رده زنان تیم دونفره کره جنوبی به مقام نخست آسیا [[دست یافتند]] .,VID,90.05,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s1556, تیم‌های کره جنوبی و ژاپن مشترکاً عنوان سوم را [[به دست آوردند]] .,VID,91.73,2.0,1.0,1.0,6.0
+. formal-Persian-train.folia.xml train-s1644, مجسمه‌هایی مرمرین که از معبد پارتنون که متعلق به لرد آلجین بوده‌اند موضوع یکی از بحث‌های امروز [[میراث فرهنگی]] است .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1729, اگر [[دارای]] ناهنجاری ریختی [[هستید]] !,VID,83.64,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s1731, ملاک ما برای انتخاب مجریان تلویزیونی فراتر از این مسائل [[پیش‌پا‌افتاده]] است !,AdjID,93.28,2.0,2.0,3.0,9.0
+. formal-Persian-train.folia.xml train-s1781, منبع اصلی کربوهیدرات جانوری شیر است که [[حاوی]] لاکتوز فراوان [[است]] .,VID,87.01,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s1832, بارزی‌برون به هزینهٔ برگزاری مراسم عروسی و میزان [[شیربها]] می‌گویند .,NID,81.48,0.0,0.0,1.0,1.0
+. formal-Persian-train.folia.xml train-s1861, تعداد مراجعات در ماه آخر [[بارداری]] هفته‌ای یک بار و در هفت ماهگی دو هفته یک بار است .,NID,90.03,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1884, کلک بهار نقش نگاه پگاه را از گرده‌های [[نم‌نم]] باران کشیده بود .,NID,85.07,1.0,0.0,0.0,2.0
+. formal-Persian-train.folia.xml train-s1888, [[لبخند]] او به دیدهٔ نمناک صبحگاه زیباتر از شکوفهٔ باران چشیده بود .,NID,0.0,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1895, علی حجتی کرمانی در سال ۶۱۳۱ در خانواده‌ای اصیل و روحانی در شهر کرمان [[به دنیا آمد]] .,VID,99.63,3.0,3.0,3.0,12.0
+. formal-Persian-train.folia.xml train-s1927, [[راه‌آهن]] سرخس ۵۳ میلیون دلار حق ترانزیت گرفت .,NID,87.42,1.0,1.0,1.0,4.0
+. formal-Persian-train.folia.xml train-s1949, این که نمی‌شود در [[گفت و گو]] همه اش گو باشد .,NID,86.15,2.0,0.0,0.0,4.0
+. formal-Persian-train.folia.xml train-s1964, مروری بر نتایج سه مورد انتخابات [[ریاست‌جمهوری]] سال ۷۶ ، شوراهای اسلامی شهر و روستا سال ۷۷ و مجلس ششم سال ۷۸ این واقعیت را به‌خوبی ، روشن و آشکار می‌سازد .,NID,86.53,0.0,0.0,0.0,0.0
+. formal-Persian-train.folia.xml train-s1977, این افراد و چهره‌های صاحب نفوذ به‌خوبی می‌دانند که قدرت واقعی ، مردم‌ اند ، نه زور و [[سرنیزه]] و قوه قهریه .,NID,0.0,0.0,0.0,0.0,0.0

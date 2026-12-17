@@ -1,0 +1,1227 @@
+[
+    {
+        "id": 4333,
+        "text": " La [[musique sacrée]]",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_11.conllu 31629_17",
+        "current_id": "1",
+        "raw_text": "La musique sacrée",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: La musique utilisée dans le cadre religieux",
+            "Minimal: La musique pour la religion"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4334,
+        "text": " Malone L' année 1996 a été qualifiée par les Nations Unies d' [[année internationale]] pour l' élimination de la pauvreté .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_0.conllu 116_1326",
+        "current_id": "2",
+        "raw_text": "Malone L'année 1996 a été qualifiée par les Nations Unies d'année internationale pour l'élimination de la pauvreté.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Malone L'année 1996 a été qualifiée par les Nations Unies d'année, dont l'objectif d'un point de vue international, est l'élimination de la pauvreté.",
+            "Minimal: Malone L'année 1996 a été qualifiée par les Nations Unies d'année dédiée à l'élimination de la pauvreté dans le monde."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4335,
+        "text": " L' un de les personnages de le roman en sculpte de les reproductions , destinées à être utilisées pour une [[animation touristique]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_20",
+        "current_id": "3",
+        "raw_text": "L'un des personnages du roman en sculpte des reproductions, destinées à être utilisées pour une animation touristique.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: L'un des personnages du roman en sculpte des reproductions, destinées à être utilisées pour une animation à destination des touristes.",
+            "Minimal: L'un des personnages du roman en sculpte des reproductions, destinées à être utilisées pour une animation pour les touristes."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4336,
+        "text": " Tout comme son père , Shinjiro Koizumi visite le Yasukuni-jinja tous les 15 aout , jour de l' anniversaire de la capitulation de le Japon qui a [[mis fin]] à la 2nd Guerre Mondiale .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_20.conllu 57392_61",
+        "current_id": "4",
+        "raw_text": "Tout comme son père, Shinjiro Koizumi visite le Yasukuni-jinja tous les 15 aout, jour de l'anniversaire de la capitulation du Japon qui a mis fin à la 2nd Guerre Mondiale.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Tout comme son père, Shinjiro Koizumi visite le Yasukuni-jinja tous les 15 aout, jour de l'anniversaire de la capitulation du Japon, mettant un terme à la 2nd Guerre Mondiale.",
+            "Minimal: Tout comme son père, Shinjiro Koizumi visite le Yasukuni-jinja tous les 15 aout, jour de l'anniversaire de la capitulation du Japon qui a terminé la 2nd Guerre Mondiale."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4338,
+        "text": " [[Il]] a [[fallu]] planter un poteau sur la tranchée de deuxième ligne pour l' y ligoter .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_73",
+        "current_id": "6",
+        "raw_text": "Il a fallu planter un poteau sur la tranchée de deuxième ligne pour l'y ligoter.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Planter un poteau sur la tranchée de deuxième ligne était une obligation pour pouvoir l'y ligoter.",
+            "Minimal: Il a été nécessaire de planter un poteau sur la tranchée de deuxième ligne pour l'y ligoter."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4340,
+        "text": " Dans son autobiographie , Budd Boetticher indique qu' en 1955 il avait décidé de diriger un film sur de vraies corridas , avec comme [[personnage principal]] le meilleur matador à le monde .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_20.conllu 56607_5",
+        "current_id": "8",
+        "raw_text": "Dans son autobiographie, Budd Boetticher indique qu'en 1955 il avait décidé de diriger un film sur de vraies corridas, avec comme personnage principal le meilleur matador au monde.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Dans son autobiographie, Budd Boetticher indique qu'en 1955 il avait décidé de diriger un film sur de vraies corridas, dont le meilleur matador au monde était au centre du film.",
+            "Minimal: Dans son autobiographie, Budd Boetticher indique qu'en 1955 il avait décidé de diriger un film sur de vraies corridas, avec comme sujet le meilleur matador au monde."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4341,
+        "text": " Les commandants de les compagnies étaient généralement issus de les [[familles nobles]] de la ville .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_9.conllu 27251_6",
+        "current_id": "9",
+        "raw_text": "Les commandants des compagnies étaient généralement issus des familles nobles de la ville.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Les commandants des compagnies étaient généralement issus des familles qui appartiennent à la noblesse de la ville.",
+            "Minimal: Les commandants des compagnies étaient généralement issus des familles de la ville appartenant à la noblesse."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4342,
+        "text": " Après deux semaines de répétition à le cours desquelles Gil Norton passe plusieurs jours avec Dave Grohl dans sa [[chambre d' hôtel]] à « ne garder que les simples bases de les chansons » , l' enregistrement commence le 18 novembre 1996 à les Bear Creek Studios de Woodinville dans l' État de Washington .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_16.conllu 45605_10",
+        "current_id": "10",
+        "raw_text": "Après deux semaines de répétition au cours desquelles Gil Norton passe plusieurs jours avec Dave Grohl dans sa chambre d'hôtel à « ne garder que les simples bases des chansons », l'enregistrement commence le 18 novembre 1996 aux Bear Creek Studios de Woodinville dans l'État de Washington.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Après deux semaines de répétition au cours desquelles Gil Norton passe plusieurs jours avec Dave Grohl, dans sa chambre dans un des hôtels de la ville, à « ne garder que les simples bases des chansons », l'enregistrement commence le 18 novembre 1996 aux Bear Creek Studios de Woodinville dans l'État de Washington.",
+            "Minimal: Après deux semaines de répétition au cours desquelles Gil Norton passe plusieurs jours avec Dave Grohl dans son hôtel à « ne garder que les simples bases des chansons », l'enregistrement commence le 18 novembre 1996 aux Bear Creek Studios de Woodinville dans l'État de Washington."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4346,
+        "text": " Memramcook [[fait]] maintenant [[partie]] de le comté de Westmorland .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_26.conllu 74803_182",
+        "current_id": "14",
+        "raw_text": "Memramcook fait maintenant partie du comté de Westmorland.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Memramcook est maintenant une part du comté de Westmorland.",
+            "Minimal: Memramcook est maintenant inclus dans le comté de Westmorland."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4347,
+        "text": " La voie était constituée par de les [[rails à gorge]] type Broca .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 81481_18",
+        "current_id": "15",
+        "raw_text": "La voie était constituée par des rails à gorge type Broca.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: La voie était constituée par des rails de tramway de type Broca.",
+            "Minimal: La voie était constituée par des rails type Broca."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4350,
+        "text": " Brinkhorst Monsieur le Président , notre commission n' est pas véritablement associée à de les [[lignes budgétaires]] spécifiques .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_1.conllu 208_506",
+        "current_id": "18",
+        "raw_text": "Brinkhorst Monsieur le Président, notre commission n'est pas véritablement associée à des lignes budgétaires spécifiques.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Brinkhorst Monsieur le Président, notre commission n'est pas véritablement associée à des lignes spécifiques au niveau du budget.",
+            "Minimal: Brinkhorst Monsieur le Président, notre commission n'est pas véritablement associée à des lignes de budget spécifiques."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4351,
+        "text": " Troisième recrue de le mercato estival , le [[latéral gauche]] estime que cette venue à le SOR est « un dernier défi » pour lui .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_15.conllu 42853_200",
+        "current_id": "19",
+        "raw_text": "Troisième recrue du mercato estival, le latéral gauche estime que cette venue au SOR est « un dernier défi » pour lui.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Troisième recrue du mercato estival, le joueur défendant la partie gauche du terrain estime que cette venue au SOR est « un dernier défi » pour lui.",
+            "Minimal: Troisième recrue du mercato estival, le défenseur gauche estime que cette venue au SOR est « un dernier défi » pour lui."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4352,
+        "text": " [[Manifestations culturelles]] et festivités",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00003_7.conllu 65331_128",
+        "current_id": "20",
+        "raw_text": "Manifestations culturelles et festivités",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Manifestations mettant la culture en avant et festivités",
+            "Minimal: Représentations artistiques et festivités"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4353,
+        "text": " L ' harmonisation progressive de les taxes d ' [[infrastructure routière]] est la principale étape à franchir sur cette voie .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_2.conllu 394_4330",
+        "current_id": "21",
+        "raw_text": "L' harmonisation progressive des taxes d' infrastructure routière est la principale étape à franchir sur cette voie.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: L' harmonisation progressive des taxes d' infrastructure pour les transports est la principale étape à franchir sur cette voie.",
+            "Minimal: L' harmonisation progressive des taxes d' infrastructure des routes est la principale étape à franchir sur cette voie."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4354,
+        "text": " Un [[militaire de carrière]] avant-guerre",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_23.conllu 65122_2",
+        "current_id": "22",
+        "raw_text": "Un militaire de carrière avant-guerre",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Une personne ayant fait carrière comme militaire avant-guerre",
+            "Minimal: Un militaire avant-guerre"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4355,
+        "text": " Convergences , et [[pouvoir suprême]] de le Pontife romain",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_25.conllu 72099_18",
+        "current_id": "23",
+        "raw_text": "Convergences, et pouvoir suprême du Pontife romain",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Convergences, et pouvoir supérieur à tous les autres du Pontife romain"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4356,
+        "text": " Le groupe de le millionnaire tunisien Larbi Nasra lance Hannibal TV le 12 février 2005 à 19 h 00 ( heure tunisienne ) mais son lancement officiel n' [[a lieu]] que le 13 février ( date de le premier anniversaire de l' octroi de l' autorisation de diffusion à la chaîne ) .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_34.conllu 94917_4",
+        "current_id": "24",
+        "raw_text": "Le groupe du millionnaire tunisien Larbi Nasra lance Hannibal TV le 12 février 2005 à 19 h 00 (heure tunisienne) mais son lancement officiel n'a lieu que le 13 février (date du premier anniversaire de l'octroi de l'autorisation de diffusion à la chaîne).",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Le groupe du millionnaire tunisien Larbi Nasra lance Hannibal TV le 12 février 2005 à 19 h 00 (heure tunisienne) mais son lancement officiel ne se passe que le 13 février (date du premier anniversaire de l'octroi de l'autorisation de diffusion à la chaîne).",
+            "Minimal: Le groupe du millionnaire tunisien Larbi Nasra lance Hannibal TV le 12 février 2005 à 19 h 00 (heure tunisienne) mais son lancement officiel n'est que le 13 février (date du premier anniversaire de l'octroi de l'autorisation de diffusion à la chaîne)."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4357,
+        "text": " Le [[site internet]] de l' équipe .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_13.conllu 37985_5",
+        "current_id": "25",
+        "raw_text": "Le site internet de l'équipe.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Le site de l'équipe qu'on trouve sur le web.",
+            "Minimal: Le site de l'équipe."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4358,
+        "text": " Nelson Downs n' a jamais [[pris]] de [[cours]] de magie , il était autodidacte et très jeune il développa une remarquable habileté pour la manipulation de cartes et de pièces .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_12.conllu 34792_6",
+        "current_id": "26",
+        "raw_text": "Nelson Downs n'a jamais pris de cours de magie, il était autodidacte et très jeune il développa une remarquable habileté pour la manipulation de cartes et de pièces.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Nelson Downs n'a jamais suivi de cours de magie, il était autodidacte et très jeune il développa une remarquable habileté pour la manipulation de cartes et de pièces.",
+            "Minimal: Nelson Downs n'a jamais appris la magie avec des cours, il était autodidacte et très jeune il développa une remarquable habileté pour la manipulation de cartes et de pièces."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4359,
+        "text": " Je crois aussi , Monsieur le Président , qu' [[il faut]] être optimiste .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_4.conllu 686_2739",
+        "current_id": "27",
+        "raw_text": "Je crois aussi, Monsieur le Président, qu'il faut être optimiste.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Je crois aussi, Monsieur le Président, que l'optimiste est nécessaire.",
+            "Minimal: Je crois aussi, Monsieur le Président, qu'il est nécessaire d'être optimiste."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4360,
+        "text": " Il devient [[abbé commendataire]] de l' abbaye Saint-Pierre d' Auxerre en 1646 et de l' abbaye de Perseigne .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_21.conllu 58255_7",
+        "current_id": "28",
+        "raw_text": "Il devient abbé commendataire de l'abbaye Saint-Pierre d'Auxerre en 1646 et de l'abbaye de Perseigne.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Il devient abbé, gérant l'abbaye Saint-Pierre d'Auxerre en 1646 et l'abbaye de Perseigne.",
+            "Minimal: Il devient abbé de l'abbaye Saint-Pierre d'Auxerre en 1646 et de l'abbaye de Perseigne."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4361,
+        "text": " En carrosse , arrive une Juive fréquentant les [[milieux aisés]] de Vienne .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 93555_5",
+        "current_id": "29",
+        "raw_text": "En carrosse, arrive une Juive fréquentant les milieux aisés de Vienne.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: En carrosse, arrive une Juive fréquentant les endroits chics de Vienne.",
+            "Minimal: En carrosse, arrive une Juive fréquentant les milieux les plus privilégiés de Vienne."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4362,
+        "text": " Récemment , de les promoteurs de la paix à le Moyen-Orient ont choisi de porter la khamsa comme symbole d' une communauté [[d' origine]] et de tradition entre islam et judaïsme .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_15.conllu 43649_12",
+        "current_id": "30",
+        "raw_text": "Récemment, des promoteurs de la paix au Moyen-Orient ont choisi de porter la khamsa comme symbole d'une communauté d'origine et de tradition entre islam et judaïsme.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Minimal: Récemment, des promoteurs de la paix au Moyen-Orient ont choisi de porter la khamsa comme symbole d'une communauté issue de l'islam et du judaïsme."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4364,
+        "text": " Le Forbin a été équipé d' un [[système d' information]] , le Combat Management System ( CMS ) , utilisable depuis un Central Opération logé derrière la passerelle .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 89247_80",
+        "current_id": "32",
+        "raw_text": "Le Forbin a été équipé d'un système d'information, le Combat Management System (CMS), utilisable depuis un Central Opération logé derrière la passerelle.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Le Forbin a été équipé d'un système gérant des informations, le Combat Management System (CMS), utilisable depuis un Central Opération logé derrière la passerelle.",
+            "Minimal: Le Forbin a été équipé d'un système, le Combat Management System (CMS), utilisable depuis un Central Opération logé derrière la passerelle."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4365,
+        "text": " Maelius mais l' autre partie de les tribuns , dont Quintus Caecilius , Quintus Iunius et Sextus Titinius s' opposent à toute [[poursuite judiciaire]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00005_8.conllu 91_34",
+        "current_id": "33",
+        "raw_text": "Maelius mais l'autre partie des tribuns, dont Quintus Caecilius, Quintus Iunius et Sextus Titinius s'opposent à toute poursuite judiciaire.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Maelius mais l'autre partie des tribuns, dont Quintus Caecilius, Quintus Iunius et Sextus Titinius s'opposent à toute procédure en justice.",
+            "Minimal: Maelius mais l'autre partie des tribuns, dont Quintus Caecilius, Quintus Iunius et Sextus Titinius s'opposent à toute action judiciaire."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4366,
+        "text": " Cormatin tente de se justifier en déclarant n' avoir cherché qu' à [[gagner de le temps]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_302",
+        "current_id": "34",
+        "raw_text": "Cormatin tente de se justifier en déclarant n'avoir cherché qu'à gagner du temps.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Cormatin tente de se justifier en déclarant n'avoir cherché qu'à faire plus vite.",
+            "Minimal: Cormatin tente de se justifier en déclarant n'avoir cherché qu'à aller plus rapidement."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4367,
+        "text": " Sancoins est [[chef-lieu]] de son district de 1790 à 1795 , regroupant les cantons de Dun-le-Roi , La Guerche-sur-l’Aubois , Nérondes , Ourouer-les-Bourdelins et Sancoins .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 88816_6",
+        "current_id": "35",
+        "raw_text": "Sancoins est chef-lieu de son district de 1790 à 1795, regroupant les cantons de Dun-le-Roi, La Guerche-sur-l’Aubois, Nérondes, Ourouer-les-Bourdelins et Sancoins.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Sancoins en tant que centre administratif de son district de 1790 à 1795, regroupe les cantons de Dun-le-Roi, La Guerche-sur-l’Aubois, Nérondes, Ourouer-les-Bourdelins et Sancoins.",
+            "Minimal: Sancoins est le centre de l'administration de son district de 1790 à 1795, regroupant les cantons de Dun-le-Roi, La Guerche-sur-l’Aubois, Nérondes, Ourouer-les-Bourdelins et Sancoins."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4370,
+        "text": " [[Législation linguistique]] en Tchécoslovaquie pendant la Première République",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_13.conllu 36633_3",
+        "current_id": "38",
+        "raw_text": "Législation linguistique en Tchécoslovaquie pendant la Première République",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Encadrement légal du tchécoslovaque en Tchécoslovaquie pendant la Première République",
+            "Minimal: Lois sur la langue en Tchécoslovaquie pendant la Première République"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4371,
+        "text": " Sa [[carrière]] est [[lancée]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_6.conllu 17105_14",
+        "current_id": "39",
+        "raw_text": "Sa carrière est lancée.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Son parcours professionnel commence.",
+            "Minimal: Sa carrière est commencée."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4372,
+        "text": " Le navigateur allemand Otto von Kotzebue , naviguant en service russe , a [[touché terre]] sur l' île Mejit le 1ᵉʳ janvier 1817 et l' a nommée l' île de le Nouvel An .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_22.conllu 60958_6",
+        "current_id": "40",
+        "raw_text": "Le navigateur allemand Otto von Kotzebue, naviguant en service russe, a touché terre sur l'île Mejit le 1ᵉʳ janvier 1817 et l'a nommée l'île du Nouvel An.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Le navigateur allemand Otto von Kotzebue, naviguant en service russe, a posé pied à terre sur l'île Mejit le 1ᵉʳ janvier 1817 et l'a nommée l'île du Nouvel An.",
+            "Minimal: Le navigateur allemand Otto von Kotzebue, naviguant en service russe, a accosté sur l'île Mejit le 1ᵉʳ janvier 1817 et l'a nommée l'île du Nouvel An."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4374,
+        "text": " Le 16 mars , la Conférence de les présidents a constaté qu’un grand nombre d’opposants à le régime , parmi lesquels de les [[personnalités politiques]] , de les journalistes et de les membres d’ONG , avaient été arrêtés à le Belarus .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_9.conllu 1354_922",
+        "current_id": "42",
+        "raw_text": "Le 16 mars, la Conférence des présidents a constaté qu’un grand nombre d’opposants au régime, parmi lesquels des personnalités politiques, des journalistes et des membres d’ONG, avaient été arrêtés au Belarus.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Le 16 mars, la Conférence des présidents a constaté qu’un grand nombre d’opposants au régime, parmi lesquels des politiciens connus, des journalistes et des membres d’ONG, avaient été arrêtés au Belarus.",
+            "Minimal: Le 16 mars, la Conférence des présidents a constaté qu’un grand nombre d’opposants au régime, parmi lesquels des politiques, des journalistes et des membres d’ONG, avaient été arrêtés au Belarus."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4375,
+        "text": " Cingonius , nom de personne [[d’origine]] gauloise .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_32.conllu 88816_4",
+        "current_id": "43",
+        "raw_text": "Cingonius, nom de personne d’origine gauloise.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Cingonius, qui est un nom dont l'origine est gauloise.",
+            "Minimal: Cingonius, nom de personne à consonance gauloise."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4376,
+        "text": " En 1898 , sa famille déménage à Cheyenne ( Wyoming ) , où il entre à l' [[Académie militaire]] de Kearney .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_3.conllu 11051_4",
+        "current_id": "44",
+        "raw_text": "En 1898, sa famille déménage à Cheyenne (Wyoming), où il entre à l'Académie militaire de Kearney.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: En 1898, sa famille déménage à Cheyenne (Wyoming), où il entre à l'Académie de Kearney, dans un environnement militarisé.",
+            "Minimal: En 1898, sa famille déménage à Cheyenne (Wyoming), où il entre à l'Académie de l'armée de Kearney."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4377,
+        "text": " Association fédérative nationale de les [[étudiants universitaires scientifiques]]",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_1",
+        "current_id": "45",
+        "raw_text": "Association fédérative nationale des étudiants universitaires scientifiques",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Association fédérative nationale des étudiants universitaires faisant des études en sciences",
+            "Minimal: Association fédérative nationale des étudiants de l'université en fillières scientifiques"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4378,
+        "text": " Il obtient un [[poste d' administrateur]] à Aurich en 1803 .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_22.conllu 61690_7",
+        "current_id": "46",
+        "raw_text": "Il obtient un poste d'administrateur à Aurich en 1803.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Il obtient un job en tant qu'administrateur à Aurich en 1803.",
+            "Minimal: Il obtient un travail d'administrateur à Aurich en 1803."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4379,
+        "text": " Stahl écrivit dans le Kreuzzeitung un [[article programme]] : « Das Banner der Conservativen » ( la bannière de les conservateurs ) un résumé de son livre de 1845 : Das monarchische Princip ( le principe monarchique ) .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 66468_70",
+        "current_id": "47",
+        "raw_text": "Stahl écrivit dans le Kreuzzeitung un article programme : « Das Banner der Conservativen » (la bannière des conservateurs) un résumé de son livre de 1845 : Das monarchische Princip (le principe monarchique).",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Stahl écrivit dans le Kreuzzeitung un article expliquant ses objectifs : « Das Banner der Conservativen » (la bannière des conservateurs) un résumé de son livre de 1845 : Das monarchische Princip (le principe monarchique).",
+            "Minimal: Stahl écrivit dans le Kreuzzeitung un article : « Das Banner der Conservativen » (la bannière des conservateurs) un résumé de son livre de 1845 : Das monarchische Princip (le principe monarchique)."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4382,
+        "text": " Pilote [[d' essai]]",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_4",
+        "current_id": "50",
+        "raw_text": "Pilote d'essai",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Pilote dont le métier est d'effectuer des essais",
+            "Minimal: Pilote réalisant des essais"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4384,
+        "text": " Une déviation en [[voie rapide]] a été inaugurée en 1993 .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 80790_53",
+        "current_id": "52",
+        "raw_text": "Une déviation en voie rapide a été inaugurée en 1993.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Une déviation en route, prévue pour limiter les ralentissements, a été inaugurée en 1993.",
+            "Minimal: Une déviation en voie limitant les ralentissements a été inaugurée en 1993."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4385,
+        "text": " Le Syndicat Français de les Ostéopathes ( SFDO ) est un [[syndicat professionnel]] dont l’objectif est la défense et la promotion de l' ostéopathie en France .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_2",
+        "current_id": "53",
+        "raw_text": "Le Syndicat Français des Ostéopathes (SFDO) est un syndicat professionnel dont l’objectif est la défense et la promotion de l'ostéopathie en France.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Le Syndicat Français des Ostéopathes (SFDO) est un syndicat dont l’objectif est la défense et la promotion de l'ostéopathie en France."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4387,
+        "text": " Réglementé par la Loi 4 , l’équipement [[de base]] obligatoire de tout joueur comprend un maillot et un short .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/uncorpus_00001_8.conllu 520_53",
+        "current_id": "55",
+        "raw_text": "Réglementé par la Loi 4, l’équipement de base obligatoire de tout joueur comprend un maillot et un short.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Réglementé par la Loi 4, l’équipement basique obligatoire de tout joueur comprend un maillot et un short.",
+            "Minimal: Réglementé par la Loi 4, l’équipement obligatoire de tout joueur comprend un maillot et un short."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4389,
+        "text": " Toru Hashimoto concernant les [[femmes de réconfort]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_20.conllu 57392_64",
+        "current_id": "57",
+        "raw_text": "Toru Hashimoto concernant les femmes de réconfort.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Toru Hashimoto concernant les victimes de trafic sexuel.",
+            "Minimal: Toru Hashimoto concernant les esclaves sexuelles."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4390,
+        "text": " Les [[régimes politiques]] de les différents pays de l' archipel sont relativement hétérogènes .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_2.conllu 6379_75",
+        "current_id": "58",
+        "raw_text": "Les régimes politiques des différents pays de l'archipel sont relativement hétérogènes.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Les formes de gouvernement des différents pays de l'archipel sont relativement hétérogènes.",
+            "Minimal: L'organisation des pouvoirs des différents pays de l'archipel sont relativement hétérogènes."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4393,
+        "text": " il [[remporte]] la [[course]] en 3 h 39 min 54 s ( son record personnel et le record de la course ) .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_12.conllu 34913_19",
+        "current_id": "61",
+        "raw_text": "il remporte la course en 3 h 39 min 54 s (son record personnel et le record de la course).",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: il gagne la course en 3 h 39 min 54 s (son record personnel et le record de la course).",
+            "Minimal: il finit la course en premier en 3 h 39 min 54 s (son record personnel et le record de la course)."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4394,
+        "text": " Les planteurs créèrent un [[réseau routier]] important et organisèrent la gestion de l' eau dans cet environnement difficile .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_13.conllu 37288_29",
+        "current_id": "62",
+        "raw_text": "Les planteurs créèrent un réseau routier important et organisèrent la gestion de l'eau dans cet environnement difficile.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Les planteurs créèrent un ensemble important de voies de circulation et organisèrent la gestion de l'eau dans cet environnement difficile.",
+            "Minimal: Les planteurs créèrent de nombreuses routes et organisèrent la gestion de l'eau dans cet environnement difficile."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4395,
+        "text": " La version anglaise de Mr vampire est [[de]] faible [[qualité]] , redoublant les personnages avec de les accents américains .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_29.conllu 80401_124",
+        "current_id": "63",
+        "raw_text": "La version anglaise de Mr vampire est de faible qualité, redoublant les personnages avec des accents américains.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: La version anglaise de Mr vampire n'est pas qualitative, redoublant les personnages avec des accents américains.",
+            "Minimal: La version anglaise de Mr vampire est mauvaise, redoublant les personnages avec des accents américains."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4396,
+        "text": " De les [[expériences sur les animaux]] ont démontré la toxicité et le caractère cancérigène de certains phtalates .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_2.conllu 312_2839",
+        "current_id": "64",
+        "raw_text": "Des expériences sur les animaux ont démontré la toxicité et le caractère cancérigène de certains phtalates.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Des expériences menées sur des animaux ont démontré la toxicité et le caractère cancérigène de certains phtalates.",
+            "Minimal: Des expériences faites sur des animaux ont démontré la toxicité et le caractère cancérigène de certains phtalates."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4397,
+        "text": " L' Arabie saoudite est un pays pratiquant la [[peine de mort]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 75516_2",
+        "current_id": "65",
+        "raw_text": "L'Arabie saoudite est un pays pratiquant la peine de mort.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: L'Arabie saoudite est un pays pratiquant la peine capitale.",
+            "Minimal: L'Arabie saoudite est un pays pratiquant l'exécution de condamnés."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4398,
+        "text": " On retrouve l’image de le [[bon sauvage]] dans le récit par Jacques Cartier de ses rencontres avec les autochtones d’Hochelaga .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_5.conllu 14908_35",
+        "current_id": "66",
+        "raw_text": "On retrouve l’image du bon sauvage dans le récit par Jacques Cartier de ses rencontres avec les autochtones d’Hochelaga.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: On retrouve l’image du \"sauvage\" qu'on idéalise dans le récit par Jacques Cartier de ses rencontres avec les autochtones d’Hochelaga.",
+            "Minimal: On retrouve l’image de l'indigène idéalisé dans le récit par Jacques Cartier de ses rencontres avec les autochtones d’Hochelaga."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4399,
+        "text": " Les [[gouvernements conservateurs]] allemand et britannique sont farouchement opposés à le quatrième programme contre la pauvreté .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_0.conllu 116_1329",
+        "current_id": "67",
+        "raw_text": "Les gouvernements conservateurs allemand et britannique sont farouchement opposés au quatrième programme contre la pauvreté.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Les gouvernements allemand et britannique, prônant la préservation d'une situation ou le retour à une situation passée, sont farouchement opposés au quatrième programme contre la pauvreté.",
+            "Minimal: Les gouvernements, aux valeurs conservatrices, allemand et britannique sont farouchement opposés au quatrième programme contre la pauvreté."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4400,
+        "text": " Erik Bye est né à Brooklyn , New York , il est le fils de Rønnaug ( no ) ( née Dahl ) et de le [[chanteur d' opéra]] Erik Ole Bye ( en ) .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_3",
+        "current_id": "68",
+        "raw_text": "Erik Bye est né à Brooklyn, New York, il est le fils de Rønnaug (no) (née Dahl) et du chanteur d'opéra Erik Ole Bye (en).",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Erik Bye est né à Brooklyn, New York, il est le fils de Rønnaug (no) (née Dahl) et du chanteur à l'opéra Erik Ole Bye (en).",
+            "Minimal: Erik Bye est né à Brooklyn, New York, il est le fils de Rønnaug (no) (née Dahl) et du chanteur Erik Ole Bye (en)."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4401,
+        "text": " En 2015 une version non expurgée et beaucoup plus complète que celle retrouvée en 1991 et détenue par la Filmarchiv Austria ( datant de les années 1930 et [[d' origine]] néerlandaise ) a été découverte en France .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_9.conllu 27263_12",
+        "current_id": "69",
+        "raw_text": "En 2015 une version non expurgée et beaucoup plus complète que celle retrouvée en 1991 et détenue par la Filmarchiv Austria (datant des années 1930 et d'origine néerlandaise) a été découverte en France.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: En 2015 une version non expurgée et beaucoup plus complète que celle retrouvée en 1991 et détenue par la Filmarchiv Austria (datant des années 1930 et dont l'origine est néerlandaise) a été découverte en France.",
+            "Minimal: En 2015 une version non expurgée et beaucoup plus complète que celle retrouvée en 1991 et détenue par la Filmarchiv Austria (datant des années 1930 et est néerlandaise) a été découverte en France."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4403,
+        "text": " Le Bourget abritait également de les tavernes sur la route de les Flandres dès le XIᵉ siècle , et un [[relais de poste]] créé à le XVᵉ siècle .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_9.conllu 24458_98",
+        "current_id": "71",
+        "raw_text": "Le Bourget abritait également des tavernes sur la route des Flandres dès le XIᵉ siècle, et un relais de poste créé au XVᵉ siècle.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Le Bourget abritait également des tavernes sur la route des Flandres dès le XIᵉ siècle, et un relais disposant de chevaux pour améliorer la distribution de courrier, créé au XVᵉ siècle."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4405,
+        "text": " En 1924 , il quitte son village pour venir [[tenter]] sa [[chance]] à Montréal .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 24811_5",
+        "current_id": "73",
+        "raw_text": "En 1924, il quitte son village pour venir tenter sa chance à Montréal.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: En 1924, il quitte son village pour miser sur l'avenir à Montréal.",
+            "Minimal: En 1924, il quitte son village pour venir tenter de réussir à Montréal."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4409,
+        "text": " On accède à l' ESAJ avec un baccalauréat et après un entretien jugeant de [[culture générale]] et de la motivation de le candidat .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_30.conllu 83360_3",
+        "current_id": "77",
+        "raw_text": "On accède à l'ESAJ avec un baccalauréat et après un entretien jugeant de culture générale et de la motivation du candidat.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: On accède à l'ESAJ avec un baccalauréat et après un entretien jugeant des connaissances en tout genre et de la motivation du candidat.",
+            "Minimal: On accède à l'ESAJ avec un baccalauréat et après un entretien jugeant de culture généraliste et de la motivation du candidat."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4410,
+        "text": " Il comprenait six lignes [[mises en service]] entre 1900 et 1916 .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 81481_16",
+        "current_id": "78",
+        "raw_text": "Il comprenait six lignes mises en service entre 1900 et 1916.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Il comprenait six lignes mises en place entre 1900 et 1916.",
+            "Minimal: Il comprenait six lignes dont le service commence entre 1900 et 1916."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4411,
+        "text": " La République dominicaine et Haïti sont dotés de [[régimes républicains]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_2.conllu 6379_77",
+        "current_id": "79",
+        "raw_text": "La République dominicaine et Haïti sont dotés de régimes républicains.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: La République dominicaine et Haïti sont dotés d'organisations républicaines.",
+            "Minimal: La République dominicaine et Haïti sont dotés de régimes allant dans le sens de la république."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4413,
+        "text": " En [[courant continu]] , on peut observer de les lésions à les point d' entrée et de sortie .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_28.conllu 79749_29",
+        "current_id": "81",
+        "raw_text": "En courant continu, on peut observer des lésions aux point d'entrée et de sortie.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: En courant s'écoulant continuellement dans une seule direction, on peut observer des lésions aux point d'entrée et de sortie."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4414,
+        "text": " Le [[point de vue]] de le réalisateur",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 22258_34",
+        "current_id": "82",
+        "raw_text": "Le point de vue du réalisateur",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: La façon que le réalisateur a de voir les choses",
+            "Minimal: La vision du réalisateur"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4415,
+        "text": " Très engagé dans le [[mouvement antinucléaire]] , Günther Schwab écrit en 1968 , Morgen holt dich der Teufel ( littéralement « Le Diable t' emportera demain » ) .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_28.conllu 77922_106",
+        "current_id": "83",
+        "raw_text": "Très engagé dans le mouvement antinucléaire, Günther Schwab écrit en 1968, Morgen holt dich der Teufel (littéralement « Le Diable t'emportera demain »).",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Très engagé dans l'opposition à l'utilisation du nucléaire, Günther Schwab écrit en 1968, Morgen holt dich der Teufel (littéralement « Le Diable t'emportera demain »).",
+            "Minimal: Très engagé dans le mouvement luttant contre le nucléaire, Günther Schwab écrit en 1968, Morgen holt dich der Teufel (littéralement « Le Diable t'emportera demain »)."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4416,
+        "text": " En 2001 , le film Harry Potter à l' école de les sorciers présente un [[jeu d' échecs]] sorcier ae lequel Harry et Ron jouent , présentant une reine rouge de le jeu de Lewis .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_18",
+        "current_id": "84",
+        "raw_text": "En 2001, le film Harry Potter à l'école des sorciers présente un jeu d'échecs sorcier auquel Harry et Ron jouent, présentant une reine rouge du jeu de Lewis.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: En 2001, le film Harry Potter à l'école des sorciers présente un échiquier pour jouer aux échecs sorcier auquel Harry et Ron jouent, présentant une reine rouge du jeu de Lewis.",
+            "Minimal: En 2001, le film Harry Potter à l'école des sorciers présente un jeu pour jouer aux échecs sorcier auquel Harry et Ron jouent, présentant une reine rouge du jeu de Lewis."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4417,
+        "text": " Il ne [[dispute]] son premier [[match]] avec les mauves que le 19 février 1994 .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 74568_7",
+        "current_id": "85",
+        "raw_text": "Il ne dispute son premier match avec les mauves que le 19 février 1994.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Il ne joue son premier match avec les mauves que le 19 février 1994.",
+            "Minimal: Il ne participe à son premier match avec les mauves que le 19 février 1994."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4418,
+        "text": " Après quelques années passées à Ringerike , ils s' installent dans le quartier Nordstrand d' Oslo , où ils reprennent un [[bed and breakfast]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_33.conllu 92287_5",
+        "current_id": "86",
+        "raw_text": "Après quelques années passées à Ringerike, ils s'installent dans le quartier Nordstrand d'Oslo, où ils reprennent un bed and breakfast.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Après quelques années passées à Ringerike, ils s'installent dans le quartier Nordstrand d'Oslo, où ils reprennent une chambre d'hôte.",
+            "Minimal: Après quelques années passées à Ringerike, ils s'installent dans le quartier Nordstrand d'Oslo, où ils reprennent un hébergement touristique."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4419,
+        "text": " Développer une [[réflexion scientifique]]",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_16.conllu 44293_2",
+        "current_id": "87",
+        "raw_text": "Développer une réflexion scientifique",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Développer une réflexion respectant des critères basés sur la science",
+            "Minimal: Développer une façon de pensée qui soit scientifique"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4422,
+        "text": " Puis il [[gravit les échelons]] en étant successivement champion de Nationale 3 , Nationale 2 puis de Nationale 1 et accède donc pour la saison 2009-2010 en Pro B , l' antichambre de l' élite .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_22.conllu 61869_6",
+        "current_id": "90",
+        "raw_text": "Puis il gravit les échelons en étant successivement champion de Nationale 3, Nationale 2 puis de Nationale 1 et accède donc pour la saison 2009-2010 en Pro B, l'antichambre de l'élite.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Puis il franchit les étapes en étant successivement champion de Nationale 3, Nationale 2 puis de Nationale 1 et accède donc pour la saison 2009-2010 en Pro B, l'antichambre de l'élite.",
+            "Minimal: Puis il progresse en étant successivement champion de Nationale 3, Nationale 2 puis de Nationale 1 et accède donc pour la saison 2009-2010 en Pro B, l'antichambre de l'élite."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4423,
+        "text": " Artiom Rebrov est issu de le [[centre de formation]] de le Dynamo Moscou .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_28.conllu 78296_3",
+        "current_id": "91",
+        "raw_text": "Artiom Rebrov est issu du centre de formation du Dynamo Moscou.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Artiom Rebrov est issu du centre dispensant les formations du Dynamo Moscou.",
+            "Minimal: Artiom Rebrov est issu de l'organisme gérant les formations du Dynamo Moscou."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4424,
+        "text": " Les figurines de Lewis dans la [[culture populaire]]",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_16",
+        "current_id": "92",
+        "raw_text": "Les figurines de Lewis dans la culture populaire",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Les figurines de Lewis dans la culture de masse",
+            "Minimal: Les figurines de Lewis dans la culture"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4425,
+        "text": " Popstars et enfin pour [[faire partie]] de le Fifi show .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_15.conllu 41798_7",
+        "current_id": "93",
+        "raw_text": "Popstars et enfin pour faire partie du Fifi show.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Popstars et enfin pour participer au Fifi show.",
+            "Minimal: Popstars et enfin pour être membre du Fifi show."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4426,
+        "text": " Sylvie-Catherine Beaudoin a dit à le parent de Mirianne qu’elle la trouvait particulièrement expressive et [[à l’aise]] et elle la encouragée à commencer une carrière de comédienne , c’est elle qui la guidée .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_10.conllu 28464_7",
+        "current_id": "94",
+        "raw_text": "Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait particulièrement expressive et à l’aise et elle la encouragée à commencer une carrière de comédienne, c’est elle qui la guidée.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait particulièrement expressive et en confiance et elle la encouragée à commencer une carrière de comédienne, c’est elle qui la guidée.",
+            "Minimal: Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait particulièrement expressive et confortable et elle la encouragée à commencer une carrière de comédienne, c’est elle qui la guidée."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4427,
+        "text": " [[Petit -fils]] d' émigrants tchèque et slovaque , établis dans la région de Chicago ( Illinois ) avant la Première Guerre mondiale , Eugene Cernan naît dans cette ville et grandit dans sa banlieue , à Maywood .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_3",
+        "current_id": "95",
+        "raw_text": "Petit-fils d'émigrants tchèque et slovaque, établis dans la région de Chicago (Illinois) avant la Première Guerre mondiale, Eugene Cernan naît dans cette ville et grandit dans sa banlieue, à Maywood.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Lui-même enfant de parents dont les propres parents sont émigrés tchèque et slovaque, établis dans la région de Chicago (Illinois) avant la Première Guerre mondiale, Eugene Cernan naît dans cette ville et grandit dans sa banlieue, à Maywood.",
+            "Minimal: Fils de parents dont les parents sont des émigrants tchèque et slovaque, établis dans la région de Chicago (Illinois) avant la Première Guerre mondiale, Eugene Cernan naît dans cette ville et grandit dans sa banlieue, à Maywood."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4431,
+        "text": " [[Il y aura]] 4 ligues distinctes : la Super ligue ( en 2009 à Leiria ) , la 1ʳᵉ ligue ( First League ) , la 2ᵉ ligue ( Second League ) et la 3ᵉ ligue ( Third League ) .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_11.conllu 33369_5",
+        "current_id": "99",
+        "raw_text": "Il y aura 4 ligues distinctes : la Super ligue (en 2009 à Leiria), la 1ʳᵉ ligue (First League), la 2ᵉ ligue (Second League) et la 3ᵉ ligue (Third League).",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: On distinguera 4 ligues : la Super ligue (en 2009 à Leiria), la 1ʳᵉ ligue (First League), la 2ᵉ ligue (Second League) et la 3ᵉ ligue (Third League).",
+            "Minimal: On trouvera 4 ligues distinctes : la Super ligue (en 2009 à Leiria), la 1ʳᵉ ligue (First League), la 2ᵉ ligue (Second League) et la 3ᵉ ligue (Third League)."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4432,
+        "text": " Entre novembre 1775 et février 1776 , le colonel Henry Knox et une équipe d' ingénieurs utilisèrent de les traîneaux pour récupérer 60 tonnes d' [[artillerie lourde]] qui avaient été capturées à le Fort Ticonderoga .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_22.conllu 63213_118",
+        "current_id": "100",
+        "raw_text": "Entre novembre 1775 et février 1776, le colonel Henry Knox et une équipe d'ingénieurs utilisèrent des traîneaux pour récupérer 60 tonnes d'artillerie lourde qui avaient été capturées au Fort Ticonderoga.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Entre novembre 1775 et février 1776, le colonel Henry Knox et une équipe d'ingénieurs utilisèrent des traîneaux pour récupérer 60 tonnes d'armes trop lourdes pour être transportées par un humain qui avaient été capturées au Fort Ticonderoga.",
+            "Minimal: Entre novembre 1775 et février 1776, le colonel Henry Knox et une équipe d'ingénieurs utilisèrent des traîneaux pour récupérer 60 tonnes d'armes lourdes qui avaient été capturées au Fort Ticonderoga."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4433,
+        "text": " Ce match [[a lieu]] dans un contexte tendu après le massacre de Boipatong .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_9.conllu 27555_204",
+        "current_id": "101",
+        "raw_text": "Ce match a lieu dans un contexte tendu après le massacre de Boipatong.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Ce match se déroule dans un contexte tendu après le massacre de Boipatong.",
+            "Minimal: Ce match est joué dans un contexte tendu après le massacre de Boipatong."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4434,
+        "text": " Il produit de les publications de type polycopié ( ODT ) , [[site web]] , module SCORM , présentation ( DHTML ) .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_26.conllu 73068_7",
+        "current_id": "102",
+        "raw_text": "Il produit des publications de type polycopié (ODT), site web, module SCORM, présentation (DHTML).",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Il produit des publications de type polycopié (ODT), site internet, module SCORM, présentation (DHTML).",
+            "Minimal: Il produit des publications de type polycopié (ODT), site, module SCORM, présentation (DHTML)."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4435,
+        "text": " En 1997 , il [[prend part]] à l' événement Global Hardcore",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_6.conllu 18721_7",
+        "current_id": "103",
+        "raw_text": "En 1997, il prend part à l'événement Global Hardcore",
+        "MWE_type": "VID",
+        "label": [
+            "Minimal: En 1997, il participe à l'événement Global Hardcore"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4436,
+        "text": " Le tronçon entre Bouzonville et Dillingen a été [[mis en service]] le 1ᵉʳ juillet 1901 .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_9.conllu 25256_4",
+        "current_id": "104",
+        "raw_text": "Le tronçon entre Bouzonville et Dillingen a été mis en service le 1ᵉʳ juillet 1901.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Le tronçon entre Bouzonville et Dillingen a été mis à disposition des utilisateurs le 1ᵉʳ juillet 1901.",
+            "Minimal: Le tronçon entre Bouzonville et Dillingen a été utilisable le 1ᵉʳ juillet 1901."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4437,
+        "text": " En se développant , elle recrute largement dans les [[classes populaires]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_7.conllu 21353_81",
+        "current_id": "105",
+        "raw_text": "En se développant, elle recrute largement dans les classes populaires.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: En se développant, elle recrute largement dans les groupes sociaux disposant de faibles ressources économiques et culturelles.",
+            "Minimal: En se développant, elle recrute largement dans les classes les moins favorisées."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4438,
+        "text": " Le style unique de la cache de Lewis a inspiré la [[série d' animation]] en anglais Noggin the Nog .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_17",
+        "current_id": "106",
+        "raw_text": "Le style unique de la cache de Lewis a inspiré la série d'animation en anglais Noggin the Nog.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Le style unique de la cache de Lewis a inspiré l'œuvre animée en anglais Noggin the Nog.",
+            "Minimal: Le style unique de la cache de Lewis a inspiré la série réalisée par animation en anglais Noggin the Nog."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4439,
+        "text": " Effets négatifs de la [[rétention d' information]]",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_26.conllu 73145_4",
+        "current_id": "107",
+        "raw_text": "Effets négatifs de la rétention d'information",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Effets négatifs du fait de cacher certaines informations",
+            "Minimal: Effets négatifs de la dissimulation d'information"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4446,
+        "text": " Très rapidement , les violences reprennent , de les escarmouches éclatent , les deux camps s’en rejettent la responsabilité , le 18 mai Cormatin reçoit une lettre de les Chouans de Fougères se plaignant de l’assassinat de 17 hommes et 3 femmes par de les [[gardes territoriaux]] républicains .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_300",
+        "current_id": "114",
+        "raw_text": "Très rapidement, les violences reprennent, des escarmouches éclatent, les deux camps s’en rejettent la responsabilité, le 18 mai Cormatin reçoit une lettre des Chouans de Fougères se plaignant de l’assassinat de 17 hommes et 3 femmes par des gardes territoriaux républicains.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Très rapidement, les violences reprennent, des escarmouches éclatent, les deux camps s’en rejettent la responsabilité, le 18 mai Cormatin reçoit une lettre des Chouans de Fougères se plaignant de l’assassinat de 17 hommes et 3 femmes par des miliciens du territoire républicains."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4447,
+        "text": " Une invention de reliques , en latin inventio reliquarum , est un récit portant sur la découverte ou la redécouverte souvent « miraculeuse » d' ossements d' un saint , martyr ou non ( singulièrement , en Palestine , un prophète ) , ou d' un objet qui a touché ce saint , notamment le brandeum , linceul entourant le saint ou linge [[mis]] volontairement [[à le contact]] de la relique .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_16.conllu 45141_2",
+        "current_id": "115",
+        "raw_text": "Une invention de reliques, en latin inventio reliquarum, est un récit portant sur la découverte ou la redécouverte souvent « miraculeuse » d'ossements d'un saint, martyr ou non (singulièrement, en Palestine, un prophète), ou d'un objet qui a touché ce saint, notamment le brandeum, linceul entourant le saint ou linge mis volontairement au contact de la relique.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Une invention de reliques, en latin inventio reliquarum, est un récit portant sur la découverte ou la redécouverte souvent « miraculeuse » d'ossements d'un saint, martyr ou non (singulièrement, en Palestine, un prophète), ou d'un objet qui a touché ce saint, notamment le brandeum, linceul entourant le saint ou linge placé volontairement au contact de la relique.",
+            "Minimal: Une invention de reliques, en latin inventio reliquarum, est un récit portant sur la découverte ou la redécouverte souvent « miraculeuse » d'ossements d'un saint, martyr ou non (singulièrement, en Palestine, un prophète), ou d'un objet qui a touché ce saint, notamment le brandeum, linceul entourant le saint ou linge placé volontairement contre la relique."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4448,
+        "text": " Déjà épuisé par une année d' un commandement éprouvant , Raglan fut profondément affecté par le sentiment d' avoir [[envoyé]] ses hommes [[à l' abattoir]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_8.conllu 24669_142",
+        "current_id": "116",
+        "raw_text": "Déjà épuisé par une année d'un commandement éprouvant, Raglan fut profondément affecté par le sentiment d'avoir envoyé ses hommes à l'abattoir.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Déjà épuisé par une année d'un commandement éprouvant, Raglan fut profondément affecté par le sentiment d'avoir envoyé ses hommes dans une situation perdue d'avance.",
+            "Minimal: Déjà épuisé par une année d'un commandement éprouvant, Raglan fut profondément affecté par le sentiment d'avoir envoyé ses hommes dans une situation où ils ne pouvaient pas gagner."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4451,
+        "text": " Entre 2005 et 2007 , il joue pour l' [[équipe réserve]] de le Saturn Ramenskoïe en troisième division .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_28.conllu 78296_4",
+        "current_id": "119",
+        "raw_text": "Entre 2005 et 2007, il joue pour l'équipe réserve du Saturn Ramenskoïe en troisième division.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Entre 2005 et 2007, il joue pour l'équipe secondaire du Saturn Ramenskoïe en troisième division."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4453,
+        "text": " Le mot « invention » , de le latin inventio , est ici à prendre dans le sens de « découverte » , comme pour les [[mises à le jour]] de vestiges divers , le verbe latin invenire signifiant trouver en français .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_16.conllu 45141_3",
+        "current_id": "121",
+        "raw_text": "Le mot « invention », du latin inventio, est ici à prendre dans le sens de « découverte », comme pour les mises au jour de vestiges divers, le verbe latin invenire signifiant trouver en français.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Le mot « invention », du latin inventio, est ici à prendre dans le sens de « découverte », comme pour des vestiges divers rendus publics, le verbe latin invenire signifiant trouver en français.",
+            "Minimal: Le mot « invention », du latin inventio, est ici à prendre dans le sens de « découverte », comme pour les découvertes de vestiges divers, le verbe latin invenire signifiant trouver en français."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4455,
+        "text": " Initialement , l' Ensemble Elyma s' est fait connaître par ses interprétations de le répertoire de la [[flûte douce]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_0.conllu 1754_6",
+        "current_id": "123",
+        "raw_text": "Initialement, l'Ensemble Elyma s'est fait connaître par ses interprétations du répertoire de la flûte douce.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Initialement, l'Ensemble Elyma s'est fait connaître par ses interprétations du répertoire de la flûte à bec.",
+            "Minimal: Initialement, l'Ensemble Elyma s'est fait connaître par ses interprétations du répertoire de la flûte."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4457,
+        "text": " Chez ces hyménoptères , [[il y a]] un dilemme entre le nombre d’œufs et la survie de ceux-ci .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 92692_92",
+        "current_id": "125",
+        "raw_text": "Chez ces hyménoptères, il y a un dilemme entre le nombre d’œufs et la survie de ceux-ci.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Chez ces hyménoptères, le dilemme se joue entre le nombre d’œufs et la survie de ceux-ci.",
+            "Minimal: Chez ces hyménoptères, on trouve un dilemme entre le nombre d’œufs et la survie de ceux-ci."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4458,
+        "text": " Il fut inscrit à la [[faculté de droit]] de Recife , qui venait d’être transféré de la ville d’Olinda vers Recife .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_31.conllu 86546_160",
+        "current_id": "126",
+        "raw_text": "Il fut inscrit à la faculté de droit de Recife, qui venait d’être transféré de la ville d’Olinda vers Recife.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Il fut inscrit à la faculté de Recife où l'on enseigne le droit, qui venait d’être transféré de la ville d’Olinda vers Recife.",
+            "Minimal: Il fut inscrit à la faculté enseignant le droit de Recife, qui venait d’être transféré de la ville d’Olinda vers Recife."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4462,
+        "text": " J' ai constaté que lorsqu' il évoquait le profil de l' Europe dans le monde , M. Prodi a parlé de l' élargissement et a dit que l' élargissement déplacerait le [[centre de gravité]] de l' Union européenne vers l' est .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_12.conllu 1711_392",
+        "current_id": "130",
+        "raw_text": "J'ai constaté que lorsqu'il évoquait le profil de l'Europe dans le monde, M. Prodi a parlé de l'élargissement et a dit que l'élargissement déplacerait le centre de gravité de l'Union européenne vers l'est.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: J'ai constaté que lorsqu'il évoquait le profil de l'Europe dans le monde, M. Prodi a parlé de l'élargissement et a dit que l'élargissement déplacerait le point d'équilibre de l'Union européenne vers l'est.",
+            "Minimal: J'ai constaté que lorsqu'il évoquait le profil de l'Europe dans le monde, M. Prodi a parlé de l'élargissement et a dit que l'élargissement déplacerait le centre de l'Union européenne vers l'est."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4464,
+        "text": " Il entame un [[cycle universitaire]] à l' université de Purdue ( Indiana ) .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_7",
+        "current_id": "132",
+        "raw_text": "Il entame un cycle universitaire à l'université de Purdue (Indiana).",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Il suit des cours en vue de l'obtention d'un diplôme à l'université de Purdue (Indiana).",
+            "Minimal: Il entame les années d'apprentissage pour l'obtention d'un diplôme à l'université de Purdue (Indiana)."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4465,
+        "text": " Cela a duré une [[demie-heure]] .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_13.conllu 36407_74",
+        "current_id": "133",
+        "raw_text": "Cela a duré une demie-heure.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Cela a duré la moitié d'une heure.",
+            "Minimal: Cela a duré trente minutes."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4466,
+        "text": " Son [[siège social]] est situé dans le 15ᵉ arrondissement de Paris .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_24.conllu 67439_6",
+        "current_id": "134",
+        "raw_text": "Son siège social est situé dans le 15ᵉ arrondissement de Paris.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: L'adresse de son domicile juridique est situé dans le 15ᵉ arrondissement de Paris.",
+            "Minimal: Son adresse est situé dans le 15ᵉ arrondissement de Paris."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4467,
+        "text": " [[Cinéma indépendant]] et rôles secondaires ( années 2000 )",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_29.conllu 82994_12",
+        "current_id": "135",
+        "raw_text": "Cinéma indépendant et rôles secondaires (années 2000)",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Cinéma produit en dehors des conglomérats médiatiques et rôles secondaires (années 2000)",
+            "Minimal: Cinéma sans gros budgets et rôles secondaires (années 2000)"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4468,
+        "text": " L' énergie électrique nécessaire est fournie par un générateur [[sous]] la [[forme]] d' une dynamo ou d' un alternateur , entraîné par le moteur , charge une batterie permettant de fournir de façon continue une tension de 12 volts .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00003_27.conllu 75087_112",
+        "current_id": "136",
+        "raw_text": "L'énergie électrique nécessaire est fournie par un générateur sous la forme d'une dynamo ou d'un alternateur, entraîné par le moteur, charge une batterie permettant de fournir de façon continue une tension de 12 volts.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: L'énergie électrique nécessaire est fournie par un générateur pouvant être par exemple une dynamo ou un alternateur, entraîné par le moteur, charge une batterie permettant de fournir de façon continue une tension de 12 volts.",
+            "Minimal: L'énergie électrique nécessaire est fournie par un générateur comme une dynamo ou un alternateur, entraîné par le moteur, charge une batterie permettant de fournir de façon continue une tension de 12 volts."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4471,
+        "text": " Avec l' émission de télévision Chorus ( 1979 ) d' Antoine de Caunes , puis Les Enfants de le rock ( 1981 ) à lesquels contribua Bruno Blum , le rock touchait désormais le [[grand public]] français .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00004_32.conllu 89044_64",
+        "current_id": "139",
+        "raw_text": "Avec l'émission de télévision Chorus (1979) d'Antoine de Caunes, puis Les Enfants du rock (1981) auxquels contribua Bruno Blum, le rock touchait désormais le grand public français.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Avec l'émission de télévision Chorus (1979) d'Antoine de Caunes, puis Les Enfants du rock (1981) auxquels contribua Bruno Blum, le rock touchait désormais l'ensemble du public français.",
+            "Minimal: Avec l'émission de télévision Chorus (1979) d'Antoine de Caunes, puis Les Enfants du rock (1981) auxquels contribua Bruno Blum, le rock touchait désormais le public général français."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4477,
+        "text": " [[Structure protéique]] de le virus",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_13.conllu 38384_2",
+        "current_id": "145",
+        "raw_text": "Structure protéique du virus",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Structure des protéines du virus"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4481,
+        "text": " Il est le fils de John Heyman , [[producteur de films]] tels que Le Messager et Jésus , et de Norma Heyman , productrice de les Liaisons dangereuses et de Madame Henderson présente .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_20.conllu 57615_4",
+        "current_id": "149",
+        "raw_text": "Il est le fils de John Heyman, producteur de films tels que Le Messager et Jésus, et de Norma Heyman, productrice des Liaisons dangereuses et de Madame Henderson présente.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Il est le fils de John Heyman, qui produit des films tels que Le Messager et Jésus, et de Norma Heyman, productrice des Liaisons dangereuses et de Madame Henderson présente."
+        ],
+        "Comments": []
+    }
+]

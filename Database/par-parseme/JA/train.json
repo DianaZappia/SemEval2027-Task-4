@@ -1,0 +1,1655 @@
+[
+    {
+        "id": 2147,
+        "text": " 当初 から バウ を [[気 に 入っ]] ている 、 暴力団 の 娘 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2208",
+        "current_id": "1",
+        "raw_text": "当初からバウを気に入っている、暴力団の娘。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 当初からバウが好きな、暴力団の娘。",
+            "Minimal: 当初からバウを好んでいる、暴力団の娘。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2148,
+        "text": " [[利用日]] の 1か月前 から 当日 まで 発売 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2217",
+        "current_id": "2",
+        "raw_text": "利用日の1か月前から当日まで発売。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: お使いの1か月前から当日まで発売。",
+            "Minimal: 使う日の1か月前から当日まで発売。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2149,
+        "text": " デザイン も 良い し , [[秋 の 夜長]] に ピッタリ な サイト だ と 思い ます 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2224",
+        "current_id": "3",
+        "raw_text": "デザインも良いし,秋の夜長にピッタリなサイトだと思います。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: デザインも良いし,灯火親しの季節にピッタリなサイトだと思います。",
+            "Minimal: デザインも良いし,長い秋の夜にピッタリなサイトだと思います。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2150,
+        "text": " わいわい [[楽しく やる]] とき に おすすめ 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2238",
+        "current_id": "4",
+        "raw_text": "わいわい楽しくやるときにおすすめ。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: にぎやかに遊ぶときにおすすめ。",
+            "Minimal: わいわい楽しむときにおすすめ。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2151,
+        "text": " ブロフェルド の 最初 の 登場 は シリーズ 第二作 『 ロシア より [[愛 を こめ]] て 』 で 、 その 次 が 第四作 『 サンダーボール作戦 』 である 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2240",
+        "current_id": "5",
+        "raw_text": "ブロフェルドの最初の登場はシリーズ第二作『ロシアより愛をこめて』で、その次が第四作『サンダーボール作戦』である。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: ブロフェルドの最初の登場はシリーズ第二作『ロシアより心から』で、その次が第四作『サンダーボール作戦』である。",
+            "Minimal: ブロフェルドの最初の登場はシリーズ第二作『ロシアよりかしこ』で、その次が第四作『サンダーボール作戦』である。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2152,
+        "text": " うどん屋さん の 屋号 ながら 、 豚バラ丼 が [[メイン を 張っ]] てる 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2241",
+        "current_id": "6",
+        "raw_text": "うどん屋さんの屋号ながら、豚バラ丼がメインを張ってる。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: うどん屋さんの屋号ながら、豚バラ丼が大人気だ。",
+            "Minimal: うどん屋さんの屋号ながら、豚バラ丼が主戦力だ。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2153,
+        "text": " [[一点 突破し]] た もの が あなた に ある か 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2252",
+        "current_id": "7",
+        "raw_text": "一点突破したものがあなたにあるか。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 一つでも集中して成し遂げたものがあなたにあるか。",
+            "Minimal: 集中的にやったものがあなたにあるか。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2154,
+        "text": " 主に アダルトゲーム や ドラマCD の シナリオ を [[手がける]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2301",
+        "current_id": "8",
+        "raw_text": "主にアダルトゲームやドラマCDのシナリオを手がける。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 主にアダルトゲームやドラマCDのシナリオをものにしている。",
+            "Minimal: 主にアダルトゲームやドラマCDのシナリオを作っている。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2155,
+        "text": " [[物心 つい]] た ころ から ある お店 です 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2303",
+        "current_id": "9",
+        "raw_text": "物心ついたころからあるお店です。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 記憶のある初めのころからあるお店です。",
+            "Minimal: 幼児期を過ぎたころからあるお店です。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2156,
+        "text": " 妹 は 、 医学生 の [[彼 が いる]] 短大生 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2370",
+        "current_id": "10",
+        "raw_text": "妹は、医学生の彼がいる短大生。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 妹は、医学生と付き合っている短大生。",
+            "Minimal: 妹は、医学生のフィアンセがいる短大生。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2157,
+        "text": " parejo と 似 た 形状 である が 先端 と [[吸い口]] から Figurado の 特徴 が ある 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2392",
+        "current_id": "11",
+        "raw_text": "parejoと似た形状であるが先端と吸い口からFiguradoの特徴がある。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: parejoと似た形状であるが先端と口にする側の様からFiguradoの特徴がある。",
+            "Minimal: parejoと似た形状であるが先端と咥える方の端からFiguradoの特徴がある。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2158,
+        "text": " この 間 、 552人 の 卒業生 を [[輩出し]] た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2417",
+        "current_id": "12",
+        "raw_text": "この間、552人の卒業生を輩出した。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: この間、552人の卒業生を送り出した。",
+            "Minimal: この間、552人の卒業生を出した。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2159,
+        "text": " [[街なか]] で 同じ だけ 食べ て 飲ん だら 結構 な お値段 に なる はず 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2420",
+        "current_id": "13",
+        "raw_text": "街なかで同じだけ食べて飲んだら結構なお値段になるはず。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 街の店で同じだけ食べて飲んだら結構なお値段になるはず。",
+            "Minimal: 街で同じだけ食べて飲んだら結構なお値段になるはず。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2160,
+        "text": " そんな [[日々 を 支える]] の は 、 家族 の 存在 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2427",
+        "current_id": "14",
+        "raw_text": "そんな日々を支えるのは、家族の存在。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: そんな生活をやっていけるのは、家族の存在。",
+            "Minimal: そんな毎日を助けるのは、家族の存在。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2161,
+        "text": " のち 横光利一 に [[師事し]] 、 33年 文壇 に 出 て 、 徳田秋声 の 娘 と 結婚 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2468",
+        "current_id": "15",
+        "raw_text": "のち横光利一に師事し、33年文壇に出て、徳田秋声の娘と結婚。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: のち横光利一に弟子入りし、33年文壇に出て、徳田秋声の娘と結婚。",
+            "Minimal: のち横光利一に学び、33年文壇に出て、徳田秋声の娘と結婚。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2163,
+        "text": " 同じ 文章 は 上祐氏 の mixi日記 に も [[アップさ]] れ てい ます 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2483",
+        "current_id": "17",
+        "raw_text": "同じ文章は上祐氏のmixi日記にもアップされています。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 同じ文章は上祐氏のmixi日記にも発表されています。",
+            "Minimal: 同じ文章は上祐氏のmixi日記にも書かれています。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2164,
+        "text": " 池袋 に ある [[サラリーマン の 友]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2508",
+        "current_id": "18",
+        "raw_text": "池袋にあるサラリーマンの友。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 池袋にある会社勤めの人に人気の店。",
+            "Minimal: 池袋にあるサラリーマン御用達。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2165,
+        "text": " 公園 に 面し た テラス が [[居心地]] が イイ です 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2511",
+        "current_id": "19",
+        "raw_text": "公園に面したテラスが居心地がイイです。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 公園に面したテラスが過ごしやすいです。",
+            "Minimal: 公園に面したテラスが気分がイイです。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2166,
+        "text": " 翌日 、 [[党本部]] から 事務局 の 幹部 が 県連 を 訪れ て 陳謝 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2514",
+        "current_id": "20",
+        "raw_text": "翌日、党本部から事務局の幹部が県連を訪れて陳謝。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 翌日、党中央から事務局の幹部が県連を訪れて陳謝。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2167,
+        "text": " すごく おもしろい 占い な ので 、 [[気 に なっ]] た 人 は 是非 受け てもらい たい です ね 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2546",
+        "current_id": "21",
+        "raw_text": "すごくおもしろい占いなので、気になった人は是非受けてもらいたいですね。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: すごくおもしろい占いなので、興味のある人は是非受けてもらいたいですね。",
+            "Minimal: すごくおもしろい占いなので、知りたい人は是非受けてもらいたいですね。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2168,
+        "text": " それ が [[当たり前]] 、 普通 であっ て 、 驚い たり 、 嫌がっ たり し ない 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2547",
+        "current_id": "22",
+        "raw_text": "それが当たり前、普通であって、驚いたり、嫌がったりしない。",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: それが特別でなく、普通であって、驚いたり、嫌がったりしない。",
+            "Minimal: それが当前、普通であって、驚いたり、嫌がったりしない。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2169,
+        "text": " [[似 た よう な]] コンセプト が ウィリアム・トムソン の サイフォン式レコーダー に も あらわれ ている 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2580",
+        "current_id": "23",
+        "raw_text": "似たようなコンセプトがウィリアム・トムソンのサイフォン式レコーダーにもあらわれている。",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: 同じようなコンセプトがウィリアム・トムソンのサイフォン式レコーダーにもあらわれている。",
+            "Minimal: 類似のコンセプトがウィリアム・トムソンのサイフォン式レコーダーにもあらわれている。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2170,
+        "text": " 遺体 の そば に 吉住さん の もの と み られる [[手提げバッグ]] と 病院 の 駐車場 に 車 が 残さ れ てい て 、 吉住さん は 出勤途中 に 事件 に 遭っ た と み られ てい ます 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2609",
+        "current_id": "24",
+        "raw_text": "遺体のそばに吉住さんのものとみられる手提げバッグと病院の駐車場に車が残されていて、吉住さんは出勤途中に事件に遭ったとみられています。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 遺体のそばに吉住さんのものとみられるハンドバッグと病院の駐車場に車が残されていて、吉住さんは出勤途中に事件に遭ったとみられています。",
+            "Minimal: 遺体のそばに吉住さんのものとみられるかばんと病院の駐車場に車が残されていて、吉住さんは出勤途中に事件に遭ったとみられています。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2171,
+        "text": " 区内 の 農作地 の 大部分 が 水田 であり 、 農業 は 稲作 が [[中心 と なっ]] ている 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2616",
+        "current_id": "25",
+        "raw_text": "区内の農作地の大部分が水田であり、農業は稲作が中心となっている。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 区内の農作地の大部分が水田であり、農業は稲作中心。",
+            "Minimal: 区内の農作地の大部分が水田であり、農業は稲作が主である。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2172,
+        "text": " 飯田氏 は , “ よろしい でしょう か ” と 聞い ておき ながら , こちら の 返事 も 待た ず に 一方的 に [[電話 を 切っ]] てしまい まし た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2645",
+        "current_id": "26",
+        "raw_text": "飯田氏は,“よろしいでしょうか”と聞いておきながら,こちらの返事も待たずに一方的に電話を切ってしまいました。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 飯田氏は,“よろしいでしょうか”と聞いておきながら,こちらの返事も待たずに一方的に受話器を置いてしまいました。",
+            "Minimal: 飯田氏は,“よろしいでしょうか”と聞いておきながら,こちらの返事も待たずに一方的に通話を止めてしまいました。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2173,
+        "text": " 宇宙全土 で 影響力 を 失い 、 崩壊 も [[時間 の 問題]] と なっ た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2647",
+        "current_id": "27",
+        "raw_text": "宇宙全土で影響力を失い、崩壊も時間の問題となった。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 宇宙全土で影響力を失い、崩壊も今にもとなった。",
+            "Minimal: 宇宙全土で影響力を失い、崩壊も間近となった。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2174,
+        "text": " [[高校野球]] は 「 柳川 」 しか 知ら なかっ た 末次監督 が 驚い た の は 、 自由ケ丘 の 選手たち の 明るさ だ 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2652",
+        "current_id": "28",
+        "raw_text": "高校野球は「柳川」しか知らなかった末次監督が驚いたのは、自由ケ丘の選手たちの明るさだ。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 甲子園は「柳川」しか知らなかった末次監督が驚いたのは、自由ケ丘の選手たちの明るさだ。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2175,
+        "text": " 季節 を [[大切 に し]] た 感じ も 良い です 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2684",
+        "current_id": "29",
+        "raw_text": "季節を大切にした感じも良いです。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 季節に重きを置いた感じも良いです。",
+            "Minimal: 季節を重んじた感じも良いです。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2176,
+        "text": " 放物線 を 描い て 飛ん で いく 「 氣雷砲 」 は 、 相手 の [[飛び道具]] に 相殺 も 反撃 も されにくい 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2686",
+        "current_id": "30",
+        "raw_text": "放物線を描いて飛んでいく「氣雷砲」は、相手の飛び道具に相殺も反撃もされにくい。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 放物線を描いて飛んでいく「氣雷砲」は、相手の銃や弓に相殺も反撃もされにくい。",
+            "Minimal: 放物線を描いて飛んでいく「氣雷砲」は、相手の飛ばして使う武器に相殺も反撃もされにくい。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2177,
+        "text": " [[自由通路]] は 全長 37m 、 幅員 約4.5m と なっ ている 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2712",
+        "current_id": "31",
+        "raw_text": "自由通路は全長37m、幅員約4.5mとなっている。",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: 一般の通路は全長37m、幅員約4.5mとなっている。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2178,
+        "text": " パークチョン駅 は 、 タイ王国中部 サラブリー県 の 人口 約5万人 が 暮らす ムワックレック郡 に [[位置する]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2724",
+        "current_id": "32",
+        "raw_text": "パークチョン駅は、タイ王国中部サラブリー県の人口約5万人が暮らすムワックレック郡に位置する。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: パークチョン駅があるのは、タイ王国中部サラブリー県の人口約5万人が暮らすムワックレック郡だ。",
+            "Minimal: パークチョン駅は、タイ王国中部サラブリー県の人口約5万人が暮らすムワックレック郡にある。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2179,
+        "text": " そこ へ , [[憮然 と し]] た 表情 の 署長 が 入っ てき た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2745",
+        "current_id": "33",
+        "raw_text": "そこへ,憮然とした表情の署長が入ってきた。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: そこへ,むすっとした表情の署長が入ってきた。",
+            "Minimal: そこへ,不満な表情の署長が入ってきた。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2181,
+        "text": " 今川良真 を [[名乗っ]] た と する 説 も ある 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2768",
+        "current_id": "35",
+        "raw_text": "今川良真を名乗ったとする説もある。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 今川良真を自称したとする説もある。",
+            "Minimal: 今川良真の名を使ったとする説もある。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2182,
+        "text": " むしろ , キャラクター の 成長 や , ソウル の コレクション など , RPG の 要素 を 強め た こと で , より 個性的 な 戦い方 が できる [[よう に なり]] ます 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2771",
+        "current_id": "36",
+        "raw_text": "むしろ,キャラクターの成長や,ソウルのコレクションなど,RPGの要素を強めたことで,より個性的な戦い方ができるようになります。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: むしろ,キャラクターの成長や,ソウルのコレクションなど,RPGの要素を強めたことで,より個性的な戦い方ができるでしょう。",
+            "Minimal: むしろ,キャラクターの成長や,ソウルのコレクションなど,RPGの要素を強めたことで,より個性的な戦い方ができます。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2183,
+        "text": " 布佐 に この お店 が あっ て [[重宝し]] てい ます 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2784",
+        "current_id": "37",
+        "raw_text": "布佐にこのお店があって重宝しています。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 布佐にこのお店があって助かっています。",
+            "Minimal: 布佐にこのお店があってよく便利に使っています。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2184,
+        "text": " ランチタイム も 良い です が 、 [[夜メニュー]] の 手打ちパスタ と 金華豚 の アロスト が 最高 でし たー 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2786",
+        "current_id": "38",
+        "raw_text": "ランチタイムも良いですが、夜メニューの手打ちパスタと金華豚のアロストが最高でしたー。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: ランチタイムも良いですが、ディナーメニューの手打ちパスタと金華豚のアロストが最高でしたー。",
+            "Minimal: ランチタイムも良いですが、夜の献立の手打ちパスタと金華豚のアロストが最高でしたー。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2185,
+        "text": " 紙 の 製法 が 中国 から イスラム世界 に 伝わっ た 契機 は 751年 の タラス河畔 の 戦い で 、 アッバース朝軍 に 捕え られ た 唐 の 捕虜 に [[紙職人]] が い た こと である 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2800",
+        "current_id": "39",
+        "raw_text": "紙の製法が中国からイスラム世界に伝わった契機は751年のタラス河畔の戦いで、アッバース朝軍に捕えられた唐の捕虜に紙職人がいたことである。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 紙の製法が中国からイスラム世界に伝わった契機は751年のタラス河畔の戦いで、アッバース朝軍に捕えられた唐の捕虜に紙漉きがいたことである。",
+            "Minimal: 紙の製法が中国からイスラム世界に伝わった契機は751年のタラス河畔の戦いで、アッバース朝軍に捕えられた唐の捕虜に紙を作る人がいたことである。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2186,
+        "text": " かなり の 確率 で 一度 行け ば [[気 に 入っ]] ちゃい ます よ 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2802",
+        "current_id": "40",
+        "raw_text": "かなりの確率で一度行けば気に入っちゃいますよ。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: かなりの確率で一度行けばお気に入りになっちゃいますよ。",
+            "Minimal: かなりの確率で一度行けば好きになっちゃいますよ。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2187,
+        "text": " ただ 具 は [[皆無 に 等しい]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2810",
+        "current_id": "41",
+        "raw_text": "ただ具は皆無に等しい。",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: ただ具はほぼゼロ。",
+            "Minimal: ただ具はほとんど無い。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2188,
+        "text": " それ に [[気づい]] て テンション上がりまくり の D子 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2815",
+        "current_id": "42",
+        "raw_text": "それに気づいてテンション上がりまくりのD子。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: それに気が付いてテンション上がりまくりのD子。",
+            "Minimal: それを知ってテンション上がりまくりのD子。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2189,
+        "text": " ムガル帝国領 と なっ た 後 、 18世紀 ~ 19世紀 に は 、 マラーター諸族間 の [[抗争 の 地]] と なっ た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2824",
+        "current_id": "43",
+        "raw_text": "ムガル帝国領となった後、18世紀~19世紀には、マラーター諸族間の抗争の地となった。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: ムガル帝国領となった後、18世紀~19世紀には、マラーター諸族間の紛争地となった。",
+            "Minimal: ムガル帝国領となった後、18世紀~19世紀には、マラーター諸族間が争う土地となった。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2190,
+        "text": " [[発行額]] は 未定 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2842",
+        "current_id": "44",
+        "raw_text": "発行額は未定。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 作成流通の値は未定。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2191,
+        "text": " また 、 あまり [[度 が 過ぎる]] と 、 のび太 だけでなく ジャイアン や しずか まで も 呆れ させ てしまう ことがある 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2852",
+        "current_id": "45",
+        "raw_text": "また、あまり度が過ぎると、のび太だけでなくジャイアンやしずかまでも呆れさせてしまうことがある。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: また、あまり調子に乗ると、のび太だけでなくジャイアンやしずかまでも呆れさせてしまうことがある。",
+            "Minimal: また、あまりやりすぎると、のび太だけでなくジャイアンやしずかまでも呆れさせてしまうことがある。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2192,
+        "text": " テッサリア に は 古く から の [[人 の 営み]] が あり 、 紀元前 2500年頃 の 新石器時代 の 遺跡 が ある 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2857",
+        "current_id": "46",
+        "raw_text": "テッサリアには古くからの人の営みがあり、紀元前2500年頃の新石器時代の遺跡がある。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: テッサリアには古くからの人の生活の痕跡があり、紀元前2500年頃の新石器時代の遺跡がある。",
+            "Minimal: テッサリアには古くから人が暮らしており、紀元前2500年頃の新石器時代の遺跡がある。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2193,
+        "text": " 譜 が 複雑 で 、 [[替え の 手]] が 多く 、 装飾的 な 傾向 が つよい 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2874",
+        "current_id": "47",
+        "raw_text": "譜が複雑で、替えの手が多く、装飾的な傾向がつよい。",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: 譜が複雑で、替手が多く、装飾的な傾向がつよい。"
+        ],
+        "Comments": [
+            "Le terme est trop technique, je ne saurais dire la même chose de façon créative."
+        ]
+    },
+    {
+        "id": 2195,
+        "text": " [[折込チラシ]] を 見 て 行き まし た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2920",
+        "current_id": "49",
+        "raw_text": "折込チラシを見て行きました。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 新聞のチラシを見て行きました。",
+            "Minimal: 新聞の折込で入っていた広告を見て行きました。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2196,
+        "text": " ロシア・スラブ地方 の 生まれ だっ た が 、 [[奴隷商人]] に さらわ れ 、 売春窟 へ と 売ら れ 屈辱 と 絶望 の 日々 を 過ごす 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2944",
+        "current_id": "50",
+        "raw_text": "ロシア・スラブ地方の生まれだったが、奴隷商人にさらわれ、売春窟へと売られ屈辱と絶望の日々を過ごす。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: ロシア・スラブ地方の生まれだったが、奴隷を商う人間にさらわれ、売春窟へと売られ屈辱と絶望の日々を過ごす。",
+            "Minimal: ロシア・スラブ地方の生まれだったが、奴隷を売買する人にさらわれ、売春窟へと売られ屈辱と絶望の日々を過ごす。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2197,
+        "text": " [[お世話 に なっ]] ている 弁理士事務所 です 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2947",
+        "current_id": "51",
+        "raw_text": "お世話になっている弁理士事務所です。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 仕事のやっかいになっている弁理士事務所です。",
+            "Minimal: 仕事を頼んでいる弁理士事務所です。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2199,
+        "text": " 1978年ごろ に は 、 芸能界デビュー [[ま も ない]] タモリ も 生徒 だっ た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s2978",
+        "current_id": "53",
+        "raw_text": "1978年ごろには、芸能界デビューまもないタモリも生徒だった。",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: 1978年ごろには、芸能界デビューしたてのタモリも生徒だった。",
+            "Minimal: 1978年ごろには、芸能界デビュー直後のタモリも生徒だった。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2200,
+        "text": " 蔵 の 街 循環 「 のらっせ号 」 市立小・中学校 に 通う 場合 、 学区 は [[以下 の 通り]] と なる 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3034",
+        "current_id": "54",
+        "raw_text": "蔵の街循環「のらっせ号」市立小・中学校に通う場合、学区は以下の通りとなる。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 蔵の街循環「のらっせ号」市立小・中学校に通う場合、学区は下記のようになる。",
+            "Minimal: 蔵の街循環「のらっせ号」市立小・中学校に通う場合、学区は下に示すものとなる。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2201,
+        "text": " 長野県 を 本来 の 美しい 風土 に し たい 、 と [[情熱 を 燃やし続ける]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3038",
+        "current_id": "55",
+        "raw_text": "長野県を本来の美しい風土にしたい、と情熱を燃やし続ける。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 長野県を本来の美しい風土にしたい、と熱い思いを抱き続ける。",
+            "Minimal: 長野県を本来の美しい風土にしたい、と強い意志を持ち続ける。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2202,
+        "text": " 意外 な 年俸アップ の 陰 に 、 横浜 の アンバランス な [[選手構成]] が のぞく 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3064",
+        "current_id": "56",
+        "raw_text": "意外な年俸アップの陰に、横浜のアンバランスな選手構成がのぞく。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 意外な年俸アップの陰に、横浜のアンバランスな選手のラインナップが見える。",
+            "Minimal: 意外な年俸アップの陰に、横浜のアンバランスな選手の布陣がのぞく。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2203,
+        "text": " ソフィア大聖堂 は 素晴らしい [[世界遺産]] です 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3074",
+        "current_id": "57",
+        "raw_text": "ソフィア大聖堂は素晴らしい世界遺産です。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative:  ソフィア大聖堂 は 素晴らしい 人類に共通の文化遺産 です 。"
+        ],
+        "Comments": [
+            "世界遺産=patrimoine mondial, donc c'est un terme, qu'on ne peut rien faire..."
+        ]
+    },
+    {
+        "id": 2205,
+        "text": " 自分 の 目元 を もっと [[はっきりさ]] せ たく て ここ の サロン に 行き まし た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3085",
+        "current_id": "59",
+        "raw_text": "自分の目元をもっとはっきりさせたくてここのサロンに行きました。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 自分の目元をもっときりっとさせたくてここのサロンに行きました。",
+            "Minimal: 自分の目元をもっと際立たせたくてここのサロンに行きました。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2206,
+        "text": " 誘電体 の 表面 の [[分極電荷]] の 面積密度 は 、 分極P の 表面法線成分 に 等しい 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3097",
+        "current_id": "60",
+        "raw_text": "誘電体の表面の分極電荷の面積密度は、分極Pの表面法線成分に等しい。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 誘電体の表面の束縛電荷の面積密度は、分極Pの表面法線成分に等しい。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2207,
+        "text": " 統一教会側 は 約1時間 で [[抗議活動]] を 終了 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3103",
+        "current_id": "61",
+        "raw_text": "統一教会側は約1時間で抗議活動を終了。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 統一教会側は約1時間で反対運動を終了。",
+            "Minimal: 統一教会側は約1時間で抗議を終了。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2208,
+        "text": " これ以後 、 尹 が 四川省 の [[主導権 を 握る]] ことはなかっ た のである 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3112",
+        "current_id": "62",
+        "raw_text": "これ以後、尹が四川省の主導権を握ることはなかったのである。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: これ以後、尹が四川省の権力を掌握することはなかったのである。",
+            "Minimal: これ以後、尹が四川省を動かすことはなかったのである。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2209,
+        "text": " 夜 、 10時 まで やっ てい て キレイ で [[気 に 入っ]] て ます !",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3120",
+        "current_id": "63",
+        "raw_text": "夜、10時までやっていてキレイで気に入ってます!",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 夜、10時までやっていてキレイで嬉しいです!",
+            "Minimal: 夜、10時までやっていてキレイで好んでます!"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2210,
+        "text": " また 、 名称 も 漢数字 から [[アラビア数字]] の 「 2号機 」 に 改め られ ている 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3132",
+        "current_id": "64",
+        "raw_text": "また、名称も漢数字からアラビア数字の「2号機」に改められている。",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: また、名称も漢数字から洋数字の「2号機」に改められている。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2211,
+        "text": " 一方 の 父親バック が 監督 を 務める “ グラディエーター ” は 地区 で も [[一目 置か]] れる 強豪チーム 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3156",
+        "current_id": "65",
+        "raw_text": "一方の父親バックが監督を務める“グラディエーター”は地区でも一目置かれる強豪チーム。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 一方の父親バックが監督を務める“グラディエーター”は地区でも一頭地を抜く強豪チーム。",
+            "Minimal: 一方の父親バックが監督を務める“グラディエーター”は地区でも強いとみなされる強豪チーム。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2212,
+        "text": " 「 Ray 」 10月号 で は 、 ペンシルパンツ を 使っ た 最新 の [[着こなしテクニック]] を 多数紹介 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3194",
+        "current_id": "66",
+        "raw_text": "「Ray」10月号では、ペンシルパンツを使った最新の着こなしテクニックを多数紹介。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative:  「Ray」10月号では、ペンシルパンツを使った最新のファッションテクを多数紹介。",
+            "Minimal:  「Ray」10月号では、ペンシルパンツを使った最新の装い方を多数紹介。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2213,
+        "text": " この クォリティー で この 価格 は [[超格安]] でし た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3208",
+        "current_id": "67",
+        "raw_text": "このクォリティーでこの価格は超格安でした。",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: このクォリティーでこの価格は破格の値段でした。",
+            "Minimal: このクォリティーでこの価格はとても安かったです。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2214,
+        "text": " 客層 は さまざま で 、 50歳台 位 が 多い [[よう です]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3223",
+        "current_id": "68",
+        "raw_text": "客層はさまざまで、50歳台位が多いようです。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 客層はさまざまで、50歳台位が多いみたいです。",
+            "Minimal: 客層はさまざまで、50歳台位が多い模様です。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2215,
+        "text": " 総監督 は 『 ゼイラム 』 や 『 牙狼-GARO- 』 など を [[手がけ]] た 雨宮慶太 が 担当 、 ストーリー や イメージイラスト など 、 本作品 の 様々 な 部分 に 携わっ ている 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3226",
+        "current_id": "69",
+        "raw_text": "総監督は『ゼイラム』や『牙狼-GARO-』などを手がけた雨宮慶太が担当、ストーリーやイメージイラストなど、本作品の様々な部分に携わっている。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 総監督は『ゼイラム』や『牙狼-GARO-』などを監督した雨宮慶太が担当、ストーリーやイメージイラストなど、本作品の様々な部分に携わっている。",
+            "Minimal: 総監督は『ゼイラム』や『牙狼-GARO-』などを作った雨宮慶太が担当、ストーリーやイメージイラストなど、本作品の様々な部分に携わっている。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2216,
+        "text": " その 文面 は [[以下 の とおり]] です 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3228",
+        "current_id": "70",
+        "raw_text": "その文面は以下のとおりです。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: その文面は下記のようです。",
+            "Minimal: その文面は下にあるままです。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2217,
+        "text": " 民宿 と は 思え ない ほど の [[決め細やか]] な サービス と 、 バリエーション に 富ん だ お料理 で とても 満足でき まし た よ !",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3237",
+        "current_id": "71",
+        "raw_text": "民宿とは思えないほどの決め細やかなサービスと、バリエーションに富んだお料理でとても満足できましたよ!",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: 民宿とは思えないほどの痒い所に手が届くサービスと、バリエーションに富んだお料理でとても満足できましたよ!",
+            "Minimal: 民宿とは思えないほどの丁寧なサービスと、バリエーションに富んだお料理でとても満足できましたよ!"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2218,
+        "text": " 理事長先生 の 診察 が 痛く なく て 、 [[人当たり]] も 優しい ので ここ に 通っ てい ます 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3248",
+        "current_id": "72",
+        "raw_text": "理事長先生の診察が痛くなくて、人当たりも優しいのでここに通っています。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 理事長先生の診察が痛くなくて、人あしらいも優しいのでここに通っています。",
+            "Minimal: 理事長先生の診察が痛くなくて、対応も優しいのでここに通っています。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2219,
+        "text": " ミレニアムシリーズ の 続編 や 、 ディズニー 「 海底 2万里 」 の [[リメイク作品]] も 控え ている 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3262",
+        "current_id": "73",
+        "raw_text": "ミレニアムシリーズの続編や、ディズニー「海底2万里」のリメイク作品も控えている。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: ミレニアムシリーズの続編や、ディズニー「海底2万里」のリメイクも控えている。",
+            "Minimal: ミレニアムシリーズの続編や、ディズニー「海底2万里」の再映画化も控えている。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2220,
+        "text": " 優柔不断 な 青年 の 役 、 コミカル な 役 、 ひねくれ者 の 役 など [[くせ の ある]] 役柄 を 演じる こと が 多く 、 「 キリン生烏龍 」 など の インパクト の ある CM出演 が ある 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3275",
+        "current_id": "74",
+        "raw_text": "優柔不断な青年の役、コミカルな役、ひねくれ者の役などくせのある役柄を演じることが多く、「キリン生烏龍」などのインパクトのあるCM出演がある。",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: 優柔不断な青年の役、コミカルな役、ひねくれ者の役など一筋縄ではいかない役柄を演じることが多く、「キリン生烏龍」などのインパクトのあるCM出演がある。",
+            "Minimal: 優柔不断な青年の役、コミカルな役、ひねくれ者の役など個性的な役柄を演じることが多く、「キリン生烏龍」などのインパクトのあるCM出演がある。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2221,
+        "text": " コーヒー を テーブル で 入れ てもらう 際 の 香り が [[たまり ませ ん]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3287",
+        "current_id": "75",
+        "raw_text": "コーヒーをテーブルで入れてもらう際の香りがたまりません。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: コーヒーをテーブルで入れてもらう際の香りがこの上なく良い。",
+            "Minimal: コーヒーをテーブルで入れてもらう際の香りがすばらしい。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2222,
+        "text": " 後述 の 車体カラーリング が [[話題 を 呼ん]] だ 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3290",
+        "current_id": "76",
+        "raw_text": "後述の車体カラーリングが話題を呼んだ。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 後述の車体カラーリングが話題の種となった。",
+            "Minimal: 後述の車体カラーリングが話題となった。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2223,
+        "text": " 記者 が オウム の 名 を 初めて [[目 に し]] た の は 20数年前 , 杉並区内 の 電柱 に 貼ら れ てい た ビラ だっ た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3317",
+        "current_id": "77",
+        "raw_text": "記者がオウムの名を初めて目にしたのは20数年前,杉並区内の電柱に貼られていたビラだった。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 記者がオウムの名を初めて意識したのは20数年前,杉並区内の電柱に貼られていたビラだった。",
+            "Minimal: 記者がオウムの名を初めて見たのは20数年前,杉並区内の電柱に貼られていたビラだった。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2224,
+        "text": " 同議員直系 の 地元市議 は [[霊感商法]] の 店舗 の 代表取締役経験者 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3331",
+        "current_id": "78",
+        "raw_text": "同議員直系の地元市議は霊感商法の店舗の代表取締役経験者。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 同議員直系の地元市議は超自然的な不安に付け込む詐欺行為の店舗の代表取締役経験者。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2225,
+        "text": " 事実 、 信長 の 六女・三の丸殿 は 秀吉 が [[死 の 間際]] に 側室 と し ている 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3336",
+        "current_id": "79",
+        "raw_text": "事実、信長の六女・三の丸殿は秀吉が死の間際に側室としている。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 事実、信長の六女・三の丸殿は秀吉が今際の際に側室としている。",
+            "Minimal: 事実、信長の六女・三の丸殿は秀吉が死ぬ直前に側室としている。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2226,
+        "text": " 戦後最大 の [[労働問題]] と さ れる JR不採用問題 で は 、 組合員側 が 解雇 の 無効 など を 求め て 訴訟 を 続け ている 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3340",
+        "current_id": "80",
+        "raw_text": "戦後最大の労働問題とされるJR不採用問題では、組合員側が解雇の無効などを求めて訴訟を続けている。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 戦後最大の労使対立問題とされるJR不採用問題では、組合員側が解雇の無効などを求めて訴訟を続けている。",
+            "Minimal: 戦後最大の労働関係の事件とされるJR不採用問題では、組合員側が解雇の無効などを求めて訴訟を続けている。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2227,
+        "text": " メロンパンナ を 飛べ なく し た が 、 マリン の [[体当たり]] を 喰らい 、 壊れ た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3369",
+        "current_id": "81",
+        "raw_text": "メロンパンナを飛べなくしたが、マリンの体当たりを喰らい、壊れた。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: メロンパンナを飛べなくしたが、マリンのタックルを喰らい、壊れた。",
+            "Minimal: メロンパンナを飛べなくしたが、マリンの体全体を激しくぶつける攻撃を喰らい、壊れた。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2228,
+        "text": " 蝶 、 蛾 も かつて は 、 かはひらこ 、 ひひる 、 ひむし など と [[大和言葉]] で 呼ば れ てい た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3370",
+        "current_id": "82",
+        "raw_text": "蝶、蛾もかつては、かはひらこ、ひひる、ひむしなどと大和言葉で呼ばれていた。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 蝶、蛾もかつては、かはひらこ、ひひる、ひむしなどと日本固有の言葉で呼ばれていた。",
+            "Minimal: 蝶、蛾もかつては、かはひらこ、ひひる、ひむしなどと和語で呼ばれていた。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2229,
+        "text": " これ が [[係船浮標]] である 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3385",
+        "current_id": "83",
+        "raw_text": "これが係船浮標である。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: これが船舶水上係留ブイである。",
+            "Minimal: これが停泊用のブイである。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2230,
+        "text": " [[出来たて]] も 日 が 経っ て も 美味い 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3420",
+        "current_id": "84",
+        "raw_text": "出来たても日が経っても美味い。",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: 作りたても日が経っても美味い。",
+            "Minimal: 作ったばかりも日が経っても美味い。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2231,
+        "text": " これ から も 、 仕事 の [[合間 を ぬっ]] て 通おう と 思い ます !",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3433",
+        "current_id": "85",
+        "raw_text": "これからも、仕事の合間をぬって通おうと思います!",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: これからも、仕事の合間にちょくちょく通おうと思います!",
+            "Minimal: これからも、仕事の途切れた時間を使って通おうと思います!"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2233,
+        "text": " [[全面禁煙]] は 大阪府 が 08年 5月 から 実施 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3472",
+        "current_id": "87",
+        "raw_text": "全面禁煙は大阪府が08年5月から実施。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 喫煙禁止は大阪府が08年5月から実施。",
+            "Minimal: 完全な禁煙は大阪府が08年5月から実施。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2234,
+        "text": " [[気分 が 晴れる]] 感じ が し て 安心でき まし た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3490",
+        "current_id": "88",
+        "raw_text": "気分が晴れる感じがして安心できました。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 気持ちが明るくなる感じがして安心できました。",
+            "Minimal: わだかまりが無くなる感じがして安心できました。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2235,
+        "text": " 署長 の [[顔 が]] , 突然 [[ほころん]] だ 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3528",
+        "current_id": "89",
+        "raw_text": "署長の顔が,突然ほころんだ。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 署長が突然微笑んだ。",
+            "Minimal: 署長の表情が,突然笑みを見せた。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2236,
+        "text": " 荒神輿 は 「 チョーサンヤ 」 、 団車 は 「 アラヨーイトナ 」 の [[掛け声]] で 進む 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3537",
+        "current_id": "90",
+        "raw_text": "荒神輿は「チョーサンヤ」、団車は「アラヨーイトナ」の掛け声で進む。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 荒神輿は「チョーサンヤ」、団車は「アラヨーイトナ」の囃し声で進む。",
+            "Minimal: 荒神輿は「チョーサンヤ」、団車は「アラヨーイトナ」と叫んで進む。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2237,
+        "text": " 現在 の 昭島市 の 中部 に [[位置する]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3547",
+        "current_id": "91",
+        "raw_text": "現在の昭島市の中部に位置する。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 現在の昭島市の中部に存在する。",
+            "Minimal: 現在の昭島市の中部にある。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2238,
+        "text": " [[魚料理]] は 日本海 の 新鮮 な お魚 で 最高 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3577",
+        "current_id": "92",
+        "raw_text": "魚料理は日本海の新鮮なお魚で最高。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 海の幸を利用した料理は日本海の新鮮なお魚で最高。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2239,
+        "text": " 朝 の [[目覚め]] が よく , 一日中 , 元気 で 眠く なら ない のです 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3619",
+        "current_id": "93",
+        "raw_text": "朝の目覚めがよく,一日中,元気で眠くならないのです。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 朝の寝起きがよく,一日中,元気で眠くならないのです。",
+            "Minimal: 朝の起きたばかりの状態がよく,一日中,元気で眠くならないのです。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2240,
+        "text": " しかし 、 そんな 情報通 な 彼 も ダンディ坂野 の 「 [[崖っぷち]] から の 脱出方法 」 だけ は 答え られ なかっ た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3630",
+        "current_id": "94",
+        "raw_text": "しかし、そんな情報通な彼もダンディ坂野の「崖っぷちからの脱出方法」だけは答えられなかった。",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: しかし、そんな情報通な彼もダンディ坂野の「崖際からの脱出方法」だけは答えられなかった。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2241,
+        "text": " 長男 は [[ファッションデザイナー]] の 倉石一樹 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3638",
+        "current_id": "95",
+        "raw_text": "長男はファッションデザイナーの倉石一樹。",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: 長男は服飾の創作家の倉石一樹。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2242,
+        "text": " 女性 は 嫌 な 人 も いる ので [[気 に し]] た 方 が よい か な !",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3643",
+        "current_id": "96",
+        "raw_text": "女性は嫌な人もいるので気にした方がよいかな!",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 女性は嫌な人もいるので注意した方がよいかな!",
+            "Minimal: 女性は嫌な人もいるので考えた方がよいかな!"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2243,
+        "text": " 昨年 の 中国 で の 販売台数 は 9万0500台 で 、 今年 の 目標 は それ を 33% [[上回る]] 水準 と なる 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3663",
+        "current_id": "97",
+        "raw_text": "昨年の中国での販売台数は9万0500台で、今年の目標はそれを33%上回る水準となる。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 昨年の中国での販売台数は9万0500台で、今年の目標はそれを33%オーバーする水準となる。",
+            "Minimal: 昨年の中国での販売台数は9万0500台で、今年の目標はそれを33%越す水準となる。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2244,
+        "text": " また , [[営利目的]] の 団体 ではありません 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3688",
+        "current_id": "98",
+        "raw_text": "また,営利目的の団体ではありません。",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: また,利益を得ることを目的とする団体ではありません。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2245,
+        "text": " 統一教義 で は , 信者 の 二世 が 教会 の [[集団結婚]] に 参加でき なけれ ば 悪魔 に も 劣り , 地獄 に 堕ちる と さ れる 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3689",
+        "current_id": "99",
+        "raw_text": "統一教義では,信者の二世が教会の集団結婚に参加できなければ悪魔にも劣り,地獄に堕ちるとされる。",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: 統一教義では,信者の二世が教会の合同の結婚式に参加できなければ悪魔にも劣り,地獄に堕ちるとされる。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2246,
+        "text": " 画面周り から ジョブ の 設定方法 、 [[移行項目]] まで ご覧いただけ ます 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3699",
+        "current_id": "100",
+        "raw_text": "画面周りからジョブの設定方法、移行項目までご覧いただけます。",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: 画面周りからジョブの設定方法、変える項目までご覧いただけます。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2248,
+        "text": " 離れ た 場所 の もの で も 操作できる 「 [[遠隔操作]] の アリス 」 を 持つ 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3727",
+        "current_id": "102",
+        "raw_text": "離れた場所のものでも操作できる「遠隔操作のアリス」を持つ。",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: 離れた場所のものでも操作できる「念力のアリス」を持つ。",
+            "Creative: 離れた場所のものでも操作できる「念力使いのアリス」を持つ。"
+        ],
+        "Comments": [
+            "\"Alice bougeuse-d'-un-objet-à-distance\"; dans le minimal, je remplace \"bougeuse...\" par \"spiritiste\"; dans la créative, je mets \"celle-qui-manipule-le-spiritisme\"."
+        ]
+    },
+    {
+        "id": 2250,
+        "text": " 光線兵器レーザー を 使い 、 [[外人部隊]] を 率いる 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3739",
+        "current_id": "104",
+        "raw_text": "光線兵器レーザーを使い、外人部隊を率いる。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 光線兵器レーザーを使い、傭兵部隊を率いる。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2251,
+        "text": " これ は もはや 感性 ではなく , [[色気違い]] である 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3762",
+        "current_id": "105",
+        "raw_text": "これはもはや感性ではなく,色気違いである。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: これはもはや感性ではなく,色情狂である。",
+            "Minimal: これはもはや感性ではなく,好色である。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2252,
+        "text": " 神戸 の [[心理カウンセリング]] なら ば 『 ヒーリングスペース・リーブル 』 が とっても 良かっ た です よー 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3775",
+        "current_id": "106",
+        "raw_text": "神戸の心理カウンセリングならば『ヒーリングスペース・リーブル』がとっても良かったですよー。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 神戸の心理療法ならば『ヒーリングスペース・リーブル』がとっても良かったですよー。",
+            "Minimal: 神戸のカウンセリングならば『ヒーリングスペース・リーブル』がとっても良かったですよー。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2253,
+        "text": " 初戦 は [[移動ミス]] で プロフェッサー を 倒さ れ 、 凍結 を 防げ なく なり 敗北 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3813",
+        "current_id": "107",
+        "raw_text": "初戦は移動ミスでプロフェッサーを倒され、凍結を防げなくなり敗北。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 初戦は動き間違いでプロフェッサーを倒され、凍結を防げなくなり敗北。",
+            "Minimal: 初戦は移動の失敗でプロフェッサーを倒され、凍結を防げなくなり敗北。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2255,
+        "text": " その 彼 の [[希望 に そっ]] た だけ です 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3846",
+        "current_id": "109",
+        "raw_text": "その彼の希望にそっただけです。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: その彼の望みどおりにしただけです。",
+            "Minimal: その彼の希望に従っただけです。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2256,
+        "text": " [[買い物]] に 来る 人達 は みな 真剣 です 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3857",
+        "current_id": "110",
+        "raw_text": "買い物に来る人達はみな真剣です。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: おつかいに来る人達はみな真剣です。",
+            "Minimal: 物を買いに来る人達はみな真剣です。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2257,
+        "text": " ランチ で も [[人 が 絶え ない]] 人気店 です 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3858",
+        "current_id": "111",
+        "raw_text": "ランチでも人が絶えない人気店です。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: ランチでも客がひっきりなしに来る人気店です。",
+            "Minimal: ランチでも常に満員の人気店です。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2258,
+        "text": " 資格 も 取れ て 、 [[希望通り]] の 就職 も かない まし た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3861",
+        "current_id": "112",
+        "raw_text": "資格も取れて、希望通りの就職もかないました。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 資格も取れて、望み通りの就職もかないました。",
+            "Minimal: 資格も取れて、望んだ就職もかないました。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2259,
+        "text": " [[先制点]] は 相手 の ミス から 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3889",
+        "current_id": "113",
+        "raw_text": "先制点は相手のミスから。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 先行の第一点は相手のミスから。",
+            "Minimal: 最初の得点は相手のミスから。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2260,
+        "text": " 1875年 に は 北カフカス へ 向かう 北カフカース鉄道 が バタイスク を 通る [[よう に なっ]] た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3904",
+        "current_id": "114",
+        "raw_text": "1875年には北カフカスへ向かう北カフカース鉄道がバタイスクを通るようになった。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 1875年には北カフカスへ向かう北カフカース鉄道がバタイスクを通過。",
+            "Minimal: 1875年には北カフカスへ向かう北カフカース鉄道がバタイスクを通り始めた。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2261,
+        "text": " 保健室 の [[養護教諭]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3914",
+        "current_id": "115",
+        "raw_text": "保健室の養護教諭。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 保健室の養教。",
+            "Minimal: 保健室の先生。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2262,
+        "text": " 私 は むかし から 首元 に おおきな シミ が ある ので 、 なるべく タートル を 着 たり 、 見え ない [[よう に し]] てき まし た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3917",
+        "current_id": "116",
+        "raw_text": "私はむかしから首元におおきなシミがあるので、なるべくタートルを着たり、見えないようにしてきました。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 私はむかしから首元におおきなシミがあるので、なるべくタートルを着たり、見えない工夫をしてきました。",
+            "Minimal: 私はむかしから首元におおきなシミがあるので、なるべくタートルを着たり、見えなくしてきました。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2263,
+        "text": " これ が ブリティッシュ・ロック の [[夜明け]] である 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3924",
+        "current_id": "117",
+        "raw_text": "これがブリティッシュ・ロックの夜明けである。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: これがブリティッシュ・ロックのあかつきである。",
+            "Minimal: これがブリティッシュ・ロックのはじまりである。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2264,
+        "text": " そして 2月 22日 , 教団 は きょう子氏 の “ [[永久追放]] ” を 発表 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3926",
+        "current_id": "118",
+        "raw_text": "そして2月22日,教団はきょう子氏の“永久追放”を発表。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: そして2月22日,教団はきょう子氏の“期限の無い除名”を発表。"
+        ],
+        "Comments": [
+            "C'est un terme: paraphrasable par une expression compositionnelle mais cela change au caractère citatif."
+        ]
+    },
+    {
+        "id": 2265,
+        "text": " 亜理沙 が い なけれ ば ゼウス の 野望 は 達成でき ない と 考え 、 薬 で 亜理沙 を [[仮死状態]] に し た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s3949",
+        "current_id": "119",
+        "raw_text": "亜理沙がいなければゼウスの野望は達成できないと考え、薬で亜理沙を仮死状態にした。",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: 亜理沙がいなければゼウスの野望は達成できないと考え、薬で亜理沙を仮死にした。"
+        ],
+        "Comments": [
+            "(état de) mort provisoire"
+        ]
+    },
+    {
+        "id": 2266,
+        "text": " 大型 の 闘犬 と 同じ くらい の 大きさ で 、 [[見た目]] も 性質 も 猫 に 近い が 猫 ではない 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4015",
+        "current_id": "120",
+        "raw_text": "大型の闘犬と同じくらいの大きさで、見た目も性質も猫に近いが猫ではない。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 大型の闘犬と同じくらいの大きさで、見かけも性質も猫に近いが猫ではない。",
+            "Minimal: 大型の闘犬と同じくらいの大きさで、外見も性質も猫に近いが猫ではない。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2267,
+        "text": " [[声 を 掛ける]] と , 全員 足立教会 の 信者 だっ た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4018",
+        "current_id": "121",
+        "raw_text": "声を掛けると,全員足立教会の信者だった。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 聞いてみると,全員足立教会の信者だった。",
+            "Minimal: 話すと,全員足立教会の信者だった。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2268,
+        "text": " 受付 から 治療 まで 、 皆さん とても 親切 で いつ 通っ て も [[気持ち の 良い]] 歯科医さん でし た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4036",
+        "current_id": "122",
+        "raw_text": "受付から治療まで、皆さんとても親切でいつ通っても気持ちの良い歯科医さんでした。",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: 受付から治療まで、皆さんとても親切でいつ通っても感じが良い歯科医さんでした。",
+            "Minimal: 受付から治療まで、皆さんとても親切でいつ通っても好ましい歯科医さんでした。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2269,
+        "text": " 冠山 の 山頂 から 西北西 約1.8km に [[位置する]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4048",
+        "current_id": "123",
+        "raw_text": "冠山の山頂から西北西約1.8kmに位置する。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 冠山の山頂から西北西約1.8kmに在する。",
+            "Minimal: 冠山の山頂から西北西約1.8kmにある。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2270,
+        "text": " 第6代将軍・足利義教 の 偏諱 を 受け て 教康 と [[名乗っ]] た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4052",
+        "current_id": "124",
+        "raw_text": "第6代将軍・足利義教の偏諱を受けて教康と名乗った。",
+        "MWE_type": "VID",
+        "label": [
+            "Minimal: 第6代将軍・足利義教の偏諱を受けて教康と称した。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2271,
+        "text": " 主人公 三人 に [[スポット を 当て]] た 、 ミュージッククリップ 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4083",
+        "current_id": "125",
+        "raw_text": "主人公三人にスポットを当てた、ミュージッククリップ。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 主人公三人をフィーチャーした、ミュージッククリップ。",
+            "Minimal: 主人公三人を主にとらえた、ミュージッククリップ。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2272,
+        "text": " アニメーション を マンガ の よう に 読める [[工夫 を 凝らし]] 、 斬新 で インパクトある コミック体験 を 可能 に し ており ます 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4084",
+        "current_id": "126",
+        "raw_text": "アニメーションをマンガのように読める工夫を凝らし、斬新でインパクトあるコミック体験を可能にしております。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: アニメーションをマンガのように読めるようにし、斬新でインパクトあるコミック体験を可能にしております。",
+            "Minimal: アニメーションをマンガのように読める方法を考え、斬新でインパクトあるコミック体験を可能にしております。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2273,
+        "text": " この 研究所 は 主に 科学的機器 の 製造 を [[目的 と し]] てい た 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4094",
+        "current_id": "127",
+        "raw_text": "この研究所は主に科学的機器の製造を目的としていた。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: この研究所は主に科学的機器の製造をねらいとしていた。",
+            "Minimal: この研究所は主に科学的機器の製造が目的だった。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2274,
+        "text": " この とき 、 ヒューストン・アストロズ の スカウト を 勤め てい た アンドレス・レイナー が サンタナ の 強肩ぶり に [[目 を つける]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4111",
+        "current_id": "128",
+        "raw_text": "このとき、ヒューストン・アストロズのスカウトを勤めていたアンドレス・レイナーがサンタナの強肩ぶりに目をつける。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: このとき、ヒューストン・アストロズのスカウトを勤めていたアンドレス・レイナーがサンタナの強肩ぶりに注目する。",
+            "Minimal: この とき 、 ヒューストン・アストロズ の スカウト を 勤め てい た アンドレス・レイナー が サンタナ の 強肩ぶりを発見。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2275,
+        "text": " また 、 [[寝起き]] が 悪く 、 仁 が 起こし に 行か ない と ずっと 寝 ている こともある 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4116",
+        "current_id": "129",
+        "raw_text": "また、寝起きが悪く、仁が起こしに行かないとずっと寝ていることもある。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: また、目覚めが悪く、仁が起こしに行かないとずっと寝ていることもある。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2276,
+        "text": " ご来場くださっ た 皆さん , 出演者 の みなさん , [[ありがとう ござい ます]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4121",
+        "current_id": "130",
+        "raw_text": "ご来場くださった皆さん,出演者のみなさん,ありがとうございます。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: ご来場くださった皆さん,出演者のみなさん,どうもありがとう。",
+            "Minimal: ご来場くださった皆さん,出演者のみなさん,どうも。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2277,
+        "text": " 東日本大震災後 、 5月 27日 まで に [[職探し]] を 始め た 有効求職者数 は 、 被災 3県 で 計3万8942人 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4127",
+        "current_id": "131",
+        "raw_text": "東日本大震災後、5月27日までに職探しを始めた有効求職者数は、被災3県で計3万8942人。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 東日本大震災後、5月27日までに求職を開始した有効求職者数は、被災3県で計3万8942人。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2278,
+        "text": " 北朝鮮 の 金正日総書記 の 死去 で 大きく 揺れ た 韓国 の [[株式市場]] の 今後 の ポイント を 探り ます 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4144",
+        "current_id": "132",
+        "raw_text": "北朝鮮の金正日総書記の死去で大きく揺れた韓国の株式市場の今後のポイントを探ります。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 北朝鮮の金正日総書記の死去で大きく揺れた韓国の証券市場の今後のポイントを探ります。",
+            "Minimal: 北朝鮮の金正日総書記の死去で大きく揺れた韓国の証券の取引の今後のポイントを探ります。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2279,
+        "text": " 今回 の 海外写真集 は 日本 が ほとんど です が 、 これ から 5年 たっ た 時 は 、 欧米 など 海外 に [[見聞 を 広め]] た 人 が さらに 増える に 違い あり ませ ん 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4148",
+        "current_id": "133",
+        "raw_text": "今回の海外写真集は日本がほとんどですが、これから5年たった時は、欧米など海外に見聞を広めた人がさらに増えるに違いありません。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: 今回の海外写真集は日本がほとんどですが、これから5年たった時は、欧米など海外に詳しい人がさらに増えるに違いありません。",
+            "Minimal: 今回の海外写真集は日本がほとんどですが、これから5年たった時は、欧米など海外の経験をもつ人がさらに増えるに違いありません。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2280,
+        "text": " 不在時 は [[車内精算]] 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4157",
+        "current_id": "134",
+        "raw_text": "不在時は車内精算。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: 不在時は電車内で車掌が精算。",
+            "Minimal: 不在時は電車内で精算。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2281,
+        "text": " [[明朗快活]] な ヒロイン 、 同伊 は ハン・ヒョジュ の イメージ ぴったり 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4167",
+        "current_id": "135",
+        "raw_text": "明朗快活なヒロイン、同伊はハン・ヒョジュのイメージぴったり。",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: 朗らかで元気なヒロイン、同伊はハン・ヒョジュのイメージぴったり。",
+            "Minimal: 明るく活発なヒロイン、同伊はハン・ヒョジュのイメージぴったり。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2282,
+        "text": " サスペンスドラマ の タイアップ な 所為 か 、 [[ストーリー仕立て]] に なっ ている 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4189",
+        "current_id": "136",
+        "raw_text": "サスペンスドラマのタイアップな所為か、ストーリー仕立てになっている。",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: サスペンスドラマのタイアップな所為か、お話になっている。",
+            "Minimal: サスペンスドラマのタイアップな所為か、筋のあるものになっている。"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 2283,
+        "text": " そんな 時 に こちら を 訪れ た のです が 、 スタッフさん や その 対応 が 良い 会社 で 、 [[びっくりし]] まし た ね 。",
+        "source_sent_id": ". JA_GSDLUW_train3.folia.xml train-s4191",
+        "current_id": "137",
+        "raw_text": "そんな時にこちらを訪れたのですが、スタッフさんやその対応が良い会社で、びっくりしましたね。",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: そんな時にこちらを訪れたのですが、スタッフさんやその対応が良い会社で、仰天しましたね。",
+            "Minimal: そんな時にこちらを訪れたのですが、スタッフさんやその対応が良い会社で、驚きましたね。"
+        ],
+        "Comments": []
+    }
+]

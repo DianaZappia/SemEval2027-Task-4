@@ -1,0 +1,54 @@
+[
+    {
+        "id": 4346,
+        "text": " Memramcook [[fait]] maintenant [[partie]] de le comté de Westmorland .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_26.conllu 74803_182",
+        "current_id": "14",
+        "raw_text": "Memramcook fait maintenant partie du comté de Westmorland.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Memramcook est maintenant une part du comté de Westmorland.",
+            "Minimal: Memramcook est maintenant inclus dans le comté de Westmorland."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4350,
+        "text": " Brinkhorst Monsieur le Président , notre commission n' est pas véritablement associée à de les [[lignes budgétaires]] spécifiques .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/europarl_00000_1.conllu 208_506",
+        "current_id": "18",
+        "raw_text": "Brinkhorst Monsieur le Président, notre commission n'est pas véritablement associée à des lignes budgétaires spécifiques.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Brinkhorst Monsieur le Président, notre commission n'est pas véritablement associée à des lignes spécifiques au niveau du budget.",
+            "Minimal: Brinkhorst Monsieur le Président, notre commission n'est pas véritablement associée à des lignes de budget spécifiques."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4426,
+        "text": " Sylvie-Catherine Beaudoin a dit à le parent de Mirianne qu’elle la trouvait particulièrement expressive et [[à l’aise]] et elle la encouragée à commencer une carrière de comédienne , c’est elle qui la guidée .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_10.conllu 28464_7",
+        "current_id": "94",
+        "raw_text": "Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait particulièrement expressive et à l’aise et elle la encouragée à commencer une carrière de comédienne, c’est elle qui la guidée.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait particulièrement expressive et en confiance et elle la encouragée à commencer une carrière de comédienne, c’est elle qui la guidée.",
+            "Minimal: Sylvie-Catherine Beaudoin a dit au parent de Mirianne qu’elle la trouvait particulièrement expressive et confortable et elle la encouragée à commencer une carrière de comédienne, c’est elle qui la guidée."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 4427,
+        "text": " [[Petit -fils]] d' émigrants tchèque et slovaque , établis dans la région de Chicago ( Illinois ) avant la Première Guerre mondiale , Eugene Cernan naît dans cette ville et grandit dans sa banlieue , à Maywood .",
+        "source_sent_id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_18.conllu 52741_3",
+        "current_id": "95",
+        "raw_text": "Petit-fils d'émigrants tchèque et slovaque, établis dans la région de Chicago (Illinois) avant la Première Guerre mondiale, Eugene Cernan naît dans cette ville et grandit dans sa banlieue, à Maywood.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Lui-même enfant de parents dont les propres parents sont émigrés tchèque et slovaque, établis dans la région de Chicago (Illinois) avant la Première Guerre mondiale, Eugene Cernan naît dans cette ville et grandit dans sa banlieue, à Maywood.",
+            "Minimal: Fils de parents dont les parents sont des émigrants tchèque et slovaque, établis dans la région de Chicago (Illinois) avant la Première Guerre mondiale, Eugene Cernan naît dans cette ville et grandit dans sa banlieue, à Maywood."
+        ],
+        "Comments": []
+    }
+]

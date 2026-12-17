@@ -1,0 +1,80 @@
+source_sent_id,text,MWE_type,score_auto_baseline-gpt-oss-120b,I_score_baseline-gpt-oss-120b,S_score_baseline-gpt-oss-120b,G_score_baseline-gpt-oss-120b,Total_baseline-gpt-oss-120b
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s267, W poprzednim numerze informowali śmy o [[związkach zawodowych]] w naszym mieście .,NID,87.39,1.0,3.0,2.0,7.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s575, Potrafi ono [[oddzielić plewy od ziarna]] .,VID,80.65,0.0,3.0,3.0,6.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s671, A Mafia to ponoć [[chłop jak dąb]] .,NID,78.1,1.0,2.0,1.0,5.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s941," Większa liczba emerytów oznacza przecież , że ludzie aktywni zawodowo będą musieli wydajniej pracować , wzrośnie również obciążenie [[służby zdrowia]] i służb socjalnych .",NID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s997," OJ : Lata mijają i sport jest moją fascynacją , moim hobby , moim życiem , ale kiedyś będę chciała mieć rodzinę i [[żyć]] normalnie , nie [[na walizkach]] .",VID,89.93,3.0,3.0,2.0,11.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1079, Jesienią 1937 Stroop [[wchodzi w skład]] wyższej elity SS-owskiej .,VID,95.14,3.0,2.0,3.0,11.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1151, W strukturze współczesnego systemu [[szkonictwa wyższego]] w Polsce państwowe i niepaństwowe uczelnie dzielimy na dwie kategorie .,NID,86.85,2.0,2.0,2.0,8.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1440," Naprawdę liczy Pan na to , że ktoś Panu [[uwierzy na słowo]] , przecież efekt będzie dokładnie odwrotny , bo każdy sobie pomyśli - tam musi być coś ciekawego , ale to może tak jak z UPR-owską agitacją , która zamiast przyciągać skutecznie odstrasza .",VID,85.54,3.0,3.0,2.0,11.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1492," [[Biała plama]] zniknęła , cały glob był opasany siecią wspólnot .",NID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1620," Jednak już wkrótce Nizioł i Wapiński ze zdumieniem odkryli , że Łapiński nie dotrzymuje wcześniej [[danego słowa]] .",VID,87.45,0.0,3.0,1.0,4.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s277, Dlaczego [[czuję miętę]] do tej starszej kobiety ?,VID,84.52,1.0,1.0,2.0,5.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s719, Zakończenie pięknej piłkarskiej kariery wcale nie oznaczało końca przygody z [[piłką nożną]] .,NID,92.84,3.0,3.0,3.0,12.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1101, [[Nie ma mowy]] o marnowaniu powierzchni .,VID,81.21,0.0,3.0,3.0,6.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1222," Myślał em , że jest bierny , że [[wypłynął na fali]] .",VID,86.04,0.0,2.0,1.0,3.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1331, [[Wróciło do łask]] w 1960 r .,VID,83.23,1.0,3.0,0.0,5.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1521," Dyskrecja , takt i skromność to podstawowe pojęcia [[bon tonu]] .",NID,94.05,2.0,3.0,3.0,10.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1709," - Mieli śmy [[gorące głowy]] , on nas tonował .",NID,80.47,1.0,3.0,1.0,6.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1731, [[Zaprószono ogień]] i wybuchł poważny pożar na górnych piętrach .,VID,89.25,1.0,3.0,2.0,7.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1757, [[Wprowadzenie]] planu [[w życie]] wymaga uchwalenia bądź zmiany kilkunastu ustaw .,VID,95.04,3.0,3.0,3.0,12.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1944," [[Pani Młoda]] wystąpiła w białej , włoskiej kreacji .",NID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2006, Teraz [[Bóg]] jeden [[raczy wiedzieć]] .,VID,81.48,0.0,3.0,3.0,6.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2031, Twoje słowa trafiły na [[podatny grunt]] .,NID,92.17,2.0,1.0,2.0,7.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2054, Trudno zachować [[olimpijski spokój]] .,NID,86.2,1.0,3.0,3.0,8.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2114, [[Zwracajmy]] szczególną [[uwagę]] na bezpieczeństwo dzieci .,VID,85.19,3.0,3.0,3.0,12.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3487, Spada koniunktura dla [[brunatnych koszul]] .,NID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3525, Pędzę do pokojówki z tą [[hiobową wieścią]] .,NID,92.54,2.0,3.0,3.0,10.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3705, [[Opadły]] mi [[ręce]] . . .,VID,78.45,0.0,3.0,3.0,6.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3769," Ale to nie znaczy , że świat [[stanął w miejscu]] .",VID,93.65,0.0,3.0,3.0,6.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3798," I nie myśl , że [[mam]] Ci to [[za złe]] .",VID,100.0,3.0,3.0,3.0,12.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4531," Poczucie realizmu , pragmatyzmu , interesu narodowego nakazuje [[nazywać po imieniu]] błędy i zaniechania rządu Jerzego Buzka .",VID,90.47,3.0,3.0,2.0,11.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4571, NIK skontrolowała także 21 inwestycji [[służby zdrowia]] .,NID,89.88,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4967," Z ich [[punktu widzenia]] wyrwali śmy tylko natkę od marchewki , pozostawiając korzeń w ziemi .",NID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5067, W uliczce nie ma [[żywego ducha]] .,NID,88.38,0.0,3.0,3.0,6.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5070," W dniu Debaty zamykam się razem ze stosem dokumentacji w pokoju redakcyjnym , wyłączam [[telefon komórkowy]] i nie ma mnie praktycznie dla nikogo .",NID,82.72,3.0,2.0,3.0,11.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5146," Tylko w takim państwie - przyjaznym obywatelom , przejrzystym , z czytelnymi regułami gry - może rozwijać się demokracja , [[społeczeństwo obywatelskie]] , przedsiębiorczość .",NID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5168, Używaj zawsze [[tych samych]] słów i określeń .,AdjID,100.0,3.0,3.0,3.0,12.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5242, - Czy czarny scenariusz jest [[brany pod uwagę]] w zachodnich kołach finansowych ?,VID,87.16,3.0,3.0,3.0,12.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5504," Są ponadto zależni od społeczności wyższych , które [[mają]] zwyczajowe [[prawo]] ingerowania w życie tych ludzi .",VID,75.8,3.0,1.0,1.0,8.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5554, [[Masz za sobą]] astrologiczny półmetek .,VID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5744," [[Nie ma co]] dramatyzować , jest jeszcze news:pl.rec.kuchnia :-)",VID,98.26,1.0,3.0,3.0,8.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5747," Za nimi uplasowało się Ministerstwo Finansów , które jako jedyne w całej stawce prognozowało wzrost PKB na poziomie niższym , niż to faktycznie [[miało miejsce]] .",VID,90.23,3.0,3.0,2.0,11.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5806," Pokonał nieznane , ale nie [[było]] mu [[dane]] opowiedzieć o tym . . .",VID,82.65,3.0,2.0,2.0,10.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5898," Zwyciężył SLD - UP uzyskując 8 mandatów , a indywidualnie wicemarszałek Marek Borowski - 149233 głosy , [[bijąc]] dotychczasowy "" [[rekord]] Polski "" Aleksandra Kwaśniewskiego z 1993 r .",VID,84.94,3.0,2.0,3.0,11.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5960, Tymczasem w liceach prowadzonych przez Społeczne Towarzystwo Oświatowe zdanie [[egzaminu dojrzałości]] nie należy do najłatwiejszych .,NID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5984, Wcześniej jednak [[na tapetę wzięły]] przedstawiony przez Zarząd Gminy projekt budżetu .,VID,91.37,1.0,3.0,2.0,7.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6014," Tylko uważaj , żeby Ci maszynka do golenia nie [[odmówiła posłuszeństwa]] , no bo jak tak wejść nieogolonym w rok 2000 - toż to katastrofa !",VID,80.61,3.0,3.0,1.0,10.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6302," Ten obraz szybko się poprawi - jeśli historia przestanie nas wreszcie tarmosić , jeśli ze dwa , trzy pokolenia Polaków pożyją wreszcie w [[jakim takim]] pokoju , wolności , dobrobycie wreszcie .",AdjID,91.13,1.0,1.0,2.0,5.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6424," Czemu wyniki tej ankiety są takie poprażające skoro dyr . personalny Andrzej Piętka w FWN twierdzi , że w FAP jest tak pięknie jak w "" Krainie [[mlekiem i miodem płynącym]] ? ? ?",AdjID,83.64,0.0,2.0,3.0,5.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6672, Medykamenty współczesne dostępne są na [[czarnym rynku]] .,NID,84.22,2.0,2.0,3.0,9.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6859," Gdy po wypiciu trunku siedlczanin chciał opuścić towarzystwo , został prawdopodobnie uderzony w głowę i [[stracił przytomność]] .",VID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7433," Polacy kochają "" [[święty spokój]] "" , nieprawdaż ?",NID,80.79,1.0,3.0,3.0,8.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7510," Przez cały czas trwania ćwiczenia oddychaj , [[zwracając]] szczególną [[uwagę]] na wydech .",VID,81.38,2.0,2.0,3.0,9.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7738," Reszta prawdopodobnie przeznaczona jest na propagandę i może [[wikt i opierunek]] , bo przecież potęgą przemysłowo - gospodarczą owo państwo nie jest i nie było .",NID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7867," Pokora uczyniła go cichym i tylko miłość w nim płonie , dlatego spogląda na wszystkie rzeczy [[takimi samymi]] oczami .",AdjID,87.31,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7899, W naszym kraju funkcjonuje 391 państwowych [[domów dziecka]] oraz 117 rodzinnych .,NID,86.76,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8017," Do dziś dziękuję Bogu , że trafił em na takich porządnych ludzi , którzy dali nam [[dach nad głową]] i przysłowiowy talerz zupy .",NID,85.43,3.0,2.0,3.0,11.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8539," Mażoretki , [[mające na koncie]] tytuły mistrzowskie w Polsce , pojechały na europejski championat do Bratysławy .",VID,91.63,3.0,2.0,2.0,10.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8589, - Z tego [[punktu widzenia]] kryzys może być pożytecznym ograniczeniem .,NID,93.55,0.0,3.0,3.0,6.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8849, Skutecznym [[wentylem bezpieczeństwa]] jest gimnastyka .,NID,83.88,0.0,3.0,3.0,6.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9006, Dla Związku Radzieckiego było to również [[mniejsze zło]] .,NID,83.01,1.0,3.0,3.0,8.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9012," W 2000 r . na światowych giełdach nastąpił krach , a zawyżone kursy akcji spółek internetowych [[spadły na łeb]] .",VID,90.87,3.0,2.0,2.0,10.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9457," W niedzielę 7 czerwca o godz . 17 Odra podejmuje Inę , a Mieszko o [[tej samej]] godzinie u siebie gra z Dąbrovią .",AdjID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9465, [[We znaki dały się]] też niewyczyszczone przed zimą przewody kominowe .,VID,83.66,0.0,1.0,3.0,4.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9819, [[Weź]] to [[pod uwagę]] .,VID,100.0,3.0,3.0,3.0,12.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9974," Rifamycyny są szczególnie przydatne w leczeniu mykobakterioz takich jak : gruźlica , trąd czy zakażenia bakteriami [[wchodzącymi w skład]] mycobacterium avium complex ( MAC ) .",VID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10107, Chyba z [[tych samych]] względów wstrzymany został remont Synagogi pod Białym Bocianem we Wrocławiu .,AdjID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10545," - [[Idę w ślady]] ojca , on też kucharzy .",VID,75.28,1.0,3.0,2.0,7.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10843," Robert czekał już na mnie przy [[tym samym]] stoliku , przy którym spotkali śmy się wczoraj rano .",AdjID,88.79,0.0,3.0,3.0,6.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10860, Zdarzenie [[miało miejsce]] 20 kwietnia tego roku .,VID,91.97,3.0,3.0,3.0,12.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11040, [[Powołał do życia]] Centralne Biuro Śledcze .,VID,94.89,3.0,3.0,2.0,11.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11051," Dzięki jego zaangażowaniu w naszym mieście nadal funkcjonuje sekcja [[piłki nożnej]] na odpowiednim poziomie sportowym , promująca Jarosław na terenie Polski południowo - wschodniej .",NID,0.0,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11225, Właściwie tylko Białostockie Przedsiębiorstwo Budownictwa Przemysłowego posiada laboratorium [[z prawdziwego zdarzenia]] .,AdjID,97.77,1.0,3.0,3.0,8.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11463," Adam po pobycie w Nowym Jorku nie mógł już w Krośnie [[złapać oddechu]] , postanowił zbudować dom pod Krakowem .",VID,93.08,2.0,3.0,2.0,9.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11688, Przed tygodniem rzesze ostrzeszowian odprowadziły go na miejsce [[wiecznego spoczynku]] .,NID,84.88,1.0,3.0,3.0,8.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11735, W [[tym samym]] miejscu będzie także Urząd Stanu Cywilnego .,AdjID,89.32,1.0,3.0,2.0,7.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11839, Ale lepsi byli tylko w [[gadu-gadu]] przed kamerą .,NID,76.27,0.0,0.0,0.0,0.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12063, Wtedy [[głos zabrali]] solidni krytycy .,VID,94.23,3.0,3.0,2.0,11.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12157," Temat ten na dzień dzisiejszy , jako jedno z haseł wyborczych , jest przysłowiową [[musztardą po obiedzie]] .",NID,85.28,0.0,2.0,2.0,4.0
+http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12913, Uważał em je i dalej uważam za wyrok [[sądu kapturowego]] .,NID,88.91,1.0,3.0,3.0,8.0

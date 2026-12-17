@@ -1,0 +1,1042 @@
+[
+    {
+        "id": 3660,
+        "text": " W poprzednim numerze informowali śmy o [[związkach zawodowych]] w naszym mieście .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s267",
+        "current_id": "2",
+        "raw_text": "W poprzednim numerze informowaliśmy o związkach zawodowych w naszym mieście.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: W poprzednim numerze można było przeczytać o organizacjach obrony interesów pracowniczych, działających w naszym mieście.",
+            "Minimal: W poprzednim numerze informowaliśmy o zrzeszeniach obrony pracowników w naszym mieście."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3661,
+        "text": " Potrafi ono [[oddzielić plewy od ziarna]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s575",
+        "current_id": "3",
+        "raw_text": "Potrafi ono oddzielić plewy od ziarna.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Umie ono odróżnić dobro od zła.",
+            "Minimal: Potrafi ono oddzielić zło od dobra."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3662,
+        "text": " A Mafia to ponoć [[chłop jak dąb]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s671",
+        "current_id": "4",
+        "raw_text": "A Mafia to ponoć chłop jak dąb.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Mówi się, że Mafia to facet o imponującej posturze.",
+            "Minimal: A Mafia to ponoć potężny, dobrze zbudowany mężczyzna."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3663,
+        "text": " Większa liczba emerytów oznacza przecież , że ludzie aktywni zawodowo będą musieli wydajniej pracować , wzrośnie również obciążenie [[służby zdrowia]] i służb socjalnych .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s941",
+        "current_id": "5",
+        "raw_text": "Większa liczba emerytów oznacza przecież, że ludzie aktywni zawodowo będą musieli wydajniej pracować, wzrośnie również obciążenie służby zdrowia i służb socjalnych.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Konsekwencją rosnącej liczby ludzi na emeryturze jest to, że osoby pracujące będą musiały zwiększyć swoją wydajność, a system opieki zdrowotnej i społecznej będzie będzie bardziej obciążony.",
+            "Minimal: Większa liczba emerytów oznacza przecież, że ludzie aktywni zawodowo będą musieli wydajniej pracować, wzrośnie również obciążenie systemu ochrony zdrowia i służb socjalnych."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3666,
+        "text": " OJ : Lata mijają i sport jest moją fascynacją , moim hobby , moim życiem , ale kiedyś będę chciała mieć rodzinę i [[żyć]] normalnie , nie [[na walizkach]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s997",
+        "current_id": "8",
+        "raw_text": "OJ: Lata mijają i sport jest moją fascynacją, moim hobby, moim życiem, ale kiedyś będę chciała mieć rodzinę i żyć normalnie, nie na walizkach.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: OJ: Lata mijają i sport jest moją fascynacją, moim hobby, moim życiem, ale kiedyś będę chciała osiedlić się gdzieś na stałe i założyć rodzinę.",
+            "Minimal: OJ: Lata mijają i sport jest moją fascynacją, moim hobby, moim życiem, ale kiedyś będę chciała mieć rodzinę i żyć normalnie, nie ciągle podróżować."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3667,
+        "text": " Jesienią 1937 Stroop [[wchodzi w skład]] wyższej elity SS-owskiej .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1079",
+        "current_id": "9",
+        "raw_text": "Jesienią 1937 Stroop wchodzi w skład wyższej elity SS-owskiej.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Jesienią 1937 Stroop awansuje do wyższej elity SS-owskiej .",
+            "Minimal: Jesienią 1937 Stroop staje się członkiem wyższej elity SS-owskiej."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3668,
+        "text": " W strukturze współczesnego systemu [[szkonictwa wyższego]] w Polsce państwowe i niepaństwowe uczelnie dzielimy na dwie kategorie .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1151",
+        "current_id": "10",
+        "raw_text": "W strukturze współczesnego systemu szkonictwa wyższego w Polsce państwowe i niepaństwowe uczelnie dzielimy na dwie kategorie.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Państwowe i niepaństwowe uczelnie w Polsce dzielą się na dwie kategorie.",
+            "Minimal: W strukturze współczesnego systemu kształcenia akademickiego w Polsce szkoły państwowe i niepaństwowe dzielimy na dwie kategorie."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3669,
+        "text": " Naprawdę liczy Pan na to , że ktoś Panu [[uwierzy na słowo]] , przecież efekt będzie dokładnie odwrotny , bo każdy sobie pomyśli - tam musi być coś ciekawego , ale to może tak jak z UPR-owską agitacją , która zamiast przyciągać skutecznie odstrasza .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1440",
+        "current_id": "11",
+        "raw_text": "Naprawdę liczy Pan na to, że ktoś Panu uwierzy na słowo, przecież efekt będzie dokładnie odwrotny, bo każdy sobie pomyśli - tam musi być coś ciekawego, ale to może tak jak z UPR-owską agitacją, która zamiast przyciągać skutecznie odstrasza.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Naprawdę myśli Pan, że Pana zapewnienia wystarczą, żeby przekonać ludzi, przecież efekt będzie dokładnie odwrotny, bo każdy sobie pomyśli - tam musi być coś ciekawego, ale to może tak jak z UPR-owską agitacją, która zamiast przyciągać skutecznie odstrasza.",
+            "Minimal: Naprawdę liczy Pan na to, że ktoś Panu uwierzy na podstawie samych zapewnień, przecież efekt będzie dokładnie odwrotny, bo każdy sobie pomyśli - tam musi być coś ciekawego, ale to może tak jak z UPR-owską agitacją, która zamiast przyciągać skutecznie odstrasza."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3670,
+        "text": " [[Biała plama]] zniknęła , cały glob był opasany siecią wspólnot .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1492",
+        "current_id": "12",
+        "raw_text": "Biała plama zniknęła, cały glob był opasany siecią wspólnot.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Nie było już niezbadanych rejonów, cały glob był opasany siecią wspólnot.",
+            "Minimal: Nieodkryte miejsce zniknęło, cały glob był opasany siecią wspólnot."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3671,
+        "text": " Jednak już wkrótce Nizioł i Wapiński ze zdumieniem odkryli , że Łapiński nie dotrzymuje wcześniej [[danego słowa]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-dev.conllu dev-s1620",
+        "current_id": "13",
+        "raw_text": "Jednak już wkrótce Nizioł i Wapiński ze zdumieniem odkryli, że Łapiński nie dotrzymuje wcześniej danego słowa.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Jednak już wkrótce Nizioł i Wapiński ze zdumieniem odkryli, że na słowach Łapińskiego nie można polegać.",
+            "Minimal: Jednak już wkrótce Nizioł i Wapiński ze zdumieniem odkryli, że Łapiński nie dotrzymuje obietnicy."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3672,
+        "text": " Dlaczego [[czuję miętę]] do tej starszej kobiety ?",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s277",
+        "current_id": "14",
+        "raw_text": "Dlaczego czuję miętę do tej starszej kobiety?",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Dlaczego ta starsza kobieta wydaje mi się atrakcyjna?",
+            "Minimal: Dlaczego czuję pociąg do tej starszej kobiety?"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3673,
+        "text": " Zakończenie pięknej piłkarskiej kariery wcale nie oznaczało końca przygody z [[piłką nożną]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s719",
+        "current_id": "15",
+        "raw_text": "Zakończenie pięknej piłkarskiej kariery wcale nie oznaczało końca przygody z piłką nożną.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Przygoda z futbolem wcale nie zakończyła się wraz z końcem pięknej piłkarskiej kariery.",
+            "Minimal: Zakończenie pięknej piłkarskiej kariery wcale nie oznaczało końca przygody z futbolem."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3674,
+        "text": " [[Nie ma mowy]] o marnowaniu powierzchni .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1101",
+        "current_id": "16",
+        "raw_text": "Nie ma mowy o marnowaniu powierzchni.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Cała powierzchnia musi zostać optymalnie wykorzystana.",
+            "Minimal: Marnowanie powierzchni jest wykluczone."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3675,
+        "text": " Myślał em , że jest bierny , że [[wypłynął na fali]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1222",
+        "current_id": "17",
+        "raw_text": "Myślałem, że jest bierny, że wypłynął na fali.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Myślałem, że jest bierny i tylko wykorzystał dobry moment, żeby odnieść sukces.",
+            "Minimal: Myślałem, że jest biernym oportunistą."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3676,
+        "text": " [[Wróciło do łask]] w 1960 r .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1331",
+        "current_id": "18",
+        "raw_text": "Wróciło do łask w 1960 r.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Zaczęto je cenić ponownie w 1960 r.",
+            "Minimal: Zaczęło być ponownie cenione w 1960 r."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3677,
+        "text": " Dyskrecja , takt i skromność to podstawowe pojęcia [[bon tonu]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-test.conllu test-s1521",
+        "current_id": "19",
+        "raw_text": "Dyskrecja, takt i skromność to podstawowe pojęcia bon tonu.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Do podstawowych zasad właściwego zachowania należą dyskrecja, takt i skromność.",
+            "Minimal: Dyskrecja, takt i skromność to podstawowe pojęcia właściwego zachowania."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3678,
+        "text": " - Mieli śmy [[gorące głowy]] , on nas tonował .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1709",
+        "current_id": "20",
+        "raw_text": "- Mieliśmy gorące głowy, on nas tonował.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: - On tonował nasze nadmiernie emocjonalne reakcje.",
+            "Minimal: - Byliśmy zbyt porywczy, on nas tonował."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3679,
+        "text": " [[Zaprószono ogień]] i wybuchł poważny pożar na górnych piętrach .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1731",
+        "current_id": "21",
+        "raw_text": "Zaprószono ogień i wybuchł poważny pożar na górnych piętrach.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Z powodu niekontrolowanego zapalenia, wybuchł poważny pożar na górnych piętrach.",
+            "Minimal: Nieumyślnie wzniecony został ogień i wybuchł poważny pożar na górnych piętrach."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3680,
+        "text": " [[Wprowadzenie]] planu [[w życie]] wymaga uchwalenia bądź zmiany kilkunastu ustaw .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1757",
+        "current_id": "22",
+        "raw_text": "Wprowadzenie planu w życie wymaga uchwalenia bądź zmiany kilkunastu ustaw.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Aby zrealizować plan, konieczne jest uchwalenie lub zmiana kilkunastu ustaw.",
+            "Minimal: Wdrożenie planu wymaga uchwalenia bądź zmiany kilkunastu ustaw."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3682,
+        "text": " [[Pani Młoda]] wystąpiła w białej , włoskiej kreacji .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s1944",
+        "current_id": "24",
+        "raw_text": "Pani Młoda wystąpiła w białej, włoskiej kreacji.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Narzeczona ukazała się w białej, włoskiej kreacji.",
+            "Minimal: Kobieta w dniu swojego ślubu wystąpiła w białej, włoskiej kreacji."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3683,
+        "text": " Teraz [[Bóg]] jeden [[raczy wiedzieć]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2006",
+        "current_id": "25",
+        "raw_text": "Teraz Bóg jeden raczy wiedzieć.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Teraz nic nie wiadomo.",
+            "Minimal: Teraz nikt nie wie."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3684,
+        "text": " Twoje słowa trafiły na [[podatny grunt]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2031",
+        "current_id": "26",
+        "raw_text": "Twoje słowa trafiły na podatny grunt.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: To, co powiedziałeś, spotkało się z przychylnym odbiorem.",
+            "Minimal: Twoje słowa trafiły na sprzyjające warunki."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3685,
+        "text": " Trudno zachować [[olimpijski spokój]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2054",
+        "current_id": "27",
+        "raw_text": "Trudno zachować olimpijski spokój.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Zachowanie całkowitego spokoju jest niełatwym zadaniem.",
+            "Minimal: Trudno zachować całkowity spokój."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3686,
+        "text": " [[Zwracajmy]] szczególną [[uwagę]] na bezpieczeństwo dzieci .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s2114",
+        "current_id": "28",
+        "raw_text": "Zwracajmy szczególną uwagę na bezpieczeństwo dzieci.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Bezpieczeństwo dzieci powinno być dla nas szczególnym priorytetem.",
+            "Minimal: Pilnujmy szczególnie bezpieczeństwa dzieci."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3687,
+        "text": " Spada koniunktura dla [[brunatnych koszul]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3487",
+        "current_id": "29",
+        "raw_text": "Spada koniunktura dla brunatnych koszul.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Członkom organizacji faszystowskich gorzej się powodzi.",
+            "Minimal: Spada koniunktura dla faszystów."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3689,
+        "text": " Pędzę do pokojówki z tą [[hiobową wieścią]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3525",
+        "current_id": "31",
+        "raw_text": "Pędzę do pokojówki z tą hiobową wieścią.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Pędzę do pokojówki, by przekazać jej informację o tym wielkim nieszczęściu.",
+            "Minimal: Pędzę do pokojówki z tą straszną wieścią."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3690,
+        "text": " [[Opadły]] mi [[ręce]] . . .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3705",
+        "current_id": "32",
+        "raw_text": "Opadły mi ręce...",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Byłam bezradna..."
+        ],
+        "Comments": [
+            "Minimal paraphrase impossible"
+        ]
+    },
+    {
+        "id": 3691,
+        "text": " Ale to nie znaczy , że świat [[stanął w miejscu]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3769",
+        "current_id": "33",
+        "raw_text": "Ale to nie znaczy, że świat stanął w miejscu.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Ale to nie znaczy, że na świecie nie ma zmian.",
+            "Minimal: Ale to nie znaczy, że świat przestał się rozwijać."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3692,
+        "text": " I nie myśl , że [[mam]] Ci to [[za złe]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s3798",
+        "current_id": "34",
+        "raw_text": "I nie myśl, że mam Ci to za złe.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: I nie myśl, że czuję do Ciebie żal z tego powodu.",
+            "Minimal: I nie myśl, że mam do Ciebie pretensje."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3694,
+        "text": " Poczucie realizmu , pragmatyzmu , interesu narodowego nakazuje [[nazywać po imieniu]] błędy i zaniechania rządu Jerzego Buzka .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4531",
+        "current_id": "36",
+        "raw_text": "Poczucie realizmu, pragmatyzmu, interesu narodowego nakazuje nazywać po imieniu błędy i zaniechania rządu Jerzego Buzka.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Zgodnie z poczuciem realizmu, pragmatyzmu i interesu narodowego, błędy i zaniechania rządu Jerzego Buzka powinny być otwarcie omawiane.",
+            "Minimal: Poczucie realizmu, pragmatyzmu, interesu narodowego nakazuje mówić otwarcie o błędach i zaniechaniach rządu Jerzego Buzka."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3695,
+        "text": " NIK skontrolowała także 21 inwestycji [[służby zdrowia]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4571",
+        "current_id": "37",
+        "raw_text": "NIK skontrolowała także 21 inwestycji służby zdrowia.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: NIK skontrolowała także 21 inwestycji systemu ochrony zdrowia.",
+            "Creative: NIK skontrolowała także 21 inwestycji realizowanych przez instytucje ochrony zdrowia."
+        ],
+        "Comments": [
+            "Term hard to paraphrase creatively"
+        ]
+    },
+    {
+        "id": 3696,
+        "text": " Z ich [[punktu widzenia]] wyrwali śmy tylko natkę od marchewki , pozostawiając korzeń w ziemi .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4967",
+        "current_id": "38",
+        "raw_text": "Z ich punktu widzenia wyrwaliśmy tylko natkę od marchewki, pozostawiając korzeń w ziemi.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Oni uważali, że wyrwaliśmy tylko natkę od marchewki, pozostawiając korzeń w ziemi.",
+            "Minimal: Z ich perspektywy wyrwaliśmy tylko natkę od marchewki, pozostawiając korzeń w ziemi."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3698,
+        "text": " W uliczce nie ma [[żywego ducha]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5067",
+        "current_id": "40",
+        "raw_text": "W uliczce nie ma żywego ducha.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Uliczka jest całkiem pusta.",
+            "Minimal: W uliczce nie ma nikogo."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3699,
+        "text": " W dniu Debaty zamykam się razem ze stosem dokumentacji w pokoju redakcyjnym , wyłączam [[telefon komórkowy]] i nie ma mnie praktycznie dla nikogo .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5070",
+        "current_id": "41",
+        "raw_text": "W dniu Debaty zamykam się razem ze stosem dokumentacji w pokoju redakcyjnym, wyłączam telefon komórkowy i nie ma mnie praktycznie dla nikogo.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: W dniu Debaty zamykam się razem ze stosem dokumentacji w pokoju redakcyjnym, wyłączam komórkę i nie ma mnie praktycznie dla nikogo."
+        ],
+        "Comments": [
+            "Germ hard to paraphrase creatively"
+        ]
+    },
+    {
+        "id": 3700,
+        "text": " Tylko w takim państwie - przyjaznym obywatelom , przejrzystym , z czytelnymi regułami gry - może rozwijać się demokracja , [[społeczeństwo obywatelskie]] , przedsiębiorczość .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5146",
+        "current_id": "42",
+        "raw_text": "Tylko w takim państwie - przyjaznym obywatelom, przejrzystym, z czytelnymi regułami gry - może rozwijać się demokracja, społeczeństwo obywatelskie, przedsiębiorczość.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Tylko w takim państwie - przyjaznym obywatelom, przejrzystym, z czytelnymi regułami gry - może rozwijać się demokracja, inicjatywy oddolne, przedsiębiorczość."
+        ],
+        "Comments": [
+            "Term hard to paraphrase creatively"
+        ]
+    },
+    {
+        "id": 3701,
+        "text": " Używaj zawsze [[tych samych]] słów i określeń .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5168",
+        "current_id": "43",
+        "raw_text": "Używaj zawsze tych samych słów i określeń.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Nigdy nie zastępuj słów i określeń innymi.",
+            "Minimal: Używaj zawsze identycznych słów i określeń."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3702,
+        "text": " - Czy czarny scenariusz jest [[brany pod uwagę]] w zachodnich kołach finansowych ?",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5242",
+        "current_id": "44",
+        "raw_text": "- Czy czarny scenariusz jest brany pod uwagę w zachodnich kołach finansowych?",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: - Czy w zachodnich kołach finansowych rozważa się czarny scenariusz?",
+            "Minimal: - Czy czarny scenariusz jest rozważany w zachodnich kołach finansowych?"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3703,
+        "text": " Są ponadto zależni od społeczności wyższych , które [[mają]] zwyczajowe [[prawo]] ingerowania w życie tych ludzi .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5504",
+        "current_id": "45",
+        "raw_text": "Są ponadto zależni od społeczności wyższych, które mają zwyczajowe prawo ingerowania w życie tych ludzi.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Społeczności wyższe, którym zwyczajowo wolno ingerować w życie tych ludzi, mają nad nimi kontrolę.",
+            "Minimal: Są ponadto zależni od społeczności wyższych, które są zwyczajowe uprawnione do ingerowania w życie tych ludzi."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3704,
+        "text": " [[Masz za sobą]] astrologiczny półmetek .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5554",
+        "current_id": "46",
+        "raw_text": "Masz za sobą astrologiczny półmetek.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Twój astrologiczny półmetek jest już przekroczony.",
+            "Minimal: Przekroczyłaś astrologiczny półmetek."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3705,
+        "text": " [[Nie ma co]] dramatyzować , jest jeszcze news:pl.rec.kuchnia :-)",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5744",
+        "current_id": "47",
+        "raw_text": "Nie ma co dramatyzować, jest jeszcze news:pl.rec.kuchnia :-)",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Dramatyzowanie niepotrzebne, jest jeszcze news:pl.rec.kuchnia :-)",
+            "Minimal: Nie warto dramatyzować, jest jeszcze news:pl.rec.kuchnia :-)"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3706,
+        "text": " Za nimi uplasowało się Ministerstwo Finansów , które jako jedyne w całej stawce prognozowało wzrost PKB na poziomie niższym , niż to faktycznie [[miało miejsce]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5747",
+        "current_id": "48",
+        "raw_text": "Za nimi uplasowało się Ministerstwo Finansów, które jako jedyne w całej stawce prognozowało wzrost PKB na poziomie niższym, niż to faktycznie miało miejsce.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Za nimi uplasowało się Ministerstwo Finansów, które jako jedyne w całej stawce prognozowało wzrost PKB na poziomie niższym od rzeczywistego.",
+            "Minimal: Za nimi uplasowało się Ministerstwo Finansów, które jako jedyne w całej stawce prognozowało wzrost PKB na poziomie niższym, niż to faktycznie nastąpiło."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3707,
+        "text": " Pokonał nieznane , ale nie [[było]] mu [[dane]] opowiedzieć o tym . . .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5806",
+        "current_id": "49",
+        "raw_text": "Pokonał nieznane, ale nie było mu dane opowiedzieć o tym...",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Pokonał nieznane, ale opowiedzenie o tym nie było możliwe...",
+            "Minimal: Pokonał nieznane, ale nie doczekał możliwości opowiedzenia o tym..."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3708,
+        "text": " Zwyciężył SLD - UP uzyskując 8 mandatów , a indywidualnie wicemarszałek Marek Borowski - 149233 głosy , [[bijąc]] dotychczasowy \" [[rekord]] Polski \" Aleksandra Kwaśniewskiego z 1993 r .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5898",
+        "current_id": "50",
+        "raw_text": "Zwyciężył SLD-UP uzyskując 8 mandatów,a indywidualnie wicemarszałek Marek Borowski - 149233 głosy, bijąc dotychczasowy \"rekord Polski\" Aleksandra Kwaśniewskiego z 1993 r.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Zwyciężył SLD-UP uzyskując 8 mandatów, a indywidualnie wicemarszałek Marek Borowski - 149233 głosy, poprawiając rekordowy wynik Aleksandra Kwaśniewskiego z 1993 r.",
+            "Minimal: Zwyciężył SLD-UP uzyskując 8 mandatów, a indywidualnie wicemarszałek Marek Borowski - 149233 głosy, poprawiając dotychczasowy \"rekord Polski\" Aleksandra Kwaśniewskiego z 1993 r."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3709,
+        "text": " Tymczasem w liceach prowadzonych przez Społeczne Towarzystwo Oświatowe zdanie [[egzaminu dojrzałości]] nie należy do najłatwiejszych .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5960",
+        "current_id": "51",
+        "raw_text": "Tymczasem w liceach prowadzonych przez Społeczne Towarzystwo Oświatowe zdanie egzaminu dojrzałości nie należy do najłatwiejszych.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Tymczasem w liceach prowadzonych przez Społeczne Towarzystwo Oświatowe zdanie matury nie należy do najłatwiejszych."
+        ],
+        "Comments": [
+            "Term hard to paraphrase creatively"
+        ]
+    },
+    {
+        "id": 3710,
+        "text": " Wcześniej jednak [[na tapetę wzięły]] przedstawiony przez Zarząd Gminy projekt budżetu .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5984",
+        "current_id": "52",
+        "raw_text": "Wcześniej jednak na tapetę wzięły przedstawiony przez Zarząd Gminy projekt budżetu.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Wcześniej jednak przedyskutowano projekt budżetu przedstawiony przez Zarząd Gminy.",
+            "Minimal: Wcześniej jednak omówiły przedstawiony przez Zarząd Gminy projekt budżetu."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3711,
+        "text": " Tylko uważaj , żeby Ci maszynka do golenia nie [[odmówiła posłuszeństwa]] , no bo jak tak wejść nieogolonym w rok 2000 - toż to katastrofa !",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6014",
+        "current_id": "53",
+        "raw_text": "Tylko uważaj, żeby Ci maszynka do golenia nie odmówiła posłuszeństwa, no bo jak tak wejść nieogolonym w rok 2000 - toż to katastrofa!",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Tylko uważaj, żeby Ci maszynka do golenia zadziałała, no bo jak tak wejść nieogolonym w rok 2000 - toż to katastrofa!",
+            "Minimal: Tylko uważaj, żeby Ci się maszynka do golenia nie zepsuła, no bo jak tak wejść nieogolonym w rok 2000 - toż to katastrofa!"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3713,
+        "text": " Ten obraz szybko się poprawi - jeśli historia przestanie nas wreszcie tarmosić , jeśli ze dwa , trzy pokolenia Polaków pożyją wreszcie w [[jakim takim]] pokoju , wolności , dobrobycie wreszcie .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6302",
+        "current_id": "55",
+        "raw_text": "Ten obraz szybko się poprawi - jeśli historia przestanie nas wreszcie tarmosić, jeśli ze dwa, trzy pokolenia Polaków pożyją wreszcie w jakim takim pokoju, wolności, dobrobycie wreszcie.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Ten obraz szybko się poprawi - jeśli historia przestanie nas wreszcie tarmosić, jeśli ze dwa, trzy pokolenia Polaków doświadczą w końcu względnego pokoju, wolności i dobrobytu.",
+            "Minimal: Ten obraz szybko się poprawi - jeśli historia przestanie nas wreszcie tarmosić, jeśli ze dwa, trzy pokolenia Polaków pożyją wreszcie we względnym pokoju, wolności, dobrobycie wreszcie."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3714,
+        "text": " Czemu wyniki tej ankiety są takie poprażające skoro dyr . personalny Andrzej Piętka w FWN twierdzi , że w FAP jest tak pięknie jak w \" Krainie [[mlekiem i miodem płynącym]] ? ? ?",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6424",
+        "current_id": "56",
+        "raw_text": "Czemu wyniki tej ankiety są takie poprażające skoro dyr. personalny Andrzej Piętka w FWN twierdzi, że w FAP jest tak pięknie jak w \"Krainie mlekiem i miodem płynącym???",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Czemu wyniki tej ankiety są takie poprażające skoro dyr. personalny Andrzej Piętka w FWN twierdzi, że FAP piękną kraju szczęścia i dostatku???",
+            "Minimal: Czemu wyniki tej ankiety są takie poprażające skoro dyr. personalny Andrzej Piętka w FWN twierdzi, że w FAP jest tak pięknie jak w krainie dostatku???"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3715,
+        "text": " Medykamenty współczesne dostępne są na [[czarnym rynku]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6672",
+        "current_id": "57",
+        "raw_text": "Medykamenty współczesne dostępne są na czarnym rynku.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Współczesne lekarstwa można kupić nielegalnie.",
+            "Minimal: Medykamenty współczesne dostępne są w nielegalnym handlu."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3716,
+        "text": " Gdy po wypiciu trunku siedlczanin chciał opuścić towarzystwo , został prawdopodobnie uderzony w głowę i [[stracił przytomność]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6859",
+        "current_id": "58",
+        "raw_text": "Gdy po wypiciu trunku siedlczanin chciał opuścić towarzystwo, został prawdopodobnie uderzony w głowę i stracił przytomność.",
+        "MWE_type": "VID",
+        "label": [
+            "Minimal: Gdy po wypiciu trunku siedlczanin chciał opuścić towarzystwo, został prawdopodobnie uderzony w głowę i zemdlał."
+        ],
+        "Comments": [
+            "Creatiove paraphrase hard"
+        ]
+    },
+    {
+        "id": 3719,
+        "text": " Polacy kochają \" [[święty spokój]] \" , nieprawdaż ?",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7433",
+        "current_id": "61",
+        "raw_text": "Polacy kochają \"święty spokój\", nieprawdaż?",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Polacy nie lubią, gdy ktoś ich niepokoi lub im przeszkadza, nieprawdaż?",
+            "Minimal: Polacy kochają, gdy nikt im nie przeszkadza i nikt ich nie niepokoi, nieprawdaż?"
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3720,
+        "text": " Przez cały czas trwania ćwiczenia oddychaj , [[zwracając]] szczególną [[uwagę]] na wydech .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7510",
+        "current_id": "62",
+        "raw_text": "Przez cały czas trwania ćwiczenia oddychaj, zwracając szczególną uwagę na wydech.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Przez cały czas trwania ćwiczenia oddychaj, skupiając się szczególnie na wydechu.",
+            "Minimal: Przez cały czas trwania ćwiczenia oddychaj, szczególnie uważając na wydech."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3721,
+        "text": " Reszta prawdopodobnie przeznaczona jest na propagandę i może [[wikt i opierunek]] , bo przecież potęgą przemysłowo - gospodarczą owo państwo nie jest i nie było .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7738",
+        "current_id": "63",
+        "raw_text": "Reszta prawdopodobnie przeznaczona jest na propagandę i może wikt i opierunek, bo przecież potęgą przemysłowo-gospodarczą owo państwo nie jest i nie było.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Z reszty prawdopodobnie finansuję się propagandę i może środki niezbędne do życia, bo przecież potęgą przemysłowo-gospodarczą owo państwo nie jest i nie było.",
+            "Minimal: Reszta prawdopodobnie przeznaczona jest na propagandę i może utrzymanie, bo przecież potęgą przemysłowo-gospodarczą owo państwo nie jest i nie było."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3722,
+        "text": " Pokora uczyniła go cichym i tylko miłość w nim płonie , dlatego spogląda na wszystkie rzeczy [[takimi samymi]] oczami .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7867",
+        "current_id": "64",
+        "raw_text": "Pokora uczyniła go cichym i tylko miłość w nim płonie, dlatego spogląda na wszystkie rzeczy takimi samymi oczami.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Minimal: Pokora uczyniła go cichym i tylko miłość w nim płonie, dlatego spogląda na wszystkie rzeczy podobnie.",
+            "Creative: Pokora uczyniła go cichym i tylko miłość w nim płonie, dlatego widzi wszystkie rzeczy podobnie."
+        ],
+        "Comments": [
+            "Term hard to paraphrase creatively"
+        ]
+    },
+    {
+        "id": 3723,
+        "text": " W naszym kraju funkcjonuje 391 państwowych [[domów dziecka]] oraz 117 rodzinnych .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s7899",
+        "current_id": "65",
+        "raw_text": "W naszym kraju funkcjonuje 391 państwowych domów dziecka oraz 117 rodzinnych.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: W Polsce działa 391 całodobowych placówek opiekuńczo-wychowawczych oraz 117 domów przeznaczonych dla rodzin zastępczych.",
+            "Minimal: W naszym kraju funkcjonuje 391 państwowych sierocińców oraz 117 rodzinnych."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3724,
+        "text": " Do dziś dziękuję Bogu , że trafił em na takich porządnych ludzi , którzy dali nam [[dach nad głową]] i przysłowiowy talerz zupy .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8017",
+        "current_id": "66",
+        "raw_text": "Do dziś dziękuję Bogu, że trafiłem na takich porządnych ludzi, którzy dali nam dach nad głową i przysłowiowy talerz zupy.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Do dziś dziękuję Bogu, że trafiłem na takich porządnych ludzi, którzy przyjęli nas do siebie i dali przysłowiowy talerz zupy.",
+            "Minimal: Do dziś dziękuję Bogu, że trafiłem na takich porządnych ludzi, którzy dali nam schronienie i przysłowiowy talerz zupy."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3725,
+        "text": " Mażoretki , [[mające na koncie]] tytuły mistrzowskie w Polsce , pojechały na europejski championat do Bratysławy .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8539",
+        "current_id": "67",
+        "raw_text": "Mażoretki, mające na koncie tytuły mistrzowskie w Polsce, pojechały na europejski championat do Bratysławy.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Mażoretki, będące mistrzyniami Polski, pojechały na europejski championat do Bratysławy.",
+            "Minimal: Mażoretki, zdobywczynie tytułów mistrzowskich w Polsce, pojechały na europejski championat do Bratysławy."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3726,
+        "text": " - Z tego [[punktu widzenia]] kryzys może być pożytecznym ograniczeniem .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8589",
+        "current_id": "68",
+        "raw_text": "- Z tego punktu widzenia kryzys może być pożytecznym ograniczeniem.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: - Jeśli tak na to spojrzeć, kryzys może być pożytecznym ograniczeniem.",
+            "Minimal: - Z tej perspektywy kryzys może być pożytecznym ograniczeniem."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3727,
+        "text": " Skutecznym [[wentylem bezpieczeństwa]] jest gimnastyka .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s8849",
+        "current_id": "69",
+        "raw_text": "Skutecznym wentylem bezpieczeństwa jest gimnastyka.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Można skutecznie odreagowywać dzięki gimnastyce.",
+            "Minimal: Skutecznym sposobem odreagowania napięcia jest gimnastyka."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3728,
+        "text": " Dla Związku Radzieckiego było to również [[mniejsze zło]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9006",
+        "current_id": "70",
+        "raw_text": "Dla Związku Radzieckiego było to również mniejsze zło.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Związek Radziecki również mniej na tym stracił.",
+            "Minimal: Dla Związku Radzieckiego było to również niekorzystne, ale alternatywne rozwiązanie było jeszcze gorsze."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3729,
+        "text": " W 2000 r . na światowych giełdach nastąpił krach , a zawyżone kursy akcji spółek internetowych [[spadły na łeb]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9012",
+        "current_id": "71",
+        "raw_text": "W 2000 r. na światowych giełdach nastąpił krach, a zawyżone kursy akcji spółek internetowych spadły na łeb.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: W 2000 r. na światowych giełdach nastąpił krach i doszło do drastycznego obniżenia zawyżonych kursów akcji spółek internetowych.",
+            "Minimal: W 2000 r. na światowych giełdach nastąpił krach, a zawyżone kursy akcji spółek internetowych gwałtownie spadły."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3730,
+        "text": " W niedzielę 7 czerwca o godz . 17 Odra podejmuje Inę , a Mieszko o [[tej samej]] godzinie u siebie gra z Dąbrovią .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9457",
+        "current_id": "72",
+        "raw_text": "W niedzielę 7 czerwca o godz. 17 Odra podejmuje Inę, a Mieszko o tej samej godzinie u siebie gra z Dąbrovią.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: W niedzielę 7 czerwca o godz. 17 Odra podejmuje Inę, a Mieszko Dąbrovię.",
+            "Minimal: W niedzielę 7 czerwca o godz. 17 Odra podejmuje Inę, a Mieszko równolegle u siebie gra z Dąbrovią."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3731,
+        "text": " [[We znaki dały się]] też niewyczyszczone przed zimą przewody kominowe .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9465",
+        "current_id": "73",
+        "raw_text": "We znaki dały się też niewyczyszczone przed zimą przewody kominowe.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Niewyczyszczone przed zimą przewody kominowe też okazały się dokuczliwe.",
+            "Minimal: Dokuczyły też niewyczyszczone przed zimą przewody kominowe."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3733,
+        "text": " [[Weź]] to [[pod uwagę]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9819",
+        "current_id": "75",
+        "raw_text": "Weź to pod uwagę.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Nie pomijaj tego.",
+            "Minimal: Rozważ to."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3735,
+        "text": " Rifamycyny są szczególnie przydatne w leczeniu mykobakterioz takich jak : gruźlica , trąd czy zakażenia bakteriami [[wchodzącymi w skład]] mycobacterium avium complex ( MAC ) .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s9974",
+        "current_id": "77",
+        "raw_text": "Rifamycyny są szczególnie przydatne w leczeniu mykobakterioz takich jak: gruźlica, trąd czy zakażenia bakteriami wchodzącymi w skład mycobacterium avium complex (MAC).",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Rifamycyny są szczególnie przydatne w leczeniu mykobakterioz takich jak: gruźlica, trąd czy zakażenia bakteriami z grupy mycobacterium avium complex (MAC).",
+            "Minimal: Rifamycyny są szczególnie przydatne w leczeniu mykobakterioz takich jak: gruźlica, trąd czy zakażenia bakteriami należącymi do mycobacterium avium complex (MAC)."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3737,
+        "text": " Chyba z [[tych samych]] względów wstrzymany został remont Synagogi pod Białym Bocianem we Wrocławiu .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10107",
+        "current_id": "79",
+        "raw_text": "Chyba z tych samych względów wstrzymany został remont Synagogi pod Białym Bocianem we Wrocławiu.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Analogiczne przyczyny spowodowały również wstrzymanie remontu Synagogi pod Białym Bocianem we Wrocławiu.",
+            "Minimal: Chyba z analogicznych względów wstrzymany został remont Synagogi pod Białym Bocianem we Wrocławiu."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3739,
+        "text": " - [[Idę w ślady]] ojca , on też kucharzy .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10545",
+        "current_id": "81",
+        "raw_text": "- Idę w ślady ojca, on też kucharzy.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: - Kucharzę podobnie jak ojciec.",
+            "Minimal: - Naśladuję ojca, on też kucharzy."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3741,
+        "text": " Robert czekał już na mnie przy [[tym samym]] stoliku , przy którym spotkali śmy się wczoraj rano .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10843",
+        "current_id": "83",
+        "raw_text": "Robert czekał już na mnie przy tym samym stoliku, przy którym spotkaliśmy się wczoraj rano.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Minimal: Robert czekał już na mnie przy tym stoliku, przy którym spotkaliśmy się wczoraj rano."
+        ],
+        "Comments": [
+            "Creative paraphrase hard"
+        ]
+    },
+    {
+        "id": 3742,
+        "text": " Zdarzenie [[miało miejsce]] 20 kwietnia tego roku .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10860",
+        "current_id": "84",
+        "raw_text": "Zdarzenie miało miejsce 20 kwietnia tego roku.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Do zdarzenia doszło 20 kwietnia tego roku.",
+            "Minimal: Zdarzenie rozegrało się 20 kwietnia tego roku."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3743,
+        "text": " [[Powołał do życia]] Centralne Biuro Śledcze .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11040",
+        "current_id": "85",
+        "raw_text": "Powołał do życia Centralne Biuro Śledcze.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Był założycielem Centralnego Biura Śledczego.",
+            "Minimal: Założył Centralne Biuro Śledcze."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3744,
+        "text": " Dzięki jego zaangażowaniu w naszym mieście nadal funkcjonuje sekcja [[piłki nożnej]] na odpowiednim poziomie sportowym , promująca Jarosław na terenie Polski południowo - wschodniej .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11051",
+        "current_id": "86",
+        "raw_text": "Dzięki jego zaangażowaniu w naszym mieście nadal funkcjonuje sekcja piłki nożnej na odpowiednim poziomie sportowym, promująca Jarosław na terenie Polski południowo - wschodniej.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Dzięki jego zaangażowaniu w naszym mieście nadal funkcjonuje sekcja futbolu na odpowiednim poziomie sportowym, promująca Jarosław na terenie Polski południowo-wschodniej.",
+            "Creative: Dzięki jego zaangażowaniu w naszym mieście nadal funkcjonuje sekcja piłkarska na odpowiednim poziomie sportowym, promująca Jarosław na terenie Polski południowo-wschodniej."
+        ],
+        "Comments": [
+            "Term hard to paraphrase creatively"
+        ]
+    },
+    {
+        "id": 3746,
+        "text": " Właściwie tylko Białostockie Przedsiębiorstwo Budownictwa Przemysłowego posiada laboratorium [[z prawdziwego zdarzenia]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11225",
+        "current_id": "88",
+        "raw_text": "Właściwie tylko Białostockie Przedsiębiorstwo Budownictwa Przemysłowego posiada laboratorium z prawdziwego zdarzenia.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Właściwie tylko laboratorium Białostockiego Przedsiębiorstwa Budownictwa Przemysłowego spełnia najwyższe standardy.",
+            "Minimal: Właściwie tylko Białostockie Przedsiębiorstwo Budownictwa Przemysłowego posiada nowoczesne laboratorium."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3747,
+        "text": " Adam po pobycie w Nowym Jorku nie mógł już w Krośnie [[złapać oddechu]] , postanowił zbudować dom pod Krakowem .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11463",
+        "current_id": "89",
+        "raw_text": "Adam po pobycie w Nowym Jorku nie mógł już w Krośnie złapać oddechu, postanowił zbudować dom pod Krakowem.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Adamowi po pobycie w Nowym Jorku Krosno nie mogło już zapewnić odpoczynku, postanowił zbudować dom pod Krakowem.",
+            "Minimal: Adam po pobycie w Nowym Jorku nie mógł już w Krośnie odpocząć, postanowił zbudować dom pod Krakowem."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3748,
+        "text": " Przed tygodniem rzesze ostrzeszowian odprowadziły go na miejsce [[wiecznego spoczynku]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11688",
+        "current_id": "90",
+        "raw_text": "Przed tygodniem rzesze ostrzeszowian odprowadziły go na miejsce wiecznego spoczynku.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Przed tygodniem rzesze ostrzeszowian towarzyszyły mu w drodze na cmentarz.",
+            "Minimal: Przed tygodniem rzesze ostrzeszowian odprowadziły go na miejsce pochówku."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3749,
+        "text": " W [[tym samym]] miejscu będzie także Urząd Stanu Cywilnego .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11735",
+        "current_id": "91",
+        "raw_text": "W tym samym miejscu będzie także Urząd Stanu Cywilnego.",
+        "MWE_type": "AdjID",
+        "label": [
+            "Creative: Będzie tam także Urząd Stanu Cywilnego.",
+            "Minimal: W tym miejscu będzie także Urząd Stanu Cywilnego."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3750,
+        "text": " Ale lepsi byli tylko w [[gadu-gadu]] przed kamerą .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s11839",
+        "current_id": "92",
+        "raw_text": "Ale lepsi byli tylko w gadu-gadu przed kamerą.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Ale tylko w pogawędkach przed kamerą zyskali przewagę.",
+            "Minimal: Ale lepsi byli tylko w pogawędkach przed kamerą."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3751,
+        "text": " Wtedy [[głos zabrali]] solidni krytycy .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12063",
+        "current_id": "93",
+        "raw_text": "Wtedy głos zabrali solidni krytycy.",
+        "MWE_type": "VID",
+        "label": [
+            "Creative: Wtedy solidni krytycy zaczęli reagować.",
+            "Minimal: Wtedy wypowiedzieli się solidni krytycy."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3752,
+        "text": " Temat ten na dzień dzisiejszy , jako jedno z haseł wyborczych , jest przysłowiową [[musztardą po obiedzie]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12157",
+        "current_id": "94",
+        "raw_text": "Temat ten na dzień dzisiejszy, jako jedno z haseł wyborczych, jest przysłowiową musztardą po obiedzie.",
+        "MWE_type": "NID",
+        "label": [
+            "Creative: Temat ten na dzień dzisiejszy jest przedawniony, jako jedno z haseł wyborczych.",
+            "Minimal: Temat ten na dzień dzisiejszy, jako jedno z haseł wyborczych, jest już nieaktualny."
+        ],
+        "Comments": []
+    },
+    {
+        "id": 3755,
+        "text": " Uważał em je i dalej uważam za wyrok [[sądu kapturowego]] .",
+        "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s12913",
+        "current_id": "97",
+        "raw_text": "Uważałem je i dalej uważam za wyrok sądu kapturowego.",
+        "MWE_type": "NID",
+        "label": [
+            "Minimal: Uważałem je i dalej uważam za wyrok sądu, który nie pozwala oskarżonemu na obronę."
+        ],
+        "Comments": [
+            "Term hard to paraphrase creatively"
+        ]
+    }
+]

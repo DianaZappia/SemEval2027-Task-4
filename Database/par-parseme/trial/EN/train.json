@@ -1,0 +1,32 @@
+[
+    {
+        "id":135,
+        "text":"Trying hard to [[bear]] all this [[in mind]], Harry took a pinch of Floo powder and walked to the edge of the fire.",
+        "source_sent_id":". . 2620",
+        "current_id":"15",
+        "raw_text":"Trying hard to bear all this in mind, Harry took a pinch of Floo powder and walked to the edge of the fire.",
+        "label":["Creative: Having taken a bit of Floo powder and walking towards the boarder of the fire, Harry was doing his best to remember all this.",
+                 "Minimal: Trying hard to remember all this, Harry took a pinch of Floo powder and walked to the edge of the fire."],
+        "Comments":[]
+    },
+    {
+        "id":178,
+        "text":" It has not been a [[piece of cake]], but the road that has driven us here has been fun, full of adventures and discoveries. ",
+        "source_sent_id":". . 3587",
+        "current_id":"16",
+        "raw_text":"It has not been a piece of cake, but the road that has driven us here has been fun, full of adventures and discoveries.",
+        "label":["Creative: The road bringing us here was fun, adventurous and full of discoveries, even if felt a bit difficult.", 
+                 "Minimal: It has not been easy, but the road that has driven us here has been fun, full of adventures and discoveries."],
+        "Comments":[]
+    },
+    {
+        "id":256,
+        "text":" Another subject which appears to keep making everyone [[hot under the collar]] is industrial fisheries.",
+        "source_sent_id":". . 3081",
+        "current_id":"18",
+        "raw_text":"Another subject which appears to keep making everyone hot under the collar is industrial fisheries.",
+        "label":["Creative: People also seem to always get angry about industrial fisheries.",
+                 "Minimal: Another subject which appears to keep making everyone angry is industrial fisheries."],
+        "Comments":[]
+    }
+]
