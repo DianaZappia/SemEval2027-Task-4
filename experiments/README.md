@@ -20,6 +20,35 @@ python experiments/generate.py --run trial --model gemma3:4b --langs FR SV --lim
 
 Repeat the same command to resume an interrupted run. A run name cannot be reused with different settings.
 
+## Identify the expression
+
+This step asks a model which expression the sentence contains, and measures the answer against the annotation.
+
+```
+python experiments/identify.py --run identify_gemma4-12b_ranked --model gemma4:12b --prompt identify_ranked --think off
+python experiments/score_identification.py results/identify_gemma4-12b_ranked
+```
+
+| Prompt | Content |
+|---|---|
+| `identify_team` | The team's prompt, one expression |
+| `identify_ranked` | Definition with English examples, up to three expressions in order of likelihood |
+
+Several runs can be combined without using the annotation. Each candidate is supported by similar candidates from the other runs, weighted by rank:
+
+```
+python experiments/score_identification.py results/RUN_A results/RUN_B --consensus results/identify_consensus
+```
+
+Measures, in percent:
+
+- `exact`: the first answer has exactly the words of the annotated expression.
+- `found`: the first answer has a word overlap (F1) of at least 0.5 with it.
+- `f1`: mean word overlap of the first answer.
+- `found in list`: at least one listed answer reaches 0.5.
+
+Words are compared with the raw sentence, characters for Japanese. `dev` and `holdout` split the sentences by expression: choose prompts on `dev` and confirm them on `holdout`.
+
 ## Score the official baseline
 
 ```
@@ -44,7 +73,7 @@ python experiments/package.py results/final
 
 ## Settings
 
-Defaults: temperature 0.01, seed 42, two retries. A retry happens when the output is empty, truncated, unchanged or on several lines, and uses the next seed. If every attempt fails, the best available output is kept, or the source sentence if there is none. `progress.jsonl` records the status of each sentence.
+Defaults: temperature 0.01, seed 42, two retries. A retry happens when the output is empty, truncated, unchanged or on several lines, or when Ollama stops a repeating output, and uses the next seed. If every attempt fails, the best available output is kept, or the source sentence if there is none. `progress.jsonl` records the status of each sentence.
 
 Reasoning models may need a larger `--num-predict`, or `--think off` where supported.
 

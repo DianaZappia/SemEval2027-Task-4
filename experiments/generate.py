@@ -74,9 +74,15 @@ def paraphrase(client, config, messages, source):
             "num_ctx": config["num_ctx"],
             "num_predict": config["num_predict"],
         }
-        text, done_reason = client.chat(
-            config["model"], messages, options, THINK_VALUES[config["think"]]
-        )
+        try:
+            text, done_reason = client.chat(
+                config["model"], messages, options, THINK_VALUES[config["think"]]
+            )
+        except OllamaError as error:
+            if "token repeat limit" not in str(error):
+                raise
+            status = "repeated"
+            continue
         prediction, status = clean_output(text, source)
         if done_reason == "length":
             status = "truncated"

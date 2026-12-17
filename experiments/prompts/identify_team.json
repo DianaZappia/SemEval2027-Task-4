@@ -1,0 +1,4 @@
+{
+  "user": "The {language} sentence below contains exactly one multiword expression (an idiom, a fixed compound noun, a light-verb construction, or an idiomatic adjective phrase). Find it and copy it exactly as it appears in the sentence.\nAnswer with the expression only, no comments.\n\nSentence: {sentence}\nExpression:",
+  "candidates": 1
+}
