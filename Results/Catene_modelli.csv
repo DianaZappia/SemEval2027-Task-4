@@ -1,0 +1,11 @@
+﻿Sistema,EL,FA,FR,HE,JA,KA,LV,PL,PT,RO,SL,SV,UK,Media
+gemma4:12b da solo,"76,0","67,92","68,09","52,32","69,98","81,09","71,2","81,1","73,52","62,82","85,0","72,49","76,02","72,12"
+ministral-3:14b da solo,"73,08","71,21","81,72","52,6","66,97","66,23","69,34","76,24","70,39","75,5","79,33","71,89","76,18","71,59"
+ministral-3:3b da solo,"72,33","69,33","78,64","62,99","64,91","59,97","76,18","73,56","65,44","65,62","79,86","72,67","78,3","70,75"
+catena gemma4:12b > ministral-3:14b (incrociata),"76,91","68,85","70,6","55,12","69,32","81,57","78,42","81,37","73,42","65,35","84,34","73,94","79,13","73,72"
+catena gemma4:12b > ministral-3:14b > ministral-3:3b (incrociata),"76,61","74,16","73,54","60,49","67,9","81,35","80,02","81,54","75,19","66,73","83,89","80,66","81,74","75,68"
+"catena ministral-3:14b > gemma4:12b (incrociata, ordine invertito)","75,21","72,14","81,64","55,89","67,03","68,16","70,66","78,67","74,22","75,62","79,3","75,9","75,65","73,08"
+catena a 6 modelli (incrociata),"77,11","74,63","74,08","62,61","71,49","82,02","78,95","81,88","75,11","68,61","84,27","79,55","84,59","76,53"
+"limite superiore con il gold (catena a 2, NON utilizzabile)","82,4","76,71","80,7","67,48","78,44","87,42","84,45","85,14","80,79","79,56","88,61","82,32","86,22","81,56"
+
+Condizioni,"Come Tutte_lingue.csv (retry 2, 0 esempi, temp 0,01, seed 42, 1.601 frasi del train). Catene fatte con combina_modelli.py --incrociata sui file gia' generati, senza gold. Il limite superiore usa il gold e non va riportato come risultato. Provate piu' configurazioni sugli stessi dati: stime un po' ottimistiche."
