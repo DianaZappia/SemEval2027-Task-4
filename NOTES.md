@@ -22,6 +22,7 @@ NOTES.md            this file
 - `paraphrase.py`: the generator, one language and one model per call. Rewrites each sentence; if the result is empty, unchanged, or still contains the expression the model itself found, it asks again (`--retry`, never uses the gold). Careful: run alone its defaults are temperature 0.3, no seed, retry 0. Our setup (retry 2, temp 0.01, seed 42, thinking off for gemma4/qwen3) is set by `confronta_lingue.py`, so use that one to be comparable.
 - `confronta_lingue.py`: the main runner. Loops models x languages, calls `paraphrase.py`, evaluates, writes `confronto_lingue\<LANG>\...` and the tables `risultati_lingue.csv` / `pivot_lingue.csv`. You can stop and restart it, it reuses what is done. `--report-only` only prints the table. Output names do NOT contain the seed: to change the seed use another `--out-dir`.
 - `combina_modelli.py`: the chain. Generates nothing, only reads outputs already made. For each sentence it takes model A's paraphrase and, if it still contains the expression found by any model in the chain (`--incrociata`), it moves to the next model. No gold, so it works on the blind test. `--chain a,b,c` (order matters, best first), `--no-eval` (counts only), `--oracolo` (uses the gold: upper bound only, never report it as a result).
+- `analisi_identificazione.py`: generates nothing, reads the `.csv` of a run. Per model and language: how often the expression found by the model matches the gold, and how often the idiom is still in the final paraphrase when identification was right vs wrong (tells if the problem is finding the expression or rewriting). `--esporta RO --model gemma4:12b` writes a list of the sentences where the idiom stays, with an empty column to judge them by hand. Uses the gold: analysis only.
 - `setup_check.py`: checks Python, packages, Ollama, models, data and `evaluate_nodiv.py` and says how to fix what is missing (`--fix` creates `evaluate_nodiv.py`).
 - `make_evaluate_nodiv.py`: makes `evaluate_nodiv.py` next to the official `evaluate.py` (same BERTScore, no diversity part because `diversutils` doesn't build on Windows). `confronta_lingue.py` and `combina_modelli.py` run it for you if `evaluate_nodiv.py` is missing. Japanese needs spaCy `ja_core_news_sm` and `--is_JA`.
 - `confronta_modelli.py`: older Romanian-only runner (model x number of examples), needs `paraphrase_ro.py` in the same folder. Kept for the Romanian table; use `confronta_lingue.py` for anything new.
@@ -55,6 +56,10 @@ Evaluate by hand from `...\par-parseme\tools`: `python evaluate_nodiv.py <gold.j
 | reverse order (ministral-3:14b first) | 73.08 |
 
 Caveats: measured on the train we tuned on (several chains tried on the same data, so slightly optimistic), manual evaluation may weigh fidelity differently, about 7 of 10 replacements swap an already fine paraphrase for another, and a chain needs the generations of every model in it. We'd go with the 3-model chain: 6 models add less than 1 point for double the compute.
+
+## Group findings (18/12, not ours)
+
+Giorgio: identifying the expression with gemma4:31b (RunPod) and paraphrasing with gemma4:12b gives 75.60; 31b for both gives 80.33 macro. The 31b does not fit in 16 GB, so whether it is allowed is a question for the call/tutor. Francesco: the prompt wording changes results a lot, so we must align on one configuration before comparing. Mistral 5 Nano/Flash (open weights, 17/12) are too big for 16 GB: not usable locally, report mention only.
 
 ## Don't forget
 
