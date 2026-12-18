@@ -1,9 +1,0 @@
-{
-  "task": "consensus",
-  "runs": [
-    "identify_gemma4-12b_team",
-    "identify_gemma4-26b_team",
-    "identify_gemma4-31b_team",
-    "identify_ministral-3-14b_team"
-  ]
-}

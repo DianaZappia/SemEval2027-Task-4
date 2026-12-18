@@ -1,0 +1,20 @@
+{"id": "EN-check-01", "expressions": ["bite the bullet", "cut the budget", "the meeting"], "status": "ok", "attempts": 1, "seconds": 0.5, "output": "bite the bullet\ncut the budget\nthe meeting"}
+{"id": "EN-check-02", "expressions": ["dropped the ball", "client report", "last week"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "dropped the ball\nclient report\nlast week"}
+{"id": "EN-check-03", "expressions": ["kicked the bucket"], "status": "ok", "attempts": 1, "seconds": 0.37, "output": "kicked the bucket"}
+{"id": "EN-check-04", "expressions": ["up in the air", "the minister", "negotiations"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "up in the air\nthe minister\nnegotiations"}
+{"id": "EN-check-05", "expressions": ["an arm and a leg"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "an arm and a leg"}
+{"id": "EN-check-06", "expressions": ["beat around the bush", "layoffs", "discuss the layoffs"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "beat around the bush\nlayoffs\ndiscuss the layoffs"}
+{"id": "EN-check-07", "expressions": ["on the fence", "tax bill", "new tax bill"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "on the fence\ntax bill\nnew tax bill"}
+{"id": "EN-check-08", "expressions": ["sold like hot cakes", "sold", "hot cakes"], "status": "ok", "attempts": 1, "seconds": 0.44, "output": "sold like hot cakes\nsold\nhot cakes"}
+{"id": "EN-check-09", "expressions": ["sweep the problem under the rug", "sweep under the rug"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "sweep the problem under the rug\nsweep under the rug\nsweep under the rug"}
+{"id": "EN-check-10", "expressions": ["red herring"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "red herring\nred herring\nred herring"}
+{"id": "EN-check-11", "expressions": ["got off the ground", "two years", "of planning"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "got off the ground\ntwo years\nof planning"}
+{"id": "EN-check-12", "expressions": ["couch potato", "winter holidays", "is a"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "couch potato\nwinter holidays\nis a"}
+{"id": "EN-check-13", "expressions": ["pull their socks up", "the final", "the coach"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "pull their socks up\nthe final\nthe coach"}
+{"id": "EN-check-14", "expressions": ["blessing in disguise", "small firm", "Losing the contract"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "blessing in disguise\nsmall firm\nLosing the contract"}
+{"id": "EN-check-15", "expressions": ["let the cat out of the bag", "the mayor", "the new stadium"], "status": "ok", "attempts": 1, "seconds": 0.48, "output": "let the cat out of the bag\nthe mayor\nthe new stadium"}
+{"id": "EN-check-16", "expressions": ["buried the hatchet"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "buried the hatchet"}
+{"id": "EN-check-17", "expressions": ["over the moon", "the party", "the engagement"], "status": "ok", "attempts": 1, "seconds": 0.41, "output": "over the moon\nthe party\nthe engagement"}
+{"id": "EN-check-18", "expressions": ["tip of the iceberg", "according to", "the investigation"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "tip of the iceberg\naccording to\nthe investigation"}
+{"id": "EN-check-19", "expressions": ["the extra mile", "goes the extra mile"], "status": "ok", "attempts": 1, "seconds": 0.44, "output": "go the extra mile\nthe extra mile\ngoes the extra mile"}
+{"id": "EN-check-20", "expressions": ["threw in the towel", "opposition leader", "third defeat"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "threw in the towel\nopposition leader\nthird defeat"}

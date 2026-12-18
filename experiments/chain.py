@@ -13,7 +13,7 @@ from data import (
     write_json,
 )
 from generate import normalize
-from rewrite import contains_expression, load_expressions
+from rewrite import kept_expression, load_expressions
 
 
 def load_predictions(source, language):
@@ -25,10 +25,10 @@ def load_predictions(source, language):
     }
 
 
-def acceptable(sentence, prediction, expression, language):
+def acceptable(sentence, prediction, expressions, language):
     if not normalize(prediction) or normalize(prediction) == normalize(sentence):
         return False
-    return not contains_expression(expression, prediction, language)
+    return not kept_expression(expressions, prediction, language)
 
 
 def main():
@@ -54,13 +54,13 @@ def main():
                 raise ValueError(f"{source}: {language} is incomplete")
         rows = []
         for identifier, sentence in sentences:
-            expression = expressions.get(identifier, "")
+            found = expressions.get(identifier, [])
             position = next(
                 (
                     index
                     for index, predictions in enumerate(runs)
                     if acceptable(
-                        sentence, predictions[identifier], expression, language
+                        sentence, predictions[identifier], found, language
                     )
                 ),
                 None,

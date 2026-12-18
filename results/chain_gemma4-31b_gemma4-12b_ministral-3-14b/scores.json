@@ -1,0 +1,140 @@
+{
+  "split": "train",
+  "complete": true,
+  "languages_scored": 13,
+  "languages_expected": 13,
+  "macro_bertscore_scored_languages": 81.55,
+  "macro_bertscore_all_languages": 81.55,
+  "languages": {
+    "EL": {
+      "sentences": 147,
+      "total_sentences": 147,
+      "bertscore": 86.29,
+      "idiom_kept_official": 5,
+      "idiom_kept_all_words": 6,
+      "entropy": 6.068,
+      "variety": 575.0,
+      "balance": 0.955
+    },
+    "FA": {
+      "sentences": 104,
+      "total_sentences": 104,
+      "bertscore": 78.94,
+      "idiom_kept_official": 9,
+      "idiom_kept_all_words": 9,
+      "entropy": 5.896,
+      "variety": 426.0,
+      "balance": 0.974
+    },
+    "FR": {
+      "sentences": 95,
+      "total_sentences": 95,
+      "bertscore": 80.93,
+      "idiom_kept_official": 11,
+      "idiom_kept_all_words": 10,
+      "entropy": 5.794,
+      "variety": 432.0,
+      "balance": 0.955
+    },
+    "HE": {
+      "sentences": 141,
+      "total_sentences": 141,
+      "bertscore": 66.77,
+      "idiom_kept_official": 36,
+      "idiom_kept_all_words": 35,
+      "entropy": 6.501,
+      "variety": 763.0,
+      "balance": 0.979
+    },
+    "JA": {
+      "sentences": 128,
+      "total_sentences": 128,
+      "bertscore": 79.73,
+      "idiom_kept_official": 10,
+      "idiom_kept_all_words": 9,
+      "entropy": 4.852,
+      "variety": 128.0,
+      "balance": 1.0
+    },
+    "KA": {
+      "sentences": 150,
+      "total_sentences": 150,
+      "bertscore": 85.15,
+      "idiom_kept_official": 13,
+      "idiom_kept_all_words": 13,
+      "entropy": 6.147,
+      "variety": 502.0,
+      "balance": 0.988
+    },
+    "LV": {
+      "sentences": 142,
+      "total_sentences": 142,
+      "bertscore": 84.15,
+      "idiom_kept_official": 11,
+      "idiom_kept_all_words": 11,
+      "entropy": 6.178,
+      "variety": 536.0,
+      "balance": 0.983
+    },
+    "PL": {
+      "sentences": 79,
+      "total_sentences": 79,
+      "bertscore": 84.64,
+      "idiom_kept_official": 5,
+      "idiom_kept_all_words": 5,
+      "entropy": 5.615,
+      "variety": 293.0,
+      "balance": 0.989
+    },
+    "PT": {
+      "sentences": 148,
+      "total_sentences": 148,
+      "bertscore": 77.64,
+      "idiom_kept_official": 23,
+      "idiom_kept_all_words": 22,
+      "entropy": 5.89,
+      "variety": 511.0,
+      "balance": 0.945
+    },
+    "RO": {
+      "sentences": 137,
+      "total_sentences": 137,
+      "bertscore": 76.98,
+      "idiom_kept_official": 21,
+      "idiom_kept_all_words": 25,
+      "entropy": 6.184,
+      "variety": 612.0,
+      "balance": 0.964
+    },
+    "SL": {
+      "sentences": 128,
+      "total_sentences": 128,
+      "bertscore": 89.69,
+      "idiom_kept_official": 4,
+      "idiom_kept_all_words": 4,
+      "entropy": 5.768,
+      "variety": 364.0,
+      "balance": 0.978
+    },
+    "SV": {
+      "sentences": 66,
+      "total_sentences": 66,
+      "bertscore": 83.0,
+      "idiom_kept_official": 5,
+      "idiom_kept_all_words": 5,
+      "entropy": 5.688,
+      "variety": 330.0,
+      "balance": 0.981
+    },
+    "UK": {
+      "sentences": 136,
+      "total_sentences": 136,
+      "bertscore": 86.24,
+      "idiom_kept_official": 9,
+      "idiom_kept_all_words": 9,
+      "entropy": 6.028,
+      "variety": 460.0,
+      "balance": 0.983
+    }
+  }
+}

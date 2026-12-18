@@ -32,6 +32,18 @@ from ollama_client import OllamaClient, OllamaError
 
 PLACEHOLDER = re.compile(r"\{(language|sentence|expression|previous|reason)\}")
 PREFIX_LENGTH = 5
+REUSE_KEYS = (
+    "model",
+    "model_digest",
+    "prompt_sha256",
+    "split",
+    "temperature",
+    "seed",
+    "retries",
+    "num_ctx",
+    "num_predict",
+    "think",
+)
 
 
 def simplify(word):
@@ -57,9 +69,45 @@ def load_expressions(run_dirs, language):
             raise ValueError(f"{path} not found")
         for row in read_json(path):
             identifier = row.get("source_sent_id", row.get("sent_id"))
-            if row["expressions"] and identifier not in expressions:
-                expressions[identifier] = row["expressions"][0]
+            found = expressions.setdefault(identifier, [])
+            if row["expressions"] and row["expressions"][0] not in found:
+                found.append(row["expressions"][0])
     return expressions
+
+
+def kept_expression(expressions, text, language):
+    return next(
+        (
+            expression
+            for expression in expressions
+            if contains_expression(expression, text, language)
+        ),
+        None,
+    )
+
+
+def checked_expressions(config, expressions):
+    return expressions if config["check"] == "all" else expressions[:1]
+
+
+def load_reusable(reuse_dir, config, language, expressions):
+    if not reuse_dir:
+        return {}
+    previous = read_json(reuse_dir / "config.json")
+    changed = [key for key in REUSE_KEYS if previous.get(key) != config[key]]
+    if previous.get("expressions", [None])[0] != config["expressions"][0]:
+        changed.append("expressions")
+    if changed:
+        raise ValueError(f"{reuse_dir.name} differs in: {', '.join(changed)}")
+    reusable = {}
+    for identifier, row in load_progress(reuse_dir / language / PROGRESS_FILE).items():
+        found = expressions.get(identifier, [])
+        checked = checked_expressions(config, found)
+        if row["status"] == "ok" and not kept_expression(
+            checked, row["prediction"], language
+        ):
+            reusable[identifier] = {**row, "expressions": found, "reused": True}
+    return reusable
 
 
 def fill(template, **values):
@@ -74,22 +122,24 @@ def explain(status, expression):
     return "it is not a single complete sentence."
 
 
-def rewrite(client, config, prompt, language, sentence, expression):
-    values = {
-        "language": LANGUAGES[language],
-        "sentence": sentence,
-        "expression": expression,
-    }
-    first = fill(prompt["user" if expression else "unknown"], **values)
+def rewrite(client, config, prompt, language, sentence, expressions):
+    expression = expressions[0] if expressions else ""
+    values = {"language": LANGUAGES[language], "sentence": sentence}
+    first = fill(
+        prompt["user" if expression else "unknown"], expression=expression, **values
+    )
+    checked = checked_expressions(config, expressions)
     best = ""
     best_status = "empty"
+    named = expression
     for attempt in range(config["retries"] + 1):
         content = first
         if best and expression:
             content = fill(
                 prompt["retry"],
                 previous=best,
-                reason=explain(best_status, expression),
+                reason=explain(best_status, named),
+                expression=named,
                 **values,
             )
         options = {
@@ -116,12 +166,13 @@ def rewrite(client, config, prompt, language, sentence, expression):
             if not best:
                 best_status = "truncated"
             continue
-        if status == "ok" and contains_expression(expression, prediction, language):
+        kept = kept_expression(checked, prediction, language) if status == "ok" else None
+        if kept:
             status = "expression_kept"
         if status == "ok":
             return prediction, status, attempt + 1
         if prediction:
-            best, best_status = prediction, status
+            best, best_status, named = prediction, status, kept or expression
     return best or sentence, best_status, config["retries"] + 1
 
 
@@ -133,7 +184,10 @@ def run_language(client, config, prompt, expressions, args, run_dir, language):
     language_dir = run_dir / language
     language_dir.mkdir(parents=True, exist_ok=True)
     progress_path = language_dir / PROGRESS_FILE
-    done = load_progress(progress_path)
+    done = {
+        **load_reusable(args.reuse, config, language, expressions),
+        **load_progress(progress_path),
+    }
     progress_path.write_text(
         "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in done.values()),
         encoding="utf-8",
@@ -143,13 +197,13 @@ def run_language(client, config, prompt, expressions, args, run_dir, language):
             if identifier in done:
                 continue
             started = time.monotonic()
-            expression = expressions.get(identifier, "")
+            found = expressions.get(identifier, [])
             prediction, status, attempts = rewrite(
-                client, config, prompt, language, sentence, expression
+                client, config, prompt, language, sentence, found
             )
             row = {
                 "id": identifier,
-                "expression": expression,
+                "expressions": found,
                 "prediction": prediction,
                 "status": status,
                 "attempts": attempts,
@@ -167,10 +221,14 @@ def run_language(client, config, prompt, expressions, args, run_dir, language):
         ],
     )
     counts = Counter(done[identifier]["status"] for identifier in completed)
-    unknown = sum(not done[identifier]["expression"] for identifier in completed)
+    unknown = sum(
+        not done[identifier].get("expressions", done[identifier].get("expression"))
+        for identifier in completed
+    )
+    reused = sum(bool(done[identifier].get("reused")) for identifier in completed)
     print(
         f"{language}: {len(completed)}/{len(sentences)} sentences, "
-        f"{dict(counts)}, {unknown} without expression",
+        f"{dict(counts)}, {unknown} without expression, {reused} reused",
         flush=True,
     )
 
@@ -181,6 +239,8 @@ def parse_args():
     parser.add_argument("--model", required=True)
     parser.add_argument("--expressions", type=Path, nargs="+", required=True)
     parser.add_argument("--prompt", default="rewrite_guided")
+    parser.add_argument("--check", choices=["all", "first"], default="all")
+    parser.add_argument("--reuse", type=Path)
     parser.add_argument("--split", choices=SPLIT_LANGUAGES, default="train")
     parser.add_argument("--langs", nargs="+", choices=LANGUAGES, metavar="LANG")
     parser.add_argument("--limit", type=int, default=0)
@@ -208,10 +268,14 @@ def main():
     prompt = json.loads(prompt_text)
     if "retry" not in prompt:
         raise ValueError(f"{args.prompt} is not a rewriting prompt")
-    expressions = {
-        language: load_expressions(args.expressions, language)
-        for language in SPLIT_LANGUAGES[args.split]
-    }
+    languages = args.langs or SPLIT_LANGUAGES[args.split]
+    expressions = {}
+    for language in SPLIT_LANGUAGES[args.split]:
+        try:
+            expressions[language] = load_expressions(args.expressions, language)
+        except ValueError:
+            if language in languages:
+                raise
     digest = hashlib.sha256(
         json.dumps(expressions, ensure_ascii=False, sort_keys=True).encode("utf-8")
     ).hexdigest()
@@ -225,6 +289,7 @@ def main():
         "prompt_sha256": hashlib.sha256(prompt_text.encode("utf-8")).hexdigest(),
         "expressions": [run_dir.resolve().name for run_dir in args.expressions],
         "expressions_sha256": digest,
+        "check": args.check,
         "split": args.split,
         "temperature": args.temperature,
         "seed": args.seed,
@@ -235,7 +300,7 @@ def main():
     }
     run_dir = args.results_dir / args.run
     check_config(run_dir / "config.json", config)
-    for language in args.langs or SPLIT_LANGUAGES[args.split]:
+    for language in languages:
         run_language(
             client, config, prompt, expressions[language], args, run_dir, language
         )

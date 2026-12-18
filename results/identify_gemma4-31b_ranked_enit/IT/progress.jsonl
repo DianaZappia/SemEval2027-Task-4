@@ -1,0 +1,20 @@
+{"id": "IT-check-01", "expressions": ["tagliato la corda", "è finita", "senza salutare"], "status": "ok", "attempts": 1, "seconds": 0.67, "output": "tagliato la corda\nè finita\nsenza salutare"}
+{"id": "IT-check-02", "expressions": ["ha preso un granchio"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "ha preso un granchio"}
+{"id": "IT-check-03", "expressions": ["pezzo grosso", "ministero", "direttore"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "pezzo grosso\nministero\ndirettore"}
+{"id": "IT-check-04", "expressions": ["al verde", "fine mese", "rimasti al verde"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "al verde\nfine mese\nrimasti al verde"}
+{"id": "IT-check-05", "expressions": ["messo il dito nella piaga", "messo il dito", "il dito nella piaga"], "status": "ok", "attempts": 1, "seconds": 0.49, "output": "messo il dito nella piaga\nmesso il dito\nil dito nella piaga"}
+{"id": "IT-check-06", "expressions": ["buco nell'acqua"], "status": "ok", "attempts": 1, "seconds": 0.39, "output": "buco nell'acqua"}
+{"id": "IT-check-07", "expressions": ["gettato la spugna", "ministro", "trattative"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "gettato la spugna\nministro\ntrattative"}
+{"id": "IT-check-08", "expressions": ["alla mano"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "alla mano\nalla mano\nalla mano"}
+{"id": "IT-check-09", "expressions": ["scena muta", "esame orale"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "fare scena muta\nscena muta\nesame orale"}
+{"id": "IT-check-10", "expressions": ["colpo di fortuna", "ultimo minuto", "centravanti"], "status": "ok", "attempts": 1, "seconds": 0.43, "output": "colpo di fortuna\nultimo minuto\ncentravanti"}
+{"id": "IT-check-11", "expressions": ["fare le ore piccole", "in tempo", "per finire"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "fare le ore piccole\nin tempo\nper finire"}
+{"id": "IT-check-12", "expressions": ["caduta nel vuoto"], "status": "ok", "attempts": 1, "seconds": 0.54, "output": "caduta nel vuoto\ncaduta nel vuoto\ncaduta nel vuoto"}
+{"id": "IT-check-13", "expressions": ["costa un occhio della testa", "un occhio della testa", "costa un occhio"], "status": "ok", "attempts": 1, "seconds": 0.49, "output": "costa un occhio della testa\nun occhio della testa\ncosta un occhio"}
+{"id": "IT-check-14", "expressions": ["testa calda"], "status": "ok", "attempts": 1, "seconds": 0.45, "output": "testa calda\ntesta calda\ntesta calda"}
+{"id": "IT-check-15", "expressions": ["fare il bastian contrario", "c'è bisogno", "bastian contrario"], "status": "ok", "attempts": 1, "seconds": 0.48, "output": "fare il bastian contrario\nc'è bisogno\nbastian contrario"}
+{"id": "IT-check-16", "expressions": ["in alto mare"], "status": "ok", "attempts": 1, "seconds": 0.42, "output": "in alto mare\nin alto mare\nin alto mare"}
+{"id": "IT-check-17", "expressions": ["con la coda tra le gambe", "tornato a casa", "la sconfitta"], "status": "ok", "attempts": 1, "seconds": 0.49, "output": "con la coda tra le gambe\ntornato a casa\nla sconfitta"}
+{"id": "IT-check-18", "expressions": ["via libera", "dato il via libera", "governo"], "status": "ok", "attempts": 1, "seconds": 0.46, "output": "via libera\ndato il via libera\ngoverno"}
+{"id": "IT-check-19", "expressions": ["acqua passata"], "status": "ok", "attempts": 1, "seconds": 0.35, "output": "acqua passata"}
+{"id": "IT-check-20", "expressions": ["le mani bucate", "ha le mani bucate", "spende tutto il budget"], "status": "ok", "attempts": 1, "seconds": 0.48, "output": "le mani bucate\nha le mani bucate\nspende tutto il budget"}

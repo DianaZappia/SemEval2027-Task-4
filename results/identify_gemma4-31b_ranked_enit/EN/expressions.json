@@ -1,0 +1,152 @@
+[
+  {
+    "source_sent_id": "EN-check-01",
+    "expressions": [
+      "bite the bullet",
+      "cut the budget",
+      "the meeting"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-02",
+    "expressions": [
+      "dropped the ball",
+      "client report",
+      "last week"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-03",
+    "expressions": [
+      "kicked the bucket"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-04",
+    "expressions": [
+      "up in the air",
+      "the minister",
+      "negotiations"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-05",
+    "expressions": [
+      "an arm and a leg"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-06",
+    "expressions": [
+      "beat around the bush",
+      "layoffs",
+      "discuss the layoffs"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-07",
+    "expressions": [
+      "on the fence",
+      "tax bill",
+      "new tax bill"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-08",
+    "expressions": [
+      "sold like hot cakes",
+      "sold",
+      "hot cakes"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-09",
+    "expressions": [
+      "sweep the problem under the rug",
+      "sweep under the rug"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-10",
+    "expressions": [
+      "red herring"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-11",
+    "expressions": [
+      "got off the ground",
+      "two years",
+      "of planning"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-12",
+    "expressions": [
+      "couch potato",
+      "winter holidays",
+      "is a"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-13",
+    "expressions": [
+      "pull their socks up",
+      "the final",
+      "the coach"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-14",
+    "expressions": [
+      "blessing in disguise",
+      "small firm",
+      "Losing the contract"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-15",
+    "expressions": [
+      "let the cat out of the bag",
+      "the mayor",
+      "the new stadium"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-16",
+    "expressions": [
+      "buried the hatchet"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-17",
+    "expressions": [
+      "over the moon",
+      "the party",
+      "the engagement"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-18",
+    "expressions": [
+      "tip of the iceberg",
+      "according to",
+      "the investigation"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-19",
+    "expressions": [
+      "the extra mile",
+      "goes the extra mile"
+    ]
+  },
+  {
+    "source_sent_id": "EN-check-20",
+    "expressions": [
+      "threw in the towel",
+      "opposition leader",
+      "third defeat"
+    ]
+  }
+]

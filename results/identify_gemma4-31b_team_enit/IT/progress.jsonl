@@ -1,0 +1,20 @@
+{"id": "IT-check-01", "expressions": ["tagliato la corda"], "status": "ok", "attempts": 1, "seconds": 0.26, "output": "tagliato la corda"}
+{"id": "IT-check-02", "expressions": ["ha preso un granchio"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "ha preso un granchio"}
+{"id": "IT-check-03", "expressions": ["pezzo grosso"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "pezzo grosso"}
+{"id": "IT-check-04", "expressions": ["al verde"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "al verde"}
+{"id": "IT-check-05", "expressions": ["messo il dito nella piaga"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "messo il dito nella piaga"}
+{"id": "IT-check-06", "expressions": ["buco nell'acqua"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "buco nell'acqua"}
+{"id": "IT-check-07", "expressions": ["gettato la spugna"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "gettato la spugna"}
+{"id": "IT-check-08", "expressions": ["alla mano"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "alla mano"}
+{"id": "IT-check-09", "expressions": ["scena muta"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "scena muta"}
+{"id": "IT-check-10", "expressions": ["colpo di fortuna"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "colpo di fortuna"}
+{"id": "IT-check-11", "expressions": ["fare le ore piccole"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "fare le ore piccole"}
+{"id": "IT-check-12", "expressions": ["caduta nel vuoto"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "caduta nel vuoto"}
+{"id": "IT-check-13", "expressions": ["costa un occhio della testa"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "costa un occhio della testa"}
+{"id": "IT-check-14", "expressions": ["testa calda"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "testa calda"}
+{"id": "IT-check-15", "expressions": ["fare il bastian contrario"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "fare il bastian contrario"}
+{"id": "IT-check-16", "expressions": ["in alto mare"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "in alto mare"}
+{"id": "IT-check-17", "expressions": ["con la coda tra le gambe"], "status": "ok", "attempts": 1, "seconds": 0.21, "output": "con la coda tra le gambe"}
+{"id": "IT-check-18", "expressions": ["via libera"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "via libera"}
+{"id": "IT-check-19", "expressions": ["acqua passata"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "acqua passata"}
+{"id": "IT-check-20", "expressions": ["le mani bucate"], "status": "ok", "attempts": 1, "seconds": 0.18, "output": "le mani bucate"}

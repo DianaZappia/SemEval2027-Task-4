@@ -1,0 +1,659 @@
+{
+  "runs": [
+    "results/rewrite_gemma4-31b_team",
+    "results/chain_gemma4-31b_gemma4-12b_ministral-3-14b"
+  ],
+  "items": {
+    "1": {
+      "id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 78",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "2": {
+      "id": ". EL-gud-ud-test-UNSEEN.folia.xml 1619",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "3": {
+      "id": ". EL-ingr-20240430-headlines-UNSEEN.folia.xml 281",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "4": {
+      "id": ". formal-Persian-train.folia.xml train-s981",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "5": {
+      "id": ". formal-Persian-train.folia.xml train-s328",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "6": {
+      "id": ". formal-Persian-train.folia.xml train-s1164",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "7": {
+      "id": ". formal-Persian-train.folia.xml train-s1043",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "8": {
+      "id": ". formal-Persian-train.folia.xml train-s708",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "9": {
+      "id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00001_25.conllu 69617_20",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "10": {
+      "id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00006_27.conllu 76018_300",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "11": {
+      "id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_11.conllu 33369_5",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "12": {
+      "id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00005_33.conllu 92692_92",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "13": {
+      "id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00002_27.conllu 74568_7",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "14": {
+      "id": "http://hdl.handle.net/11372/LRT-5822 SELEXINI/bigscience_UD/wikipedia_00000_9.conllu 27263_12",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "15": {
+      "id": ". . autogen--1001",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "16": {
+      "id": ". . autogen--4155",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "17": {
+      "id": ". . autogen--3604",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "18": {
+      "id": ". . autogen--2958",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "19": {
+      "id": ". JA_GSDLUW_train3.folia.xml train-s2771",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "20": {
+      "id": ". KA-WIKIPEDIA-PHILOSOPHY-002.folia.xml 963",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "21": {
+      "id": ". KA-WIKIPEDIA-SOCIETY-014.folia.xml 326",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "22": {
+      "id": ". KA-WIKIPEDIA-SOCIETY-001.folia.xml 230",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "23": {
+      "id": ". KA-WIKIPEDIA-EDUCATION-001.folia.xml 545",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "24": {
+      "id": ". KA-WIKIPEDIA-LITERATURE-002.folia.xml 775",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "25": {
+      "id": ". KA-WIKIPEDIA-PHILOSOPHY-002.folia.xml 332",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "26": {
+      "id": ". KA-WIKIPEDIA-CULTURE-008.folia.xml 608",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "27": {
+      "id": ". KA-WIKIPEDIA-SOCIETY-007.folia.xml 164",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "28": {
+      "id": ". KA-WIKIPEDIA-CULTURE-009.folia.xml 561",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "29": {
+      "id": ". KA-WIKIPEDIA-SOCIETY-003.folia.xml 392",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "30": {
+      "id": ". KA-WIKIPEDIA-LITERATURE-001.folia.xml 906",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "31": {
+      "id": ". KA-WIKIPEDIA-SOCIETY-002.folia.xml 64",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "32": {
+      "id": ". KA-WIKIPEDIA-PHILOSOPHY-001.folia.xml 454",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "33": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p11532-p3s4",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "34": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6008-p3s1",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "35": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6768-p6s1",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "36": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3427-p8s14",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "37": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12458-p1s1",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "38": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d207-p717s9",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "39": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p11216-p1s2",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "40": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2519-p6s1",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "41": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p7915-p1s1",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "42": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p9296-p5s4",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "43": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12384-p3s1",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "44": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6907-p3s3",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "45": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3297-p18s6",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "46": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p1094-p9s3",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "47": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3365-p2s3",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "48": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s5070",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "49": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s4531",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "50": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10843",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "51": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s10107",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "52": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Polish-PDB/pl_pdb-ud-train.conllu train-s6014",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "53": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005050_SENT031",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "54": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005060_SENT023",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "55": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005030_SENT002",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "56": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005067_SENT010",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "57": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005059_SENT011",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "58": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005022_SENT012",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "59": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005027_SENT019",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "60": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005011_SENT017",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "61": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005060_SENT015",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "62": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005156_SENT008",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "63": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005071_SENT025",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "64": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005228_SENT034",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "65": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005040_SENT003",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "66": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005229_SENT027",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "67": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005039_SENT026",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "68": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005037_SENT029",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "69": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005015_SENT002",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "70": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005025_SENT002",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "71": {
+      "id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005009_SENT003",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "72": {
+      "id": ". RO-testnou.6.folia.xml BsE-corola-3074",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "73": {
+      "id": ". RO-testnou.7.folia.xml BsE-corola-3368",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "74": {
+      "id": ". RO-testnou.19.folia.xml DCN-corola-2468",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "75": {
+      "id": ". RO-testnou.31.folia.xml DCN-corola-9523",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "76": {
+      "id": ". RO-testnou.7.folia.xml BsE-corola-3210",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "77": {
+      "id": ". RO-testnou.32.folia.xml DCN-corola-9975",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "78": {
+      "id": ". RO-testnou.26.folia.xml DCN-corola-6853",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "79": {
+      "id": ". RO-testnou.23.folia.xml DCN-corola-4333",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "80": {
+      "id": "_ _ GF0074483.2321.1",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "81": {
+      "id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj824.4079.14411",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "82": {
+      "id": "_ _ GF0539938.28846.1",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "83": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n02017008",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "84": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu w01065022",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "85": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01010042",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "86": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01044009",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "87": {
+      "id": "http://hdl.handle.net/11234/1-5901 UD_Swedish-PUD/sv_pud-ud-test.conllu n01134015",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "88": {
+      "id": ". . news-51-44",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "89": {
+      "id": ". . news-75-6",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "90": {
+      "id": ". . news-99-42",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "91": {
+      "id": ". . news-2-33",
+      "order": [
+        0,
+        1
+      ]
+    },
+    "92": {
+      "id": ". . news-42-112",
+      "order": [
+        1,
+        0
+      ]
+    },
+    "93": {
+      "id": ". . news-22-190",
+      "order": [
+        1,
+        0
+      ]
+    }
+  }
+}

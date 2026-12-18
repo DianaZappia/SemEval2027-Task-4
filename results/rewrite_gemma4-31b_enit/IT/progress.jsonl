@@ -1,0 +1,20 @@
+{"id": "IT-check-01", "expressions": ["tagliato la corda"], "prediction": "Appena è finita la riunione, Luca se n'è andato senza salutare nessuno.", "status": "ok", "attempts": 1, "seconds": 0.49}
+{"id": "IT-check-02", "expressions": ["ha preso un granchio"], "prediction": "Con quell'investimento sbagliato la società ha commesso un errore.", "status": "ok", "attempts": 1, "seconds": 0.29}
+{"id": "IT-check-03", "expressions": ["pezzo grosso"], "prediction": "Il nuovo direttore è una persona influente del ministero.", "status": "ok", "attempts": 1, "seconds": 0.28}
+{"id": "IT-check-04", "expressions": ["al verde"], "prediction": "Dopo il trasloco siamo rimasti senza soldi fino a fine mese.", "status": "ok", "attempts": 1, "seconds": 0.29}
+{"id": "IT-check-05", "expressions": ["messo il dito nella piaga"], "prediction": "Mia sorella ha toccato l'argomento più doloroso ricordandogli il divorzio.", "status": "ok", "attempts": 1, "seconds": 0.38}
+{"id": "IT-check-06", "expressions": ["buco nell'acqua"], "prediction": "Quel progetto è stato un fallimento e nessuno vuole riparlarne.", "status": "ok", "attempts": 1, "seconds": 0.29}
+{"id": "IT-check-07", "expressions": ["gettato la spugna"], "prediction": "Il ministro si è arreso dopo mesi di trattative.", "status": "ok", "attempts": 1, "seconds": 0.29}
+{"id": "IT-check-08", "expressions": ["alla mano"], "prediction": "Giulia è una persona semplice e tutti in ufficio la adorano.", "status": "ok", "attempts": 1, "seconds": 0.29}
+{"id": "IT-check-09", "expressions": ["scena muta"], "prediction": "Durante l'esame orale il candidato non ha risposto.", "status": "ok", "attempts": 1, "seconds": 0.31}
+{"id": "IT-check-10", "expressions": ["colpo di fortuna"], "prediction": "L'attaccante è stato fortunato e ha segnato alla fine della partita.", "status": "ok", "attempts": 1, "seconds": 0.38}
+{"id": "IT-check-11", "expressions": ["fare le ore piccole"], "prediction": "Per finire il lavoro in tempo abbiamo dovuto stare svegli fino a tardi.", "status": "ok", "attempts": 1, "seconds": 0.37}
+{"id": "IT-check-12", "expressions": ["caduta nel vuoto"], "prediction": "La sua proposta è stata ignorata durante l'assemblea.", "status": "ok", "attempts": 1, "seconds": 0.29}
+{"id": "IT-check-13", "expressions": ["costa un occhio della testa"], "prediction": "Quel ristorante in centro è molto costoso.", "status": "ok", "attempts": 1, "seconds": 0.25}
+{"id": "IT-check-14", "expressions": ["testa calda"], "prediction": "Da giovane il vecchio professore era impulsivo.", "status": "ok", "attempts": 1, "seconds": 0.25}
+{"id": "IT-check-15", "expressions": ["fare il bastian contrario"], "prediction": "Non c'è bisogno di opporsi sistematicamente a ogni decisione della squadra.", "status": "ok", "attempts": 1, "seconds": 0.32}
+{"id": "IT-check-16", "expressions": ["in alto mare"], "prediction": "La trattativa con i sindacati è ancora lontana dalla conclusione.", "status": "ok", "attempts": 1, "seconds": 0.29}
+{"id": "IT-check-17", "expressions": ["con la coda tra le gambe"], "prediction": "Paolo è tornato a casa umiliato dopo la sconfitta.", "status": "ok", "attempts": 1, "seconds": 0.29}
+{"id": "IT-check-18", "expressions": ["via libera"], "prediction": "Il governo ha approvato la nuova legge sull'energia.", "status": "ok", "attempts": 1, "seconds": 0.29}
+{"id": "IT-check-19", "expressions": ["acqua passata"], "prediction": "Quella vecchia lite con i vicini ormai è superata.", "status": "ok", "attempts": 1, "seconds": 0.29}
+{"id": "IT-check-20", "expressions": ["le mani bucate"], "prediction": "Il nostro capo è spendaccione e spende tutto il budget in pochi mesi.", "status": "ok", "attempts": 1, "seconds": 0.38}

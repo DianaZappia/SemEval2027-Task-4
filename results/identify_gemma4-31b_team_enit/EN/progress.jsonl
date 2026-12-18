@@ -1,0 +1,20 @@
+{"id": "EN-check-01", "expressions": ["bite the bullet"], "status": "ok", "attempts": 1, "seconds": 0.32, "output": "bite the bullet"}
+{"id": "EN-check-02", "expressions": ["dropped the ball"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "dropped the ball"}
+{"id": "EN-check-03", "expressions": ["kicked the bucket"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "kicked the bucket"}
+{"id": "EN-check-04", "expressions": ["up in the air"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "up in the air"}
+{"id": "EN-check-05", "expressions": ["an arm and a leg"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "an arm and a leg"}
+{"id": "EN-check-06", "expressions": ["beat around the bush"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "beat around the bush"}
+{"id": "EN-check-07", "expressions": ["on the fence"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "on the fence"}
+{"id": "EN-check-08", "expressions": ["sold like hot cakes"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "sold like hot cakes"}
+{"id": "EN-check-09", "expressions": ["sweep the problem under the rug"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "sweep the problem under the rug"}
+{"id": "EN-check-10", "expressions": ["red herring"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "red herring"}
+{"id": "EN-check-11", "expressions": ["got off the ground"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "got off the ground"}
+{"id": "EN-check-12", "expressions": ["couch potato"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "couch potato"}
+{"id": "EN-check-13", "expressions": ["pull their socks up"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "pull their socks up"}
+{"id": "EN-check-14", "expressions": ["blessing in disguise"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "blessing in disguise"}
+{"id": "EN-check-15", "expressions": ["let the cat out of the bag"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "let the cat out of the bag"}
+{"id": "EN-check-16", "expressions": ["buried the hatchet"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "buried the hatchet"}
+{"id": "EN-check-17", "expressions": ["over the moon"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "over the moon"}
+{"id": "EN-check-18", "expressions": ["tip of the iceberg"], "status": "ok", "attempts": 1, "seconds": 0.17, "output": "tip of the iceberg"}
+{"id": "EN-check-19", "expressions": ["goes the extra mile"], "status": "ok", "attempts": 1, "seconds": 0.16, "output": "goes the extra mile"}
+{"id": "EN-check-20", "expressions": ["threw in the towel"], "status": "ok", "attempts": 1, "seconds": 0.2, "output": "threw in the towel"}

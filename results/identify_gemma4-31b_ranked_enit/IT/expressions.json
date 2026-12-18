@@ -1,0 +1,147 @@
+[
+  {
+    "source_sent_id": "IT-check-01",
+    "expressions": [
+      "tagliato la corda",
+      "è finita",
+      "senza salutare"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-02",
+    "expressions": [
+      "ha preso un granchio"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-03",
+    "expressions": [
+      "pezzo grosso",
+      "ministero",
+      "direttore"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-04",
+    "expressions": [
+      "al verde",
+      "fine mese",
+      "rimasti al verde"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-05",
+    "expressions": [
+      "messo il dito nella piaga",
+      "messo il dito",
+      "il dito nella piaga"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-06",
+    "expressions": [
+      "buco nell'acqua"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-07",
+    "expressions": [
+      "gettato la spugna",
+      "ministro",
+      "trattative"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-08",
+    "expressions": [
+      "alla mano"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-09",
+    "expressions": [
+      "scena muta",
+      "esame orale"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-10",
+    "expressions": [
+      "colpo di fortuna",
+      "ultimo minuto",
+      "centravanti"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-11",
+    "expressions": [
+      "fare le ore piccole",
+      "in tempo",
+      "per finire"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-12",
+    "expressions": [
+      "caduta nel vuoto"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-13",
+    "expressions": [
+      "costa un occhio della testa",
+      "un occhio della testa",
+      "costa un occhio"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-14",
+    "expressions": [
+      "testa calda"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-15",
+    "expressions": [
+      "fare il bastian contrario",
+      "c'è bisogno",
+      "bastian contrario"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-16",
+    "expressions": [
+      "in alto mare"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-17",
+    "expressions": [
+      "con la coda tra le gambe",
+      "tornato a casa",
+      "la sconfitta"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-18",
+    "expressions": [
+      "via libera",
+      "dato il via libera",
+      "governo"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-19",
+    "expressions": [
+      "acqua passata"
+    ]
+  },
+  {
+    "source_sent_id": "IT-check-20",
+    "expressions": [
+      "le mani bucate",
+      "ha le mani bucate",
+      "spende tutto il budget"
+    ]
+  }
+]

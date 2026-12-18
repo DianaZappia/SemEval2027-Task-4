@@ -1,0 +1,102 @@
+[
+  {
+    "source_sent_id": "EN-check-01",
+    "raw_text": "After the meeting, the manager decided to bite the bullet and cut the budget.",
+    "text": "After the meeting, the manager decided to [[bite the bullet]] and cut the budget."
+  },
+  {
+    "source_sent_id": "EN-check-02",
+    "raw_text": "The new intern really dropped the ball on the client report last week.",
+    "text": "The new intern really [[dropped the ball]] on the client report last week."
+  },
+  {
+    "source_sent_id": "EN-check-03",
+    "raw_text": "Her grandfather finally kicked the bucket at the age of ninety-five.",
+    "text": "Her grandfather finally [[kicked the bucket]] at the age of ninety-five."
+  },
+  {
+    "source_sent_id": "EN-check-04",
+    "raw_text": "The negotiations are up in the air until the minister returns.",
+    "text": "The negotiations are [[up in the air]] until the minister returns."
+  },
+  {
+    "source_sent_id": "EN-check-05",
+    "raw_text": "That old car cost him an arm and a leg to repair.",
+    "text": "That old car cost him [[an arm and a leg]] to repair."
+  },
+  {
+    "source_sent_id": "EN-check-06",
+    "raw_text": "We should not beat around the bush when we discuss the layoffs.",
+    "text": "We should not [[beat around the bush]] when we discuss the layoffs."
+  },
+  {
+    "source_sent_id": "EN-check-07",
+    "raw_text": "The senator was on the fence about the new tax bill.",
+    "text": "The senator was [[on the fence]] about the new tax bill."
+  },
+  {
+    "source_sent_id": "EN-check-08",
+    "raw_text": "The concert tickets sold like hot cakes this morning.",
+    "text": "The concert tickets sold like [[hot cakes]] this morning."
+  },
+  {
+    "source_sent_id": "EN-check-09",
+    "raw_text": "The company tried to sweep the problem under the rug for months.",
+    "text": "The company tried to [[sweep the problem under the rug]] for months."
+  },
+  {
+    "source_sent_id": "EN-check-10",
+    "raw_text": "His speech was a red herring meant to distract the voters.",
+    "text": "His speech was a [[red herring]] meant to distract the voters."
+  },
+  {
+    "source_sent_id": "EN-check-11",
+    "raw_text": "The project finally got off the ground after two years of planning.",
+    "text": "The project finally [[got off the ground]] after two years of planning."
+  },
+  {
+    "source_sent_id": "EN-check-12",
+    "raw_text": "My brother is a real couch potato during the winter holidays.",
+    "text": "My brother is a real [[couch potato]] during the winter holidays."
+  },
+  {
+    "source_sent_id": "EN-check-13",
+    "raw_text": "The coach told the players to pull their socks up before the final.",
+    "text": "The coach told the players to [[pull their socks up]] before the final."
+  },
+  {
+    "source_sent_id": "EN-check-14",
+    "raw_text": "Losing the contract was a blessing in disguise for the small firm.",
+    "text": "Losing the contract was a [[blessing in disguise]] for the small firm."
+  },
+  {
+    "source_sent_id": "EN-check-15",
+    "raw_text": "The mayor let the cat out of the bag about the new stadium.",
+    "text": "The mayor [[let the cat out of the bag]] about the new stadium."
+  },
+  {
+    "source_sent_id": "EN-check-16",
+    "raw_text": "The two families have buried the hatchet after years of disputes.",
+    "text": "The two families have [[buried the hatchet]] after years of disputes."
+  },
+  {
+    "source_sent_id": "EN-check-17",
+    "raw_text": "Everyone at the party was over the moon about the engagement.",
+    "text": "Everyone at the party was [[over the moon]] about the engagement."
+  },
+  {
+    "source_sent_id": "EN-check-18",
+    "raw_text": "The investigation is just the tip of the iceberg, according to the journalist.",
+    "text": "The investigation is just [[the tip of the iceberg]], according to the journalist."
+  },
+  {
+    "source_sent_id": "EN-check-19",
+    "raw_text": "She always goes the extra mile for her students.",
+    "text": "She always [[goes the extra mile]] for her students."
+  },
+  {
+    "source_sent_id": "EN-check-20",
+    "raw_text": "The opposition leader threw in the towel after the third defeat.",
+    "text": "The opposition leader [[threw in the towel]] after the third defeat."
+  }
+]

@@ -1,0 +1,247 @@
+{
+  "runs": [
+    "results/rewrite_gemma4-31b_enit"
+  ],
+  "items": {
+    "1": {
+      "id": "EN-check-11",
+      "order": [
+        0
+      ]
+    },
+    "2": {
+      "id": "EN-check-05",
+      "order": [
+        0
+      ]
+    },
+    "3": {
+      "id": "EN-check-13",
+      "order": [
+        0
+      ]
+    },
+    "4": {
+      "id": "EN-check-02",
+      "order": [
+        0
+      ]
+    },
+    "5": {
+      "id": "EN-check-03",
+      "order": [
+        0
+      ]
+    },
+    "6": {
+      "id": "EN-check-14",
+      "order": [
+        0
+      ]
+    },
+    "7": {
+      "id": "EN-check-09",
+      "order": [
+        0
+      ]
+    },
+    "8": {
+      "id": "EN-check-17",
+      "order": [
+        0
+      ]
+    },
+    "9": {
+      "id": "EN-check-06",
+      "order": [
+        0
+      ]
+    },
+    "10": {
+      "id": "EN-check-10",
+      "order": [
+        0
+      ]
+    },
+    "11": {
+      "id": "EN-check-01",
+      "order": [
+        0
+      ]
+    },
+    "12": {
+      "id": "EN-check-15",
+      "order": [
+        0
+      ]
+    },
+    "13": {
+      "id": "EN-check-04",
+      "order": [
+        0
+      ]
+    },
+    "14": {
+      "id": "EN-check-20",
+      "order": [
+        0
+      ]
+    },
+    "15": {
+      "id": "EN-check-07",
+      "order": [
+        0
+      ]
+    },
+    "16": {
+      "id": "EN-check-08",
+      "order": [
+        0
+      ]
+    },
+    "17": {
+      "id": "EN-check-19",
+      "order": [
+        0
+      ]
+    },
+    "18": {
+      "id": "EN-check-12",
+      "order": [
+        0
+      ]
+    },
+    "19": {
+      "id": "EN-check-16",
+      "order": [
+        0
+      ]
+    },
+    "20": {
+      "id": "EN-check-18",
+      "order": [
+        0
+      ]
+    },
+    "21": {
+      "id": "IT-check-18",
+      "order": [
+        0
+      ]
+    },
+    "22": {
+      "id": "IT-check-14",
+      "order": [
+        0
+      ]
+    },
+    "23": {
+      "id": "IT-check-02",
+      "order": [
+        0
+      ]
+    },
+    "24": {
+      "id": "IT-check-04",
+      "order": [
+        0
+      ]
+    },
+    "25": {
+      "id": "IT-check-08",
+      "order": [
+        0
+      ]
+    },
+    "26": {
+      "id": "IT-check-11",
+      "order": [
+        0
+      ]
+    },
+    "27": {
+      "id": "IT-check-15",
+      "order": [
+        0
+      ]
+    },
+    "28": {
+      "id": "IT-check-10",
+      "order": [
+        0
+      ]
+    },
+    "29": {
+      "id": "IT-check-01",
+      "order": [
+        0
+      ]
+    },
+    "30": {
+      "id": "IT-check-13",
+      "order": [
+        0
+      ]
+    },
+    "31": {
+      "id": "IT-check-19",
+      "order": [
+        0
+      ]
+    },
+    "32": {
+      "id": "IT-check-07",
+      "order": [
+        0
+      ]
+    },
+    "33": {
+      "id": "IT-check-12",
+      "order": [
+        0
+      ]
+    },
+    "34": {
+      "id": "IT-check-20",
+      "order": [
+        0
+      ]
+    },
+    "35": {
+      "id": "IT-check-16",
+      "order": [
+        0
+      ]
+    },
+    "36": {
+      "id": "IT-check-05",
+      "order": [
+        0
+      ]
+    },
+    "37": {
+      "id": "IT-check-09",
+      "order": [
+        0
+      ]
+    },
+    "38": {
+      "id": "IT-check-17",
+      "order": [
+        0
+      ]
+    },
+    "39": {
+      "id": "IT-check-03",
+      "order": [
+        0
+      ]
+    },
+    "40": {
+      "id": "IT-check-06",
+      "order": [
+        0
+      ]
+    }
+  }
+}
