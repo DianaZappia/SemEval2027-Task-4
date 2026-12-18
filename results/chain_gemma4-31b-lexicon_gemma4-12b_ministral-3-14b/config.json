@@ -1,0 +1,14 @@
+{
+  "task": "chain",
+  "split": "train",
+  "runs": [
+    "results/rewrite_gemma4-31b_lexicon",
+    "results/rewrite_gemma4-12b_team",
+    "results/rewrite_ministral-3-14b_team"
+  ],
+  "expressions": [
+    "results/identify_lexicon_gemma4-31b",
+    "results/identify_gemma4-31b_team",
+    "results/identify_gemma4-31b_ranked"
+  ]
+}

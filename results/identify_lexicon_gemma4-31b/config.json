@@ -1,0 +1,13 @@
+{
+  "task": "lexicon",
+  "split": "train",
+  "lexicon": "train",
+  "expressions": [
+    "identify_gemma4-31b_team",
+    "identify_gemma4-31b_ranked"
+  ],
+  "min_content_words": 2,
+  "min_content_length": 3,
+  "min_japanese_length": 3,
+  "slack": 3
+}

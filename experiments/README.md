@@ -49,6 +49,17 @@ Measures, in percent:
 
 Words are compared with the raw sentence, characters for Japanese. `dev` and `holdout` split the sentences by expression: choose prompts on `dev` and confirm them on `holdout`.
 
+## Use known idioms
+
+`lexicon.py` looks for idioms annotated in the training set. When one occurs in a sentence it becomes the expression, otherwise the first answer of the runs given in `--expressions` is kept. On the training set a sentence never uses its own idiom, nor that of an identical sentence.
+
+```
+python experiments/lexicon.py --run identify_lexicon_gemma4-31b --expressions results/identify_gemma4-31b_team results/identify_gemma4-31b_ranked
+python experiments/score_identification.py results/identify_lexicon_gemma4-31b
+```
+
+An idiom matches when the first five letters of each of its words occur within its length plus three words. Idioms with fewer than two words of three letters or more are left out, and so are Japanese idioms shorter than three characters. For other data, such as `check_data`, pass `--split` and `--target-data-dir`; the lexicon is still read from `--data-dir`.
+
 ## Rewrite with the identified expression
 
 ```
@@ -65,7 +76,7 @@ The first answer of each run given in `--expressions` is collected. The prompt a
 
 With both prompts the output is refused if it is empty, unchanged, on several lines, or still contains one of the collected expressions. The model is then asked again, at most twice, with the reason and the expression still present. Words are compared by their first five letters, as in the team's scripts. `--check first` checks only the first expression, as the runs of 17 December did.
 
-`--reuse RUN` copies from an earlier run with the same model, prompt, first expression run and settings every paraphrase that passes the checks, and generates only the others:
+`--reuse RUN...` copies from earlier runs with the same model, prompt and settings every paraphrase whose first expression is unchanged, and generates only the others. With a different `--check`, or several expressions per sentence, only paraphrases that pass the new checks are copied. The first run given wins:
 
 ```
 python experiments/rewrite.py --run rewrite_gemma4-31b_check --model gemma4:31b --prompt rewrite_team --think off --expressions results/identify_gemma4-31b_team results/identify_gemma4-31b_ranked --reuse results/rewrite_gemma4-31b_team

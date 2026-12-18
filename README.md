@@ -2,7 +2,7 @@
 
 Sistema in due passi per parafrasare frasi con un idioma, su modelli aperti eseguiti con Ollama:
 
-1. **Identificazione**: `gemma4:31b` indica l'espressione idiomatica della frase.
+1. **Identificazione**: se la frase contiene un idioma già annotato nel training lo usiamo (`experiments/lexicon.py`); altrimenti `gemma4:31b` indica l'espressione idiomatica.
 2. **Riscrittura**: `gemma4:31b` riscrive la frase con il prompt del gruppo (quello di Diana). Se la parafrasi contiene ancora l'espressione trovata, riprova fino a due volte nominandola.
 
 Facoltativo: una **catena** che passa a `gemma4:12b` e poi a `ministral-3:14b` quando la parafrasi del 31b contiene ancora l'espressione.
@@ -17,8 +17,10 @@ Macro BERTScore con l'idioma che azzera il punteggio, calcolato dal valutatore u
 | `gemma4:12b`, metodo di Diana | 72.12 | branch `dianaZ` |
 | `gemma4:12b`, prompt del gruppo + espressioni del 31b | 75.60 | `results/rewrite_gemma4-12b_team` |
 | `ministral-3:14b`, idem | 77.33 | `results/rewrite_ministral-3-14b_team` |
-| **`gemma4:31b`, idem** | **80.33** | `results/rewrite_gemma4-31b_team` |
-| **Catena 31b → 12b → ministral** | **81.55** | `results/chain_gemma4-31b_gemma4-12b_ministral-3-14b` |
+| `gemma4:31b`, idem | 80.33 | `results/rewrite_gemma4-31b_team` |
+| Catena 31b → 12b → ministral | 81.55 | `results/chain_gemma4-31b_gemma4-12b_ministral-3-14b` |
+| **`gemma4:31b` + idiomi noti** | **82.79** | `results/rewrite_gemma4-31b_lexicon` |
+| **Catena con idiomi noti** | **83.46** | `results/chain_gemma4-31b-lexicon_gemma4-12b_ministral-3-14b` |
 
 Prove scartate, con i risultati fuori dal repository:
 
@@ -30,12 +32,15 @@ Prove scartate, con i risultati fuori dal repository:
 
 Identificazione: espressione trovata (sovrapposizione di almeno metà delle parole), prompt del gruppo.
 
-| `gemma4:12b` | `gemma4:26b` | `gemma4:31b` | `ministral-3:14b` |
-|---|---|---|---|
-| 69.6% | 71.1% | 73.2% | 43.4% |
+| `gemma4:12b` | `gemma4:26b` | `gemma4:31b` | `ministral-3:14b` | 31b + idiomi noti del training (`experiments/lexicon.py`) |
+|---|---|---|---|---|
+| 69.6% | 71.1% | 73.2% | 43.4% | 79.4% |
+
+L'ultima colonna parte dal 31b con le risposte di entrambi i prompt di identificazione (75.7%). Per gli idiomi noti, ogni frase di training usa solo gli idiomi delle altre frasi.
 
 ## Cosa abbiamo imparato
 
+- **Gli idiomi noti dal training valgono circa 2,5 punti:** il 31b passa da 80.33 a 82.79, con forti guadagni in portoghese (74 → 86), ebraico, rumeno e polacco. Su questi dati la frase non può usare il proprio idioma, ma gli idiomi frequenti (come i giorni della settimana in portoghese) favoriscono la stima.
 - **Il collo di bottiglia è l'identificazione.** Con l'espressione giusta, il 31b lascia l'idioma in 10 frasi su 1.215. Con quella sbagliata, in 181 su 386.
 - **Conviene il prompt del gruppo, che chiede di togliere qualsiasi idioma:** spesso rimedia quando l'identificazione sbaglia. Nominare l'espressione già alla prima richiesta peggiora di circa 8 punti.
 - **La catena guadagna perché gli altri modelli scelgono da soli cosa togliere.** Far riprovare lo stesso modello su un'altra espressione non aiuta.
@@ -59,16 +64,16 @@ Servono Python 3.10+, Ollama 0.40.22, una GPU da 24 GB per il 31b e i dati uffic
 ```
 python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
 for p in team ranked; do python experiments/identify.py --run identify_gemma4-31b_$p --model gemma4:31b --prompt identify_$p --think off; done
-E="results/identify_gemma4-31b_team results/identify_gemma4-31b_ranked"
-python experiments/rewrite.py --run rewrite_gemma4-31b_team --model gemma4:31b --prompt rewrite_team --think off --check first --expressions $E
-python experiments/score.py results/rewrite_gemma4-31b_team
+python experiments/lexicon.py --run identify_lexicon_gemma4-31b --expressions results/identify_gemma4-31b_team results/identify_gemma4-31b_ranked
+python experiments/rewrite.py --run rewrite_gemma4-31b_lexicon --model gemma4:31b --prompt rewrite_team --think off --check first --expressions results/identify_lexicon_gemma4-31b
+python experiments/score.py results/rewrite_gemma4-31b_lexicon
 ```
 
 Per il test si aggiunge `--split test` e si crea il file da consegnare con `python experiments/package.py results/<run>`.
 
 ## Giudizio manuale
 
-- `sheets/31b_vs_chain`: le 93 frasi in cui 31b e catena differiscono. In 30 vince la catena perché il 31b lascia l'idioma; nelle 55 in cui entrambi lo tolgono decide la fedeltà.
+- `sheets/31b_vs_chain`: le 100 frasi in cui 31b con idiomi noti e catena con idiomi noti differiscono. In 21 vince la catena perché il 31b lascia l'idioma, in 1 il contrario; nelle 74 in cui entrambi lo tolgono decide la fedeltà.
 - `sheets/enit`: le 40 frasi inglesi e italiane.
 
 Apri `sheet.csv` con un foglio di calcolo e, per ogni parafrasi, compila:

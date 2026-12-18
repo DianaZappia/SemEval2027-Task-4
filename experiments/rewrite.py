@@ -90,23 +90,28 @@ def checked_expressions(config, expressions):
     return expressions if config["check"] == "all" else expressions[:1]
 
 
-def load_reusable(reuse_dir, config, language, expressions):
-    if not reuse_dir:
-        return {}
-    previous = read_json(reuse_dir / "config.json")
-    changed = [key for key in REUSE_KEYS if previous.get(key) != config[key]]
-    if previous.get("expressions", [None])[0] != config["expressions"][0]:
-        changed.append("expressions")
-    if changed:
-        raise ValueError(f"{reuse_dir.name} differs in: {', '.join(changed)}")
+def load_reusable(reuse_dirs, config, language, expressions):
     reusable = {}
-    for identifier, row in load_progress(reuse_dir / language / PROGRESS_FILE).items():
-        found = expressions.get(identifier, [])
-        checked = checked_expressions(config, found)
-        if row["status"] == "ok" and not kept_expression(
-            checked, row["prediction"], language
-        ):
-            reusable[identifier] = {**row, "expressions": found, "reused": True}
+    for reuse_dir in reuse_dirs or []:
+        previous = read_json(reuse_dir / "config.json")
+        changed = [key for key in REUSE_KEYS if previous.get(key) != config[key]]
+        if changed:
+            raise ValueError(f"{reuse_dir.name} differs in: {', '.join(changed)}")
+        same_check = previous.get("check", "first") == config["check"]
+        progress = load_progress(reuse_dir / language / PROGRESS_FILE)
+        for identifier, row in progress.items():
+            if identifier in reusable:
+                continue
+            found = expressions.get(identifier, [])
+            earlier = row.get("expressions", [row.get("expression", "")])
+            if (earlier[0] if earlier else "") != (found[0] if found else ""):
+                continue
+            checked = checked_expressions(config, found)
+            passes = row["status"] == "ok" and not kept_expression(
+                checked, row["prediction"], language
+            )
+            if (same_check and len(found) <= 1) or passes:
+                reusable[identifier] = {**row, "expressions": found, "reused": True}
     return reusable
 
 
@@ -240,7 +245,7 @@ def parse_args():
     parser.add_argument("--expressions", type=Path, nargs="+", required=True)
     parser.add_argument("--prompt", default="rewrite_guided")
     parser.add_argument("--check", choices=["all", "first"], default="all")
-    parser.add_argument("--reuse", type=Path)
+    parser.add_argument("--reuse", type=Path, nargs="+")
     parser.add_argument("--split", choices=SPLIT_LANGUAGES, default="train")
     parser.add_argument("--langs", nargs="+", choices=LANGUAGES, metavar="LANG")
     parser.add_argument("--limit", type=int, default=0)
