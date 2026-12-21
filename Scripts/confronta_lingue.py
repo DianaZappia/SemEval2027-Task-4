@@ -91,6 +91,9 @@ def main():
     ap.add_argument("--root", required=True, help="cartella par-parseme (con le cartelle delle lingue e tools)")
     ap.add_argument("--langs", default=ALL, help="codici separati da virgola (default: tutte e 13)")
     ap.add_argument("--models", required=True, help="separati da virgola")
+    ap.add_argument("--mode", choices=["one", "official"], default="one",
+                    help="one = il nostro prompt (default); official = prompt e parametri della baseline ufficiale "
+                         "(messaggio di sistema + utente, temperatura 0.01, nessun retry, nessun esempio)")
     ap.add_argument("--shots-list", default="0")
     ap.add_argument("--retry-list", default="2")
     ap.add_argument("--temperatures", default="0.01")
@@ -111,6 +114,11 @@ def main():
     shots = [int(x) for x in a.shots_list.split(",")]
     retries = [int(x) for x in a.retry_list.split(",")]
     temps = [float(x) for x in a.temperatures.split(",")]
+    if a.mode == "official":
+        if shots != [0] or retries != [0] or temps != [0.01]:
+            print("Modo official: forzo esempi=0, retry=0, temperatura=0.01 (come la baseline ufficiale).", flush=True)
+        shots, retries, temps = [0], [0], [0.01]
+    msuf = "_official" if a.mode == "official" else ""   # il nome file cambia solo in modo official: i file vecchi restano validi
     if not a.no_eval and not ensure_eval(tools):
         sys.exit(1)
     os.makedirs(a.out_dir, exist_ok=True)
@@ -147,16 +155,16 @@ def main():
             print(f"== {model}: non installato (ollama pull {model}), salto", flush=True)
             k += len(langs)
             continue
-        label = f"{model} s{sh} r{rt} t{tp}"
+        label = f"{model} s{sh} r{rt} t{tp}" + (" official" if a.mode == "official" else "")
         for L in langs:
             k += 1
-            base = os.path.abspath(os.path.join(a.out_dir, L, f"{safe(model)}_s{sh}_r{rt}_t{tp}_e{a.every}_n{a.n}"))
+            base = os.path.abspath(os.path.join(a.out_dir, L, f"{safe(model)}_s{sh}_r{rt}_t{tp}_e{a.every}_n{a.n}{msuf}"))
             secs = ""
             if not os.path.exists(base + ".json") and a.report_only:
                 continue
             if not os.path.exists(base + ".json"):
                 cmd = [sys.executable, os.path.join(HERE, "paraphrase.py"), "--data", train_paths[L],
-                       "--lang", L, "--model", model, "--mode", "one", "--retry", str(rt), "--shots", str(sh),
+                       "--lang", L, "--model", model, "--mode", a.mode, "--retry", str(rt), "--shots", str(sh),
                        "--every", str(a.every), "--n", str(a.n), "--temperature", str(tp), "--seed", str(a.seed),
                        "--host", a.host, "--out", base]
                 if model.startswith("gpt-oss"):
