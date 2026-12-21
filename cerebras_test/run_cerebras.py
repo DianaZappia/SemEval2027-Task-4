@@ -36,8 +36,6 @@ DEFAULT_DATA_ROOT = BASE_DIR / "sharedtask-data-master-par-parseme" / "par-parse
 DEFAULT_GIORGIO_IDENT = BASE_DIR / "SemEval2027-Task-4-giorgio" / "results" / "identify_lexicon_gemma4-31b"
 DEFAULT_OUT_ROOT = Path(__file__).resolve().parent / "outputs"
 
-# --- Prompt esatti di Diana (Summary_prompt_config.md / paraphrase.py v7) ---
-
 ONE_TEMPLATE = (
     "You are a Romanian language expert. Rewrite the sentence below so that it keeps "
     "exactly the same meaning but no longer contains any idiom or multiword expression "
@@ -170,7 +168,6 @@ class RateLimitedClient:
 
         backoff = 15.0
         for attempt in range(6):
-            # Rispetta il rate limit (es. 12.5s -> max ~4.8 req/min)
             now = time.time()
             wait = self.min_interval - (now - self.last_call_ts)
             if wait > 0:
@@ -200,7 +197,6 @@ class RateLimitedClient:
                 backoff = min(backoff * 2, 180.0)
             except (APIConnectionError, APIError) as e:
                 msg = str(e)
-                # Se il provider non supporta reasoning_effort o seed, fallback pulito
                 if "reasoning_effort" in msg and "reasoning_effort" in kwargs:
                     self.reasoning_effort = "none"
                     continue
@@ -250,7 +246,7 @@ def write_lang_outputs(lang_out_dir: Path, items: list[dict], done: dict[str, di
         if sid not in done:
             continue
         rec = done[sid]
-        pred = rec["prediction"].strip() or orig  # Mai stringa vuota (fa crashare BERTScore!)
+        pred = rec["prediction"].strip() or orig
         preds.append({"source_sent_id": sid, "prediction": pred})
         csv_rows.append(
             {

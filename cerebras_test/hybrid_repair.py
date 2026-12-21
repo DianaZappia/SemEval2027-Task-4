@@ -1,33 +1,4 @@
 #!/usr/bin/env python3
-"""
-Par-PARSEME (SemEval-2027 Task 4) — Pipeline ibrida v2 (100% blind, zero data leakage):
-Catena locale di Giorgio (gemma4:31b+lexicon -> gemma4:12b -> ministral-3:14b)
-potenziata con gpt-oss-120b (Cerebras API) tramite:
-  1) Raffinazione incrementale sulla miglior parafrasi locale (non riparte da zero
-     dall'originale, quindi non reintroduce mai espressioni gia' rimosse da gemma4:31b).
-  2) Check blind di non-regressione (accetta la riparazione solo se rimuove strettamente
-     piu' espressioni senza reintrodurne nessuna gia' rimossa e senza troncare/espandere).
-  3) Modalita' 'dual' con 4° identificatore indipendente (gpt-oss-120b) per catturare
-     gli idiomi sfuggiti a gemma4:31b, con filtro anti-falsi-positivi 100% blind.
-
-Due modalita' (--mode):
-  - repair (~25 min per tutte le 1.601 frasi, ~122-180 chiamate API):
-      Raffina solo le ~122 frasi in cui tutti e 3 i modelli locali hanno fallito il check
-      blind sui 3 identificatori di Giorgio.
-  - dual (micro-test 40 frasi ~10 min; run completa 1.601 frasi ~1 notte con caffeinate -i):
-      Aggiunge gpt-oss-120b come 4° identificatore indipendente (identify_ranked) e
-      raffina incrementalmente le frasi in cui l'espressione trovata e' ancora presente.
-
-Esempi d'uso:
-  # 1) Stage 1 v2 completo su tutte e 13 le lingue (~25 min):
-  python3 gpt_oss_120b_exp/hybrid_repair.py --run hybrid_refine_120b --mode repair
-
-  # 2) Stage 2 micro-test su 40 frasi delle 4 lingue con piu' zeri (~10 min):
-  python3 gpt_oss_120b_exp/hybrid_repair.py --run hybrid_dual_v2_test --mode dual --langs HE RO FR JA --limit 10
-
-  # 3) Stage 2 completo su tutte e 13 le lingue (~1 notte):
-  caffeinate -i python3 gpt_oss_120b_exp/hybrid_repair.py --run hybrid_dual_v2_120b --mode dual
-"""
 
 import argparse
 import csv
@@ -117,8 +88,6 @@ REFINE_RETRY_TEMPLATE = (
 )
 
 
-# --- Normalizzazione e controlli blind (identici a Giorgio rewrite.py / chain.py) ---
-
 def simplify(word: str) -> str:
     decomposed = unicodedata.normalize("NFD", word.lower())
     kept = "".join(c for c in decomposed if unicodedata.category(c) != "Mn")
@@ -178,7 +147,6 @@ def plausible_mwe(candidate: str, sentence: str, lang: str) -> bool:
         return 2 <= c_len <= max(12, int(0.55 * s_len))
     c_words = normalize_text(candidate).split()
     s_words = max(len(normalize_text(sentence).split()), 1)
-    # Almeno 2 parole (o 1 parola lunga composta in lingue germaniche/slave) e non > 60% della frase
     if len(c_words) == 1:
         if lang not in ("SV", "DE", "SL", "LV", "PL", "UK", "KA") or len(c_words[0]) < 8:
             return False
@@ -196,8 +164,6 @@ def parse_ranked_candidates(raw_text: str, sentence: str, lang: str, limit: int 
             candidates.append(cand)
     return candidates[:limit]
 
-
-# --- Client API con rate limiting ---
 
 class HybridClient:
     def __init__(
@@ -269,8 +235,6 @@ class HybridClient:
     def ask_sentence(self, prompt: str, reasoning_effort: str = "medium") -> str:
         return clean_response(self.ask_raw(prompt, reasoning_effort=reasoning_effort))
 
-
-# --- Caricamento dati Giorgio ---
 
 def load_giorgio_runs(lang: str) -> list[tuple[str, dict[str, str]]]:
     runs = []
@@ -525,7 +489,6 @@ def process_language(
         gpt_expr = ""
 
         try:
-            # In modalita' dual: 4° identificatore indipendente (gpt-oss-120b) con filtro blind
             if mode == "dual":
                 if sid in ident_done:
                     gpt_cands = ident_done[sid].get("expressions", [])
@@ -543,7 +506,6 @@ def process_language(
                             all_exprs.append(gpt_expr)
                         break
 
-            # Controlla se una delle 3 run locali di Giorgio soddisfa gia' TUTTE le espressioni
             chosen_source = None
             chosen_pred = None
             for run_name, pred_map in giorgio_runs:
@@ -558,7 +520,6 @@ def process_language(
             retries_used = 0
 
             if chosen_pred is None:
-                # Scegli la miglior base locale e raffinala incrementalmente con gpt-oss-120b!
                 base_name, base_pred, base_rem = pick_best_local_base(
                     orig, sid, giorgio_runs, all_exprs, lang
                 )
@@ -580,8 +541,6 @@ def process_language(
                 )
                 new_rem = remaining_expressions(all_exprs, new_pred, lang) if new_valid else all_exprs
 
-                # Accetta SOLO se: valida + rimuove strettamente piu' espressioni + non reintroduce
-                # nessuna espressione che base_pred aveva gia' rimosso!
                 no_regression = set(new_rem).issubset(set(base_rem))
                 if new_valid and no_regression and (len(new_rem) == 0 or len(new_rem) < len(base_rem)):
                     chosen_pred = new_pred
