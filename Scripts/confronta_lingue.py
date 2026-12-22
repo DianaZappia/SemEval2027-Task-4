@@ -94,6 +94,10 @@ def main():
     ap.add_argument("--mode", choices=["one", "official"], default="one",
                     help="one = il nostro prompt (default); official = prompt e parametri della baseline ufficiale "
                          "(messaggio di sistema + utente, temperatura 0.01, nessun retry, nessun esempio)")
+    ap.add_argument("--prompts", default="",
+                    help="scala dei prompt, con i parametri della baseline (esempi 0, retry 0, temperatura 0.01): livelli separati da virgola "
+                         "tra scarno, medio, ufficiale, ufficiale_task, nostro. 'ufficiale' = --mode official e 'nostro' = il nostro prompt "
+                         "con retry 0 riusano i file gia' fatti")
     ap.add_argument("--shots-list", default="0")
     ap.add_argument("--retry-list", default="2")
     ap.add_argument("--temperatures", default="0.01")
@@ -118,7 +122,23 @@ def main():
         if shots != [0] or retries != [0] or temps != [0.01]:
             print("Modo official: forzo esempi=0, retry=0, temperatura=0.01 (come la baseline ufficiale).", flush=True)
         shots, retries, temps = [0], [0], [0.01]
-    msuf = "_official" if a.mode == "official" else ""   # il nome file cambia solo in modo official: i file vecchi restano validi
+    levels = [x.strip() for x in a.prompts.split(",") if x.strip()]
+    for lv in levels:
+        if lv not in ("scarno", "medio", "ufficiale", "ufficiale_task", "nostro"):
+            sys.exit(f"Livello di prompt sconosciuto: {lv} (scarno, medio, ufficiale, ufficiale_task, nostro)")
+    if levels:
+        shots, retries, temps = [0], [0], [0.01]
+        print("Scala dei prompt: forzo esempi=0, retry=0, temperatura=0.01 (parametri della baseline).", flush=True)
+
+    def level_info(lv):
+        """(modo per paraphrase.py, livello prompt, suffisso del nome file, testo aggiunto all'etichetta)."""
+        if lv == "ufficiale" or (not lv and a.mode == "official"):
+            return "official", None, "_official", " official"
+        if lv == "nostro":
+            return "one", None, "", ""
+        if lv:
+            return "prompt", lv, f"_p{lv}", f" prompt={lv}"
+        return a.mode, None, "", ""     # il nome file cambia solo fuori dal modo 'one': i file vecchi restano validi
     if not a.no_eval and not ensure_eval(tools):
         sys.exit(1)
     os.makedirs(a.out_dir, exist_ok=True)
@@ -147,15 +167,16 @@ def main():
         json.dump(data, open(gp, "w", encoding="utf-8"), ensure_ascii=False)
         gold_paths[L], sizes[L] = os.path.abspath(gp), len(data)
 
-    configs = [(m, s, r, t) for m in models for s, r, t in itertools.product(shots, retries, temps)]
+    configs = [(m, s, r, t, lv) for m in models for lv in (levels or [""]) for s, r, t in itertools.product(shots, retries, temps)]
     total, k = len(configs) * len(langs), 0
     rows = []
-    for (model, sh, rt, tp) in configs:
+    for (model, sh, rt, tp, lv) in configs:
+        pmode, plevel, msuf, mlab = level_info(lv)
         if have is not None and model not in have and (model + ":latest") not in have:
             print(f"== {model}: non installato (ollama pull {model}), salto", flush=True)
             k += len(langs)
             continue
-        label = f"{model} s{sh} r{rt} t{tp}" + (" official" if a.mode == "official" else "")
+        label = f"{model} s{sh} r{rt} t{tp}" + mlab
         for L in langs:
             k += 1
             base = os.path.abspath(os.path.join(a.out_dir, L, f"{safe(model)}_s{sh}_r{rt}_t{tp}_e{a.every}_n{a.n}{msuf}"))
@@ -164,9 +185,11 @@ def main():
                 continue
             if not os.path.exists(base + ".json"):
                 cmd = [sys.executable, os.path.join(HERE, "paraphrase.py"), "--data", train_paths[L],
-                       "--lang", L, "--model", model, "--mode", a.mode, "--retry", str(rt), "--shots", str(sh),
+                       "--lang", L, "--model", model, "--mode", pmode, "--retry", str(rt), "--shots", str(sh),
                        "--every", str(a.every), "--n", str(a.n), "--temperature", str(tp), "--seed", str(a.seed),
                        "--host", a.host, "--out", base]
+                if plevel:
+                    cmd += ["--prompt", plevel]
                 if model.startswith("gpt-oss"):
                     cmd += ["--think", "low"]
                 elif model.startswith(("qwen3", "gemma4")):

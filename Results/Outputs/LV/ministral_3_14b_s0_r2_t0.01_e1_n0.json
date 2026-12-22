@@ -1,0 +1,570 @@
+[
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12611-p1s11",
+  "prediction": "Upe aizsalst ar dažādām biezumiem, tāpēc nav jāpēta uz laimi, ka tas notiks."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2273-p3s2",
+  "prediction": "Gūsta vietā Madridē ieradās Angulēmas Margarita, kas, izmantojot savu diplomātes un stāstnieces talantu, panāca brāļa Franciska I atbrīvošanu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6735-p1s1",
+  "prediction": "Maija Dž.Dž.Džilindžers, kas ir latviešu režisors, par savu sešo sievu izvēlējās Ingu Grencberu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9013-p2s13",
+  "prediction": "Šovu novērtēju jau iepriekšējā gadā, bet šajā gadā latiņas dalībniekiem bija uzlabojies rezultāts nozīmīgi augstāk."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p134-p19s1",
+  "prediction": "Ņemot vērā iepriekš minēto, autors domā, ka Administratīvā procesa likuma 195.panta pirmajai daļai ir jābūt formulētai šādi:"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2519-p6s1",
+  "prediction": "Vēl lielāka daļa, ja izteicamies par augu pasaulē, piemēram, no 2500 sugu, kas šajā apgabalā ir ieņēmušas savu vietu un konkurē par izdzīvošanu ar vietējām sugām, ir ievesta pārvaldes iestādes vai dārznieku rīkojumā."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3770-p7s2",
+  "prediction": "Ministra vizītes ietvaros darba kārtībā būs arī jautājums, kas saistīts ar Kadagas ciema ceļu drošības uzlabojumu projektu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9038-p13s1",
+  "prediction": "Ir jāvēro, vai neattīstās pārtikas alerģija, kas rodas pret dažādām ēdienu grupām."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3312-p47s1",
+  "prediction": "Sākot jauno sezonu, gaisotnē bija padrūma, jo briesmas virs visiem karāja."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3297-p18s6",
+  "prediction": "Iespējams, iemesls ir tas, ka pūrā piedzimst bērni tikai no vienas ģimenes puses, nevis no abām."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p154-p18s2",
+  "prediction": "Protams, mēs priekšroku dodam augstākizglītotiem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p10182-p2s7",
+  "prediction": "B. Talcei Dzejas dienas ir satikšanās ar dzejniekiem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p216-p38s7",
+  "prediction": "Tiem, kas tur ienākuši no vidusslāņa, galvā ir tikai viena domas parādīšanās – neļauj, Dievs, zaudēt šo labi atalgojamu darba vietu!"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d8-p127s2",
+  "prediction": "Viņa nemana ne Nelliju, kas klusi un bezskaņīgi atrodas, sēžot uz krēsla blakus karalienes gultai, ne Fredi, kas, tiešs kā stabi, pilnībā balto apavotni rokās spiedot, turpat atrodas blakus, reizēm piekļūstot ar rokām pie gludiem, kā izkaltiem matiem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9-p4s3",
+  "prediction": "Šajā brīdī sapratu, ka atgriešanās iespēja ir beigusies."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2790-p6s5",
+  "prediction": "Iemesli var būt dažādi – sākumā iegāde bija iespējama, jo tuvojās brīdis, kad zāļu darbība beidzas un dažādos valstīs to cenas bija samazinājušās, bet ļoti drīz šāda iegādes iespēja, kā zināms, izbeidzās; tika atrasts jauns veids, kā iegādāties zāles no speciālās palīdzības sistēmas, kurā cenu noteica zemāka nekā pats maksājamais apmaksas līmenis, bet pēc tam šāda iegādes iegūšanas iespēja, kā parasti, beidzās, jo tika atklāts naudas izplūdums; šādas iespējamas īslaicīgas risinājumu variantus varētu turpināt uzskaitīt."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p5341-p3s1",
+  "prediction": "Situācija ir tāda, ka viņa ienāk, apmetas un sāk neapstrādāti izrunāt, savā valodā, ka ja vēlas dzīvot bērnu dzīvi, tad ir nepieciešams transportlīdzeklis, lai citiem nevajadzētu mainīt savu braucienu plānojumu, pārvietojoties ar sabiedriskajiem pārvadājumiem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3297-p19s16",
+  "prediction": "Katram ir jābūt vārda rindā un jāpateic ar savu domāšanu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6768-p6s1",
+  "prediction": "Glorijai nebija ne saprata, ka viņas sieva izjūtas šaubas un viņš grib atcelt laulību un no tās atstāt."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2985-p3s5",
+  "prediction": "Bērns ir veselīgs vai viņam ir mazāki veselības kļūdumi — mazākas sāpes ap vēderu, nedaudz sliktāka garastāvokļa kvalitāte."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-d87-p90s5",
+  "prediction": "Ja tu saprastu, cik naudas tevī ir iztērētas."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-d197-p124s2",
+  "prediction": "Tu esi pilnīgi apēstais?"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6933-p1s1",
+  "prediction": "Realitātes šova dalībnieces Klojas Kardašjanas un basketbola sportista Lamara Odoma attiecības atgādina dramātisku situāciju, kas ir saistīta ar zīdainu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p1094-p9s3",
+  "prediction": "Zivju meklētāji meklē vietas, kur ūdens ir dziļāks, bet sportisti — vietas, kur pakalpojumi ir mazāk maksājoši."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13850-p14s2",
+  "prediction": "Cēloņi, kas viņas uzskatu par misionāru palielināšanai pamato, ir ļoti saistīti ar personu – jūtas par citiem un atbalsts pret sievieti, kuru tēva nepietiekošs dzīves stils aizvedis mirkļos."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p154-p30s2",
+  "prediction": "Mēs tagad šo platformu uztveram vispirms kā lielu tirgu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p154-p1s1",
+  "prediction": "Zivs meklē, kur ir lielāka ūdens dziļums..."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2422-p23s1",
+  "prediction": "Arī Izraēlas arābi organizēja dažādas protestu rindas, bet arābu valstīs ielās piedalījās simtiem cilvēku, kas protestēja, un sadedzināja Izraēlas un ASV valsts simbolus."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d60-p4s5",
+  "prediction": "Un kad tu izej no rīta ārā, galošās, naktskreklā vēl, auksti nav, kaut uz ūdens vannītes plāna ledus kārtiņa turas, vēl gultas siltums glabājas starp sakarsušo ādu un flaneļa audumu, kad pārlaid skatu pagalmam, - visas taciņas nogrābstītas, viss daudzmaz kārtībā, sulas negribīgi tek toverī no bērza: lēni, lēni, lēni."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12384-p3s1",
+  "prediction": "Protams, SEB banka ir privāti īpašuma uzņēmums, un lēmumi par darbības veida maiņu pilnībā atkarīgi no tās vadības izpratnes un saprāta."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p5549-p3s1",
+  "prediction": "Aktieris, turpinot saglabāt racionālu domāšanu, mēģināja panākt, ka rokmūzikas izpildītājs kļūtu klusāks, taču viņam tas neizdevās."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2801-p3s9",
+  "prediction": "Bailēs dzīvojot, var kļūt par neapgalvotiem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d60-p137s3",
+  "prediction": "Vārds ir līdzīgs izskatam, gājienā ir kā jauns zāģis, garš un stiprs, apakšas daļas ir pārslīdējušas kā pēc vētras, ar galvu noliekts uz priekšu, acis nav tieši redzamas."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d184-p148s2",
+  "prediction": "Cilvēks, kas katru dienu mūzicēja ar klarneti, iet miera vietā vienā no nakts brīdiem, un viņa vecā gulta sāka skanēt, bet pēc kāda laika tas skanēja vēlreiz, lai gultā sāktos kustības, šķidras un traucīgas elpas."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d129-p513s3",
+  "prediction": "Pamanīju, ka mūsu visu labprātākais kritiķis, kurš šobrīd ar pamatīti varētu tikt uzskatīts par Katrīnas romāna līdzautoru, nespēja no jaunizveidotās rakstnieces atgriezt ne vienu skatienu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9084-p5s3",
+  "prediction": "Neuzrāda lielu interesi par klausīšanās, taču, ņemot vērā mūsu ierobežotības, tas tomēr ir nozīmīgs."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3427-p8s14",
+  "prediction": "Un atkal jādomā – vai mēs tik ļoti neesam iegājuši negatīvos emocionālos stāvokļus, ka pat aizmirstam par tām veikt noteiktas darbības, kas saistītas ar mūsu emocionālo objektu?"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6008-p3s1",
+  "prediction": "Aktrise, lai demonstrētu divreiz lielākus prasības, paziņo: ja vīrietis aizturas ar filmēšanas komandas darbu, tas tiek uzskatīts par parastu situāciju, bet ja atpaliek no termiņa sieviete, tad viņai piešķir pārmērīgas vārdus un iedvesmas traucējumu nosaukumu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p154-p23s1",
+  "prediction": "Veiksmīgu darbību rezultātu īstā vērtība"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d221-p3s1",
+  "prediction": "Drīz ciems sāka baidīties un nonāca gandrīz pasaules malā."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d221-p8s4",
+  "prediction": "„Man ir ļoti sāpīgi, ka arī lapas nav kritušas, tad mums būtu jāveic vēl vairāk strādāšanas šajā Dieva pamestajā vietā.”"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p2899-p3s1",
+  "prediction": "Ņemot vērā to, ka Latvijā starp uzņēmējiem pastāv spēcīga cīņa par pieprasījumu, ir radušās iespējas nepareizi apzināti izmantot tiesu sistēmu, ierosinājot bez pamata tiesu izskatīšanu un tā rezultātā likvidējot savus pretiniekus tirgū."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d204-p437s5",
+  "prediction": "Sākumā Krancis solīja ievērojami lielāku summu par to, ko viņi plāno iegūt, pārdodot juvelierizstrādājumus oficiāli, bet beigās parādījās, ka saņem mazāku summu, jo pircējam ir ievērojama ieguldījumu un taktiku daudzveidība, ar kuru viņš samazina cenu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p8035-p1s1",
+  "prediction": "Mūžībā aizgājis tautā iemīļotais Rēzeknes koris \"Zaļā kalna\" solists Lauris Komuls."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6610-p1s3",
+  "prediction": "Amala neievēro aktiera vēlēšanos un vienmēr iesaistās traucīgas, izteiksmīgas situācijas, kas var izbeigties smagām sekām."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p9308-p19s1",
+  "prediction": "Rīsiem pievieno daļu pienas, vaniļas un cukura, pēc tam uz lētas uguns, nepārtraukti maišojot, turpina gatavot 3-5 minūtes."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p7602-p6s1",
+  "prediction": "Dežurants tuvojās sapratnei par runāto tēmu un neizrādīja neapmierinājumu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-d197-p156s1",
+  "prediction": "Turklāt Sanī slikti turējās kājās, un man bija jāuzmana, lai viņa nepaslīd uz dušas kabīnes gludajām segām."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p5756-p3s1",
+  "prediction": "Alkoholizma dēļ aktieris apvaino tēva miršanu un ģimenes sadrumstināšanos, īpaši šīs notikumi viņu noveda uz nepareizām dzīves ceļiem, bet mātes miršana aktierim pilnīgi izmainīja garastāvokli."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p539-p13s1",
+  "prediction": "Nesen notiek izmaiņas likumā par tabakas produktu pārdošanu, reklāmu un smēķēšanas ierobežojumu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9774-p6s1",
+  "prediction": "Medūzas parasti augustā un septembra sākumā nonāk pie krasta, jo tās ir pabeigušas savu galveno dzīves funkciju - reprodukciju - un iznīcina."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d218-p2s2",
+  "prediction": "Tur viņš skatās uz pulksteni un sāpē noelšas."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12782-p9s2",
+  "prediction": "Tas ir ļoti nozīmīgi, ja uzmanīgi pārskata Latvijas politiskās elites uzskatus par Austrumlatviju."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13850-p14s1",
+  "prediction": "Gundars Grasbergs, kurš ir apģērbties pret vēju, izskatās kā cilvēks, kurš ir paredzēts globālām pārmaiņām veikt."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p147-p3s3",
+  "prediction": "2001. gadā, kad Latvijā autoceļos notika 558 cilvēku nāve, šis skaits tika uzskatīts par atskaites punktu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d207-p717s9",
+  "prediction": "Iepriekš neinformējis, viņš spēja mani no mājas aizvest bez iepriekšējās paziņas, organizējot divu dienu braucienu uz Londonu, ignorējot iespēju, ka man varētu būt bijušas savas plānu izmaiņas."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p13513-p2s9",
+  "prediction": "Mārtiņš Brūveris no restorāna “Burga” turpinot siltu un mājīgo garu, piedāvāja ēst salātus, kurus bija gatavojis no dārza augu, piegādājot to garšam papildinājumu ar ābolu un meža aveņu medu, kā arī ar cāļa un liellopa gaļu, kas bija apstrādāta un pagatavota kā plānas slāņiņas, bet arī ar meža aveņu medu un gaišu alu, kas bija ieguvuši garšas maiņas procesu. Šīs ēdienu kombinācija radīja priekšstatu par saulainu vasaras dienu, dārza augu izmantojumu un to apvienošanu vienā ēdienā, ko varētu izmantot kā ēdienu patēriņu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13269-p1s2",
+  "prediction": "Kādēļ iztērēt domas, ja efektīvāk ir veikt dažas darbības ar iekārtas elementiem un rezultāts iegūts būs daudz ātrāk?"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p5341-p3s9",
+  "prediction": "Nebūti ierīkojies telpu, un izraisīti emocionālu stresu ar savu bērnu šeit!"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3084-p9s4",
+  "prediction": "Abas spēlē pilnīgi neatbilstošas lomas un atšķiras no Ģirta attēlotā romantiskā un klusā personāža Leona, kas ir no seriāla „Neprāta cena”, bet ir jāpieņem, ka lielāko interesi izraisīs, jo emocionāliem cilvēkiem ir savs pasaulei paredzētais vieta."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p9296-p5s3",
+  "prediction": "Tavas smadzenes, kad tu esi seksa situācijā, veic nozīmīgu darbību, fiksējot emocionālās reakcijas un veidojot endorfīnus (laimes un pozitīvo emociju stimulējošus hormonus) organismā."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p170-p20s2",
+  "prediction": "Ierobežojums atrasties un pārvietoties mežā bez ierobežojumu ir tikai tad, ja tas ir veikts."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p11532-p3s4",
+  "prediction": "Savukārt Ufo ielūdza piedalīties Ufo golfa spēlē - golfa spēlē, kurā izmanto lidojošus diskus."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3312-p13s7",
+  "prediction": "Jūtot, ka vadzis drīz izlauzties, sākām meklēt alternatīvu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3297-p10s4",
+  "prediction": "Bet, saprasties, tāds ilgs laiks kā mēnesis vai divi šajā gadījumā ir tikai neparasts parādījums jūrā."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13078-p8s1",
+  "prediction": "Pirms Austrumeiropas līgas fināla spēles vēl notiks Daugavas sporta nama izmaiņas?"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12821-p8s1",
+  "prediction": "Iepriekšējā gada beigās Latvijas Finanšu ministrija izvirzīja priekšlikumu izmainīt Pievienotās vērtības nodokļa likumu — iekļaut PVN dzīvojamo māju pārvaldīšanas pakalpojumu nodrošinātājus, dzīvokļu īpašnieku kopīgo organizāciju un māju pārvaldītājus."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6098-p6s4",
+  "prediction": "Visvairāk man patika, ka programma palīdzēja veidot pareizu izrunu – tas bija man lielākā grūtība, kāpēc agrāk ļoti kaunējās, kad runāja angliski."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-d197-p34s1",
+  "prediction": "Pāris sēdēja kopā, abi bija jau ļoti veci, starp piecdesmit un piecdesmit pieci gadu vecumu, neko nevienojot, tāpat kā, ja viņus savienojis iepazīšanās pakalpojums, - domāju es, - un ieradušies uz pirmo satiku."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p155-p1s1",
+  "prediction": "Devītais vilnis, kas atnesa brīvību."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p155-p24s1",
+  "prediction": "Viņi neņēma vērā, ka Gorbačovs bija ieviesis politiskās atklātības sešus gadus ilgi."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3259-p20s1",
+  "prediction": "Santa (30) ir izjutusi uz savas ādas: „Jaungadu ar vīru sagaidījām draugu namā."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p10738-p1s1",
+  "prediction": "Šorīt 73 gadus vecais latviešu estrādes vokālais mākslinieks Ojārs Grinbergs pārgājis dzīvi."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6370-p2s1",
+  "prediction": "Producents intervijā ir paziņojis, ka turpinās sakars ar abiem aktieriem un jau tiek veidoti plāni par kopdarbību ar iepriekšējo sastāvu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3736-p2s2",
+  "prediction": "Trešdienas vakarā 79 gadu vecumā nomiris Imants Ziedonis, kurš bija populārs tautā, un šo informāciju apstiprināja aģentūra LETA Kultūras ministrijā."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13273-p13s15",
+  "prediction": "Tāpēc uz vietas klāj galdu ar segumu, sēž tur un atceras par pagājušo cilvēku."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p11002-p8s2",
+  "prediction": "Tajā ir norādīts, ka 1982. gadā dažus nepārausmus veidojušos dokumentus arī nosūtīja Nobela prēmijas piešķiršanas komitejas dalībniekiem, lai ierobežotu Valensa prēmijas piešķiršanu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d204-p129s4",
+  "prediction": "Pats, jo esmu lielā mērā tējas mīļotājs, es apmeklētājiem ar prieku piedāvāju Liptona tumšu vai Monkey King zaļu tēju vai labu kafiju, neatzīstot, ka reizēm arī izņemu no bāra un iekļauju stiprāku dzērienu, ko šajā pašā ēkas stāvā esošā veikalā par naudu varēja iegādāties."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p7814-p8s1",
+  "prediction": "Vairums viesu visu vakaru pavadīja kluba telpās, pārstājot vienu runāšanu un sākot citu, jo tāda spēcīga iespēja satikties ar savu profesiju radiniekiem mūziķiem ir ļoti reta."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p142-p1s1",
+  "prediction": "Inflācija sasniedz devīto augstāko līmeni"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2790-p8s2",
+  "prediction": "Eiropas Komisija ir izteikusi apgalvojumu par nelegālu narkotiku apgrozību."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9793-p1s1",
+  "prediction": "Priecīgas ziņas ir izteicis grupas The Hobos vadītājs Rolands Ūdris – viņš ir devis solījumu par sievu kļūt savai ilggadējai pazīstamajai, mākslinieces dziedātājai un rakstnieces Ilonas Balodes personai."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p1189-p5s4",
+  "prediction": "Abi ir nesaprātīgi un neustājas pārtraucot runāt par to, kur varētu atrasties pašreizējā vietā."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-z29-p4s1",
+  "prediction": "Tīkla plānošanas problēmas kopējā uzdevuma pamatā ilgstošā un vidējā laika posma tīkla plānošanas galvenais mērķis ir noteikt tādu tīkla attīstības plānu, kas nodrošinātu pieprasījuma pieauguma un maiņu apmierināšanu visā plānošanas posma laikā ar ekonomiskām un drošām risinājumiem, ņemot vērā noteiktās ekspluatācijas ierobežojumus."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d1191-p19s2",
+  "prediction": "Visu ilgo vakara laiku viņš mani novēro ar redzes orgāniem, vairākas reizes pieņemies pie manis, mēģina iepazīties, viņu sauc Vitālijs."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d53-p31s7",
+  "prediction": "Cilvēki straumēja uz Sabīnes atdzesinātu telpu, lai izteiktu «Skuiviņš ir informēts, Skuiviņš ir informēts»."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9007-p10s1",
+  "prediction": "Kopš 1953. gada pirmie uz Everesta kalna virsotnes iekāpa Edmunds Hilarijs un Tencings Norgejs, pasaules augstākā kalna apkārtnē savu dzīvi zaudēja vairāk nekā 300 cilvēku."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p8061-p11s3",
+  "prediction": "Ministrs pārtraucis transportlīdzekļa kustību, izstājies ārpus tā un sācis sarunu ar iedzīvotājiem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12703-p3s5",
+  "prediction": "Piemēram, būtu derīgi izskaitīt, cik miljonu šajos 25 gados ir zaudējuši valsts finanses, ko sauc par reformām."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p6240-p6s1",
+  "prediction": "Basketboliste ieteic ikvienam radīt pozitīvu attieksmi pret savu ķermeni, uzmanīt dažādības, jo tikai dažādības dod iespēju radīt pozitīvu attieksmi pret citiem spēlētāju ķermeņiem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12749-p16s3",
+  "prediction": "Bet jāizveido savu dzīves veids, jāstrādā un jāatstāsta no varas lielā pakāpē neapdomātie politiķi, kas ar runām atbalsta Eiropu, bet ar darbiem to sabojā."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p381-p3s2",
+  "prediction": "Saņemties uz koncertu, kurā uzstāsies solists, nav tik vienkārši, ņemot vērā dzīves un darba ritmu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d223-p7s3",
+  "prediction": "Apšu kundzes ir stilīgi apģērbotas kā franču sievietes, viņām seko bērzu apavs – siltas apavkopes, vēlās viesu rudens apģērba detaļas, čigānes un cūkas, arī alksnes, un kā izteiksmīgas sievietes ierodas saules brilles, pavadītas ar atmītniekiem."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12259-p3s1",
+  "prediction": "Restorāna „Rozālija“ darbinieces strādāja ātri un intensīvi, palīdzot pārveidot, izkārtot un novietot visu, kas bija atvesti, līdz tas nonāca uz galda vai iztukšojās no ēdienu daudzveidības."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d60-p105s6",
+  "prediction": "Vai, kā teica mana kaimiņiene, vakaros ir jāstrādā prāts, tad tie tev apkārt izkliedējas."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p9311-p4s1",
+  "prediction": "Obligāti uzmanī arī pašreizējo sezonas modes kolekciju, kas padarīs tavai sirds darbību intensīvāku un veicinās meklēšanu pēc izteiksmīgiem un redzamiem pavasara krāsotumiem!"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3764-p1s1",
+  "prediction": "Valsts galvas sieva Dace Seisuma apmeklēs Latvijas Audžu dzimtu apvienību."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d198-p57s1",
+  "prediction": "Es strādāju uz priekšpēda ar savām mērķtiecībām un savu izskatu, pirms pamostas vīrs un bērni, no vannasistabas es iznāku ar košu ādu, pat ja košums nav pilnīgi reāls."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p5341-p3s6",
+  "prediction": "Uz ko viņa, nu jau palielinot balss spēku, atbildēja – Es neuzskatu par saprotamu ko tu runā, es tavu valodu nepratu un neesmu gatava to saprast."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-d197-p75s2",
+  "prediction": "Meitene pacēla plecus."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d16-p41s10",
+  "prediction": "Jautri pačalojuši, vīri dāmu dēļ bija gatavi izraisīt kaut ko nepatīkamu, kad pēkšņi Kaktusa zieds izcēlās ar spēcīgu triecienu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p9296-p5s4",
+  "prediction": "Katrs nepamanāms detaļas, kas traucē koncentrāciju, radīts negaidītu smadzeņu aktivitātes pārtraukumu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p14185-p5s7",
+  "prediction": "Un tā būtu labāka risinājuma variācija nekā uzskatīt visu par absolūtu patiesību."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p6907-p3s3",
+  "prediction": "Viss notika kā palēlinātā filmā, Ņikita nometās uz viena ceļa un lūdz manu roku, biju apmulsusi, priecīga un aizkustināta, ļoti smaidīga... un atbildēju, priecīgi stāsta Laura."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p13842-p18s4",
+  "prediction": "Bet telefonā runāot reizēm var izteikt tādas informācijas, kas cilvēkam otrā galā var izraisīt smagu traumu vai nāvi."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p5699-p3s1",
+  "prediction": "Mākslinieku ieraudzīja līgavas radinieks un palūdza viņu apmeklēt kāzas, nofotografēties ar jauno pāri un vēlēt jaunlaulātajiem laimi."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p1494-p5s9",
+  "prediction": "Jums ir jāatgriežas pie citas personas, kas spēj pabeigt šos pienākumus, — lūdza M. Bērzlaps."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p7915-p1s1",
+  "prediction": "Sestdien Igaunijas dienvidos, Hallistes baznīcā, Igaunijas valsts vadītājs Tomass Hendriks Ilvess (62) veica laulības ceremoniju ar latviešu amata personu Ievu Kupci (38)."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d1027-p18s2",
+  "prediction": "Uzmetis kūkumu kā lielu jautājuma zīmi, viņš no kabatas izvilka elegantu iemuti un aizsmēķēja, dūmi pacēlās līdz griestu augstumam."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p10802-p6s2",
+  "prediction": "Tomēr daudzi vecāki atzīst, ka nestrādā ātri par ģimenes pieaugumu izdevumu iemeslu dēļ."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p12700-p1s2",
+  "prediction": "Valsts ieņēmumu dienesta augstākās amatpersonas mēģina izskatīties pozitīvāk, publiski kritizējot mazāk nozīmīgus darbiniekus, piemēram, Cēsu VIDa ierindas strādnieci."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p147-p3s1",
+  "prediction": "Satiksmes ministrijas (SM) iesniegtais Ceļu satiksmes drošības programmas (2007–2013) projekts, kurš 12. decembrī tika apstiprināts Ministru kabinetā, tika izstrādāts, ņemot vērā Eiropas Savienības (ES) transporta Baltajā grāmatā izvirzītos mērķus – līdz 2010. gadam samazināt ceļā bojāgājušo skaitu par pusēm."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2313-p15s1",
+  "prediction": "Likums sāks darboties vienā dienu pēc tā paziņošanas."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d128-p13s7",
+  "prediction": "Apstājās pie ceļa atzara, lai izlietu ūdeni."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p2323-p8s1",
+  "prediction": "Aicinu katru, kam šie jautājumi nav vienlīdz svarīgi, palīdzēt jaunajām mātes personām viņu darbībās, jo šis ir vērtīgākais, ko mums ir, — mūsu bērni!"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p1094-p2s3",
+  "prediction": "Nav iespējams pārvietoties uz leju bez remdēšanas."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-c61-p64s7",
+  "prediction": "Nesaudzīga mežu izcirtu rezultātā Baltijas jūras un Rīgas līča piekrastē 18. un 19. gadsimtā izveidojās pārvadājamās kāpas, tādēļ smiltis, kuras vējš pārnesa, pārvietojās no krasta uz zemes iekšienē."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p8078-p23s2",
+  "prediction": "Vīņam tika piešķirts vēl viens amats nākamajā laikposmā, taču Čakste nomira pirms beidzās viņa pilnvaru periods."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12458-p1s1",
+  "prediction": "Siltas apkabes, dzēriens no zāļu sastāva un pozitīva emocionālā stāvokļa veidojums – šie ir galvenie veidi, kā novērst slimības izraisītāju iekļūšanu organismā, domā uzņēmēja Dzintra Abarone."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p11216-p1s2",
+  "prediction": "Izstādē ir redzamas Ilmāra Znotiņa, Aivara Liepiņa, Romāna Kokšarova un Zigismunda Zālmaņa attēli, kuriem ir fiksēti Latvijas sportistu ievērojamākie brīži un jūtības Soču sacensībās šogad februārī."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p12449-p1s5",
+  "prediction": "Vienu dienu vēlējas apmeklēt bērnu ārstu, citu dienu domā par krāsainas galvas apvalka izgatavošanu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-z46-p9s1",
+  "prediction": "Noteiktu lomu skolotāju skaita izmaiņās spēlē arī ekonomiskie apstākļi."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d221-p5s2",
+  "prediction": "Velnam pagāja daudz laika, līdz viņš atgriezās pie savas veselības un radīja idejas par profesionālās darbības iespējām, un saprata, ka viņš, ja nepretoties vēlēšanās kļūt izglītotiem un bagātiem, tomēr šajā vietā šo nevarēs sasniegt."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p715-p16s3",
+  "prediction": "Izvairīšanās no kredītu samaksas Dubaijā nav nekāda smaga problēma, jo nemaksātājus var ieslodzīt parādnieku ieslodzījumā."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d102-p66s2",
+  "prediction": "Laikam pašam savu roku pievienoja."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p10112-p4s2",
+  "prediction": "Bet vasarā, treniņu vietās, notiek arī intensīvi treniņu posmi: no rīta ir rīta aktīva sākums, kam seko maļošana, pēc tam ilgi treniņu sesijas četras stundas garumā, no 9.00 līdz 12.30, otra treniņu sesija notiek no 16.00 vai 16.30 līdz 18.00, 18.30."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3365-p2s3",
+  "prediction": "Kuras Latvijas dziedātājas un ar kādu mūziku Ventspils mērs izraisītu interesi savā elpā?"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d102-p56s4",
+  "prediction": "Un kopumā, viņas domās, viņai nebija visi."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p6536-p3s1",
+  "prediction": "Niks nevar atrast pagaidu atslāgumu vietā, kur ir iegādāts alkoholisks dzēriens, un vēlāk iziet ārā, lai cīnītos ar kādu citu vietas apmeklētāju, kas nav devis iespēju mūziķim dziedāt klusēdam."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p10954-p11s3",
+  "prediction": "Tiesa, ja laiks ir labs, no šīm vietām, īsinot laiku, var novērot, kā ietējotie cilvēki uzvedas."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d1191-p4s6",
+  "prediction": "Mums ir uzlabojoties."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d1270-p14s1",
+  "prediction": "– Es, – Jurelis izteicās, – nedrīkstēšu vienu arī iegādāties tajā teātrī!"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p8230-p2s2",
+  "prediction": "Ārsts no ātrās palīdzības paziņoja, ka viņš manu dzērienu ar mākslīgām vielām ir mainījis."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-dev.conllu a-p134-p25s1",
+  "prediction": "Autors neuzskata, ka šķērsli var izmantot kā piemērotu risinājumu, lai apturētu administratīvā akta spēku arī citās tiesu iestādēs, īpaši ņemot vērā, ka pagaidu noteikumu institūts un administratīvā akta spēka apturēšanas risinājums ir atšķirīgi un neatkarīgi viens no otra."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-d223-p4s1",
+  "prediction": "Viņas paslēpjas lapu un zariņu skarā, ciet patiesas kaitīgas ievainojumas, nevar tikt saglabātas rokās un aizbēg no uzbrucēja."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p8575-p3s1",
+  "prediction": "Jau šajā nedēļā dziedātāja Jenny May izdots jauns singls un videoklips."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-d60-p109s7",
+  "prediction": "Tādiem, kas runā ar uzbļāvienu, nevarēsi pārliecināt."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p3735-p14s2",
+  "prediction": "Četrus ārvalstu komercuzņēmumu pilnvarotos pārstāvjus ir paredzēts saukt pie atbildības par šo noziedzīgo darbību veidošanu, savukārt par naudas iegūšanu no noziedzīgām darībām un tās pārveidošanu par likumīgu - astoņas personas, vienu arī par palīdzību šajā noziedzīgajā darībā, kas izdarīta atkārtoti."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p5670-p3s1",
+  "prediction": "Šī nav pirmā situācija, kad zvaigzne publiski kritizē savu māti, un parasti Dīnas atbilde paliek neizteikta."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p1927-p6s6",
+  "prediction": "Atzinīgi novērtējot Zemgales kolēģes plānoto mērķu sasniegšanu, G. Tomsone ir pārliecināta, ka nav nepieciešams brīdināties par šī izlemuma drosmi, jo viņa labi pazīst arī šīs darbības negatīvos aspektus."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-train.conllu a-p1966-p8s1",
+  "prediction": "Latvijai, ņemot vērā piešķirto atlikušo laika posmu un pieauguma tabulu Eiropas Savienības minimālās naftas produktu nodokļu apmēru sasniegšanai, 2008. gada 1. janvārī ir jāveido augstāka nodokļa pamatapmēra līmenis bezsvina benzīnam – no 209 līdz 226 latiem par tūkstoš litriem vai ar 1,7 latu pieaugumu uz katru litru, tāpat arī naftas produktiem un dīzeļdegvielai – no 178 līdz 192 latiem par tūkstoš litriem vai ar 1,4 latu pieaugumu uz katru litru."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11234/1-5901 UD_Latvian-LVTB/lv_lvtb-ud-test.conllu a-p133-p5s5",
+  "prediction": "Andris Guļāns apstiprināja, ka šis ir katra tiesneša prestiža darbība - ieguldīt savas domas un viedokļus judikatūras datu bāzes satura papildināšanā."
+ }
+]

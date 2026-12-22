@@ -93,6 +93,21 @@ OFFICIAL_USER = (
     "Do not provide explanations. Respond only with the rephrased sentence. SENTENCE\n```{s}```\n"
 )
 
+# Scala dei prompt per lo studio (--mode prompt --prompt LIVELLO). I parametri sono quelli della baseline; cambia solo il testo.
+# Il livello 'ufficiale' e' --mode official; il livello 'nostro' e' --mode one con --retry 0 (vedi confronta_lingue.py --prompts).
+TASK_NOTE = ("The sentence contains exactly one idiomatic or multiword expression (an idiom, a fixed compound noun, "
+             "a light-verb construction or an idiomatic adjective phrase). Replace it with different, ordinary words; "
+             "do not use another idiom in its place. ")
+PROMPT_LEVELS = {
+    # livello: (messaggio di sistema o None, testo utente con {lang} e {s})
+    "scarno": (None, "Paraphrase the following sentence in the {lang} language. "
+                     "Respond only with the paraphrase. SENTENCE\n```{s}```\n"),
+    "medio": (None, "Rephrase the following sentence in the {lang} language to remove multiword expressions. "
+                    "Respond only with the rephrased sentence. SENTENCE\n```{s}```\n"),
+    "ufficiale_task": (OFFICIAL_SYS, OFFICIAL_USER.replace("Respond only with the rephrased sentence.",
+                                                          TASK_NOTE + "Respond only with the rephrased sentence.")),
+}
+
 
 def get_text(it):
     """Frase grezza: 'raw_text' nei file vecchi, 'text' nei file nuovi."""
@@ -231,8 +246,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True)
     ap.add_argument("--model", default="qwen2.5:7b")
-    ap.add_argument("--mode", choices=["one", "two", "official"], default="one",
+    ap.add_argument("--mode", choices=["one", "two", "official", "prompt"], default="one",
                     help="official = prompt della baseline ufficiale (temperatura 0.01)")
+    ap.add_argument("--prompt", choices=sorted(PROMPT_LEVELS), default="medio",
+                    help="solo con --mode prompt: livello della scala dei prompt")
     ap.add_argument("--lang", default=None, help="codice (RO, JA, ...) o nome della lingua; se manca si ricava dalla cartella del file dati")
     ap.add_argument("--think", default="", help="gpt-oss: low | medium | high; modelli come qwen3: off")
     ap.add_argument("--n", type=int, default=10, help="quante frasi (0 = tutte)")
@@ -249,7 +266,7 @@ def main():
     ap.add_argument("--temperature", type=float, default=None, help="default 0.3 (0.01 in mode official)")
     a = ap.parse_args()
     if a.temperature is None:
-        a.temperature = 0.01 if a.mode == "official" else 0.3
+        a.temperature = 0.01 if a.mode in ("official", "prompt") else 0.3
 
     global ONE, IDENT, TWO, RETRY, SHOTS_HEAD, NOSPACE
     a.lang = resolve_lang(a.lang, a.data)
@@ -271,6 +288,9 @@ def main():
         if a.mode == "two":
             found = chat(a, IDENT.format(s=s))
             pred = chat(a, TWO.format(e=found, s=s))
+        elif a.mode == "prompt":
+            sp, up = PROMPT_LEVELS[a.prompt]
+            pred = chat(a, up.format(lang=a.lang, s=s), system=sp)
         elif a.mode == "official":
             pred = chat(a, OFFICIAL_USER.format(lang=a.lang, s=s), system=OFFICIAL_SYS)
         else:

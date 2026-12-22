@@ -1,0 +1,550 @@
+[
+ {
+  "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9817",
+  "prediction": "În ultima întâlnire a șters din capul său greață."
+ },
+ {
+  "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-4927",
+  "prediction": "În acel moment crucial, decizia de a se alătura fostei instituții de securitate a eliminat-o din activitatea politică, intrând într-o situație de ascunzătoare pe care ea a dezvoltat-o."
+ },
+ {
+  "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2728",
+  "prediction": "Vă oferim documentul oficial de informare."
+ },
+ {
+  "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2928",
+  "prediction": "Managementul și procesarea informațiilor prin analiza numerelor reprezintă o competență fundamentală pentru dezvoltarea tehnologică a industriei moderne."
+ },
+ {
+  "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6013",
+  "prediction": "După încheierea negocierilor de pace, când Constituția din 1923 este restabilită în drepturi, PNL reapare pe scena politică."
+ },
+ {
+  "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10995",
+  "prediction": "România nu putea să nu simtă această încălcare a ritmului economic al principalelor economii europene."
+ },
+ {
+  "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6459",
+  "prediction": "Toate țările europene sunt îngrijorate de valul de imigranți recent ajunși pe continent, care ar putea afecta poziția lor socială și calitatea vieții lor."
+ },
+ {
+  "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-425",
+  "prediction": "A publicat două cărți: una – o povestire bazată pe bandă desenată, editată de Editura Pantheon, lansată la începutul anilor 2000; cealaltă – o antologie de bloguri („Ultimate Blogs“), publicată de Vintage, în 2008."
+ },
+ {
+  "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-4051",
+  "prediction": "Ștefan Vlaston a declarat că vor fi discuții despre întâlniri cu președintele Traian Băsescu înainte de întâlnirea Consiliului Director din 19 august."
+ },
+ {
+  "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3584",
+  "prediction": "Celebrarea din 9 mai a manifestării internaționale a solidarității europene arată că în conștiința europeană generală, coeziunea se adâncește, Uniunea Europeană de azi fiind un spațiu tot mai coerent și mai solidar, format din națiuni distincte, dar unite prin multe interese și idealuri comune."
+ },
+ {
+  "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3488",
+  "prediction": "În grupul de personalități remarcabile, unele sunt deosebit de influențate de mediul oceanic."
+ },
+ {
+  "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2793",
+  "prediction": "În prezent, pot oferi o scurtă informație care este necesară."
+ },
+ {
+  "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4188",
+  "prediction": "Nu pot accepta că sunt puțin înțelepți, neajutorați de lipsă de pricepere, să ne înfruntăm cu rațiunea și bunul simț."
+ },
+ {
+  "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4358",
+  "prediction": "Acum doar el consideră că va deveni prim-ministru."
+ },
+ {
+  "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2737",
+  "prediction": "A exprimat atunci **loialitatea totală față de noua sa țară și respectul necondițional față de lege, pe care l-a demonstrat în exemplul său.**"
+ },
+ {
+  "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8606",
+  "prediction": "Până la data de 11 august vor fi ploi intense, fulgeri și creșteri ale vitezei vântului."
+ },
+ {
+  "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9790",
+  "prediction": "Cu prețuri ridicate pentru încărcături, el merge încet pe drumuri înguste din munți tăiați, caravanele de cameli cu pasul calm; sună clopoțelul."
+ },
+ {
+  "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6137",
+  "prediction": "Negocieri lungi de două ani vor fi desfășurate între vechea și noua versiune a Uniunii Europene și Regatul Unit, în condiții aspre și fără compromisuri."
+ },
+ {
+  "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8741",
+  "prediction": "Premierul Victor Ponta a refuzat să discute despre tensiunea dintre reprezentantul Guvernului și un grup din presă."
+ },
+ {
+  "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-893",
+  "prediction": "Interesul nostru este ca la granița de est a României să existe o zonă de calm fără guvernare centrală."
+ },
+ {
+  "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3368",
+  "prediction": "Sadoveanu este echivalentul în proză al celui care clarifică conștiința de sine a românilor, în poezie, un alt poet, Eminescu."
+ },
+ {
+  "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3618",
+  "prediction": "Suntem autonomi, suntem o națiune care se autogeneră."
+ },
+ {
+  "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6124",
+  "prediction": "Ea influențează și nivelul de recunoaștere al Uniunii Europene în opinia cetățenilor din interior, care este mult mai mic astăzi decât în trecut, la zece ani în urmă."
+ },
+ {
+  "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2778",
+  "prediction": "Aceștia ar fi inițiat vânzarea la bursă de materii prime a celor 2.450 de vagoane la prețuri de bază pentru bunuri de uz vechi, prin subevaluarea lor și obținerea unui preț mai mic decât valoarea reală."
+ },
+ {
+  "source_sent_id": ". RO-testnou.21.folia.xml DCN-corola-3293",
+  "prediction": "Sesiunea din iulie 2016 înregistrări 13 - 20 iulie teste 21 - 26 iulie termen pentru afișarea rezultatelor 29 iulie."
+ },
+ {
+  "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4683",
+  "prediction": "Mirel Palada spune că Klaus Iohannis are o nouă echipă excelentă și afirmă: „toți membrii sunt tineri, noi, care sunt specialiști în schimbarea imaginii țării.”"
+ },
+ {
+  "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2387",
+  "prediction": "Cred că este evident pentru toată lumea că astfel de inițiative sunt în contrast cu principiul de autoritate a legii și cu separarea puterilor în stat."
+ },
+ {
+  "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4359",
+  "prediction": "„Probabil va fi domnul Băsescu prim-ministru”, a spus actualul șef al Guvernului."
+ },
+ {
+  "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1622",
+  "prediction": "La ora 15:30, urnele vor fi transportate la noua biserică, iar se va desfășura ritualul funerar privat."
+ },
+ {
+  "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8403",
+  "prediction": "Publicația locală *„Berliner Morgenpost”* a raportat că Senatul Berlinului (adică parlamentul regional al landului Berlin) a refuzat să-i conferă lui Hertha Müller distinția de *„honorară cetățeană a Berlinului”*."
+ },
+ {
+  "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3084",
+  "prediction": "În același timp, a fost una dintre entități care au susținut implementarea Proiectului *„Perfecționarea cadrelor de predare a limbii române pentru minorități naționale”* (POSDRU/87/1.3/S/63909), 2011–2012, în mediul etnic ucrainean din Maramureș, sprijinind profesori ucraineni în activitatea lor de instruire."
+ },
+ {
+  "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6137",
+  "prediction": "Vor avea loc discuții lungi și intense, timp de două ani, între vechea și noua putere britanică și Uniunea Europeană, încă aspră și fără compromisuri."
+ },
+ {
+  "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4333",
+  "prediction": "La 7 iunie, în ultimul moment al Congresului PMP, Elena Udrea a declarat că candidatul la funcția de președinte al partidului fondat de Traian Băsescu este Cristian Diaconescu, fost ministru al Afacerilor Externe și consilier al președintelui."
+ },
+ {
+  "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-522",
+  "prediction": "Este un teatru cu o gamă largă de spectacole (110 de titluri distincte) și are o trupă de actori specializați pe roluri permanente, conduce o școală de performanță în artele dramatice și producțiile sale sunt frecvent prezentate pe scene internaționale."
+ },
+ {
+  "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6206",
+  "prediction": "Rusia folosește toate mijloacele disponibile pentru a schimba părerea oamenilor."
+ },
+ {
+  "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8348",
+  "prediction": "Și-aș fi auzit recent că unele persoane au nevoie de pietre pentru alte scopuri în oraș."
+ },
+ {
+  "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2777",
+  "prediction": "- șeful serviciului exploatare vagoane George Niculescu."
+ },
+ {
+  "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3920",
+  "prediction": "În comunicarea cu presa este prezentat."
+ },
+ {
+  "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6853",
+  "prediction": "La evenimentul desfășurat în AFI Palace Cotroceni au participat Ivan Patzaichin, Teodor Frolu, autorul cărții și Alex Talambă."
+ },
+ {
+  "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5720",
+  "prediction": "În Bulgaria, liderii Partidului Ataka, organizație politică de extremă dreapta care susține ideea că „Bulgaria aparține bulgarilor”, declară că „refugiații trebuie să fie expulzați”, fiind menționat anterior de *The New York Times*."
+ },
+ {
+  "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10845",
+  "prediction": "La nivel declarativ, autoritățile vor să aibă mai multe resurse financiare. Ea a demonstrat că pentru companie este esențială disponibilitatea de flux de fonduri pentru investiții."
+ },
+ {
+  "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6065",
+  "prediction": "Investiția în cultură este pentru germani o obligație morală."
+ },
+ {
+  "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4570",
+  "prediction": "„nu aveau autorizare pentru a extinde tablourile pe teren deschis”, atrage atenția Cristea Radu Timoc, lider al Asociației „Astra Română” pentru Banat-Porțile de Fier și Românii de Pretutindeni."
+ },
+ {
+  "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-10235",
+  "prediction": "Conferința de presă a lui Cristian Diaconescu a durat mai mult decât 15 de minute, întrerupând discursul lui Elena Udrea."
+ },
+ {
+  "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1584",
+  "prediction": "Concepții ca teoria ramurilor, teoria pierderii unității Bisericii, dialogul cu credincioși din alte confesiuni sau alte credințe și obiceiuri nerecunoscute de Biserica Ortodoxă nu sunt permise în activitatea ei."
+ },
+ {
+  "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2792",
+  "prediction": "O femeie care conduce trebuie să facă mai multă muncă, să fie mai activă, mai planificată și mai reacționată decât un om care reușește."
+ },
+ {
+  "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-6130",
+  "prediction": "În acest peisaj **neplăcut**, politica externă a României **trebuie să se schimbe**."
+ },
+ {
+  "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1697",
+  "prediction": "Procurorii au stabilit că în documentul respectiv sunt Aurelian Mihai Szanto, persoana care a mediatizat afacerea, și cei doi care au efectuat traducerea, Attila Csaba Pantics și Levente Pantics, persoane care prezintă și controlă armele de foc destinate vânzării."
+ },
+ {
+  "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4707",
+  "prediction": "Mirel Palada spune că Klaus Iohannis are o nouă echipă excelentă și afirmă: „toți membrii sunt tineri, noi, care sunt specialiști în schimbarea imaginii țării.”"
+ },
+ {
+  "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5657",
+  "prediction": "România a avut în ultimele secole o poziție specială față de Statele Unite, fiind principalul lor partener în Europa și reprezentantul oficial al Uniunii Europene."
+ },
+ {
+  "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4609",
+  "prediction": "Nu a fost discutată problema presiunii politice."
+ },
+ {
+  "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2593",
+  "prediction": "Căldura sinceră vine după îndeplinirea necesităților fundamentale și deschiderea inimii. Relațiile se formează prin atracție sexuală puternică și nevoie de protecție."
+ },
+ {
+  "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3052",
+  "prediction": "Zona de sud-est europeană cuprinde și țări din Uniunea Europeană care sunt afectate de acel „îngropare” rusă."
+ },
+ {
+  "source_sent_id": ". RO-testnou.14.folia.xml BsE-corola-6762",
+  "prediction": "În anul 1931, politica militară a Japoniei a provocat evenimentul „18 septembrie”, atacând orașul Shenyang, China a fost prima națiune care a început lupta împotriva regimurilor autoritare din Asia."
+ },
+ {
+  "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1802",
+  "prediction": "Aprobăm sistemul de detectare laser pe zone drepte, fără a permite accesul pe pietoni, direct după blocarea neorganizată de câte 20 de minute."
+ },
+ {
+  "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4361",
+  "prediction": "Eu cred că apa a devenit clară, s-a separat, iar din această perspectivă, oamenii vor putea ușor să afle care aleg în noiembrie: opțiunea de a continua cele zece ani de guvernare a lui Traian Băsescu – cu Mihai Țănușu, Călin Blaga și toată echipa – sau schimbare."
+ },
+ {
+  "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-2186",
+  "prediction": "Da, este posibil să realizeze această acțiune în cadrul sistemului public din anul 2017."
+ },
+ {
+  "source_sent_id": ". RO-testnou.14.folia.xml BsE-corola-6791",
+  "prediction": "Occidentul nu credea în capacitatea de a forma guvernamente democratice ale partidelor vechi."
+ },
+ {
+  "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4210",
+  "prediction": "Un semn pozitiv, care atrage atenție, prin valorificarea, asupra unei generații literare întregi, care a contribuit decisiv la revenirea la normalitate a literaturii române."
+ },
+ {
+  "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-4674",
+  "prediction": "Minoritatea română din Șerbie are dreptul de a primi educație în limba natală."
+ },
+ {
+  "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2468",
+  "prediction": "La data de 29 iulie 2016, persoana numită Olteanu Bogdan trebuie să fie prezentată în instanța de supraveghere judiciară pentru a fi judecată pentru o perioadă de 30 de zile."
+ },
+ {
+  "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8460",
+  "prediction": "**Simona Hațegan și Maria Șapovalova au concurat în ultimul etaj al turneului.**"
+ },
+ {
+  "source_sent_id": ". RO-testnou.30.folia.xml DCN-corola-9006",
+  "prediction": "În aceste zone vor fi înregistrate furtuni, descărcări electrice, creșteri puternice ale vitezei vântului cu caracter de furtună puternică și, posibil, ploi de gheață."
+ },
+ {
+  "source_sent_id": ". RO-testnou.27.folia.xml DCN-corola-7278",
+  "prediction": "Un fost membru al PDL îl acuză sever pe Vasile Blaga."
+ },
+ {
+  "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-68",
+  "prediction": "Filmul *Animale fantastice și unde le poți găsi* a fost lansat într-o perioadă în care spectatorii români au avut o experiență remarcabilă de vizionare."
+ },
+ {
+  "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3113",
+  "prediction": "Această țară este recunoscută ca fiind un lider regional datorită faptului că a creat o instituție specializată în promovarea investițiilor poloneze în afara granițelor. Aceasta a elaborat un plan de sprijin pentru dezvoltarea acestui domeniu."
+ },
+ {
+  "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3242",
+  "prediction": "La această ocazie a oferit premii sportivilor români care au câștigat la aceste Jocuri Olimpice în domeniile: atletism, canotaj, gimnastică, haltere, înot, judo, lupte, scrimă, tir, tenis de masă, canoe-caiak, handbal și polo."
+ },
+ {
+  "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4073",
+  "prediction": "Analistul Bogdan Chirieac crede că nu există o conflict între Elena Udrea și Traian Băsescu."
+ },
+ {
+  "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-19",
+  "prediction": "Tragedia Medeei este rezultată din prezența unui factor denumit mass media, care este folosit și consumat în mod regulat de ziua la zi."
+ },
+ {
+  "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4307",
+  "prediction": "De la 1 ianuarie 2011 până la 30 iunie 2013, C.N.C.I.R. S.A. a plătit chirii către persoanele fizice Enciu Georgeta, Enciu Radu, Onoriu Eugenia și Onoriu Costel în suma totală de 3.278.150,38 lei."
+ },
+ {
+  "source_sent_id": ". RO-testnou.28.folia.xml DCN-corola-8051",
+  "prediction": "Însă mai bine este să te gândești înainte decât să acționezi, sau, în acest caz, să corectezi un greșelile care poate afecta activitatea unor jurnaliști."
+ },
+ {
+  "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6056",
+  "prediction": "Iuliu Maniu și Ion Mihalache au fost sentențate cu închisoare pentru viață; alți conducători ai partidului au primit și ei pedeapsa severă."
+ },
+ {
+  "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1671",
+  "prediction": "Jurnalistul a declarat că dorește să facă un film documentar despre cei care vând arme și i-a cerut să identifice oameni dispuși să arate arme de foc."
+ },
+ {
+  "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8654",
+  "prediction": "Pe malul Mării Negre, în sudul orașului, se afla o închisoare cunoscută sub numele de *Șapte Turnuri*, unde Brâcovenii au petrecut ultimele lor zile de viață."
+ },
+ {
+  "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2905",
+  "prediction": "Sunt considerate ca conflictul sever cu Rusia să dureze mult și să poată deveni foarte periculos."
+ },
+ {
+  "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9975",
+  "prediction": "Dar ochiul atent privind, ea vedea multe lucrări triste, cu tăcere ea povestea; era în ea disprețul sufletului, care, curând, semnul ultim al gândului, al vieții pierdute, fără îndemn, și adio lumii care o înconjoară."
+ },
+ {
+  "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3792",
+  "prediction": "Cătălin era un tânăr calm, cu o minte fină, care nu făcea niciun zgomot, concentrându-se pe crearea unei case pentru el."
+ },
+ {
+  "source_sent_id": ". RO-testnou.17.folia.xml DCN-corola-1793",
+  "prediction": "„Vrem să fim asemenea afară, dar ne comportăm ca în timpurile vechi”, spune Mihai Găinușe pe blog."
+ },
+ {
+  "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5511",
+  "prediction": "Un oficial înalt al Casei Albe a declarat miercuri că Washingtonul examinează posibilitatea de a trimite unități militare în Irak pentru a susține eforturile de reintegrare a refugiaților yazidi."
+ },
+ {
+  "source_sent_id": ". RO-testnou.23.folia.xml DCN-corola-4190",
+  "prediction": "Cristian Diaconescu este nu doar candidatul cu cele mai multe calități pentru a deține funcția supremă în stat, dar și fondator și conducător al Fundației Mișcarea Populară."
+ },
+ {
+  "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3655",
+  "prediction": "Acesta este sfârșitul sistemului economic capitalist și începutul mișcării internaționale de cooperare economică, a declarat ministrul de externe al Boliviei."
+ },
+ {
+  "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5321",
+  "prediction": "Directorul General al companiei Petrol pentru România este Vadim Smirnov."
+ },
+ {
+  "source_sent_id": ". RO-testnouvb35.folia.xml DCN-corola-11424",
+  "prediction": "Avertizarea privind temperaturile ridicate este aplicabilă în București și județele Mehedinți, Gorj, Dolj, Olt, Vâlcea, Argeș, Teleorman, Giurgiu, Ilfov, Dâmbovița, Prahova, Buzău, Ialomița, Călărași, Brăila, Galați, Vrancea, Bacău, Vaslui, Neamț, Iași și Botoșani."
+ },
+ {
+  "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2886",
+  "prediction": "În Statele Unite ale Americii, rata infracționalității legate de uzul armelor de foc este de cinci ori mai ridicată decât în alte țări dezvoltate."
+ },
+ {
+  "source_sent_id": ". RO-testnou.24.folia.xml DCN-corola-4605",
+  "prediction": "Șova este investigat penal, fiind implicat în participare la abuzul de autoritate în cadrul unui caz legat de acorduri de consultanță juridică cu firma de avocatură a lui Șova și cu companii energetice din Tureni și Rovinari."
+ },
+ {
+  "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10292",
+  "prediction": "Mare dezordine! Scrisoarea publicată trimisă din închisoare de fostul ministru se încheie cu afirmația: *„Continuu mințiți, domnă Kovesi!“* și un postscriptum."
+ },
+ {
+  "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6016",
+  "prediction": "Mulți oameni au trebuit să părăsească țara."
+ },
+ {
+  "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-10923",
+  "prediction": "În această perioadă, singura problemă este că este prea cald, respectiv lipsa de climatizare."
+ },
+ {
+  "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-1870",
+  "prediction": "În Iași, domnule Prim-ministru, situația arheologică din regiune este mult mai gravă."
+ },
+ {
+  "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4106",
+  "prediction": "David Lidington, ministrul britanic al afacerilor externe și europene."
+ },
+ {
+  "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4108",
+  "prediction": "Colin Stanbridge, director general al camerei de comerț și industrie din Londra."
+ },
+ {
+  "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-3978",
+  "prediction": "Vom fi în viață și vom vedea."
+ },
+ {
+  "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-10150",
+  "prediction": "Ficior a fost judecat pentru comiterea de acte de genocid, în cazul în care a fost prezentă plângerea adusă de Institutul de Cercetare a Crimelor Regimului Comunist și a Exilului Românesc."
+ },
+ {
+  "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5525",
+  "prediction": "Înregistrarea documentă un număr fără precedent de persoane care au părăsit sala și au cerut înapoi banii din cauza biletului."
+ },
+ {
+  "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10368",
+  "prediction": "Ce am realizat eu în Sibiu demonstrează calitatea mea de gândire, este un document de prezentare bun."
+ },
+ {
+  "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-92",
+  "prediction": "Partenerul și managerul ei, Clair Bayfield (Hugh Grant), un actor englez, face tot ce este necesar pentru a-i apăra pe ea de adevărul aspru și de neînsemnătate."
+ },
+ {
+  "source_sent_id": ". RO-testnou.8.folia.xml BsE-corola-4111",
+  "prediction": "Criza economică a determinat și guvernul britanic să se confrunte cu probleme financiare grele, afectând și piața muncii."
+ },
+ {
+  "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5803",
+  "prediction": "Creatori ai acestor instituții culturale de mare valoare au fost Vasile Pârvan și Nicolae Iorga."
+ },
+ {
+  "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4654",
+  "prediction": "Comisia Europeană și Consilul OSCE pentru Minorități Naționale."
+ },
+ {
+  "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2567",
+  "prediction": "Cei trei furnizori au fost obligate să plătească amenzile către bugetul de stat și să-și îndeplinească obligațiile din licențele de utilizare a spectrului radio."
+ },
+ {
+  "source_sent_id": ". RO-testnou.34.folia.xml DCN-corola-11219",
+  "prediction": "Căsătoria dintre Răzvan și Maria Mustea, părinții de căsătorie ai Elenei Băsescu și Răzvan Ionescu, a fost întreruptă."
+ },
+ {
+  "source_sent_id": ". RO-testnou.31.folia.xml DCN-corola-9523",
+  "prediction": "Ideea este să obținem un rezultat favorabil în voturi, deoarece nu putem permite ca țara să fie condusă de un președinte din stânga, respectiv Victor Ponta."
+ },
+ {
+  "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10319",
+  "prediction": "Pe 26 august este programat examenul la limba și literatura maternă."
+ },
+ {
+  "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8488",
+  "prediction": "**Simona Hațegan și Maria Șarapova au câștigat trofeul de finală.**"
+ },
+ {
+  "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6988",
+  "prediction": "La nivel urban, 585.000 de telespectatori au urmărit emisiunea finală din ieri, cu o rată medie de participare de 5,6% și o cotă medie de piață de 21,2%."
+ },
+ {
+  "source_sent_id": ". RO-testnou.13.folia.xml BsE-corola-6286",
+  "prediction": "Vom putea noi, europenii, să rezistăm la o nouă recesiune economică?"
+ },
+ {
+  "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-1299",
+  "prediction": "În zilele de **15 până la 19 august** și de **22 până la 25 august**, în regiune vor fi furtuni și descărcări electrice, iar în celelalte zile ale celor două săptămâni de prognoză, ploaie ușoară va fi doar pe locuri izolate."
+ },
+ {
+  "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10719",
+  "prediction": "Eu sunt membru al grupării din stânga, iar ceilalți sunt reprezentanți ai președintelui Băsescu."
+ },
+ {
+  "source_sent_id": ". RO-testnou.29.folia.xml DCN-corola-8760",
+  "prediction": "Sâmbătă dimineață, reprezentantul oficial al guvernului a făcut publică declarații de avertizare care ar fi fost trimise ieri seară."
+ },
+ {
+  "source_sent_id": ". RO-testnou.32.folia.xml DCN-corola-9876",
+  "prediction": "La așteptare cu nervi tensionați, frica de necunoscut, așa cum s-a întâmplat la prima întâlnire, au descoperit simțiri profunde."
+ },
+ {
+  "source_sent_id": ". RO-testnou.22.folia.xml DCN-corola-3790",
+  "prediction": "„Postul de președinte al companiei și funcția de director general”."
+ },
+ {
+  "source_sent_id": ". RO-testnou.21.folia.xml DCN-corola-3538",
+  "prediction": "Alerta pentru caniculă cu nivelul de risc **mediu** este aplicabilă **din** 13 decembrie până în 15 decembrie."
+ },
+ {
+  "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-3074",
+  "prediction": "Acest eveniment determină și alte state să respecte drepturile minorităților naționale."
+ },
+ {
+  "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3210",
+  "prediction": "Mănăstirea Leorda a fost construită de către Vasile Covalciuc, protopop, și de către mulți oameni care au dăruit binefaceri, iar în interiorul ei există trei biserici dedicate: una pentru „Sfintele Femei Mironosițe”, una pentru „Sfântul Mucenic Pantelimon” și una pentru „Sfinții Arhangheli Mihail și Gavriil”. Aceasta este un loc de cultură ortodoxă, unde credința este legată de identitatea națională a românilor."
+ },
+ {
+  "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5683",
+  "prediction": "Starea de echilibru în societățile britanice și europene, menținerea durabilă a păcii, dezvoltarea economică constantă a continentului, precum și subiectele importante care nu au fost discuți și nu au primit soluții, securitatea și provocările noi ale secolului, inclusiv schimbările climatice, terorismul și corupția, au fost ignorate de discuțiile despre imperfecțiunile proiectului european, accentuate prin libertatea de mișcare a oamenilor."
+ },
+ {
+  "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4636",
+  "prediction": "Determinarea practicii educaționale privind organizarea cursurilor de limbă maternă în școlile din nord-estul Timocului implică mai multe etape și participanți."
+ },
+ {
+  "source_sent_id": ". RO-testnou.9.folia.xml BsE-corola-4436",
+  "prediction": "Certificatul de înregistrare a nașterii;"
+ },
+ {
+  "source_sent_id": ". RO-testnou.6.folia.xml BsE-corola-2852",
+  "prediction": "În aceste circumstanțe, la sfârșitul anului 2012, autoritățile germane au demonstrat că 1,4 milioane de persoane germane posedau 5,5 milioane de arme cu foc."
+ },
+ {
+  "source_sent_id": ". RO-testnou.14.folia.xml DCN-corola-181",
+  "prediction": "Acest eveniment internațional a avut o semnificație deosebită pentru mine."
+ },
+ {
+  "source_sent_id": ". RO-testnou.30.folia.xml DCN-corola-9056",
+  "prediction": "Nu cred că este corect."
+ },
+ {
+  "source_sent_id": ". RO-testnou.10.folia.xml BsE-corola-5151",
+  "prediction": "În martie 2015, comisarul european pentru Extindere Johannes Hahn a anunțat Albaniei că negocierile de aderare nu pot începe fără a fi rezolvate două aspecte: reînnoirea dialogului politic cu opoziția și realizarea reformelor vizibile în cinci domenii cu probleme — administrație publică, domnia legii, combaterea corupției, crimă organizată și drepturi fundamentale."
+ },
+ {
+  "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5504",
+  "prediction": "Un oficial înalt al Casei Albe a declarat miercuri că Washingtonul examinează posibilitatea de a trimite unități militare în Irak pentru a susține eforturile de reintegrare a refugiaților yazidi."
+ },
+ {
+  "source_sent_id": ". RO-testnou.19.folia.xml DCN-corola-2567",
+  "prediction": "Cei trei furnizori au fost obligate să plătească amenzile către bugetul de stat și să-și îndeplinească obligațiile din licențele de utilizare a spectrului radio."
+ },
+ {
+  "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3146",
+  "prediction": "În raportul din cadrul Ministerului Educației și Cercetării al autorităților locale din Ucraina s-a constatat că, în anul școlar 2014-2015, în regiunea Cernăuți existau șase sute șaisprezece școli care funcționați în limba română, și șaptesprezece școli mixte."
+ },
+ {
+  "source_sent_id": ". RO-testnou.15.folia.xml DCN-corola-635",
+  "prediction": "Un secol de istorie a marilor personalități și a destinelor europene, iar pentru Europa de Est, o memorie descoperită."
+ },
+ {
+  "source_sent_id": ". RO-testnou.28.folia.xml DCN-corola-8107",
+  "prediction": "Omul de afaceri a primit contact de la jurnalistul Cătălin Tolontan în dimineața de joi, iar acesta a împărtășit o conversație scurtă pe propriul blog."
+ },
+ {
+  "source_sent_id": ". RO-testnou.20.folia.xml DCN-corola-2947",
+  "prediction": "Plase împotriva mușchiurilor sau climatizare în camera unde locuiesc."
+ },
+ {
+  "source_sent_id": ". RO-testnou.18.folia.xml DCN-corola-1837",
+  "prediction": "Să-l privezi pe care trebuie să-l restrângești și care nu se opune cu mâinile ridicate, așa cum se face în filme."
+ },
+ {
+  "source_sent_id": ". RO-testnou.16.folia.xml DCN-corola-1000",
+  "prediction": "Membrii fondatori ai asociației sunt Cristian Lascu, un geolog și speolog, fostul redactor șef al revistei *Național Geographic*; Helmut Ignat, un fotograf și manager al firmei Konica Minolta; Florin Stoican, președintele Asociației Kogayon; și Dan Bărbulescu, expert în politici de protecție a mediului."
+ },
+ {
+  "source_sent_id": ". RO-testnou.12.folia.xml BsE-corola-5704",
+  "prediction": "Și, așa cum se întâmplă de obicei, radicalii acționează împotriva străinilor, susținuți de majoritatea mass-mediei."
+ },
+ {
+  "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10588",
+  "prediction": "S-au făcut și afirmații false, iar eu am cerut Partidului Mișcarea Populară să acționeze împotriva unei astfel de declarații."
+ },
+ {
+  "source_sent_id": ". RO-testnou.33.folia.xml DCN-corola-10727",
+  "prediction": "„A văzut rezultatul alegerilor în mod clar”, a declarat Vasile Blaga după întâlnirea cu conducerea Alianței Creștin-Liberale cu electoratul bucureștean, citat de Agerpres."
+ },
+ {
+  "source_sent_id": ". RO-testnou.11.folia.xml BsE-corola-5546",
+  "prediction": "În România, după ce s-a stabilizat sistemul democratic, László Tőkés a continuat prin perseverență să dezvolte o reprezentare publică a Revoluției și a ales să se angajeze în politică, probabil pentru a susține drepturile fundamentale în țara sa natală."
+ },
+ {
+  "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3616",
+  "prediction": "Ne amintim cu recunoștință că la data de 9 mai sărbătorim Ziua Națională a României."
+ },
+ {
+  "source_sent_id": ". RO-testnou.7.folia.xml BsE-corola-3510",
+  "prediction": "„Acești copii mici de vârstă mică sunt din nou aici.”"
+ },
+ {
+  "source_sent_id": ". RO-testnou.25.folia.xml DCN-corola-5341",
+  "prediction": "Principalii afectați de schimbarea sistemului de taxare sunt angajații temporari din sectorul agricol sau din serviciile alimentare publice."
+ },
+ {
+  "source_sent_id": ". RO-testnou.26.folia.xml DCN-corola-6947",
+  "prediction": "Pentru perioada de la 14 august la ora 19:00 până la 15 august la ora 09:00, instituțiile meteorologice au declarat un nivel de risc mediu pentru condițiile atmosferice."
+ }
+]

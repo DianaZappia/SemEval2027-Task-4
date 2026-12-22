@@ -1,0 +1,594 @@
+[
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005159_SENT077",
+  "prediction": "Não somos tão competentes quanto pensamos para identificar se algo é mentira ou não."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005054_SENT022",
+  "prediction": "Sem transporte aéreo, ofereço café da manhã."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005093_SENT006",
+  "prediction": "O projeto de produzir uma versão russa de uma equipe de super-heróis foi muito dispendioso, e o filme não é de boa qualidade."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005063_SENT012",
+  "prediction": "Se não fosse assim, qual seria a utilidade de mandados de segurança e de tribunais encarregados de julgar os casos?"
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005027_SENT027",
+  "prediction": "O número de estudantes na rede pública aumentou de 1,95 milhões para 1,99 milhões."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005095_SENT029",
+  "prediction": "O pequeno centro de Granada conserva as características de uma cidade do interior — esse local possui cerca de 120 mil habitantes."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005036_SENT046",
+  "prediction": "Mesmo assim, autores citados por Oswald e Blanchflower, parece haver uma diminuição clara da satisfação humana ao atingir a idade mediana."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005026_SENT008",
+  "prediction": "Ocorre um mecanismo que ignora as conversas realizadas em Brasília (por que será?)."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005037_SENT015",
+  "prediction": "O presidente descobriu a decisão do ministro Fachin durante uma pausa na viagem ao Cazaquistão, ainda na noite de quarta-feira (30) no Brasil, após a conexão de dados da aeronave ser recuperada."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005054_SENT024",
+  "prediction": "Sem voo, ofereço café da manhã e traslados."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005014_SENT010",
+  "prediction": "O governo federal pretende modificar leis temporárias com as mesmas propostas, mas o líder da oposição opôs-se à adoção dessas normas legais."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005015_SENT002",
+  "prediction": "A Universidade Estadual de Campinas divulgou nesta quinta-feira (31) uma nova proposta para o vestibular, que oferece quatro novos caminhos para ingresso na universidade."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005159_SENT052",
+  "prediction": "Além disso, os dois produtos apresentavam relação direta com os mesmos aspectos psicológicos."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005029_SENT022",
+  "prediction": "Juliana tomou um outro direcionamento."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005046_SENT018",
+  "prediction": "Para isso, a empresa de fusões e aquisições realizou uma verificação prévia: foi avaliada pela Grant Thornton no ano passado e montou a empresa."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005033_SENT010",
+  "prediction": "Nesta quarta-feira (30), o governo publicou uma lei temporária que estende o prazo para aderir ao programa de compensação tributária até o dia 29 de setembro."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005037_SENT029",
+  "prediction": "Nesta quinta-feira (31), o líder do país fará uma reunião com o líder chinês, Xi Jinping, para conversar sobre as relações entre as duas nações."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005080_SENT004",
+  "prediction": "O único sobrevivente foi o segurança Trevor Rees-Jones, que permaneceu em estado crítico por vários meses."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005060_SENT003",
+  "prediction": "O presidente interino da Câmara, sem ansiedade inicial, começou o dia recebendo elogios de seus colegas."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005022_SENT007",
+  "prediction": "Bovinos marchavam lentamente pelas ruas."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005055_SENT047",
+  "prediction": "O jogador Luis Suárez praticou exercícios com a equipe principal do Uruguai na quarta-feira (30) e é esperado para jogar na competição."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005028_SENT019",
+  "prediction": "Os postos de trabalho na área governamental aumentaram durante esse tempo e contribuíram para a redução da taxa de desemprevo."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005037_SENT016",
+  "prediction": "Segundo um dos participantes, ele achou divertido o comentário feito pelo ministro do STF Gilmar Mendes, que considerou que o titular do Ministério Público Federal é \"um funcionário sindicalizado\" nomeado para o atual posto."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005060_SENT002",
+  "prediction": "André teve seu dia de sucesso."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005097_SENT008",
+  "prediction": "Eu não percebo tudo, disse Rosa, a jornalista que viveu com Maria Ribeiro."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005040_SENT012",
+  "prediction": "O líder do parlamento, Eunício Oliveira (PMDB-CE), aguardou por mais de meio século para que os membros legislativos chegassem, mas acabou por finalizar as atividades."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005018_SENT004",
+  "prediction": "O incidente ocorreu na manhã de quinta-feira (31), antes do horário de chegada das crianças."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005072_SENT004",
+  "prediction": "O local onde está sendo construída a obra, localizado a 13 quilômetros da Faixa de Gaza, é, na verdade, uma região militar."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005141_SENT016",
+  "prediction": "Não deveríamos participar do debate apenas em casos de discussão sobre morte controlada, interrupção de gravidez ou células-tronco."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005006_SENT009",
+  "prediction": "Lionel Messi e Luis Suárez devem começar a jogar com uniformes que apoiem a candidatura mútua da Argentina e do Uruguai ao Campeonato do Mundo de 2030."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005060_SENT023",
+  "prediction": "A eleição foi postergada novamente; na próxima semana haverá um período de férias prolongado."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005106_SENT044",
+  "prediction": "Oferece pequeno-almoço, visitas (ao Nevado do Vale e à vinícola Concha y Toro)."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005105_SENT036",
+  "prediction": "Diego Souza, que não participou da partida nesta quinta-feira, corre em volta da pista."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005062_SENT005",
+  "prediction": "A maior estrutura giratória da Europa, com 135 metros de altura, é um dos principais símbolos de Londres e permite visualizar quase toda a cidade."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005131_SENT018",
+  "prediction": "Acabou concordando em prejudicar um amigo por causa da sua fraqueza mental."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005135_SENT013",
+  "prediction": "A falta de trabalho afeta pessoas mesmo nos empregos que têm contrato formal registrado."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005120_SENT005",
+  "prediction": "A oficina terminou por uma hora e meia, mas depois passamos tempo ouvindo música."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005029_SENT008",
+  "prediction": "O juiz considerou o ato como um ato de vergonha pública e determinou que a punição seria uma multa. Ele escreveu no seu documento que não havia sido causado nenhum constrangimento, nem também havia ocorrido violência ou ameaça grave."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005019_SENT012",
+  "prediction": "Não quero evitar ver o copo cheio."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005152_SENT002",
+  "prediction": "Três imigrantes brasileiros foram detidos nos Estados Unidos por supostamente ter envolvimento em esquemas financeiros ilícitos."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005054_SENT032",
+  "prediction": "Sem voo, ofereço café da manhã e transporte de chegada e saída."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005044_SENT021",
+  "prediction": "Hoje os venezuelanos fabricam em casa vários produtos: sabonetes, xampus, desodorantes, pasta de dente e até itens que já não eram mais usados há muito tempo."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005022_SENT002",
+  "prediction": "A enchente nas estradas do Texas, provocada pela tempestade Harvey, perturbou os animais terrestres, removendo-os de seus locais naturais e os colocando em um ambiente inundado."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005039_SENT026",
+  "prediction": "A discussão não se limita à aparência do político acusado de corrupção, mas sim à confiabilidade e neutralidade das decisões judiciais."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005134_SENT007",
+  "prediction": "O centro não é o lugar onde cada pessoa cede suas opiniões e crenças."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005011_SENT016",
+  "prediction": "O índice de desocupação no país registrou **12,8%** no período finalizado em julho, segundo dados divulgados nesta quinta-feira (30) pelo IBGE."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005117_SENT020",
+  "prediction": "Este ministério expressará, enquanto eu estiver presente, sempre disposição sincera para ajudar."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005044_SENT015",
+  "prediction": "As duas estão preparando bochechos com ingredientes caseiros, seguindo instruções que obtiveram online, mas os resultados não satisfazem."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005023_SENT004",
+  "prediction": "Manoel Almeida da Silva, 46 anos, foi encontrado na parte central da cidade e não mostrou nenhuma reação ao ser identificado e detido."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005101_SENT008",
+  "prediction": "A forma pela qual os atores talentosos lidam com essa antecipação pode alterar o resultado."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005044_SENT006",
+  "prediction": "Antes eu fazia tudo com precisão, verificando a quantidade nas colheres de medir."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005055_SENT006",
+  "prediction": "Como qualquer comparação entre a Argentina feita por um uruguaio que busca reconhecimento em relação ao país vizinho."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005028_SENT014",
+  "prediction": "Na divulgação passada sobre o trimestre finalizado em junho, ocorreu crescimento do trabalho sem contrato, enquanto diminuiu a criação de postos de trabalho com contrato assinado."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005048_SENT015",
+  "prediction": "Foi solicitada ao ministro a sua declaração sobre o assunto."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005027_SENT036",
+  "prediction": "Para o professor Joaquim Soares Neto, da Universidade de Brasília, o aumento do número de alunos matriculados em cursos online está associado à situação difícil enfrentada pela população."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005036_SENT006",
+  "prediction": "Há apenas um problema: os especialistas afirmam que a situação da idade média não é reconhecida."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005039_SENT024",
+  "prediction": "O sistema judicial, com esse modo de pensar, permitiria que a sociedade analisasse as alegações dos informantes."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005044_SENT031",
+  "prediction": "César Pinto, 39 anos, exerce profissão relacionada à área tecnológica desde mais de dez anos atrás, mas atualmente deseja ingressar nesse setor."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005024_SENT016",
+  "prediction": "Ele sai do Brasil no dia 1º."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005031_SENT002",
+  "prediction": "A escritora Louise Hay faleceu por motivos naturais nesta quarta-feira (30), com 90 anos de idade."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005036_SENT005",
+  "prediction": "Existe, sem dúvida, uma fase de declínio na idade média, afirmou o economista Andrew Oswald, da Universidade de Warwick (Inglaterra), autor do estudo."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005049_SENT002",
+  "prediction": "As Forças Armadas Revolucionárias da Colômbia terminaram o conflito após quarenta e três anos de conflito armado e realizaram sua chegada nesta sexta-feira (1º) na Praça de Bolívar, localizada no centro de Bogotá."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005029_SENT013",
+  "prediction": "Vi a mão dele e senti uma grande surpresa."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005201_SENT003",
+  "prediction": "As muitas disparadas pelo procurador-geral, Rodrigo Janot, são destinadas a não ter efeito?"
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005107_SENT027",
+  "prediction": "O grupo que faz campanhas fiscais e manipula dados financeiros de forma inovadora não aceita essa conversa."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005159_SENT058",
+  "prediction": "As nossas descobertas são agradáveis, mas a falha na comunicação não é uma situação que pode ser tratada com humor."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005027_SENT019",
+  "prediction": "Maria Helena Castro, a assistente executiva do ministério, atribui as diminuições no programa Fies do ano de 2015, durante o mandato de Dilma Rousseff."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005030_SENT002",
+  "prediction": "Explosões ocorreram nesta quinta-feira (31) em uma fábrica química localizada em Crosby, que está a 48 quilômetros de Houston, no Texas."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005001_SENT010",
+  "prediction": "A medida era **proativa**."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005069_SENT038",
+  "prediction": "Não quebrariam também novos padrões de velocidade nas etapas legais envolvendo Lula."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005003_SENT026",
+  "prediction": "Estava esperando que ele retornasse da Cuba enquanto ainda não havia a lei da anistia para os políticos exilados [cujo movimento já existia, mas só foi aprovado em 1979]."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005053_SENT013",
+  "prediction": "O ministro Sarney Filho (PV) foi convocado para intervir após os protestos terem ocorrido."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005003_SENT008",
+  "prediction": "Em São Paulo, onde trabalhava como funcionário bancário, João Leonardo teve participação notável na campanha política de esquerda radical."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005036_SENT044",
+  "prediction": "Se alguém próximo a você falecer e você começar a refletir sobre a escassez da existência humana, isso é uma crise de idade média?"
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005026_SENT030",
+  "prediction": "Os deputados alegam que definir essas áreas exige muita dificuldade e duraria muito tempo."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005028_SENT010",
+  "prediction": "No período, **1,439 milhões de pessoas** **obteram** **posições** **no setor laboral**."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005059_SENT011",
+  "prediction": "A planilha é um dos documentos que apoiam a delação premiada, conforme informam os investigadores."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005025_SENT002",
+  "prediction": "A banda U2 informou ontem (30) que o disco chamado \"Songs of Experience\" já foi finalizado e pronto para ser lançado depois de algumas modificações."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005115_SENT022",
+  "prediction": "A seleção brasileira lidera as eliminatórias sul-americanas com 33 pontos e está entre as melhores equipes para a Copa do Mundo."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005009_SENT005",
+  "prediction": "Cada pessoa volta a ocupar seus lugares iniciais na próxima quarta-feira (6)."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005014_SENT016",
+  "prediction": "Oficialmente, o governo tinha de apresentar o plano orçamentário para 2018, prevendo um déficit de R$ 129 bilhões nas contas públicas — sem considerar o espaço fiscal já previsto pela equipe econômica."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005022_SENT012",
+  "prediction": "Mike Hixenbaugh, médico jornalista do *Houston Chronicle*, filmou um vídeo em que se observavam grupos de formigas durante a investigação sobre a enchente no Cypress Creek na segunda-feira."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005049_SENT016",
+  "prediction": "A vitória da democracia, representada pelo evento desta sexta-feira, não marca o término da jornada."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005014_SENT009",
+  "prediction": "Os membros da equipe econômica desejavam que o presidente que estava no cargo analisasse outras propostas de redução das despesas públicas, incluindo a suspensão do aumento salarial dos funcionários públicos e o aumento da taxa de contribuição para aposentadoria deles."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005008_SENT013",
+  "prediction": "O PSG tem sido alvo constante da UEFA desde que adquiriu o jogador Neymar, por um valor de 222 milhões de euros."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005054_SENT020",
+  "prediction": "Inclui transporte aéreo, sem desjejum."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005032_SENT023",
+  "prediction": "Segundo Hua Chunying, representante oficial do Ministério das Relações Exteriores da China, a situação relacionada à Coreia do Norte é grave e não deve ser abordada de forma desatenta."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005009_SENT003",
+  "prediction": "Segundo vice-presidente da Câmara, Fufuca assume o controle da Câmara por causa de que Rodrigo Maia (DEM-RJ) tomou posse na Presidência da República."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005037_SENT024",
+  "prediction": "A expectativa é de que a licitação ocorra durante o primeiro período do ano seguinte."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005040_SENT006",
+  "prediction": "Apesar de o projeto original ter sido aprovado logo no começo da noite, os membros do parlamento não finalizaram a discussão sobre as cinco alterações sugeridas pela oposição."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005054_SENT030",
+  "prediction": "Inclui transporte aéreo (com custos e impostos) e pequeno-almoço."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005036_SENT039",
+  "prediction": "As pesquisas psicológicas mais recentes não demonstraram nenhuma preocupação com ansiedade típica da fase mediana da vida — ou mesmo a negaram integralmente."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005028_SENT024",
+  "prediction": "No final do terceiro trimestre de julho de 2016, a taxa de desemprego estava em 11,6%, menor em 1,2 ponto em comparação com o mesmo período do ano anterior."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005050_SENT041",
+  "prediction": "Ele morava perto de uma companhia por 14 anos, desde que teve o primeiro bebê."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005002_SENT008",
+  "prediction": "O governo remove obstáculos para diminuir a taxa de desemprego, que está atualmente em 10%."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005059_SENT018",
+  "prediction": "Quando o depoimento foi divulgado, a defesa do ex-ministro afirmou que não havia recebido dinheiro de Funaro."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005026_SENT037",
+  "prediction": "Um relatório revisado será distribuído brevemente dentro deste mês para os endereços eletrônicos de todos os deputados federais."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005049_SENT006",
+  "prediction": "Para um grupo criado em 1964 como parte do Partido Comunista, aceitar a democracia liberal como referência é uma transformação de grande importância histórica."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005117_SENT047",
+  "prediction": "A ameaça de morte que recebem na região onde houve invasão ontem, afirmou Popyguá."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005032_SENT017",
+  "prediction": "Nesta quarta-feira (30), o ex-presidente dos Estados Unidos disse que a discussão não resolve o problema atual."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005120_SENT004",
+  "prediction": "Havia cerca de quinze pessoas, em sua maioria franceses que já tinham experiência com a cultura brasileira e descendentes franco-brasileiros."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005002_SENT002",
+  "prediction": "O presidente francês, Emmanuel Macron, divulgou nesta quinta-feira (31) as informações sobre sua proposta de alteração nas leis trabalhistas."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005228_SENT034",
+  "prediction": "Tite, como qualquer pessoa, aprecia as palavras de elogio, mas não gosta de exageros."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005041_SENT002",
+  "prediction": "As multas milionárias aplicadas pela equipe investigativa da Lava Jato em Curitiba, desde o começo do caso em 2014, diminuíram consideravelmente nas sentenças do juiz Sergio Moro."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005040_SENT003",
+  "prediction": "Com isso, no orçamento projetado para 2018, que será enviado nesta quinta-feira ao Congresso, devem aparecer dados antigos sobre o déficit das contas públicas."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005071_SENT025",
+  "prediction": "Ela tem grande significado para mim em relação pessoal, para recuperar uma questão de dignidade e de valores."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005088_SENT020",
+  "prediction": "A paisagem do bairro Las Condes parece ser um quadro belo: clara e emocionante."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005011_SENT008",
+  "prediction": "Como o projeto teve bom resultado, ele ampliou o plano para adicionar publicidade digital, distribuída em plataformas como o Facebook ou em outras redes."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005038_SENT010",
+  "prediction": "Na quarta-feira do dia trinta, o juiz federal Rolando Spanholo, da 21ª Vara do Distrito Federal, parou a execução do decreto."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005021_SENT002",
+  "prediction": "O concurso de água e saneamento, organizado pelo Banco Interamericano de Desenvolvimento e pela Fundação Femsa, aceita inscrições até o dia seguinte à terça-feira, dia 12."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005072_SENT014",
+  "prediction": "A parede de betão usará inovações avançadas para identificar movimento abaixo do solo."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005156_SENT008",
+  "prediction": "Os níveis baixos de umidade do ar deixaram São Paulo sob observação nesta quarta."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005118_SENT017",
+  "prediction": "A pessoa discute a existência da vida como se fosse um tabuleiro de jogo de xadrez, e assim surgem mais comentários triviais."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005159_SENT081",
+  "prediction": "A mentira vazada é mais difícil de identificar quando pretendemos concordar com ela."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005001_SENT002",
+  "prediction": "Um aviso sobre segurança dado pelas forças de segurança militar e federal em Santa Catarina fez que os funcionários do Tribunal Federal não precisassem ir trabalhar na quinta-feira (31)."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005038_SENT003",
+  "prediction": "Na quarta-feira de 30 de outubro, o ministro Gilmar Mendes solicitou ao órgão de Advocacia-Geral da União que fornecesse informações detalhadas sobre a decisão após o pedido de interrupção apresentado pelo partido político PSOL."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005008_SENT017",
+  "prediction": "A equipe do lado esquerdo contribuiu significativamente para a vitória do Monaco na competição nacional, ao registrar um total de 18 gols."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005003_SENT013",
+  "prediction": "Encontramos restos ósseos da perna do lado esquerdo onde havia restos humanos de outro corpo."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005042_SENT031",
+  "prediction": "Mas colombianos fizeram um grande movimento também."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005040_SENT008",
+  "prediction": "As eleições devem ser reabertas na próxima terça-feira (5)."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005061_SENT013",
+  "prediction": "A produção de algodão não deve ser exclusiva apenas de grandes agricultores."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005013_SENT010",
+  "prediction": "Ela estava muito mais avançada do que a época na Inglaterra dos anos 1930."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005048_SENT039",
+  "prediction": "Moro sem abordar o tema principal da reportagem."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005067_SENT010",
+  "prediction": "A Prefeitura do Estado de São Paulo encerrou o plano de procedimentos para a contratação de empresas responsáveis pela limpeza urbana na área urbana."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005002_SENT014",
+  "prediction": "Outra ideia é fixar o valor das reparações para casos de despedidas sem motivo válido, tornando mais rápido o processo judicial."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005069_SENT014",
+  "prediction": "A população está tomando posição contra uma das maiores atrocidades praticadas contra o meio ambiente por este governo corrupto e medíocre."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005115_SENT015",
+  "prediction": "Não podemos dispensar um jogador de qualidade semelhante à do Coutinho, afirmou."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005050_SENT031",
+  "prediction": "Às treze horas desta quinta-feira, o motorista do carro ainda não havia sido identificado."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005010_SENT022",
+  "prediction": "Na madrugada de hoje quinta-feira, por não ter sido alcançado o número mínimo necessário de votos, o parlamento aprovou o documento inicial, mas não completou a discussão sobre a proposta que altera os limites de déficit para os anos de 2017 e 2018, fixando um déficit de R$ 159 bilhões."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005070_SENT023",
+  "prediction": "O senador Antonio Anastasia (PSDB-MG) diz que o leilão seria uma **ação prejudicial** para o governo."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005044_SENT025",
+  "prediction": "Um pacote de quarenta e sete fraldas chinesas custa doiscentos mil bolívares, quase o suficiente para sustentar uma família básica por um mês."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005002_SENT025",
+  "prediction": "O documento possui quase três mil folhas e abrange temas como remuneração, duração do trabalho e normas para a circulação de ar em espaços de escritório."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005037_SENT018",
+  "prediction": "O deputado federal transportou um porco recém-nascido, feijão-milho, linguiça e carne seca."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005045_SENT028",
+  "prediction": "PSOL afirmou que a não suspensão imediata dos efeitos do decreto que extingue a Renca poderia causar graves prejuízos ambientais."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005159_SENT025",
+  "prediction": "Chopra pode ter usado uma exposição genérica para dar a impressão de conhecimento aprofundado."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005013_SENT006",
+  "prediction": "O livro mais vendido nos Estados Unidos e Reino Unido, um thriller de espionagem, capturou a atenção de Theron antes mesmo de sua publicação em 2012."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005112_SENT022",
+  "prediction": "O roteiro transforma significativamente a narrativa inicial do mangá, que não apresenta características interessantes."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005004_SENT013",
+  "prediction": "Na segunda-feira de 28, Michael Cohen, advogado particular do ex-presidente e ex-vice-executivo das empresas Trump, disse ao grupo de trabalho sobre assuntos de segurança nacional do Congresso que existiram conversas sobre a criação de um prédio com nome da família Trump na cidade russa de Moscou durante a fase eleitoral."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005229_SENT027",
+  "prediction": "Estamos em uma fase de expansão, mas ainda há muitos momentos significativos antes da competição principal."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005001_SENT011",
+  "prediction": "O governador Raimundo Colombo (PSD) disse hoje que há grupos ilegais de outras unidades da federação operando em Santa Catarina, mas não identificou quais grupos estão por trás das mortes recentes ou possíveis ameaças."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005033_SENT007",
+  "prediction": "Essa proposta, que oferece melhores termos para os contribuintes, é parte de um último movimento do governo para conseguir aprovar a lei provisória que estabeleceu o programa de refinanciamento."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005011_SENT017",
+  "prediction": "As oportunidades de trabalho informais causam uma diminuição."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005060_SENT015",
+  "prediction": "Ele afirmou que o presidente temporário da Câmara sofre de informações falsas, divulgadas por pessoas que se dedicam à crítica constante."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005060_SENT020",
+  "prediction": "Para quem assistiu à sessão da Câmara, foi uma reunião muito longa."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005088_SENT033",
+  "prediction": "Oferece pequeno-almoço, visitas (ao Nevado do Vale e à vinícola Concha y Toro)."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005211_SENT010",
+  "prediction": "Os autores não ocultam a posição que fundamenta o livro."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005159_SENT023",
+  "prediction": "As palavras escolhidas por ele são excessivamente elaboradas, e os significados pretendidos não são claros."
+ },
+ {
+  "source_sent_id": "https://drive.google.com/file/d/1BjUGUneIt_YIxFjGkqSKu4FtHc7dZveQ/view Porttinari-check_(manually_revised).conllu FOLHA_DOC005014_SENT015",
+  "prediction": "O texto-base foi aprovado na noite da quinta-feira passada, mas as alterações adicionais serão discutidas na próxima semana."
+ }
+]

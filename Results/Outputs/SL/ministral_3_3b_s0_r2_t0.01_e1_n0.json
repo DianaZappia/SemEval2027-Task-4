@@ -1,0 +1,514 @@
+[
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj797.3967.14086",
+  "prediction": "»Nimaš me na zadnjem delu telesa.«"
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj801.3977.14115",
+  "prediction": "Vse je pod nadzorom."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj801.3980.14122",
+  "prediction": "Ostala je brez očetovega vzgajanja, brat ji je umrl v najlepših letih, zdaj pa je izgubila še svojo drago mamo."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj804.3995.14171",
+  "prediction": "Druga je zaradi njega z njim prišla v posteljo."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj808.4013.14215",
+  "prediction": "Slovenski pobegovalci so bili verjetno prvi, ki so v Črnogorji izvršili samostojnost, čeprav so nove oblasti v Beogradu razglasile vojno vsem oblikam krivičnega dela."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj808.4019.14232",
+  "prediction": "Danilu Polajžerju, ustanovitelju kluba, pomoč je prišla članica njegovega matičnega kluba, zato je prevzel tehnično organizacijo ptujski šahovski klub, Millenium pa je sponzoriral."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj809.4020.14233",
+  "prediction": "Pri neodgovarjujočem prehrani, ki je negativna vpliv na večino srednje bogatih držav, tudi lekar Tomislav Majić upozarja na pomembno razmerje med preveliko in nedostatočno količino maščobnih kislin v organizmu."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj811.4023.14239",
+  "prediction": "Južno od zvijezde Perzeja je malo, vendar zanimivo skupino zvezd Plejade."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj811.4026.14248",
+  "prediction": "V južnem polobčiku obstajajo otoki, ki jih naseljujejo tudi ljudje."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj816.4038.14287",
+  "prediction": "V Celjskem Gradisu so delavci stali ob meji predsednice uprave Lidije Žagar."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj817.4045.14304",
+  "prediction": "Ne uklanjajte naših hrbtov, da bi na njihih podlagah obdelane plitve za boljše obloge."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj819.4051.14323",
+  "prediction": "Da še obstaja možnost, da ga desničarji in opozicija podpirajo."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj824.4073.14398",
+  "prediction": "Čeprav se izraža, da je opozornost višja od razuma."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj824.4079.14411",
+  "prediction": "Deset pred devet je v Londonu bil dan, ko je čas ustal."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj827.4090.14442",
+  "prediction": "Energijo, ki jo potrebujemo, dobimo iz toka, ki proti nam pluti."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/ssj500k-tag.xml ssj831.4106.14498",
+  "prediction": "Da je bilo v Iskri potrebno izboljšati, je bilo to že dolgo časa."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.38.sl.130852",
+  "prediction": "Ta izkušnja je ostavila trdo stopnjenje na njegovih kasnejših delih."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.806.sl.131624",
+  "prediction": "Hipokrat je zapisal, da je »neuporazumljivost ne samo boleznica sama za sebe, ampak tudi zunanje znake drugih bolezni«."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.820.sl.131638",
+  "prediction": "Lahko življenje v pravi sediščnem smislu vpliva na preobrazbo telesne mase."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.931.sl.131750",
+  "prediction": "Gasimov je začel s petjem na visokih letih in se udeležil več koncertov v različnih mestih v Azerbajdžanu in Rusiji."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1353.sl.132175",
+  "prediction": "Lee je imel močne zamisle."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1733.sl.132559",
+  "prediction": "V začetnih jutranskih časih so bile vse Grčije v roke polkovnikov."
+ },
+ {
+  "source_sent_id": "http://hdl.handle.net/11356/1959 SUK.TEI/elexiswsd.xml elexiswsd1.1742.sl.132568",
+  "prediction": "Ima sina zelo ljubim."
+ },
+ {
+  "source_sent_id": "_ _ GF0036038.10490.2",
+  "prediction": "Najljubših članov serije 5, 7 in 9 predstavili smo v zadnjem redu, ki vključuje tudi najslabšo modelo iz GO-ja, to je GO 930."
+ },
+ {
+  "source_sent_id": "_ _ GF0020215.248.2",
+  "prediction": "Cilji so bili doseženi, igralci so imeli primerno vedenje, vendar pa ostaja samo negativen rezultat v primerjavi z doseženim rezultatom Žige Jegliča."
+ },
+ {
+  "source_sent_id": "_ _ GF5267126.144.9",
+  "prediction": "Zelo zanimiva možnost za nove zakonodajne eksperimente, ki se prikrajšajo pod okriljem evropske enotnosti."
+ },
+ {
+  "source_sent_id": "_ _ GF0220655.1444.1",
+  "prediction": "Varčevanje je slepa ulica, ki jo morajo prekinati v Etucu, trdijo, da krize ne more biti rešana s skrajšanjem plač in socialne zaščite."
+ },
+ {
+  "source_sent_id": "_ _ GF0136811.176.7",
+  "prediction": "Ko je nekdanja vlada Janševa s ruskim plinskim podjetjem Gazprom podpisala pogodbo o Južnem toku, je bila v Evropi za podkupljeno sredstvo ruskih interesov."
+ },
+ {
+  "source_sent_id": "_ _ GF0356698.28921.4",
+  "prediction": "Verjetno ni treba posebno istakati, kaj je pomen statusa evroligaša za slovensko košarko v zadnjem mestu."
+ },
+ {
+  "source_sent_id": "_ _ GF2853730.764.9",
+  "prediction": "Slovenski Telekom ni v primerjavi z drugim evropskimi operaterji precej cenjen, zato ga evropski vodilni telekomi redko obravnavajo."
+ },
+ {
+  "source_sent_id": "_ _ GF0026458.517.3",
+  "prediction": "Denar: ste opazili, da ste blizu tečajnih številk?"
+ },
+ {
+  "source_sent_id": "_ _ GF0588511.21436.18",
+  "prediction": "Ko sem bil na stopalih v neoprenih, bilo je malo čudno, vendar so kmalu Tomaži, ki niso verjeli, začeli moje odločitve kritizirati."
+ },
+ {
+  "source_sent_id": "_ _ GF4477857.113.1",
+  "prediction": "Slovenski župnik Žiga Herberstein je bil izjemen vpliv v cerkvenem življenju."
+ },
+ {
+  "source_sent_id": "_ _ GF2502931.341.1",
+  "prediction": "Toda Hazard ni bil samo izkazal svoj talent v predstavi, ampak je po koncu srečanja pokazal še, da je človek z dobero razumetl in razumljiv."
+ },
+ {
+  "source_sent_id": "_ _ GF0790202.968.2",
+  "prediction": "Tako kot ti sem tudi jaz zelo verna in predvsem vernostna beseda, saj nikoli prej ni bilo, da sem nikoga prevarila."
+ },
+ {
+  "source_sent_id": "_ _ GF0162051.31239.8",
+  "prediction": "Kidmanove sta leta 2001 razpustile zakon, pred tem pa sta posnela temno, odkrivajočo in erotično film *Oči široko zaprte*, ki je bil tudi delo legendarnega režiserja Stanleyja Kubricka."
+ },
+ {
+  "source_sent_id": "_ _ GF0085915.570.24",
+  "prediction": "Afera, ki je izbruhnila aprila, je razkrila številne znane osebnosti, ki so imele tajne račune in podjetja v Panami."
+ },
+ {
+  "source_sent_id": "_ _ GF0433410.194.4",
+  "prediction": "Živa osebnost ne bi morala čutiti njihovo obstojanje."
+ },
+ {
+  "source_sent_id": "_ _ GF0014184.373.6",
+  "prediction": "Vsakodnevno razmišljanje je v mnogih primerih za otroke zelo učinkovita pomoč."
+ },
+ {
+  "source_sent_id": "_ _ GF1792064.49496.1",
+  "prediction": "V ženskem rokometu je bilo v letošnji sezoni doseglo končno rešitev v zadnjih dneh maja."
+ },
+ {
+  "source_sent_id": "_ _ GF2442805.3555.2",
+  "prediction": "Ko je na mizi bilo videti hrano, se je žaludek obrnil."
+ },
+ {
+  "source_sent_id": "_ _ GF1638971.449.6",
+  "prediction": "Dobila sem precej tanko kožo, vendar je zelo lepšega izgleda, ko dobiš prijateljskega partnerja."
+ },
+ {
+  "source_sent_id": "_ _ GF1292920.1629.2",
+  "prediction": "V vednem času se pojavljajo kritiki javnega sektorja zaradi razprav o njem."
+ },
+ {
+  "source_sent_id": "_ _ GF0192564.1816.8",
+  "prediction": "V vodstvu države so ljudi, ki so izkoristili možnosti za neetično ponašanje in nepošteno delovanje."
+ },
+ {
+  "source_sent_id": "_ _ GF0816564.1927.1",
+  "prediction": "Kdo ima zelo močno želudce, da lahko vpliva na neodolčivo ustanovo, ima ta čas zelo dober možnost."
+ },
+ {
+  "source_sent_id": "_ _ GF0101381.426.1",
+  "prediction": "Hiša, ki jo je videla v preteklosti, je imela težave z dihanjem."
+ },
+ {
+  "source_sent_id": "_ _ GF9697538.1663.3",
+  "prediction": "Policijska delovanje je po petih dneh začelo izpustiti rezultate."
+ },
+ {
+  "source_sent_id": "_ _ GF3037023.554.6",
+  "prediction": "Za njegove predmete bi mu bilo v vsem svetu možno obdelati vse področja."
+ },
+ {
+  "source_sent_id": "_ _ GF9553014.45667.2",
+  "prediction": "Laura ni lahko preživela svoje življenja tako, da partnerje izkorišča, in s izkupičkom pobegne v Pariz."
+ },
+ {
+  "source_sent_id": "_ _ GF8519603.69.2",
+  "prediction": "Danielu in Gillesu sem hotel prikazati, da nisem na jugu plaval."
+ },
+ {
+  "source_sent_id": "_ _ GF1668785.1069.1",
+  "prediction": "Televizija je v Bosni, zlasti med vojno, **zasedala ljudem duh**."
+ },
+ {
+  "source_sent_id": "_ _ GF0185002.9700.6",
+  "prediction": "Vsem je bilo treba izkoristiti možnost, saj je zadnja tekma s Nizozemsko pokazala, da je razplet neugoden, vendar ne smemo preveliko nasilno rešiti težave."
+ },
+ {
+  "source_sent_id": "_ _ GF0162051.54396.1",
+  "prediction": "Stefanie, hčerka monaškega kralja, je bila v družini znana kot neposredna in neugoda."
+ },
+ {
+  "source_sent_id": "_ _ GF2420445.21063.8",
+  "prediction": "Dragulj je v kroni natisnjen znak Nuvolarija v obliki želve z njegovimi začetnicami."
+ },
+ {
+  "source_sent_id": "_ _ GF0539938.55830.1",
+  "prediction": "Zgodovinska ironija je, da je bilo leta 1949 objavljeno njegovo najslavnejše delo *1984*, ko je bila Burma začetna faza ustvarjanja samostojne republike."
+ },
+ {
+  "source_sent_id": "_ _ GF0220655.728.3",
+  "prediction": "Sanja o svojem moškem, ki ga je Arthur ljubljal."
+ },
+ {
+  "source_sent_id": "_ _ GF0600768.1727.1",
+  "prediction": "*(Note: \"židane volje\" in \"džoker\" so bili izidom za \"izjemno močno igralo\" in \"izjemno močno igralo\" v preprosto obliko.)*"
+ },
+ {
+  "source_sent_id": "_ _ GF0154193.191.1",
+  "prediction": "Marjan Jager, brat manjšega znanja uspešnega mariborskega pekarja, je v službi v bolnišnici v splošnem ugoden za ženske, vendar še vedno čaka na pravico."
+ },
+ {
+  "source_sent_id": "_ _ GF5008130.3364.2",
+  "prediction": "Gledati je težko vse to veliko skupnost različnih ljudi, ko moras brez krivice in brez obveze odgovoriti na njihova vprašanja."
+ },
+ {
+  "source_sent_id": "_ _ GF3783977.1000.2",
+  "prediction": "Da je bilo omenjeno, ti podatki so potrebovali pet minut za raziskovanje, vendar nekateri novinarji imajo tudi manj kot pet minut in nato izvajajo napake."
+ },
+ {
+  "source_sent_id": "_ _ GF0131136.12200.2",
+  "prediction": "Za otroka smo pomembni tudi vi; če ne bomo zadovoljni z seboj, bomo prenašali svoje neodobravanje na otroka, če ne bomo izpolnili potreb za sebe, tudi za otroka ne bomo imeli rešitev – in se je to vpet v cikel."
+ },
+ {
+  "source_sent_id": "_ _ GF9614081.6922.4",
+  "prediction": "Madonni sta še dve igralke, ki sledita petam, ki sta med drugim tudi Whoopi Goldberg in otroška knjiga *Big Book of Manners*. Goldberg je znana z šestimi knjigami in več kot štirimi milijoni prodanih izvodov. Jamie Lee Curtis je avtorica knjige *Is There Really a Human Race?* o odraščanju."
+ },
+ {
+  "source_sent_id": "_ _ GF9354022.45909.6",
+  "prediction": "Kleč: ta hči ni naredila ničega skupaj."
+ },
+ {
+  "source_sent_id": "_ _ GF1792064.54840.2",
+  "prediction": "Lisjaki so točno v tekmovanju zasedli noge v rep in zmago ter nove točke prepustili Madžarjem."
+ },
+ {
+  "source_sent_id": "_ _ GF2811772.333.2",
+  "prediction": "Upozoril bi, da ustavimo delovanje, saj obtoževanje povzroči histerijo in slabo politično klimo."
+ },
+ {
+  "source_sent_id": "_ _ GF0185002.993.3",
+  "prediction": "Dom je brez zasebnega izročila, da ga domačine preizkušajo."
+ },
+ {
+  "source_sent_id": "_ _ GF9025058.1763.7",
+  "prediction": "Acerjev in Medionov model, ki imata standardni zaslon (razmerje 4:3), sta dobri za računalniško moč pri repni uporabi."
+ },
+ {
+  "source_sent_id": "_ _ GF1723141.317.14",
+  "prediction": "Bila je razumljiva, pripravljena za vsak čas pomagati, občutljiva, pravno zaljubljena v otroke, imela je moč, ki je bila zelo veselost srca, družabna, duhovita in predvsem optimistična, saj je v zadnjih letih s hudo boleznjo preživela."
+ },
+ {
+  "source_sent_id": "_ _ GF0156544.971.10",
+  "prediction": "Goričani morajo igranje organizirati tako, da bo vsaka tekma obiskana od vsaj 1500 ljudi."
+ },
+ {
+  "source_sent_id": "_ _ GF9042342.452.2",
+  "prediction": "**Na tem mestu pa so še druge slavne modele, kot je Cindy Crawford.**"
+ },
+ {
+  "source_sent_id": "_ _ GF0475431.465.1",
+  "prediction": "**Ljubljana** je najverjetneje neznan moški, ki je v četrtek vstopil v knjigarno na Miklošičevi cesti zaradi finančnih težav, ki ga je verjetno obolel knjigovid."
+ },
+ {
+  "source_sent_id": "_ _ GF0951771.169.1",
+  "prediction": "Drnovšekova usoda je bila: njegov pokus se izkazal za neuspešen, ženske, ki so mu verjale, jih ni dobil, tudi nevoljne volitve ni organiziral."
+ },
+ {
+  "source_sent_id": "_ _ GF3167579.19202.2",
+  "prediction": "Ljudje imajo misel, da lahko štejemo na eno roko tiste, ki jih je zadovoljila."
+ },
+ {
+  "source_sent_id": "_ _ GF2337049.4102.2",
+  "prediction": "Aryo je oblačila kurjo."
+ },
+ {
+  "source_sent_id": "_ _ GF0366551.883.4",
+  "prediction": "Da, bi bilo lepo, če bi velika moč uspela v tekmovanju sezone."
+ },
+ {
+  "source_sent_id": "_ _ GF1624885.854.6",
+  "prediction": "Rešitev je vedno enostavna, ki je podobna na primeru, ki ga je odkril Kolumb."
+ },
+ {
+  "source_sent_id": "_ _ GF8190029.616.3",
+  "prediction": "Čutljiva zatepanost, če je učinkovita, mora biti zelo precizna; preciznost pa je za prevajalca nebesna zasluga."
+ },
+ {
+  "source_sent_id": "_ _ GF1928008.576.1",
+  "prediction": "Tudi Štefanu Tratnjeku, nekdanjemu direktorju podjetja Gidos, ni rdečih cvetov."
+ },
+ {
+  "source_sent_id": "_ _ GF0127599.73.2",
+  "prediction": "Ministrski kandidat je prejel uradno postopanje brez težav, čeprav so kritiki vedno trdili, da ne bo bil sprejet kot najlepše."
+ },
+ {
+  "source_sent_id": "_ _ GF0036638.115.5",
+  "prediction": "Slaba stran letaškega nastanka je močnega vetra, ki pogosto spreminja rešitev tekmovanja."
+ },
+ {
+  "source_sent_id": "_ _ GF0185002.96400.7",
+  "prediction": "Če bomo v teh dveh elementih igre zapustili, nam bo težko rešitev."
+ },
+ {
+  "source_sent_id": "_ _ GF2948478.40233.2",
+  "prediction": "Vaše pesmi niso bile, Splitski festival ni bil za nas, zagrebaški festival je bil o živalih, Šibenik ima večerje z dalmatinskimi pesmimi, a sem sam bolj samotač."
+ },
+ {
+  "source_sent_id": "_ _ GF7145816.54.9",
+  "prediction": "Med pogledom na vrstice vidimo, da je to daleč od kvalitetne proizvodnje."
+ },
+ {
+  "source_sent_id": "_ _ GF7602418.979.2",
+  "prediction": "Človek ima dobri obrat in govori po slovenskemu, vendar pa ni zavedan za pravice."
+ },
+ {
+  "source_sent_id": "_ _ GF9616998.20915.1",
+  "prediction": "Mis Universe v nekdanjem pevcovskem prostoru Marka (Game Over) je očitno med in mleko."
+ },
+ {
+  "source_sent_id": "_ _ GF9535991.5213.3",
+  "prediction": "Tudi o njegovih novih doživljajih ni nič drugega, ki bi ga zanimal."
+ },
+ {
+  "source_sent_id": "_ _ GF4153659.48.4",
+  "prediction": "Ko jim je prazna duša, ne pa ko jim dan naveden v koledarju."
+ },
+ {
+  "source_sent_id": "_ _ GF9594476.751.3",
+  "prediction": "V glavi ji je živo, ko je odprla vrata."
+ },
+ {
+  "source_sent_id": "_ _ GF2044250.5609.6",
+  "prediction": "**Pomni me v miru, da se spustim v delo.**"
+ },
+ {
+  "source_sent_id": "_ _ GF4774340.5240.1",
+  "prediction": "Sansi je prekinil dah med imenih, ki jih je prebral."
+ },
+ {
+  "source_sent_id": "_ _ GF1370217.92205.3",
+  "prediction": "Naslednji leta so bile roke zrasle z letalnimi površinami, ko so haški raziskovalci začeli raziskovati grobnice v območju Gospića."
+ },
+ {
+  "source_sent_id": "_ _ GF6574965.74.1",
+  "prediction": "V koprski občini so lani za šolske prevoze izčrpali približno 272 milijonov tolarjev, kar je velika delitev proračunskega izpostavljanja."
+ },
+ {
+  "source_sent_id": "_ _ GF0706476.1849.1",
+  "prediction": "Erazem je ugotovil, da je za doseg idealov potrebna celotna bojna linija."
+ },
+ {
+  "source_sent_id": "_ _ GF0185002.80627.4",
+  "prediction": "Po zadnji uradni izjavi je bilo jasno, da je bila pripravljena bela zastava, vendar pa je bilo sporočilo o tem prepričljivo."
+ },
+ {
+  "source_sent_id": "_ _ GF1897055.109.5",
+  "prediction": "V Doboju so prodali avtomobil za avtoodpad, trgovec z mobilnimi napravami pa je Tržačanov mobilni telefon kupil, nato sta odpotovala v Črno goro, ker so izvedeli, da jim gori za petimi."
+ },
+ {
+  "source_sent_id": "_ _ GF9377021.276.2",
+  "prediction": "Rojaki Angleži so ga oblikovali v obliko zvezde in ga podelili z priznanji."
+ },
+ {
+  "source_sent_id": "_ _ GF2535005.522.11",
+  "prediction": "Jaz ni bil tisti, ki je rekel, da mu ni uspelo. Allen Iverson je bil drugače sam."
+ },
+ {
+  "source_sent_id": "_ _ GF5748176.863.1",
+  "prediction": "V nedeljo popoldan (14.45) bomo imeli še eno vroče železo, ki jo je Heleno Javornik v zadnjih štirih nastopih dosegla in je dosegla tri državne rekordne dosežke."
+ },
+ {
+  "source_sent_id": "_ _ GF2762099.2601.4",
+  "prediction": "Koža mi se spušča, ko vidim, kako je lepo osvajalska oblast razdelila pred tem skrbno ohranjeno avstralsko vesoljstvo."
+ },
+ {
+  "source_sent_id": "_ _ GF0199653.13294.3",
+  "prediction": "Razvaja jih z jelo, ki je sladko in bogato, ter izjemno sladkimi pečivom."
+ },
+ {
+  "source_sent_id": "_ _ GF0898898.631.3",
+  "prediction": "Zato ponuja resite, ki vsebujejo vsebino, ne le pa kosmetične popravke."
+ },
+ {
+  "source_sent_id": "_ _ GF0962525.1488.2",
+  "prediction": "Na AVK priznava, da so brez možnosti za delovanje, ker je mnenje AVK po zakonu neupoštevajoče državnih organov brez pravnih sredstev za nadaljnje delovanja."
+ },
+ {
+  "source_sent_id": "_ _ GF0199653.4799.2",
+  "prediction": "Zbiranje ptic iz vseh smeri lahko pomeni prenašanje zaraznih bolezni."
+ },
+ {
+  "source_sent_id": "_ _ GF0110147.1207.2",
+  "prediction": "Gostje bodo poskušali spreminjati načrte brez škodovanja pri projektu Davida Razgorja in Žige Mlakarja."
+ },
+ {
+  "source_sent_id": "_ _ GF9614081.6942.4",
+  "prediction": "Če priznate napako, ne bo vam izstopila kova iz glave."
+ },
+ {
+  "source_sent_id": "_ _ GF5767956.931.3",
+  "prediction": "Zaspečeno je v oknu, ko pa je vratilo mrežo."
+ },
+ {
+  "source_sent_id": "_ _ GF3990305.128.2",
+  "prediction": "Bil je močan vetrni napetost, veliko je poznal in veliko je bil obvešen."
+ },
+ {
+  "source_sent_id": "_ _ GF4748138.16.8",
+  "prediction": "Če to drži, so prodali kupcu dom na Ulici Slavka Gruma."
+ },
+ {
+  "source_sent_id": "_ _ GF0495621.242.3",
+  "prediction": "Če bo bodoči klienti branili **pogojne kupnje**, bo prav tako obtožen za dvajset let zapora."
+ },
+ {
+  "source_sent_id": "_ _ GF1937648.205.3",
+  "prediction": "Iz ministrstva prihodijo zeleni, ki se ukvarjajo s okoljem, saj les še naprej zelo onesnažuje okolje."
+ },
+ {
+  "source_sent_id": "_ _ GF9555457.1028.8",
+  "prediction": "*(Korrekta in zdržana v pomenu, brez izrazov ali idiomov.)*"
+ },
+ {
+  "source_sent_id": "_ _ GF6610667.897.3",
+  "prediction": "Tako si razmišljaš o krajevih, ki jih uporabljaš."
+ },
+ {
+  "source_sent_id": "_ _ GF7599791.1146.1",
+  "prediction": "Vzgojiti zdravo in lepo cvetujo družico rastlin, ki bo pogosto cvetela, ni bolje."
+ },
+ {
+  "source_sent_id": "_ _ GF0539938.28846.1",
+  "prediction": "Ljubljana – je li Bo Prašnikar v nemškem trenerjevem delu zamenjal starega trenerja Huuba Stevensa?"
+ },
+ {
+  "source_sent_id": "_ _ GF0074483.2321.1",
+  "prediction": "V moški kategoriji je drugo mesto zasedlo športno moštvo Izole Vasilija Žbogarja, ki je v letih z Brazilijo osvojilo že tretjo olimpijsko zmago."
+ },
+ {
+  "source_sent_id": "_ _ GF0021844.1367.2",
+  "prediction": "Sedaj bo bilo v tem obalnem mestu večje plovilo, ki bo najprej obiskalo več mestnih delov, ki so jih do tedaj obdavčali za sto tolarjev."
+ },
+ {
+  "source_sent_id": "_ _ GF1647716.8399.2",
+  "prediction": "Na treningih in na dirkah za VN Italije so bili rdeči šele drugi violinista."
+ },
+ {
+  "source_sent_id": "_ _ GF0467248.2681.3",
+  "prediction": "Ali pa če ni župan na vsakem procesu, ga razglasi za nasprotnika skupnosti, ki je pripravila obtožbo."
+ },
+ {
+  "source_sent_id": "_ _ GF0181331.428.7",
+  "prediction": "Stolpnica je pot od tistega časa do danes opisana kot pot, ki jo muslimani v Sloveniji niso pričakovali."
+ },
+ {
+  "source_sent_id": "_ _ GF1382383.495.3",
+  "prediction": "Največ jih zaskrbljujejo angleške ženske, ko je mladi igralec."
+ },
+ {
+  "source_sent_id": "_ _ GF6225923.12516.1",
+  "prediction": "Ne, tudi krokodilje suze pri izboru urednika Maga so tudi primeri žalosti."
+ },
+ {
+  "source_sent_id": "_ _ GF0386916.4498.6",
+  "prediction": "Obema je bilo vdrljeno v plešo."
+ },
+ {
+  "source_sent_id": "_ _ GF0028884.512.1",
+  "prediction": "Zakon o financiranju občin je že dolgo v obravnavi."
+ },
+ {
+  "source_sent_id": "_ _ GF0005126.1433.2",
+  "prediction": "Zlato jabolko je povzročilo napake v telekomunikacijskem sistemu zaradi predhodnega mandata starejšega občinskega predsednika Mojmira Pustoslemška."
+ },
+ {
+  "source_sent_id": "_ _ GF0259861.10.9",
+  "prediction": "Če nekdo iz neprimernega programa samo navedeno višino označuje za najsvetejši objekt, ki je vreden vseh spoštovanj."
+ },
+ {
+  "source_sent_id": "_ _ GF5773000.117265.1",
+  "prediction": "Februarja je slovenska nogometna reprezentanca v Genku pričakala suho in hladno leto."
+ },
+ {
+  "source_sent_id": "_ _ GF0171827.16.7",
+  "prediction": "Žal je namreč tako, da so glasbene skupine preveč oddaljene in tako je za klasičnega glasbenika jazz pogosto neznan kraj."
+ },
+ {
+  "source_sent_id": "_ _ GF3298766.168.9",
+  "prediction": "Prevožil sem veliko kilometrov, ni bil voznik v nedeljo, nikoli ni bilo incidentov ali prekrškov."
+ }
+]
