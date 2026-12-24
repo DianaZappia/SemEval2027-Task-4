@@ -1,0 +1,18 @@
+﻿Voce;Descrizione
+Cosa contiene;Risultati del progetto T4 (Par-PARSEME) sul train pubblico: baseline ufficiale, nostra configurazione, catene, parametri.
+Metrica;BERTScore con filtro (evaluate_nodiv.py): 0 se l'idioma e' ancora nella parafrasi. Media sulle 13 lingue, 1.601 frasi del train.
+Baseline;confronta_lingue.py --mode official: prompt e messaggio di sistema dell'organizzatore, temperatura 0,01, nessun retry, nessun esempio. Aggiunte nostre: seed 42, num_predict 1500, ragionamento spento per gemma4 e qwen3, solo l'ultima riga della risposta. Giro del 21-22/12.
+Nostra config;--mode one, retry 2, 0 esempi, temperatura 0,01, seed 42. Giri del 15-17/12.
+Cautela;I numeri sono sul train su cui abbiamo scelto i parametri: stima ottimistica. La classifica finale e' la valutazione manuale. Un solo seed per ogni configurazione: differenze sotto 0,5 punti sono rumore.
+Caso da guardare;qwen3:14b con il prompt ufficiale: 79% di zeri (media 19,5). Il modello lascia l'idioma quasi sempre. Da controllare nel .csv prima di scriverlo come risultato.
+Nota sui modelli;"Con la baseline il migliore e' ministral-3:14b (71,51); gemma4:12b e' settimo (62,50). La nostra config porta gemma4:12b a 72,12 (+9,6) e ministral-3:14b a 71,59 (+0,1): il guadagno dipende dalla famiglia di modelli."
+;
+Scala dei prompt (24/12/2026);5 livelli x 10 modelli x 13 lingue (1.601 frasi per modello e livello, ~6.500 misure). Tutti i modelli sono inclusi nelle medie, compresi qwen3:14b e gemma4:12b.
+gemma4:12b / scarno;Rumeno in errore (HTTP 500 riproducibile): media su 12 lingue. Il blocco E del foglio Prompt_medie confronta tutti i livelli su 12 lingue (RO escluso) per un confronto alla pari.
+Lettura;Una sola corsa e un solo seed: differenze di 1-4 punti non sono interpretabili prima dello studio sul seed. La percentuale di zeri spiega gran parte delle differenze tra livelli.
+Livello 'nostro';Nostro prompt senza retry (retry 0): non e' la configurazione completa con retry 2. Per gemma4:12b il file e' quello dello studio parametri.
+;
+Scala dei prompt (24/12/2026);5 livelli x 10 modelli x 13 lingue (1.601 frasi per modello e livello, ~6.500 misure). Tutti i modelli sono inclusi nelle medie, compresi qwen3:14b e gemma4:12b.
+gemma4:12b / scarno;Rumeno in errore (HTTP 500 riproducibile): media su 12 lingue. Il blocco E del foglio Prompt_medie confronta tutti i livelli su 12 lingue (RO escluso) per un confronto alla pari.
+Lettura;Una sola corsa e un solo seed: differenze di 1-4 punti non sono interpretabili prima dello studio sul seed. La percentuale di zeri spiega gran parte delle differenze tra livelli.
+Livello 'nostro';Nostro prompt senza retry (retry 0): non e' la configurazione completa con retry 2. Per gemma4:12b il file e' quello dello studio parametri.

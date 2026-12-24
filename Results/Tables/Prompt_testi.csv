@@ -1,0 +1,16 @@
+﻿Livello;Messaggio di sistema;Messaggio utente
+ufficiale;You are a linguist specialized in identifying and working with multiword expressions. Multiword expressions are idiosyncratic interpretations that cross word boundaries. Named entities are not multiword expressions.;"Rephrase the following sentence in the {lingua} language to remove multiword expressions. Keep the same meaning without multiword expressions. Preserve as many words as possible. Do not provide explanations. Respond only with the rephrased sentence. SENTENCE
+```{frase}```"
+scarno;(nessuno);"Paraphrase the following sentence in the {lingua} language. Respond only with the paraphrase. SENTENCE
+```{frase}```"
+medio;(nessuno);"Rephrase the following sentence in the {lingua} language to remove multiword expressions. Respond only with the rephrased sentence. SENTENCE
+```{frase}```"
+ufficiale_task;You are a linguist specialized in identifying and working with multiword expressions. Multiword expressions are idiosyncratic interpretations that cross word boundaries. Named entities are not multiword expressions.;"Rephrase the following sentence in the {lingua} language to remove multiword expressions. Keep the same meaning without multiword expressions. Preserve as many words as possible. Do not provide explanations. The sentence contains exactly one idiomatic or multiword expression (an idiom, a fixed compound noun, a light-verb construction or an idiomatic adjective phrase). Replace it with different, ordinary words; do not use another idiom in its place. Respond only with the rephrased sentence. SENTENCE
+```{frase}```"
+nostro;(nessuno);"You are a {lingua} language expert. Rewrite the sentence below so that it keeps exactly the same meaning but no longer contains any idiom or multiword expression (fixed phrase, compound noun, light-verb construction, idiomatic adjective phrase) from the original: replace it with different words. Change as little as possible of the rest. Keep correct {lingua} grammar.
+Answer with the rewritten sentence only, no comments.
+
+Sentence: {frase}
+Rewritten:"
+;;
+"Parametri uguali per tutti i livelli: temperatura 0,01, seed 42, num_predict 1500, nessun esempio, nessun retry; think off per gemma4 e qwen3 (la baseline ufficiale Java non li imposta: deviazione dichiarata). {lingua} e' il nome inglese della lingua.";;

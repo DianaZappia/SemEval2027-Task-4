@@ -1,0 +1,22 @@
+﻿Origine;Step / livello;Modello;Lingua;Tipo;Descrizione
+manuale;02_prompt / scarno;gemma4:12b;RO;errore tecnico riproducibile;HTTP 500 di Ollama sulla frase 17/137 (le prime 16 vanno a buon fine), uguale in 2 tentativi. Nessun punteggio per il rumeno: la media del livello e' su 12 lingue (62,03 contro 63,45 della baseline sulle stesse 12). Da riesaminare con il log di Ollama (server.log).
+manuale;01_baseline / ufficiale;qwen3:14b;tutte;comportamento del modello;"Frase restituita identica all'originale nel 34,9% dei casi (559/1601; rumeno 42/137); idioma ancora presente nel 78,7%. Con 'scarno' gli zeri scendono al 50,2% e la media sale da 19,5 a 45,1."
+manuale;01_baseline vs scarno;gemma3:4b;tutte;ipotesi non confermata;Frasi identiche all'originale: 4/1601 con il prompt ufficiale, 0/1601 con 'scarno'. L'alto numero di zeri della baseline (40,5%) non dipende dalla ricopiatura: il modello riscrive ma l'idioma sopravvive.
+registro;01_baseline / ufficiale;qwen3:14b;tutte;esito negativo vs baseline;con il prompt ufficiale restituisce la frase invariata o quasi: idioma ancora presente nel 79% delle frasi
+registro;02_prompt / scarno;gemma4:12b;RO mancante (12/13 lingue);esito negativo vs baseline;"mancano lingue rispetto alla baseline: RO; peggiora la media di 1.41 punti  (peggiorano: FA-3.0,JA-8.3,PT-6.0,SL-13.8,SV-7.6)"
+registro;02_prompt / scarno;ministral-3:14b;tutte;esito negativo vs baseline;peggiora la media di 1.58 punti  (peggiorano: FR-5.6,JA-3.6,PL-4.5,PT-7.9,RO-3.4,SL-4.1,UK-3.3)
+registro;02_prompt / scarno;ministral-3:3b;tutte;esito negativo vs baseline;peggiora la media di 0.60 punti  (peggiorano: FR-3.1,JA-2.1,KA-2.0,PT-7.2,RO-4.7)
+registro;02_prompt / scarno;ministral-3:8b;tutte;esito negativo vs baseline;nessun effetto (delta +0.28, entro +-0.5)  (peggiorano: FR-4.1,LV-2.6,PT-3.9,RO-5.3,SL-4.2,SV-2.1)
+registro;02_prompt / scarno;aya-expanse:8b;tutte;esito negativo vs baseline;peggiora la media di 0.90 punti  (peggiorano: FR-10.5,JA-5.2,UK-4.4)
+registro;02_prompt / scarno;qwen3.5:9b;tutte;esito negativo vs baseline;peggiora la media di 0.59 punti  (peggiorano: FR-16.9,PL-3.1,PT-6.7,RO-4.0)
+registro;02_prompt / medio;gemma4:12b;tutte;esito negativo vs baseline;peggiora la media di 4.91 punti  (peggiorano: FA-2.2,FR-7.4,HE-4.0,JA-8.4,PT-10.9,SL-15.3,SV-7.7,UK-3.3)
+registro;02_prompt / medio;ministral-3:14b;tutte;esito negativo vs baseline;peggiora la media di 2.14 punti  (peggiorano: EL-2.8,FR-4.1,JA-6.6,LV-2.4,PL-3.3,PT-3.2,SL-3.7)
+registro;02_prompt / medio;ministral-3:3b;tutte;esito negativo vs baseline;peggiora la media di 5.37 punti  (peggiorano: EL-3.8,FR-17.5,HE-5.7,JA-6.8,LV-3.8,PL-3.9,PT-5.9,RO-8.5,SL-6.8,SV-3.3,UK-4.1)
+registro;02_prompt / medio;aya-expanse:8b;tutte;esito negativo vs baseline;peggiora la media di 4.62 punti  (peggiorano: EL-3.4,FA-5.5,FR-14.7,HE-4.0,JA-7.9,LV-6.6,PL-5.6,RO-5.3,SL-3.1,SV-2.0,UK-6.1)
+registro;02_prompt / ufficiale_task;gemma4:12b;tutte;esito negativo vs baseline;peggiora la media di 9.01 punti  (peggiorano: EL-3.5,FA-6.4,FR-18.0,HE-12.8,JA-10.6,KA-7.2,LV-3.4,PL-7.2,PT-11.6,RO-14.6,SV-17.5,UK-6.9)
+registro;02_prompt / ufficiale_task;ministral-3:14b;tutte;esito negativo vs baseline;peggiora la media di 2.65 punti  (peggiorano: EL-2.5,FR-2.8,HE-11.6,KA-6.5,LV-3.9,PL-5.8,PT-8.4,RO-3.2)
+registro;02_prompt / ufficiale_task;ministral-3:8b;tutte;esito negativo vs baseline;nessun effetto (delta +0.06, entro +-0.5)  (peggiorano: HE-8.4,PT-4.7,RO-6.4)
+registro;02_prompt / ufficiale_task;gemma3:12b;tutte;esito negativo vs baseline;peggiora la media di 6.96 punti  (peggiorano: EL-6.5,FR-9.3,HE-14.1,JA-5.0,KA-15.9,LV-9.4,PL-4.2,PT-3.3,RO-11.8,SV-9.7)
+registro;02_prompt / ufficiale_task;gemma4:e4b;tutte;esito negativo vs baseline;peggiora la media di 2.83 punti  (peggiorano: EL-3.1,FR-6.5,HE-8.3,LV-3.5,PL-4.3,RO-10.9,SV-7.7,UK-4.6)
+;;;;;
+Le righe 'registro' sono i casi in cui un livello fa peggio (o non meglio) della baseline dello stesso modello, secondo Registro_esperimenti.csv: sono esiti negativi quantitativi, non failure case qualitativi (frasi concrete sbagliate), che vanno raccolti a parte.;;;;;

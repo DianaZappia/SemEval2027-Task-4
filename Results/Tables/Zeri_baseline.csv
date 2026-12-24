@@ -1,0 +1,13 @@
+﻿Modello;Frasi;Valutate;Zeri (idioma ancora presente);% zeri;Secondi;Ore
+ministral-3:14b;1601;1375;226;0.1412;4902;1.3617
+ministral-3:8b;1601;1307;294;0.1836;4341;1.2058
+ministral-3:3b;1601;1296;305;0.1905;3950;1.0972
+gemma3:12b;1601;1189;412;0.2573;4686;1.3017
+qwen3.5:9b;1601;1185;416;0.2598;4434;1.2317
+aya-expanse:8b;1601;1206;395;0.2467;4360;1.2111
+gemma4:12b;1601;1090;511;0.3192;4165;1.1569
+gemma3:4b;1601;953;648;0.4047;3956;1.0989
+gemma4:e4b;1601;910;691;0.4316;3797;1.0547
+qwen3:14b;1601;341;1260;0.787;5481;1.5225
+;;;;;;
+Frasi = valutate + zeri. 'Zeri' sono le frasi azzerate dal filtro: l'espressione e' ancora nella parafrasi.;;;;;;

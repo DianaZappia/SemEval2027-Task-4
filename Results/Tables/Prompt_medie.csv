@@ -1,0 +1,73 @@
+﻿A. BERTScore medio sulle lingue valutate (tutti i modelli, nessuno escluso);;;;;;;;;;;
+Modello;ufficiale;scarno;medio;ufficiale_task;nostro;Δ scarno;Δ medio;Δ ufficiale_task;Δ nostro;Miglior livello;Lingue scarno
+gemma4:12b;62.5046;62.035;57.5908;53.4915;67.3485;-1.41;-4.9138;-9.0131;4.8438;nostro;12
+ministral-3:14b;71.5108;69.9308;69.3677;68.86;73.2169;-1.58;-2.1431;-2.6508;1.7062;nostro;13
+ministral-3:3b;66.9831;66.3792;61.6131;69.3738;71.6515;-0.6038;-5.37;2.3908;4.6685;nostro;13
+ministral-3:8b;68.7146;68.9915;69.6954;68.7785;70.9577;0.2769;0.9808;0.0638;2.2431;nostro;13
+gemma3:12b;65.8846;71.6854;67.9846;58.9292;70.5354;5.8008;2.1;-6.9554;4.6508;scarno;13
+aya-expanse:8b;64.0746;63.1785;59.4523;69.2992;68.54;-0.8962;-4.6223;5.2246;4.4654;ufficiale_task;13
+qwen3.5:9b;64.3146;63.7223;66.8354;68.8469;64.9623;-0.5923;2.5208;4.5323;0.6477;ufficiale_task;13
+gemma3:4b;52.6123;70.5238;56.9877;59.2331;66.8131;17.9115;4.3754;6.6208;14.2008;scarno;13
+gemma4:e4b;51.8354;64.7431;60.9392;49.0077;60.6885;12.9077;9.1038;-2.8277;8.8531;scarno;13
+qwen3:14b;19.5131;45.1231;23.4838;31.86;44.4131;25.61;3.9708;12.3469;24.9;scarno;13
+Media tutti i modelli;58.7948;64.6313;59.395;59.768;65.9127;5.7425;0.6002;0.9732;7.1179;;
+Mediana;64.1946;65.5612;61.2762;64.0058;67.9442;-0.1577;1.5404;1.2273;4.6596;;
+"Nota: gemma4:12b con 'scarno' e' mediato su 12 lingue (RO in errore, vedi foglio Fallimenti); vedi il blocco E per il confronto alla pari su 12 lingue. 'ufficiale' = baseline ufficiale; 'nostro' = nostro prompt senza retry.";;;;;;;;;;;
+Il delta scarno di gemma4:12b (cella evidenziata in grassetto) e' calcolato sulle 12 lingue comuni (blocco E), non sulla media a 12 contro 13 lingue.;;;;;;;;;;;
+;;;;;;;;;;;
+B. Lingue valutate (su 13);;;;;;;;;;;
+Modello;ufficiale;scarno;medio;ufficiale_task;nostro;;;;;;
+gemma4:12b;13;12;13;13;13;;;;;;
+ministral-3:14b;13;13;13;13;13;;;;;;
+ministral-3:3b;13;13;13;13;13;;;;;;
+ministral-3:8b;13;13;13;13;13;;;;;;
+gemma3:12b;13;13;13;13;13;;;;;;
+aya-expanse:8b;13;13;13;13;13;;;;;;
+qwen3.5:9b;13;13;13;13;13;;;;;;
+gemma3:4b;13;13;13;13;13;;;;;;
+gemma4:e4b;13;13;13;13;13;;;;;;
+qwen3:14b;13;13;13;13;13;;;;;;
+;;;;;;;;;;;
+;;;;;;;;;;;
+C. % di frasi con idioma ancora presente (zeri / (zeri + valutate)), sulle lingue valutate;;;;;;;;;;;
+Modello;ufficiale;scarno;medio;ufficiale_task;nostro;;;;;;
+gemma4:12b;0.3192;0.2814;0.3691;0.4322;0.2605;;;;;;
+ministral-3:14b;0.1412;0.1518;0.1724;0.2061;0.1268;;;;;;
+ministral-3:3b;0.1905;0.193;0.2742;0.163;0.1393;;;;;;
+ministral-3:8b;0.1836;0.1524;0.1593;0.1999;0.1487;;;;;;
+gemma3:12b;0.2573;0.1199;0.2161;0.3573;0.198;;;;;;
+aya-expanse:8b;0.2467;0.2467;0.3054;0.1724;0.1855;;;;;;
+qwen3.5:9b;0.2598;0.2536;0.2142;0.2105;0.2705;;;;;;
+gemma3:4b;0.4047;0.1449;0.3285;0.3254;0.2255;;;;;;
+gemma4:e4b;0.4316;0.2386;0.2936;0.4666;0.3323;;;;;;
+qwen3:14b;0.787;0.5022;0.7508;0.6552;0.5234;;;;;;
+Media tutti i modelli;0.3222;0.2285;0.3084;0.3189;0.241;;;;;;
+;;;;;;;;;;;
+;;;;;;;;;;;
+D. Posizione del modello in ciascun livello (1 = migliore);;;;;;;;;;;
+Modello;ufficiale;scarno;medio;ufficiale_task;nostro;;;;;;
+gemma4:12b;7;9;8;8;6;;;;;;
+ministral-3:14b;1;3;2;3;1;;;;;;
+ministral-3:3b;3;5;5;1;2;;;;;;
+ministral-3:8b;2;4;1;5;3;;;;;;
+gemma3:12b;4;1;3;7;4;;;;;;
+aya-expanse:8b;6;8;7;2;5;;;;;;
+qwen3.5:9b;5;7;4;4;8;;;;;;
+gemma3:4b;8;2;9;6;7;;;;;;
+gemma4:e4b;9;6;6;9;9;;;;;;
+qwen3:14b;10;10;10;10;10;;;;;;
+;;;;;;;;;;;
+;;;;;;;;;;;
+E. BERTScore medio su 12 lingue (RO escluso per tutti: confronto alla pari anche per gemma4:12b/scarno);;;;;;;;;;;
+Modello;ufficiale;scarno;medio;ufficiale_task;nostro;;;;;;
+gemma4:12b;63.445;62.035;58.1642;54.8958;68.2533;;;;;;
+ministral-3:14b;71.4833;70.0508;69.2792;68.8825;73.0167;;;;;;
+ministral-3:3b;66.8767;66.6133;61.7667;69.215;71.8775;;;;;;
+ministral-3:8b;68.5308;69.2708;69.8275;69.1292;70.675;;;;;;
+gemma3:12b;66.785;72.01;68.8758;60.235;71.2058;;;;;;
+aya-expanse:8b;64.5308;63.57;59.9667;69.2792;68.83;;;;;;
+qwen3.5:9b;64.52;64.2125;67.13;68.8067;65.7608;;;;;;
+gemma3:4b;53.22;70.7733;57.2183;60.1642;67.3775;;;;;;
+gemma4:e4b;52.1417;64.9392;60.6525;49.9883;61.6925;;;;;;
+qwen3:14b;19.7767;45.4808;22.8142;32.2892;45.0508;;;;;;
+Media tutti i modelli;59.131;64.8956;59.5695;60.2885;66.374;;;;;;
