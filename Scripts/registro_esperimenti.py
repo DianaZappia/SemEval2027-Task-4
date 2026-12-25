@@ -70,7 +70,7 @@ def nuovo_record(k, rows, a):
     rec = {c: "" for c in FIELDS}
     rec.update(step=a.step, data=datetime.date.today().isoformat(), descrizione=a.descrizione,
                baseline="si" if a.baseline else "", modello=modello, configurazione=conf,
-               modo="official" if conf.endswith("official") else "prompt" if "prompt=" in conf else "nostro", shots=shots, retry=retry,
+               modo="official" if "official" in conf.split() else "prompt" if "prompt=" in conf else "nostro", shots=shots, retry=retry,
                temperatura=temp, seed=seed, every=every, params=a.params, fallimento_manuale=a.fallimento, nota=a.nota)
     sc = {}
     zeri = val = 0

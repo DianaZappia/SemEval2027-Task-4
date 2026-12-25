@@ -109,6 +109,51 @@ PROMPT_LEVELS = {
 }
 
 
+# Prompt della baseline ufficiale tradotto nella lingua delle frasi (livello 'lingua'): stessa struttura, stessi vincoli,
+# stesso messaggio di sistema; cambia solo la lingua delle istruzioni. Chiave = nome inglese della lingua. Solo {s} e' un segnaposto.
+NATIVE_PROMPTS = {
+    "Greek": (
+        "Είσαι γλωσσολόγος εξειδικευμένος στον εντοπισμό και την επεξεργασία πολυλεκτικών εκφράσεων. Οι πολυλεκτικές εκφράσεις είναι ιδιοσυγκρασιακές ερμηνείες που διασχίζουν τα όρια των λέξεων. Οι ονομασμένες οντότητες δεν είναι πολυλεκτικές εκφράσεις.",
+        "Αναδιατύπωσε την ακόλουθη πρόταση στα ελληνικά, ώστε να αφαιρεθούν οι πολυλεκτικές εκφράσεις. Διατήρησε το ίδιο νόημα χωρίς πολυλεκτικές εκφράσεις. Διατήρησε όσο το δυνατόν περισσότερες λέξεις. Μην δώσεις εξηγήσεις. Απάντησε μόνο με την αναδιατυπωμένη πρόταση. ΠΡΟΤΑΣΗ\n```{s}```\n"),
+    "Persian": (
+        "تو یک زبان‌شناس هستی که در شناسایی و کار با عبارات چندواژه‌ای تخصص دارد. عبارات چندواژه‌ای تعبیرهای خاصی هستند که از مرز واژه‌ها فراتر می‌روند. موجودیت‌های نامدار عبارت چندواژه‌ای نیستند.",
+        "جمله‌ی زیر را به زبان فارسی بازنویسی کن تا عبارات چندواژه‌ای حذف شوند. معنا را بدون عبارات چندواژه‌ای حفظ کن. تا حد ممکن واژه‌های بیشتری را نگه دار. توضیح نده. فقط با جمله‌ی بازنویسی‌شده پاسخ بده. جمله\n```{s}```\n"),
+    "French": (
+        "Tu es un linguiste spécialisé dans l'identification des expressions polylexicales et dans le travail sur celles-ci. Les expressions polylexicales sont des interprétations idiosyncratiques qui dépassent les frontières des mots. Les entités nommées ne sont pas des expressions polylexicales.",
+        "Reformule la phrase suivante en français afin de supprimer les expressions polylexicales. Conserve le même sens sans expressions polylexicales. Garde autant de mots que possible. Ne fournis pas d'explications. Réponds uniquement avec la phrase reformulée. PHRASE\n```{s}```\n"),
+    "Hebrew": (
+        "אתה בלשן המתמחה בזיהוי ובעבודה עם ביטויים מרובי מילים. ביטויים מרובי מילים הם פרשנויות ייחודיות החוצות את גבולות המילים. שמות פרטיים (ישויות בעלות שם) אינם ביטויים מרובי מילים.",
+        "נסח מחדש את המשפט הבא בעברית כדי להסיר ביטויים מרובי מילים. שמור על אותה משמעות בלי ביטויים מרובי מילים. שמור על כמה שיותר מילים. אל תספק הסברים. השב רק עם המשפט המנוסח מחדש. משפט\n```{s}```\n"),
+    "Japanese": (
+        "あなたは多語表現（複数の単語からなる表現）の特定と扱いを専門とする言語学者です。多語表現とは、単語の境界をまたぐ特異な解釈を持つ表現です。固有表現は多語表現ではありません。",
+        "次の文を日本語で言い換えて、多語表現を取り除いてください。多語表現を使わずに同じ意味を保ってください。できるだけ多くの単語を残してください。説明は不要です。言い換えた文だけを答えてください。文\n```{s}```\n"),
+    "Georgian": (
+        "შენ ხარ ლინგვისტი, რომელიც სპეციალიზებულია მრავალსიტყვიანი გამოხატვების იდენტიფიცირებასა და მათთან მუშაობაში. მრავალსიტყვიანი გამოხატვები არის იდიოსინკრატული მნიშვნელობები, რომლებიც სიტყვების საზღვრებს სცილდება. სახელდებული ერთეულები არ არის მრავალსიტყვიანი გამოხატვები.",
+        "გადააფორმულირე შემდეგი წინადადება ქართულ ენაზე მრავალსიტყვიანი გამოხატვების მოსაშორებლად. შეინარჩუნე იგივე მნიშვნელობა მრავალსიტყვიანი გამოხატვების გარეშე. შეინარჩუნე რაც შეიძლება მეტი სიტყვა. ახსნა-განმარტებას ნუ მიაწვდი. უპასუხე მხოლოდ გადაფორმულირებული წინადადებით. წინადადება\n```{s}```\n"),
+    "Latvian": (
+        "Tu esi valodnieks, kas specializējies daudzvārdu izteiksmju identificēšanā un darbā ar tām. Daudzvārdu izteiksmes ir idiosinkrātiskas nozīmes, kas pārsniedz vārdu robežas. Īpašvārdi (nosauktās entitātes) nav daudzvārdu izteiksmes.",
+        "Pārfrāzē šādu teikumu latviešu valodā, lai novērstu daudzvārdu izteiksmes. Saglabā to pašu nozīmi bez daudzvārdu izteiksmēm. Saglabā pēc iespējas vairāk vārdu. Nesniedz paskaidrojumus. Atbildi tikai ar pārfrāzēto teikumu. TEIKUMS\n```{s}```\n"),
+    "Polish": (
+        "Jesteś lingwistą specjalizującym się w identyfikowaniu wyrażeń wielowyrazowych i pracy z nimi. Wyrażenia wielowyrazowe to idiosynkratyczne interpretacje wykraczające poza granice wyrazów. Nazwy własne (jednostki nazwane) nie są wyrażeniami wielowyrazowymi.",
+        "Przeformułuj poniższe zdanie w języku polskim, aby usunąć wyrażenia wielowyrazowe. Zachowaj to samo znaczenie bez wyrażeń wielowyrazowych. Zachowaj jak najwięcej słów. Nie podawaj wyjaśnień. Odpowiedz wyłącznie przeformułowanym zdaniem. ZDANIE\n```{s}```\n"),
+    "Portuguese": (
+        "És um linguista especializado na identificação e no trabalho com expressões multipalavra. As expressões multipalavra são interpretações idiossincráticas que ultrapassam as fronteiras das palavras. As entidades nomeadas não são expressões multipalavra.",
+        "Reformula a seguinte frase em português para remover expressões multipalavra. Mantém o mesmo significado sem expressões multipalavra. Preserva o maior número possível de palavras. Não forneças explicações. Responde apenas com a frase reformulada. FRASE\n```{s}```\n"),
+    "Romanian": (
+        "Ești un lingvist specializat în identificarea și lucrul cu expresiile multicuvânt. Expresiile multicuvânt sunt interpretări idiosincratice care depășesc granițele cuvintelor. Entitățile denumite nu sunt expresii multicuvânt.",
+        "Reformulează următoarea propoziție în limba română pentru a elimina expresiile multicuvânt. Păstrează același sens fără expresii multicuvânt. Păstrează cât mai multe cuvinte. Nu oferi explicații. Răspunde doar cu propoziția reformulată. PROPOZIȚIE\n```{s}```\n"),
+    "Slovene": (
+        "Si jezikoslovec, specializiran za prepoznavanje večbesednih izrazov in delo z njimi. Večbesedni izrazi so idiosinkratične razlage, ki presegajo meje besed. Poimenovane entitete niso večbesedni izrazi.",
+        "Preoblikuj naslednji stavek v slovenščini, da odstraniš večbesedne izraze. Ohrani isti pomen brez večbesednih izrazov. Ohrani čim več besed. Ne podajaj razlag. Odgovori samo s preoblikovanim stavkom. STAVEK\n```{s}```\n"),
+    "Swedish": (
+        "Du är en lingvist som är specialiserad på att identifiera och arbeta med flerordsuttryck. Flerordsuttryck är idiosynkratiska tolkningar som sträcker sig över ordgränser. Namngivna entiteter är inte flerordsuttryck.",
+        "Omformulera följande mening på svenska för att ta bort flerordsuttryck. Behåll samma betydelse utan flerordsuttryck. Behåll så många ord som möjligt. Ge inga förklaringar. Svara endast med den omformulerade meningen. MENING\n```{s}```\n"),
+    "Ukrainian": (
+        "Ти — лінгвіст, який спеціалізується на виявленні багатослівних виразів і роботі з ними. Багатослівні вирази — це ідіосинкратичні тлумачення, що виходять за межі окремих слів. Іменовані сутності не є багатослівними виразами.",
+        "Переформулюй наступне речення українською мовою, щоб прибрати багатослівні вирази. Збережи те саме значення без багатослівних виразів. Збережи якомога більше слів. Не надавай пояснень. Відповідай лише переформульованим реченням. РЕЧЕННЯ\n```{s}```\n"),
+}
+
+
 def get_text(it):
     """Frase grezza: 'raw_text' nei file vecchi, 'text' nei file nuovi."""
     return it["raw_text"] if "raw_text" in it else it["text"]
@@ -214,28 +259,51 @@ def shots_text(shots):
     return SHOTS_HEAD + "".join(f"Sentence: {e['s']}\nRewritten: {e['ref']}\n\n" for e in shots)
 
 
+def post_chat(a, body):
+    """Una chiamata a Ollama. Riprova (fino a 4 volte, attesa crescente) su errori del server (5xx), timeout e
+    connessioni cadute; se il modello non supporta 'think' (400) lo toglie. Ogni nuovo tentativo e' scritto nel log."""
+    for k in range(4):
+        req = urllib.request.Request(a.host + "/api/chat", json.dumps(body).encode(),
+                                     {"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                return json.load(r)["message"]["content"].strip()
+        except urllib.error.HTTPError as e:
+            if e.code == 400 and "think" in body:   # il modello non supporta 'think': riprova senza
+                del body["think"]
+                continue
+            if e.code >= 500 and k < 3:
+                print(f"   [errore HTTP {e.code} dal server, nuovo tentativo {k + 1}/3]", flush=True)
+                time.sleep(5 * (k + 1))
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if k < 3:
+                print(f"   [errore di rete ({e}), nuovo tentativo {k + 1}/3]", flush=True)
+                time.sleep(5 * (k + 1))
+                continue
+            raise
+    return ""
+
+
 def chat(a, prompt, system=None):
     msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
-    body = {"model": a.model, "stream": False,
-            "options": {"temperature": a.temperature, "num_predict": 1500},
-            "messages": msgs}
+    opts = {"temperature": a.temperature, "num_predict": a.num_predict}
+    if a.top_k is not None:
+        opts["top_k"] = a.top_k
+    if a.top_p is not None:
+        opts["top_p"] = a.top_p
+    if a.repeat_penalty is not None:
+        opts["repeat_penalty"] = a.repeat_penalty
     if a.seed is not None:
-        body["options"]["seed"] = a.seed
+        opts["seed"] = a.seed
+    body = {"model": a.model, "stream": False, "options": opts, "messages": msgs}
     if a.think in ("off", "false", "no"):
         body["think"] = False          # modelli che ragionano (es. qwen3): niente ragionamento
     elif a.think:
         body["think"] = a.think
     for attempt in range(2):
-        req = urllib.request.Request(a.host + "/api/chat", json.dumps(body).encode(),
-                                     {"Content-Type": "application/json"})
-        try:
-            with urllib.request.urlopen(req, timeout=600) as r:
-                out = json.load(r)["message"]["content"].strip()
-        except urllib.error.HTTPError as e:
-            if e.code == 400 and "think" in body:   # il modello non supporta 'think': riprova senza
-                del body["think"]
-                continue
-            raise
+        out = post_chat(a, body)
         out = re.sub(r"<think>.*?</think>", "", out, flags=re.S).strip()
         if out:
             return out.splitlines()[-1].strip().strip('"')
@@ -248,7 +316,7 @@ def main():
     ap.add_argument("--model", default="qwen2.5:7b")
     ap.add_argument("--mode", choices=["one", "two", "official", "prompt"], default="one",
                     help="official = prompt della baseline ufficiale (temperatura 0.01)")
-    ap.add_argument("--prompt", choices=sorted(PROMPT_LEVELS), default="medio",
+    ap.add_argument("--prompt", choices=sorted(list(PROMPT_LEVELS) + ["lingua"]), default="medio",
                     help="solo con --mode prompt: livello della scala dei prompt")
     ap.add_argument("--lang", default=None, help="codice (RO, JA, ...) o nome della lingua; se manca si ricava dalla cartella del file dati")
     ap.add_argument("--think", default="", help="gpt-oss: low | medium | high; modelli come qwen3: off")
@@ -264,6 +332,10 @@ def main():
                     help="quanti esempi 'frase -> Minimal' dal train mettere nel prompt (solo --mode one); 0 = nessuno")
     ap.add_argument("--seed", type=int, default=None, help="seed fisso per la replicabilita'")
     ap.add_argument("--temperature", type=float, default=None, help="default 0.3 (0.01 in mode official)")
+    ap.add_argument("--top-k", type=int, default=None, help="opzione Ollama top_k (se manca, default del modello)")
+    ap.add_argument("--top-p", type=float, default=None, help="opzione Ollama top_p (se manca, default del modello)")
+    ap.add_argument("--repeat-penalty", type=float, default=None, help="opzione Ollama repeat_penalty (se manca, default del modello)")
+    ap.add_argument("--num-predict", type=int, default=1500, help="massimo di token generati per frase (default 1500)")
     a = ap.parse_args()
     if a.temperature is None:
         a.temperature = 0.01 if a.mode in ("official", "prompt") else 0.3
@@ -272,7 +344,8 @@ def main():
     a.lang = resolve_lang(a.lang, a.data)
     NOSPACE = a.lang in ("Japanese", "Chinese")
     ONE, IDENT, TWO, RETRY, SHOTS_HEAD = (localize(p, a.lang) for p in (ONE, IDENT, TWO, RETRY, SHOTS_HEAD))
-    print(f"Lingua: {a.lang}  modello: {a.model}  retry: {a.retry}  shots: {a.shots}  temp: {a.temperature}  seed: {a.seed}", flush=True)
+    print(f"Lingua: {a.lang}  modello: {a.model}  retry: {a.retry}  shots: {a.shots}  temp: {a.temperature}  seed: {a.seed}  "
+          f"top_k: {a.top_k}  top_p: {a.top_p}  repeat_penalty: {a.repeat_penalty}  num_predict: {a.num_predict}", flush=True)
 
     data = json.load(open(a.data, encoding="utf-8"))[a.skip:]
     if a.every > 1:
@@ -289,8 +362,14 @@ def main():
             found = chat(a, IDENT.format(s=s))
             pred = chat(a, TWO.format(e=found, s=s))
         elif a.mode == "prompt":
-            sp, up = PROMPT_LEVELS[a.prompt]
-            pred = chat(a, up.format(lang=a.lang, s=s), system=sp)
+            if a.prompt == "lingua":
+                if a.lang not in NATIVE_PROMPTS:
+                    raise SystemExit(f"Nessun prompt tradotto per la lingua {a.lang}")
+                sp, up = NATIVE_PROMPTS[a.lang]
+                pred = chat(a, up.format(s=s), system=sp)
+            else:
+                sp, up = PROMPT_LEVELS[a.prompt]
+                pred = chat(a, up.format(lang=a.lang, s=s), system=sp)
         elif a.mode == "official":
             pred = chat(a, OFFICIAL_USER.format(lang=a.lang, s=s), system=OFFICIAL_SYS)
         else:

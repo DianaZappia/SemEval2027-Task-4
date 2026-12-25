@@ -96,11 +96,17 @@ def main():
                          "(messaggio di sistema + utente, temperatura 0.01, nessun retry, nessun esempio)")
     ap.add_argument("--prompts", default="",
                     help="scala dei prompt, con i parametri della baseline (esempi 0, retry 0, temperatura 0.01): livelli separati da virgola "
-                         "tra scarno, medio, ufficiale, ufficiale_task, nostro. 'ufficiale' = --mode official e 'nostro' = il nostro prompt "
+                         "tra scarno, medio, ufficiale, ufficiale_task, nostro, lingua (prompt ufficiale tradotto nella lingua delle frasi). 'ufficiale' = --mode official e 'nostro' = il nostro prompt "
                          "con retry 0 riusano i file gia' fatti")
     ap.add_argument("--shots-list", default="0")
     ap.add_argument("--retry-list", default="2")
-    ap.add_argument("--temperatures", default="0.01")
+    ap.add_argument("--temperatures", default=None,
+                    help="separate da virgola (default 0.01). Con --mode official o --prompts il default resta 0.01 ma si puo' cambiare "
+                         "(passo 'temperatura' dello studio)")
+    ap.add_argument("--top-k", type=int, default=None, help="Ollama top_k (default del modello se manca)")
+    ap.add_argument("--top-p", type=float, default=None, help="Ollama top_p (default del modello se manca)")
+    ap.add_argument("--repeat-penalty", type=float, default=None, help="Ollama repeat_penalty (default del modello se manca)")
+    ap.add_argument("--num-predict", type=int, default=1500, help="token massimi per frase (default 1500)")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--every", type=int, default=1, help="una frase ogni K (4 = prova rapida)")
     ap.add_argument("--n", type=int, default=0, help="massimo frasi per lingua dopo --every (0 = tutte)")
@@ -117,18 +123,18 @@ def main():
     models = [m.strip() for m in a.models.split(",") if m.strip()]
     shots = [int(x) for x in a.shots_list.split(",")]
     retries = [int(x) for x in a.retry_list.split(",")]
-    temps = [float(x) for x in a.temperatures.split(",")]
+    temps = [float(x) for x in (a.temperatures or "0.01").split(",")]
     if a.mode == "official":
-        if shots != [0] or retries != [0] or temps != [0.01]:
-            print("Modo official: forzo esempi=0, retry=0, temperatura=0.01 (come la baseline ufficiale).", flush=True)
-        shots, retries, temps = [0], [0], [0.01]
+        if shots != [0] or retries != [0]:
+            print("Modo official: forzo esempi=0 e retry=0 (come la baseline ufficiale); la temperatura resta quella data (default 0.01).", flush=True)
+        shots, retries = [0], [0]
     levels = [x.strip() for x in a.prompts.split(",") if x.strip()]
     for lv in levels:
-        if lv not in ("scarno", "medio", "ufficiale", "ufficiale_task", "nostro"):
-            sys.exit(f"Livello di prompt sconosciuto: {lv} (scarno, medio, ufficiale, ufficiale_task, nostro)")
+        if lv not in ("scarno", "medio", "ufficiale", "ufficiale_task", "nostro", "lingua"):
+            sys.exit(f"Livello di prompt sconosciuto: {lv} (scarno, medio, ufficiale, ufficiale_task, nostro, lingua)")
     if levels:
-        shots, retries, temps = [0], [0], [0.01]
-        print("Scala dei prompt: forzo esempi=0, retry=0, temperatura=0.01 (parametri della baseline).", flush=True)
+        shots, retries = [0], [0]
+        print(f"Scala dei prompt: forzo esempi=0 e retry=0; temperatura {temps} (default 0.01 come la baseline).", flush=True)
 
     def level_info(lv):
         """(modo per paraphrase.py, livello prompt, suffisso del nome file, testo aggiunto all'etichetta)."""
@@ -139,6 +145,19 @@ def main():
         if lv:
             return "prompt", lv, f"_p{lv}", f" prompt={lv}"
         return a.mode, None, "", ""     # il nome file cambia solo fuori dal modo 'one': i file vecchi restano validi
+
+    # parametri aggiunti dopo: compaiono nel nome file e nell'etichetta solo se diversi dal default, cosi' i file vecchi restano validi
+    xsuf, xlab = "", ""
+    for val, nome, short in ((a.top_k, "topk", "k"), (a.top_p, "topp", "p"), (a.repeat_penalty, "rp", "rp")):
+        if val is not None:
+            xsuf += f"_{short}{val}"
+            xlab += f" {nome}={val}"
+    if a.num_predict != 1500:
+        xsuf += f"_np{a.num_predict}"
+        xlab += f" np={a.num_predict}"
+    if a.seed != 42:
+        xsuf += f"_seed{a.seed}"
+        xlab += f" seed={a.seed}"
     if not a.no_eval and not ensure_eval(tools):
         sys.exit(1)
     os.makedirs(a.out_dir, exist_ok=True)
@@ -172,6 +191,7 @@ def main():
     rows = []
     for (model, sh, rt, tp, lv) in configs:
         pmode, plevel, msuf, mlab = level_info(lv)
+        msuf, mlab = msuf + xsuf, mlab + xlab
         if have is not None and model not in have and (model + ":latest") not in have:
             print(f"== {model}: non installato (ollama pull {model}), salto", flush=True)
             k += len(langs)
@@ -190,6 +210,14 @@ def main():
                        "--host", a.host, "--out", base]
                 if plevel:
                     cmd += ["--prompt", plevel]
+                if a.top_k is not None:
+                    cmd += ["--top-k", str(a.top_k)]
+                if a.top_p is not None:
+                    cmd += ["--top-p", str(a.top_p)]
+                if a.repeat_penalty is not None:
+                    cmd += ["--repeat-penalty", str(a.repeat_penalty)]
+                if a.num_predict != 1500:
+                    cmd += ["--num-predict", str(a.num_predict)]
                 if model.startswith("gpt-oss"):
                     cmd += ["--think", "low"]
                 elif model.startswith(("qwen3", "gemma4")):
