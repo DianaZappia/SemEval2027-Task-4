@@ -12,7 +12,7 @@ Esempi (PowerShell):
 
 Output: <out>.json (formato ufficiale per evaluate.py) e <out>.csv (per la revisione manuale I/S/G 0-3).
 """
-import argparse, csv, json, os, re, time, unicodedata, urllib.error, urllib.request
+import argparse, csv, json, os, re, time, unicodedata, urllib.error, urllib.request, zlib
 
 LANG_NAMES = {"EL": "Greek", "FA": "Persian", "FR": "French", "HE": "Hebrew", "JA": "Japanese",
               "KA": "Georgian", "LV": "Latvian", "PL": "Polish", "PT": "Portuguese", "RO": "Romanian",
@@ -245,18 +245,24 @@ def pick_shots(pool, cur_item, n):
     by = {}
     for e in ok:
         by.setdefault(e["tipo"], []).append(e)
+    # esempi diversi da frase a frase (ma sempre uguali a ogni run): l'indice di partenza dipende dall'id della frase.
+    # Prima si prendevano sempre i primi della lista, quindi in ogni lingua quasi tutte le frasi vedevano gli stessi 3 esempi.
+    h = zlib.crc32(str(cur_id).encode("utf-8"))
     out, order = [], sorted(by)
     k = 0
     while len(out) < n and any(by.values()):
         t = order[k % len(order)]
         if by[t]:
-            out.append(by[t].pop(0))
+            out.append(by[t].pop((h + k) % len(by[t])))
         k += 1
     return out
 
 
 def shots_text(shots):
     return SHOTS_HEAD + "".join(f"Sentence: {e['s']}\nRewritten: {e['ref']}\n\n" for e in shots)
+
+
+STATS = {"troncate": 0, "troncata_frase": False}   # chiamate tagliate da num_predict (done_reason == "length")
 
 
 def post_chat(a, body):
@@ -267,7 +273,8 @@ def post_chat(a, body):
                                      {"Content-Type": "application/json"})
         try:
             with urllib.request.urlopen(req, timeout=600) as r:
-                return json.load(r)["message"]["content"].strip()
+                j = json.load(r)
+                return j["message"]["content"].strip(), j.get("done_reason", "")
         except urllib.error.HTTPError as e:
             if e.code == 400 and "think" in body:   # il modello non supporta 'think': riprova senza
                 del body["think"]
@@ -283,7 +290,7 @@ def post_chat(a, body):
                 time.sleep(5 * (k + 1))
                 continue
             raise
-    return ""
+    return "", ""
 
 
 def chat(a, prompt, system=None):
@@ -303,7 +310,10 @@ def chat(a, prompt, system=None):
     elif a.think:
         body["think"] = a.think
     for attempt in range(2):
-        out = post_chat(a, body)
+        out, done = post_chat(a, body)
+        if done == "length":           # la risposta e' stata tagliata da num_predict
+            STATS["troncate"] += 1
+            STATS["troncata_frase"] = True
         out = re.sub(r"<think>.*?</think>", "", out, flags=re.S).strip()
         if out:
             return out.splitlines()[-1].strip().strip('"')
@@ -357,6 +367,7 @@ def main():
     for i, it in enumerate(data, 1):
         s, gold = get_text(it), gold_expr(it)
         idk = get_id_key(it)
+        STATS["troncata_frase"] = False
         found = ""
         if a.mode == "two":
             found = chat(a, IDENT.format(s=s))
@@ -378,6 +389,7 @@ def main():
                 prompt = shots_text(pick_shots(pool, it, a.shots)) + prompt
             pred = chat(a, prompt)
         tentativi = 0
+        hist = [pred]                      # hist[k] = parafrasi dopo k retry (k = 0: prima risposta)
         if a.retry:
             if not found:
                 found = chat(a, IDENT.format(s=s))
@@ -392,6 +404,8 @@ def main():
                 new = chat(a, RETRY.format(s=s, p=pred, why=why, e=found))
                 if new:
                     pred = new
+                hist.append(pred)
+            hist += [pred] * (a.retry + 1 - len(hist))
         # il controllo usa l'espressione gold se c'e' (train.json), altrimenti nulla
         check = still_there(gold, pred) if gold else None
         id_ok = None
@@ -406,11 +420,16 @@ def main():
             "espressione_ancora_presente_auto": check,
             "ancora_presente_largo_auto": still_there_wide(gold, pred) if gold else None,
             "tentativi_extra": tentativi,
+            "risposta_troncata_auto": STATS["troncata_frase"],
+            **{f"parafrasi_dopo_{k}_retry": hist[k] for k in range(a.retry)},
             "I_espressione_sparita_0_3": "", "S_resto_del_senso_0_3": "", "G_naturale_0_3": "",
         })
         print(f"[{i}/{len(data)}] {s[:70]}\n   gold: {gold} | trovata: {found}\n   -> {pred[:110]}  (ancora presente: {check})",
               flush=True)
     json.dump(preds, open(a.out + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for k in range(a.retry):               # stesse frasi con k retry (k < --retry): l'ultimo livello e' <out>.json
+        json.dump([{idk: r_["sent_id"], "prediction": r_[f"parafrasi_dopo_{k}_retry"]} for r_ in rows],
+                  open(f"{a.out}_dopo{k}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     with open(a.out + ".csv", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), delimiter=";")
         w.writeheader(); w.writerows(rows)
@@ -420,6 +439,8 @@ def main():
     print("Espressione ancora presente (largo, con flessioni):", sum(r["ancora_presente_largo_auto"] is True for r in rows), "/", n)
     print("Frasi con almeno un retry:", sum(r["tentativi_extra"] > 0 for r in rows))
     print("Parafrasi vuote:", sum(1 for r in rows if not r["parafrasi_modello"]))
+    print(f"Risposte troncate da num_predict={a.num_predict}: {sum(r['risposta_troncata_auto'] for r in rows)} frasi, "
+          f"{STATS['troncate']} chiamate")
     if a.mode == "two":
         print("Identificazione giusta (grezzo):", sum(r["identificazione_ok_auto"] is True for r in rows), "/", n)
     print(f"File: {a.out}.json  {a.out}.csv")
