@@ -1,0 +1,24 @@
+{
+  "pool": "local_small",
+  "mode": "explicit_mbr",
+  "models": [
+    "gemma4_12b",
+    "ministral_14b",
+    "ministral_3b",
+    "gemma3_12b"
+  ],
+  "tau": 0.5,
+  "surv_thresh": 0.75,
+  "alpha_ctx": 0.25,
+  "beta_surv": 0.1,
+  "tier_counts": {
+    "explicit": 1532,
+    "non_identical": 69
+  },
+  "model_counts": {
+    "ministral_14b": 319,
+    "gemma4_12b": 623,
+    "gemma3_12b": 468,
+    "ministral_3b": 191
+  }
+}

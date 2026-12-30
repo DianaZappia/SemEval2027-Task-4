@@ -1,0 +1,88 @@
+{
+  "run": "local_small__implicit_only",
+  "macro_bertscore": 74.6,
+  "macro_no_he": 76.0,
+  "total_zeros": 234,
+  "total_sentences": 1601,
+  "zeros_pct": 14.62,
+  "languages": {
+    "EL": {
+      "bertscore": 77.59,
+      "passed": 133,
+      "zeros": 14,
+      "total": 147
+    },
+    "FA": {
+      "bertscore": 70.5,
+      "passed": 86,
+      "zeros": 18,
+      "total": 104
+    },
+    "FR": {
+      "bertscore": 78.99,
+      "passed": 85,
+      "zeros": 10,
+      "total": 95
+    },
+    "HE": {
+      "bertscore": 57.8,
+      "passed": 94,
+      "zeros": 47,
+      "total": 141
+    },
+    "JA": {
+      "bertscore": 70.3,
+      "passed": 103,
+      "zeros": 25,
+      "total": 128
+    },
+    "KA": {
+      "bertscore": 78.25,
+      "passed": 133,
+      "zeros": 17,
+      "total": 150
+    },
+    "LV": {
+      "bertscore": 82.84,
+      "passed": 136,
+      "zeros": 6,
+      "total": 142
+    },
+    "PL": {
+      "bertscore": 75.93,
+      "passed": 70,
+      "zeros": 9,
+      "total": 79
+    },
+    "PT": {
+      "bertscore": 69.84,
+      "passed": 117,
+      "zeros": 31,
+      "total": 148
+    },
+    "RO": {
+      "bertscore": 62.03,
+      "passed": 99,
+      "zeros": 38,
+      "total": 137
+    },
+    "SL": {
+      "bertscore": 85.56,
+      "passed": 125,
+      "zeros": 3,
+      "total": 128
+    },
+    "SV": {
+      "bertscore": 78.41,
+      "passed": 58,
+      "zeros": 8,
+      "total": 66
+    },
+    "UK": {
+      "bertscore": 81.77,
+      "passed": 128,
+      "zeros": 8,
+      "total": 136
+    }
+  }
+}

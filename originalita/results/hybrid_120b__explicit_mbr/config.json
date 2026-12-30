@@ -1,0 +1,27 @@
+{
+  "pool": "hybrid_120b",
+  "mode": "explicit_mbr",
+  "models": [
+    "gpt120b_dual",
+    "gpt120b_refine",
+    "gemma4_31b_lex",
+    "gemma4_31b",
+    "gemma4_12b_g",
+    "ministral_14b_g"
+  ],
+  "tau": 0.5,
+  "surv_thresh": 0.75,
+  "alpha_ctx": 0.25,
+  "beta_surv": 0.1,
+  "tier_counts": {
+    "explicit": 1396,
+    "non_identical": 205
+  },
+  "model_counts": {
+    "ministral_14b_g": 89,
+    "gpt120b_dual": 1355,
+    "gemma4_12b_g": 47,
+    "gpt120b_refine": 64,
+    "gemma4_31b_lex": 46
+  }
+}

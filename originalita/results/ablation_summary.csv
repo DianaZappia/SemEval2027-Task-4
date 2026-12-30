@@ -1,0 +1,16 @@
+pool,mode,macro_bertscore,macro_no_he,total_zeros,zeros_pct
+local_small,waterfall,74.99,76.66,243,15.18
+local_small,implicit_waterfall,75.54,77.24,231,14.43
+local_small,explicit_mbr,75.43,76.92,227,14.18
+local_small,implicit_only,74.6,76.0,234,14.62
+local_small,full,76.9,78.09,175,10.93
+local_31b,waterfall,83.17,84.06,113,7.06
+local_31b,implicit_waterfall,83.08,83.97,114,7.12
+local_31b,explicit_mbr,80.26,81.38,163,10.18
+local_31b,implicit_only,79.44,80.89,188,11.74
+local_31b,full,80.61,81.81,149,9.31
+hybrid_120b,waterfall,83.94,84.43,81,5.06
+hybrid_120b,implicit_waterfall,83.93,84.42,81,5.06
+hybrid_120b,explicit_mbr,83.48,84.14,93,5.81
+hybrid_120b,implicit_only,83.13,84.24,131,8.18
+hybrid_120b,full,83.58,84.25,91,5.68

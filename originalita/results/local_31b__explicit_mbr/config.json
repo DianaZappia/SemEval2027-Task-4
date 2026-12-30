@@ -1,0 +1,28 @@
+{
+  "pool": "local_31b",
+  "mode": "explicit_mbr",
+  "models": [
+    "gemma4_31b_lex",
+    "gemma4_31b",
+    "gemma4_12b_g",
+    "ministral_14b_g",
+    "gemma4_12b_d",
+    "ministral_14b_d"
+  ],
+  "tau": 0.5,
+  "surv_thresh": 0.75,
+  "alpha_ctx": 0.25,
+  "beta_surv": 0.1,
+  "tier_counts": {
+    "explicit": 1431,
+    "non_identical": 170
+  },
+  "model_counts": {
+    "ministral_14b_g": 224,
+    "gemma4_31b_lex": 704,
+    "gemma4_12b_g": 529,
+    "ministral_14b_d": 41,
+    "gemma4_12b_d": 94,
+    "gemma4_31b": 9
+  }
+}

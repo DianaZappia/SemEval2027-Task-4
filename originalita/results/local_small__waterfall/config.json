@@ -1,0 +1,24 @@
+{
+  "pool": "local_small",
+  "mode": "waterfall",
+  "models": [
+    "gemma4_12b",
+    "ministral_14b",
+    "ministral_3b",
+    "gemma3_12b"
+  ],
+  "tau": 0.5,
+  "surv_thresh": 0.75,
+  "alpha_ctx": 0.25,
+  "beta_surv": 0.1,
+  "tier_counts": {
+    "explicit": 1532,
+    "fallback": 69
+  },
+  "model_counts": {
+    "ministral_14b": 242,
+    "gemma4_12b": 1287,
+    "gemma3_12b": 23,
+    "ministral_3b": 49
+  }
+}

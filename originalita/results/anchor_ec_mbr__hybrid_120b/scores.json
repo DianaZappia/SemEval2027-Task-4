@@ -1,0 +1,101 @@
+{
+  "run": "anchor_ec_mbr__hybrid_120b",
+  "macro_bertscore": 83.19,
+  "macro_no_he": 83.85,
+  "total_zeros": 94,
+  "total_sentences": 1601,
+  "zeros_pct": 5.87,
+  "languages": {
+    "EL": {
+      "bertscore": 85.69,
+      "passed": 144,
+      "zeros": 3,
+      "total": 147
+    },
+    "FA": {
+      "bertscore": 81.88,
+      "passed": 100,
+      "zeros": 4,
+      "total": 104
+    },
+    "FR": {
+      "bertscore": 81.81,
+      "passed": 86,
+      "zeros": 9,
+      "total": 95
+    },
+    "HE": {
+      "bertscore": 75.31,
+      "passed": 121,
+      "zeros": 20,
+      "total": 141
+    },
+    "JA": {
+      "bertscore": 79.52,
+      "passed": 119,
+      "zeros": 9,
+      "total": 128
+    },
+    "KA": {
+      "bertscore": 85.35,
+      "passed": 142,
+      "zeros": 8,
+      "total": 150
+    },
+    "LV": {
+      "bertscore": 84.21,
+      "passed": 136,
+      "zeros": 6,
+      "total": 142
+    },
+    "PL": {
+      "bertscore": 87.04,
+      "passed": 78,
+      "zeros": 1,
+      "total": 79
+    },
+    "PT": {
+      "bertscore": 86.29,
+      "passed": 141,
+      "zeros": 7,
+      "total": 148
+    },
+    "RO": {
+      "bertscore": 81.06,
+      "passed": 126,
+      "zeros": 11,
+      "total": 137
+    },
+    "SL": {
+      "bertscore": 89.91,
+      "passed": 128,
+      "zeros": 0,
+      "total": 128
+    },
+    "SV": {
+      "bertscore": 80.59,
+      "passed": 60,
+      "zeros": 6,
+      "total": 66
+    },
+    "UK": {
+      "bertscore": 82.82,
+      "passed": 126,
+      "zeros": 10,
+      "total": 136
+    }
+  },
+  "selection_counts": {
+    "rescued_mbr_ministral_14b_g": 74,
+    "anchor_kept": 1263,
+    "rescued_mbr_gemma4_12b_d": 34,
+    "rescued_mbr_gemma4_12b_g": 100,
+    "rescued_mbr_gemma4_31b_lex": 77,
+    "rescued_by_ministral_14b_d": 14,
+    "rescued_mbr_ministral_14b_d": 21,
+    "rescued_by_gemma4_12b_g": 3,
+    "rescued_by_ministral_14b_g": 10,
+    "rescued_by_gemma4_31b_lex": 1,
+    "rescued_by_gemma4_12b_d": 4
+  }
+}
